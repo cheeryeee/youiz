@@ -1,0 +1,49 @@
+{
+  "id": "lifestyle-promo",
+  "name": "生活方式/场馆宣传",
+  "description": "画面感强、情绪优先、实拍为主，适合游泳馆、健身房、餐厅、民宿等线下场所",
+  "palette": {
+    "background": "#FFFFFF",
+    "primary": "#0EA5E9",
+    "accent": "#F59E0B",
+    "text": "#1E293B",
+    "muted": "#64748B"
+  },
+  "typography": {
+    "headline": "bold, 44-60px, 圆体或无衬线",
+    "body": "regular, 20-26px, 无衬线",
+    "slogan": "light, 28-36px, 有呼吸感"
+  },
+  "rhythm": {
+    "avgShotDuration": 4,
+    "maxShotDuration": 10,
+    "transitionStyle": "slow-dissolve",
+    "pacing": "relaxed",
+    "note": "画面以实拍B-roll为主，口播画面为辅，给观众沉浸感"
+  },
+  "preferredComponents": [
+    { "sc": "gallery", "weight": 3, "note": "实拍多图/视频展示是核心" },
+    { "sc": "headline", "weight": 2, "note": "slogan和卖点文案" },
+    { "sc": "comparison", "weight": 2, "note": "环境前后对比" },
+    { "sc": "number", "weight": 1, "note": "价格、面积、距离等数据" }
+  ],
+  "avoidComponents": [
+    { "sc": "operation", "reason": "宣传片不需要录屏" },
+    { "sc": "process", "reason": "步骤感太重，破坏氛围" }
+  ],
+  "editingRules": [
+    "实拍片段占比不低于60%",
+    "文字覆盖在实拍画面上，不用纯色背景卡",
+    "色调偏暖、明亮，避免深色科技感",
+    "BGM节奏引导剪辑点，口播可以少",
+    "结尾必须有地址/联系方式/二维码",
+    "慢动作用在关键情绪点（如水花溅起、食物特写）"
+  ],
+  "referenceActionTables": [
+    {
+      "title": "示例：游泳馆宣传（待填充）",
+      "note": "用户提供参考视频后，在此填入完整逐句动作表",
+      "sentences": []
+    }
+  ]
+}

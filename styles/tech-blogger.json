@@ -1,0 +1,48 @@
+{
+  "id": "tech-blogger",
+  "name": "数码科技博主",
+  "description": "节奏快、信息密度高、偏极客审美，适合产品测评、工具推荐、技术教程",
+  "palette": {
+    "background": "#111827",
+    "primary": "#3B82F6",
+    "accent": "#10B981",
+    "text": "#F9FAFB",
+    "muted": "#6B7280"
+  },
+  "typography": {
+    "headline": "bold, 36-48px, 无衬线",
+    "body": "regular, 18-22px, 无衬线",
+    "code": "monospace, 14-16px"
+  },
+  "rhythm": {
+    "avgShotDuration": 3.5,
+    "maxShotDuration": 8,
+    "transitionStyle": "hard-cut",
+    "pacing": "fast",
+    "note": "口播每句话都要有画面变化，不允许静止超过4秒"
+  },
+  "preferredComponents": [
+    { "sc": "operation", "weight": 3, "note": "录屏演示是核心" },
+    { "sc": "process", "weight": 2, "note": "步骤流程常用" },
+    { "sc": "list", "weight": 2, "note": "功能要点逐条展示" },
+    { "sc": "headline", "weight": 1, "note": "开头结尾用" },
+    { "sc": "number", "weight": 1, "note": "版本号、性能数据" }
+  ],
+  "avoidComponents": [
+    { "sc": "gallery", "reason": "科技类不常用作品墙" }
+  ],
+  "editingRules": [
+    "录屏片段必须有光标高亮或区域放大",
+    "功能列表用逐张卡片，不用纯文字",
+    "价格/数据对比必须有动画过渡",
+    "开场3秒内必须出核心卖点",
+    "结尾用一句话总结+工具名大字"
+  ],
+  "referenceActionTables": [
+    {
+      "title": "示例：AI工具推荐（待填充）",
+      "note": "用户提供参考视频后，在此填入完整逐句动作表",
+      "sentences": []
+    }
+  ]
+}

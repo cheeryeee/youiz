@@ -1,0 +1,171 @@
+{
+  "source": "https://github.com/lemomo-ai/lemo-opuscar",
+  "version": "99 styles",
+  "license": "MIT",
+  "description": "lemo-opuscar 99 种视频风格按口播场景分类索引。每个风格的完整 prompt 见 source 仓库 styles/<folder>/STYLE.md",
+  "themes": [
+    {
+      "id": "kepu",
+      "name": "科普教育",
+      "nameEn": "Science & Education",
+      "description": "知识讲解、原理演示、科学可视化",
+      "use": ["知识科普", "教程", "原理解释", "儿童教育"],
+      "styles": [
+        { "folder": "whiteboard", "name": "白板讲解", "nameEn": "Whiteboard Explainer", "fit": "最经典的知识讲解风格，适合任何科普主题" },
+        { "folder": "chalkboard", "name": "黑板粉笔", "nameEn": "Chalkboard", "fit": "学校/课堂感，适合学科知识、历史" },
+        { "folder": "sketchnote", "name": "视觉笔记", "nameEn": "Sketchnote", "fit": "笔记式讲解，适合读书笔记、方法论" },
+        { "folder": "stick-explainer", "name": "火柴人讲解", "nameEn": "Stick-figure Explainer", "fit": "简洁有趣，适合社会现象、心理学" },
+        { "folder": "ipad-sketch", "name": "平板速写讲解", "nameEn": "Tablet Sketch Explainer", "fit": "现代感科普，适合生活知识" },
+        { "folder": "marker-paper", "name": "马克笔白纸速写", "nameEn": "Marker on Paper", "fit": "手绘风，适合设计类科普" },
+        { "folder": "one-line", "name": "一笔画", "nameEn": "One-line Drawing", "fit": "极简风格，适合概念解释" },
+        { "folder": "colored-pencil", "name": "彩铅科普插画", "nameEn": "Colored-Pencil Science Illustration", "fit": "自然科学、生物、植物" },
+        { "folder": "flat-space-explainer", "name": "扁平尺度漫游", "nameEn": "Scale Zoom Explainer", "fit": "从微观到宏观的尺度变化，宇宙/细胞" },
+        { "folder": "iso-infographic", "name": "等距信息图", "nameEn": "Isometric Infographic", "fit": "流程图解、供应链、工业生产" },
+        { "folder": "instruction-manual", "name": "说明书插画", "nameEn": "Instruction Manual Art", "fit": "手把手教程、DIY" },
+        { "folder": "assembly-line-diagram", "name": "流水线图解", "nameEn": "Assembly-Line Diagram", "fit": "制造流程、工业科普" },
+        { "folder": "pip-simulation", "name": "小人模拟实验", "nameEn": "Blob Simulation", "fit": "社会实验、经济模型、博弈论" },
+        { "folder": "pixel-rpg", "name": "16-bit 像素 RPG", "nameEn": "16-bit Pixel RPG", "fit": "游戏化科普，让枯燥知识变有趣" },
+        { "folder": "crayon-book", "name": "蜡笔儿童绘本", "nameEn": "Crayon Picture Book", "fit": "儿童教育、亲子科普" }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "数码科技",
+      "nameEn": "Tech & Digital",
+      "description": "产品评测、工具推荐、技术教程、AI工具",
+      "use": ["产品发布", "工具测评", "编程教程", "AI科技"],
+      "styles": [
+        { "folder": "dark-keynote", "name": "暗色科技发布", "nameEn": "Dark Tech Keynote", "fit": "产品发布/功能介绍的首选，高级感强" },
+        { "folder": "living-screencast", "name": "像素小人录屏", "nameEn": "Mascot Screencast", "fit": "软件教程、工具演示，有趣不枯燥" },
+        { "folder": "desktop-flythrough", "name": "桌面卡片穿梭", "nameEn": "Tabletop App Flythrough", "fit": "App推荐、效率工具合集" },
+        { "folder": "hologram-hud", "name": "科幻全息界面", "nameEn": "Sci-fi Hologram HUD", "fit": "AI/未来科技产品，视觉冲击力强" },
+        { "folder": "ascii-crt", "name": "CRT 字符终端", "nameEn": "CRT ASCII Terminal", "fit": "程序员向、黑客风、命令行工具" },
+        { "folder": "circuit-board", "name": "电路板", "nameEn": "Circuit Board", "fit": "硬件评测、芯片科普" },
+        { "folder": "blueprint", "name": "工程蓝图", "nameEn": "Blueprint", "fit": "产品拆解、架构讲解" },
+        { "folder": "teardown", "name": "产品拆解", "nameEn": "Exploded Teardown", "fit": "数码产品内部结构、硬件评测" },
+        { "folder": "hardcore-info", "name": "线稿剖面图解", "nameEn": "Line-Art Cutaway", "fit": "技术原理深度解析" },
+        { "folder": "precise-mechanism", "name": "分色机械图解", "nameEn": "Color-Coded Mechanism", "fit": "精密设备、机械原理" },
+        { "folder": "pen-plotter", "name": "笔式绘图仪", "nameEn": "Pen Plotter", "fit": "极客美学、算法可视化" },
+        { "folder": "spreadsheet", "name": "表格动画", "nameEn": "Spreadsheet Film", "fit": "数据工具、Excel技巧" },
+        { "folder": "one-bit-dither", "name": "1-bit 点阵", "nameEn": "1-bit Dither", "fit": "复古科技、极简数码风" }
+      ]
+    },
+    {
+      "id": "finance",
+      "name": "财经商业",
+      "nameEn": "Finance & Business",
+      "description": "行情分析、商业解读、投资理财、数据报告",
+      "use": ["股市分析", "商业案例", "理财科普", "数据报告"],
+      "styles": [
+        { "folder": "dataviz", "name": "数据叙事", "nameEn": "Data Storytelling", "fit": "核心风格：用图表讲故事，数据驱动的分析" },
+        { "folder": "swiss-motion", "name": "瑞士动态排版", "nameEn": "Swiss Motion Graphics", "fit": "高端商业报告、品牌分析" },
+        { "folder": "news-package", "name": "电视新闻包装", "nameEn": "Broadcast News Package", "fit": "新闻式财经播报" },
+        { "folder": "caption-news", "name": "字幕新闻", "nameEn": "Caption News", "fit": "快讯式市场动态" },
+        { "folder": "visual-investigation", "name": "视觉调查", "nameEn": "Visual Investigation", "fit": "深度商业调查、企业分析" },
+        { "folder": "halftone-dossier", "name": "网点档案", "nameEn": "Halftone Dossier", "fit": "案例分析、商业揭秘" },
+        { "folder": "data-physical", "name": "数据实物化", "nameEn": "Data Physicalization", "fit": "让抽象数据变得可触摸" },
+        { "folder": "dark-keynote", "name": "暗色科技发布", "nameEn": "Dark Tech Keynote", "fit": "也适合金融产品发布、融资路演" }
+      ]
+    },
+    {
+      "id": "culture",
+      "name": "文化艺术",
+      "nameEn": "Culture & Art",
+      "description": "传统文化、艺术鉴赏、历史人文、民族风",
+      "use": ["历史科普", "传统文化", "艺术鉴赏", "民俗故事"],
+      "styles": [
+        { "folder": "ink-wash", "name": "中国水墨", "nameEn": "Chinese Ink Wash", "fit": "中国历史、诗词、哲学" },
+        { "folder": "shadow-puppet", "name": "皮影戏", "nameEn": "Shadow Puppetry", "fit": "民间传说、神话故事" },
+        { "folder": "ukiyoe", "name": "浮世绘", "nameEn": "Ukiyo-e", "fit": "日本文化、东亚美学" },
+        { "folder": "papercut-red", "name": "红色窗花剪纸", "nameEn": "Red Paper-cut", "fit": "春节、民俗、非遗" },
+        { "folder": "paper-lantern", "name": "纸雕灯影", "nameEn": "Paper-cut Lightbox", "fit": "诗意叙事、文化传承" },
+        { "folder": "stained-glass", "name": "彩色玻璃窗", "nameEn": "Stained Glass", "fit": "宗教艺术、欧洲历史" },
+        { "folder": "gilded-illumination", "name": "金箔彩绘", "nameEn": "Gilded Illumination", "fit": "古典文献、中世纪" },
+        { "folder": "watercolor", "name": "水彩笔刷", "nameEn": "Watercolor Brush", "fit": "文艺清新、旅行日记" },
+        { "folder": "impasto", "name": "油画厚涂", "nameEn": "Impasto Oil Painting", "fit": "西方艺术史、画家传记" },
+        { "folder": "urban-sketch", "name": "钢笔淡彩", "nameEn": "Urban Sketch", "fit": "城市人文、建筑" },
+        { "folder": "woodcut", "name": "木刻版画", "nameEn": "Woodcut Print", "fit": "革命历史、力量感叙事" },
+        { "folder": "engraving", "name": "铜版画", "nameEn": "Copperplate Engraving", "fit": "博物学、自然史" },
+        { "folder": "vintage-collage", "name": "复古版画拼贴", "nameEn": "Vintage Engraving Collage", "fit": "怀旧叙事、收藏文化" },
+        { "folder": "silkscreen-poster", "name": "丝印旅行海报", "nameEn": "Silkscreen Travel Poster", "fit": "旅行推荐、城市介绍" },
+        { "folder": "pop-art", "name": "波普艺术", "nameEn": "Pop Art", "fit": "流行文化、当代艺术" },
+        { "folder": "risograph", "name": "孔版印刷", "nameEn": "Risograph Print", "fit": "独立出版、文艺小众" }
+      ]
+    },
+    {
+      "id": "documentary",
+      "name": "纪实调查",
+      "nameEn": "Documentary & Investigation",
+      "description": "新闻纪实、深度调查、地理探索、历史事件",
+      "use": ["新闻解读", "深度报道", "地理纪录", "事件还原"],
+      "styles": [
+        { "folder": "satellite-briefing", "name": "卫星简报", "nameEn": "Satellite Briefing", "fit": "地缘政治、军事分析、太空" },
+        { "folder": "briefing-board", "name": "工程简报板", "nameEn": "Engineering Briefing Board", "fit": "工程事故分析、灾难还原" },
+        { "folder": "lidar-survey", "name": "点云测绘", "nameEn": "LiDAR Survey", "fit": "考古发现、地形探索" },
+        { "folder": "microscope", "name": "显微镜下", "nameEn": "Under the Microscope", "fit": "医学、微观世界" },
+        { "folder": "archive-lighttable", "name": "档案看片台", "nameEn": "Archive Light Table", "fit": "历史档案、老照片解读" },
+        { "folder": "security-xray", "name": "安检 X 光", "nameEn": "Security X-ray", "fit": "海关/安检揭秘、走私调查" },
+        { "folder": "dark-documentary", "name": "雷达扫描纪录片", "nameEn": "Radar Sweep Documentary", "fit": "海事/航空事故、搜救" },
+        { "folder": "thermal-camera", "name": "热成像", "nameEn": "Thermal Camera", "fit": "建筑能耗、野生动物、工业检测" },
+        { "folder": "map-explainer", "name": "立体地图解说", "nameEn": "3D Map Explainer", "fit": "地缘解读、战争分析" },
+        { "folder": "transit-map", "name": "地铁线路图", "nameEn": "Transit Map", "fit": "城市交通、旅行攻略" },
+        { "folder": "white-model", "name": "白模投影", "nameEn": "Projection-Mapped Model", "fit": "城市规划、建筑变迁" },
+        { "folder": "newsreel", "name": "1920s 新闻影片", "nameEn": "1920s Newsreel", "fit": "历史事件回顾、怀旧新闻" },
+        { "folder": "countdown", "name": "实时倒计时分屏", "nameEn": "Live Countdown Split-screen", "fit": "赛事、发射、紧张事件" },
+        { "folder": "city-symphony", "name": "城市交响曲", "nameEn": "City Symphony", "fit": "城市纪录片、延时风" },
+        { "folder": "kino-montage", "name": "构成主义蒙太奇", "nameEn": "Constructivist Montage", "fit": "政治叙事、运动/革命" },
+        { "folder": "telestrator", "name": "体育战术板", "nameEn": "Sports Telestrator", "fit": "体育分析、比赛复盘" }
+      ]
+    },
+    {
+      "id": "lifestyle",
+      "name": "生活娱乐",
+      "nameEn": "Lifestyle & Entertainment",
+      "description": "趣味内容、动画故事、游戏风、轻松氛围",
+      "use": ["趣味科普", "动画短片", "游戏内容", "儿童内容"],
+      "styles": [
+        { "folder": "rubber-hose", "name": "1930s 橡皮管卡通", "nameEn": "1930s Rubber Hose Cartoon", "fit": "搞笑短片、怀旧趣味" },
+        { "folder": "cel-anime-80s", "name": "80 年代赛璐璐动画", "nameEn": "80s Cel Anime", "fit": "动漫怀旧、日系内容" },
+        { "folder": "scifi-toon", "name": "科幻情景喜剧卡通", "nameEn": "Sci-Fi Sitcom Toon", "fit": "轻松幽默、科幻趣味" },
+        { "folder": "midcentury-toon", "name": "50s 扁平卡通", "nameEn": "Mid-century Cartoon", "fit": "复古动画风、品牌宣传" },
+        { "folder": "comic-history", "name": "搞笑历史卡通", "nameEn": "Comic History Cartoon", "fit": "历史趣味讲解（需图片生成器）" },
+        { "folder": "manga-panels", "name": "黑白漫画分格", "nameEn": "Manga Panels", "fit": "漫画叙事（需图片生成器）" },
+        { "folder": "game-show", "name": "节奏综艺", "nameEn": "Rhythm Game Show", "fit": "排行/测评节目感" },
+        { "folder": "microgame", "name": "微游戏快闪", "nameEn": "Microgame Frenzy", "fit": "快节奏挑战、趣味测试" },
+        { "folder": "hd-2d", "name": "2.5D 像素", "nameEn": "2.5D Pixel Art", "fit": "游戏内容、像素美学" },
+        { "folder": "brick-toy", "name": "积木玩具", "nameEn": "Brick Toy", "fit": "儿童内容、DIY手工" },
+        { "folder": "paper-popup", "name": "纸片立体书", "nameEn": "Paper Pop-up Book", "fit": "绘本风、儿童故事" },
+        { "folder": "tilt-shift", "name": "移轴微缩", "nameEn": "Tilt-Shift Miniature", "fit": "城市生活、小人国视角" },
+        { "folder": "memphis-diorama", "name": "孟菲斯微缩景观", "nameEn": "Memphis Diorama", "fit": "色彩缤纷的场景叙事" },
+        { "folder": "isometric-picture-book", "name": "等距小人场景", "nameEn": "Isometric People Scene", "fit": "社会观察、日常生活" },
+        { "folder": "crayon-world", "name": "蜡笔立体世界", "nameEn": "Crayon World 3D", "fit": "治愈系、慢生活" },
+        { "folder": "lowpoly-island", "name": "低多边形等距", "nameEn": "Low-poly Isometric Island", "fit": "清新简约、环保主题" },
+        { "folder": "glass-product", "name": "玻璃质感产品", "nameEn": "Glass Product Render", "fit": "高端产品宣传、概念展示" }
+      ]
+    },
+    {
+      "id": "mood",
+      "name": "氛围美学",
+      "nameEn": "Mood & Aesthetic",
+      "description": "视觉冲击、风格化表达、情绪渲染、高级感",
+      "use": ["品牌片", "情绪短片", "MV风格", "艺术表达"],
+      "styles": [
+        { "folder": "art-deco", "name": "装饰艺术", "nameEn": "Art Deco", "fit": "奢华品牌、高端活动" },
+        { "folder": "spy-titles", "name": "60s 间谍片头", "nameEn": "60s Spy Title Sequence", "fit": "悬疑叙事、复古酷感" },
+        { "folder": "pictogram-motion", "name": "象形运动图形", "nameEn": "Pictogram Motion", "fit": "公益广告、社会议题" },
+        { "folder": "bauhaus-shapes", "name": "包豪斯几何", "nameEn": "Bauhaus Shapes", "fit": "设计类内容、极简主义" },
+        { "folder": "text-flash-cuts", "name": "文字闪切", "nameEn": "Text Flash Cuts", "fit": "节奏感强的文案视频" },
+        { "folder": "silhouette-rhythm", "name": "剪影律动", "nameEn": "Silhouette Rhythm", "fit": "音乐/舞蹈、运动感" },
+        { "folder": "neon-tubes", "name": "霓虹灯管", "nameEn": "Neon Tubes", "fit": "夜生活、赛博朋克" },
+        { "folder": "firefly-pointillism", "name": "萤火光点", "nameEn": "Firefly Pointillism", "fit": "治愈系、情感叙事" },
+        { "folder": "flow-field", "name": "流场风线", "nameEn": "Flow-field Wind Lines", "fit": "自然力量、气象" },
+        { "folder": "oscilloscope-math", "name": "示波器数学", "nameEn": "Oscilloscope Math", "fit": "数学之美、声音可视化" },
+        { "folder": "silent-film", "name": "1920s 默片", "nameEn": "1920s Silent Film", "fit": "怀旧氛围、喜剧" },
+        { "folder": "backrooms", "name": "后室录像带", "nameEn": "Liminal Found Footage", "fit": "恐怖/悬疑、都市传说" },
+        { "folder": "scratch-film", "name": "胶片直刻", "nameEn": "Scratch Film", "fit": "实验艺术、先锋表达" },
+        { "folder": "double-exposure", "name": "双重曝光", "nameEn": "Double Exposure", "fit": "文艺片、人物故事" },
+        { "folder": "printed-long-take", "name": "刮版画长镜头", "nameEn": "Scratchboard Long Take", "fit": "沉浸式叙事、长篇故事" }
+      ]
+    }
+  ]
+}

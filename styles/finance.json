@@ -1,0 +1,50 @@
+{
+  "id": "finance",
+  "name": "财经数据",
+  "description": "节奏稳、数据驱动、权威感强，适合行情分析、理财科普、商业解读",
+  "palette": {
+    "background": "#0F172A",
+    "primary": "#EF4444",
+    "accent": "#22C55E",
+    "text": "#F8FAFC",
+    "muted": "#94A3B8"
+  },
+  "typography": {
+    "headline": "bold, 40-56px, 无衬线",
+    "body": "regular, 20-24px, 无衬线",
+    "data": "tabular-nums, monospace, 24-36px"
+  },
+  "rhythm": {
+    "avgShotDuration": 5,
+    "maxShotDuration": 12,
+    "transitionStyle": "fade",
+    "pacing": "steady",
+    "note": "数据展示需要给观众消化时间，不要太快切"
+  },
+  "preferredComponents": [
+    { "sc": "number", "weight": 3, "note": "数字滚动、价格对比是核心" },
+    { "sc": "comparison", "weight": 3, "note": "方案对比、前后对照" },
+    { "sc": "headline", "weight": 2, "note": "核心观点大字强调" },
+    { "sc": "process", "weight": 1, "note": "分析逻辑步骤" },
+    { "sc": "list", "weight": 1, "note": "要点归纳" }
+  ],
+  "avoidComponents": [
+    { "sc": "operation", "reason": "财经类几乎不需要录屏" },
+    { "sc": "handoff", "reason": "不适合这个调性" }
+  ],
+  "editingRules": [
+    "数字必须有动画进入，不能直接静态显示",
+    "涨用绿色/红色（根据中美市场切换），跌反之",
+    "对比数据左右并排，不要上下排列",
+    "每段分析结论用大字标题收束",
+    "不用花哨转场，fade或hard-cut即可",
+    "图表类画面至少停留4秒"
+  ],
+  "referenceActionTables": [
+    {
+      "title": "示例：股票分析（待填充）",
+      "note": "用户提供参考视频后，在此填入完整逐句动作表",
+      "sentences": []
+    }
+  ]
+}
