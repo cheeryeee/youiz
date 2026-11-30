@@ -135,6 +135,7 @@ const SCENE_END = toFrame(12.0);
 [ ] 录屏段是否聚焦了操作区域？
 [ ] 文字密度是否合理（不过密也不过疏）？
 [ ] 颜色是否和所选 style 的 palette 一致？
+[ ] 口播字幕是否用了得意黑（ui-kit Subtitle），有没有生僻字掉到回退字体？
 [ ] 每个章节是否挂了章节标题卡（ui-kit ChapterTitle），相邻章节颜色不同？
 [ ] 同屏并列 3–5 项时是否用了 GlassCard 或列表组件？
 [ ] 背景是否按指南选了网点底 / 标题放大 / 退后叠层，退后内容是否压暗到不抢前景？
@@ -188,5 +189,5 @@ npx remotion render
 - 组件目录：`library/catalog.json`
 - 参考组件：`library/references/`（从参考视频提取的关键帧）
 - 组件源码：`components/projects/`
-- 字体文件：`library/fonts/`
+- 字体文件：`library/fonts/`。口播字幕统一用得意黑 `library/fonts/smiley-sans/`
 - 固定视觉元素：`library/ui-kit/`（章节标题卡、玻璃类别卡、背景做法），组件在 `components/ui-kit/`，规范见 `library/ui-kit/README.md`。章节标题优先用章节标题卡；同屏并列多个类别时优先用玻璃类别卡
