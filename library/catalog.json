@@ -355,6 +355,24 @@
           ]
         },
         {
+          "id": "UI-SubtopicCards",
+          "name": "小类进度卡：左侧大类标题 + 一排竖卡，讲到一项变黄一张",
+          "source": "components/ui-kit/SubtopicCards.tsx",
+          "poster": "library/ui-kit/subtopic-cards/ref-1-lit.png",
+          "external": false,
+          "sc": "list",
+          "layer": "content",
+          "useWhen": "一个大类下有 2–5 个小类、后面要逐项展开讲时；红卡没讲，黄卡讲到，每个小类开讲前点亮一张",
+          "tags": [
+            "进度",
+            "小类",
+            "分组",
+            "导航",
+            "ui-kit",
+            "general"
+          ]
+        },
+        {
           "id": "T02k",
           "name": "Logo 一分为二：两张身份卡各自点亮要讲的事",
           "source": "components/projects/T02k/index.tsx",
