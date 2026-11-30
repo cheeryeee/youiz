@@ -1,0 +1,100 @@
+{
+  "version": "1.0.0",
+  "project": "youiz",
+  "description": "柚子 youiz 口播视频组件目录",
+  "categories": [
+    {
+      "id": "T01",
+      "name": "大字标题",
+      "nameEn": "Title Text",
+      "description": "关键词强调、标题揭示、核心观点",
+      "use": ["opening", "highlight", "keypoint"],
+      "components": []
+    },
+    {
+      "id": "T03",
+      "name": "步骤流程",
+      "nameEn": "Step Flow",
+      "description": "分步讲解、操作指引、流程串联",
+      "use": ["tutorial", "guide", "process"],
+      "components": []
+    },
+    {
+      "id": "T05",
+      "name": "对比展示",
+      "nameEn": "Comparison",
+      "description": "前后对照、工具对比、方案比较",
+      "use": ["compare", "before-after", "versus"],
+      "components": []
+    },
+    {
+      "id": "T08",
+      "name": "要点卡片",
+      "nameEn": "Key Points Card",
+      "description": "信息归纳、要点列表、核心总结",
+      "use": ["summary", "keypoints", "list"],
+      "components": []
+    },
+    {
+      "id": "T09",
+      "name": "录屏操作",
+      "nameEn": "Screen Recording",
+      "description": "界面演示、操作录屏、交互展示",
+      "use": ["demo", "screencast", "operation"],
+      "components": []
+    },
+    {
+      "id": "T10",
+      "name": "长文拎要",
+      "nameEn": "Long Text Extract",
+      "description": "长回复提取要点、文档摘要",
+      "use": ["extract", "highlight", "summary"],
+      "components": []
+    },
+    {
+      "id": "T12",
+      "name": "章节过渡",
+      "nameEn": "Chapter Transition",
+      "description": "章节序号、标题揭示、段落切换",
+      "use": ["transition", "chapter", "section"],
+      "components": []
+    },
+    {
+      "id": "T14",
+      "name": "数字价格",
+      "nameEn": "Numbers & Pricing",
+      "description": "价格展示、数字滚动、金额对比",
+      "use": ["price", "number", "finance"],
+      "components": []
+    },
+    {
+      "id": "T15",
+      "name": "图表走势",
+      "nameEn": "Charts & Trends",
+      "description": "折线图、柱状图、趋势变化",
+      "use": ["chart", "trend", "data"],
+      "components": []
+    },
+    {
+      "id": "T17",
+      "name": "终端代码",
+      "nameEn": "Terminal & Code",
+      "description": "命令执行、代码展示、输出滚动",
+      "use": ["terminal", "code", "tech"],
+      "components": []
+    },
+    {
+      "id": "T20",
+      "name": "内容进场",
+      "nameEn": "Content Entrance",
+      "description": "开场动画、内容交接、媒体进场",
+      "use": ["entrance", "opening", "handoff"],
+      "components": []
+    }
+  ],
+  "tags": {
+    "ai": "AI 工具与产品相关",
+    "finance": "财经与数据分析相关",
+    "general": "通用，两个方向均可使用"
+  }
+}
