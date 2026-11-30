@@ -144,6 +144,8 @@ const SCENE_END = toFrame(12.0);
 === 音频检查 ===
 [ ] 口播和音效是否分轨？
 [ ] 音效总数是否控制在合理范围（整期不超过 15 个）？
+[ ] 音效是否都比人声小（用 ui-kit Sfx 默认音量，没有超过 0.3）？只听声音时有没有哪个音效抢了注意力？
+[ ] 口播是否先处理到 -16 LUFS 左右，再按它放音效？
 [ ] BGM 在口播段是否降低了音量？
 [ ] 最终混音峰值是否在 -1dB 以内？
 ```
@@ -191,4 +193,5 @@ npx remotion render
 - 参考组件：`library/references/`（从参考视频提取的关键帧）
 - 组件源码：`components/projects/`
 - 字体文件：`library/fonts/`，整个复制到项目 `public/fonts/`，由 `components/ui-kit/fonts.ts` 加载。分工：大标题玄宗体、二级标题阿里妈妈数黑体、口播字幕得意黑、英文点缀 HarmonyOS Sans 细体，见 `library/fonts/README.md`
+- 音效：`library/sfx/`（24 个，已统一响度；文件不随仓库提交，没有时先按 `library/sfx/README.md` 第 6 节在本地生成），复制到项目 `public/sfx/`，用 `components/ui-kit/Sfx.tsx`。哪些画面配什么、音量和频率见 `library/sfx/README.md`
 - 固定视觉元素：`library/ui-kit/`（章节标题卡、玻璃类别卡、背景做法、小类进度卡），组件在 `components/ui-kit/`，规范见 `library/ui-kit/README.md`。章节标题优先用章节标题卡；同屏并列多个类别时优先用玻璃类别卡

@@ -17,3 +17,5 @@
 ## 音效与素材
 
 第三方音效、图片和视频素材按各自原始许可使用。自行添加素材时请确认使用权限。
+
+- `library/sfx/`：来自 [Mixkit Free Sound Effects](https://mixkit.co/free-sound-effects/)，按 [Mixkit 音效免费许可](https://mixkit.co/license/#sfxFree) 使用。可用于视频作品；不得把单个音效作为素材库或独立素材再次分发或出售，因此仓库不包含音效文件，只有规范和本地生成脚本。

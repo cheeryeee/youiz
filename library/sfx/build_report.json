@@ -1,0 +1,242 @@
+[
+  {
+    "id": "pop-01",
+    "source": "POP_01_长弹出.wav",
+    "label": "长弹出",
+    "duration": 0.47,
+    "trimmedLead": 0.009,
+    "sourceRmsDb": -19.8,
+    "sourcePeakDb": 0.9,
+    "gainDb": -3.9
+  },
+  {
+    "id": "pop-02",
+    "source": "POP_02_消息弹出.mp3",
+    "label": "消息弹出",
+    "duration": 0.6,
+    "trimmedLead": 0.048,
+    "sourceRmsDb": -18.4,
+    "sourcePeakDb": -2.8,
+    "gainDb": -1.6
+  },
+  {
+    "id": "pop-03",
+    "source": "POP_03_硬质点击弹出.wav",
+    "label": "硬质点击弹出",
+    "duration": 0.6,
+    "trimmedLead": 0.0,
+    "sourceRmsDb": -12.7,
+    "sourcePeakDb": 2.9,
+    "gainDb": -7.3
+  },
+  {
+    "id": "pop-04",
+    "source": "POP_04_轻弹出转场.wav",
+    "label": "轻弹出转场",
+    "duration": 0.17,
+    "trimmedLead": 0.005,
+    "sourceRmsDb": -12.1,
+    "sourcePeakDb": 1.0,
+    "gainDb": -7.9
+  },
+  {
+    "id": "whoosh-01",
+    "source": "WHOOSH_01_空气轻掠过.wav",
+    "label": "空气轻掠过",
+    "duration": 1.4,
+    "trimmedLead": 0.064,
+    "sourceRmsDb": -17.6,
+    "sourcePeakDb": 1.5,
+    "gainDb": -4.5
+  },
+  {
+    "id": "whoosh-02",
+    "source": "WHOOSH_02_电影感快速转场.wav",
+    "label": "电影感快速转场",
+    "duration": 1.33,
+    "trimmedLead": 0.0,
+    "sourceRmsDb": -20.9,
+    "sourcePeakDb": 0.4,
+    "gainDb": -3.4
+  },
+  {
+    "id": "whoosh-03",
+    "source": "WHOOSH_03_箭矢掠过.wav",
+    "label": "箭矢掠过",
+    "duration": 1.03,
+    "trimmedLead": 0.074,
+    "sourceRmsDb": -13.6,
+    "sourcePeakDb": 2.0,
+    "gainDb": -6.4
+  },
+  {
+    "id": "whoosh-04",
+    "source": "WHOOSH_04_快速火箭掠过.wav",
+    "label": "快速火箭掠过",
+    "duration": 1.4,
+    "trimmedLead": 0.213,
+    "sourceRmsDb": -10.1,
+    "sourcePeakDb": 1.0,
+    "gainDb": -9.9
+  },
+  {
+    "id": "stamp-01",
+    "source": "盖章_01_金属锤击.wav",
+    "label": "金属锤击",
+    "duration": 0.68,
+    "trimmedLead": 0.095,
+    "sourceRmsDb": -29.4,
+    "sourcePeakDb": -14.9,
+    "gainDb": 9.4
+  },
+  {
+    "id": "stamp-02",
+    "source": "盖章_02_机械工具点击.wav",
+    "label": "机械工具点击",
+    "duration": 1.0,
+    "trimmedLead": 0.095,
+    "sourceRmsDb": -21.3,
+    "sourcePeakDb": 0.9,
+    "gainDb": -3.9
+  },
+  {
+    "id": "stamp-03",
+    "source": "盖章_03_金属工具落下.wav",
+    "label": "金属工具落下",
+    "duration": 0.8,
+    "trimmedLead": 0.095,
+    "sourceRmsDb": -16.6,
+    "sourcePeakDb": 0.2,
+    "gainDb": -3.4
+  },
+  {
+    "id": "stamp-04",
+    "source": "盖章_04_木面锤击.wav",
+    "label": "木面锤击",
+    "duration": 0.37,
+    "trimmedLead": 0.104,
+    "sourceRmsDb": -16.3,
+    "sourcePeakDb": 1.6,
+    "gainDb": -4.6
+  },
+  {
+    "id": "tick-01",
+    "source": "滴答_01_近距离滴答.wav",
+    "label": "近距离滴答",
+    "duration": 3.0,
+    "trimmedLead": 0.095,
+    "sourceRmsDb": -21.2,
+    "sourcePeakDb": 1.0,
+    "gainDb": -4.0
+  },
+  {
+    "id": "tick-02",
+    "source": "滴答_02_计时器滴答.wav",
+    "label": "计时器滴答",
+    "duration": 3.0,
+    "trimmedLead": 0.0,
+    "sourceRmsDb": -27.8,
+    "sourcePeakDb": -10.6,
+    "gainDb": 7.6
+  },
+  {
+    "id": "tick-03",
+    "source": "滴答_03_挂钟滴答.wav",
+    "label": "挂钟滴答",
+    "duration": 3.0,
+    "trimmedLead": 0.146,
+    "sourceRmsDb": -30.9,
+    "sourcePeakDb": -14.1,
+    "gainDb": 10.9
+  },
+  {
+    "id": "tick-04",
+    "source": "滴答_04_电子闹钟哔声.wav",
+    "label": "电子闹钟哔声",
+    "duration": 3.0,
+    "trimmedLead": 0.0,
+    "sourceRmsDb": -3.3,
+    "sourcePeakDb": 2.8,
+    "gainDb": -16.7
+  },
+  {
+    "id": "glitch-01",
+    "source": "干扰_01_短电流故障.wav",
+    "label": "短电流故障",
+    "duration": 1.02,
+    "trimmedLead": 0.0,
+    "sourceRmsDb": -13.1,
+    "sourcePeakDb": 2.7,
+    "gainDb": -6.9
+  },
+  {
+    "id": "glitch-02",
+    "source": "干扰_02_恐怖电台频率.wav",
+    "label": "恐怖电台频率",
+    "duration": 1.2,
+    "trimmedLead": 0.0,
+    "sourceRmsDb": -21.0,
+    "sourcePeakDb": -6.8,
+    "gainDb": 1.0
+  },
+  {
+    "id": "glitch-03",
+    "source": "干扰_03_静电故障.wav",
+    "label": "静电故障",
+    "duration": 1.2,
+    "trimmedLead": 0.0,
+    "sourceRmsDb": -19.3,
+    "sourcePeakDb": 2.7,
+    "gainDb": -5.7
+  },
+  {
+    "id": "glitch-04",
+    "source": "干扰_04_断续无线电信号.wav",
+    "label": "断续无线电信号",
+    "duration": 1.2,
+    "trimmedLead": 0.0,
+    "sourceRmsDb": -18.0,
+    "sourcePeakDb": -4.1,
+    "gainDb": -2.0
+  },
+  {
+    "id": "ding-01",
+    "source": "叮_01_门铃提示音.wav",
+    "label": "门铃提示音",
+    "duration": 1.5,
+    "trimmedLead": 0.002,
+    "sourceRmsDb": -9.8,
+    "sourcePeakDb": 1.2,
+    "gainDb": -10.2
+  },
+  {
+    "id": "ding-02",
+    "source": "叮_02_上扬铃声.wav",
+    "label": "上扬铃声",
+    "duration": 1.5,
+    "trimmedLead": 0.006,
+    "sourceRmsDb": -14.4,
+    "sourcePeakDb": 0.9,
+    "gainDb": -5.6
+  },
+  {
+    "id": "ding-03",
+    "source": "叮_03_科技确认音.wav",
+    "label": "科技确认音",
+    "duration": 1.5,
+    "trimmedLead": 0.0,
+    "sourceRmsDb": -28.6,
+    "sourcePeakDb": -8.7,
+    "gainDb": 5.7
+  },
+  {
+    "id": "ding-04",
+    "source": "叮_04_闪光转场叮.wav",
+    "label": "闪光转场叮",
+    "duration": 1.21,
+    "trimmedLead": 0.045,
+    "sourceRmsDb": -28.6,
+    "sourcePeakDb": -7.5,
+    "gainDb": 4.5
+  }
+]
