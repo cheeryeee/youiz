@@ -1,0 +1,13 @@
+{
+  "id": "T03i",
+  "category": "T03",
+  "sc": "process",
+  "name": "能力条从满降到很低 → 旧录音 → 工具 → 重建声音",
+  "duration": 13.5,
+  "fps": 30,
+  "durationInFrames": 405,
+  "action": "能力条从满降到很低 → 旧录音 → 工具 → 重建声音，声波灰变橙",
+  "triggerWords": ["能力", "录音", "工具", "重建"],
+  "inputs": { "barLabel": "能力条标签", "toolName": "工具名称", "result": "重建结果描述" },
+  "tags": ["能力条", "声音", "AI重建"]
+}

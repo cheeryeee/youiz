@@ -1,0 +1,13 @@
+{
+  "id": "T21f",
+  "category": "T01",
+  "sc": "headline",
+  "name": "收尾比喻：一排小人原地，头像往前跳一大步",
+  "duration": 11.667,
+  "fps": 30,
+  "durationInFrames": 350,
+  "action": "一排小人原地 → 头像往前跳一大步 → 收尾金句",
+  "triggerWords": ["一步", "跳", "金句"],
+  "inputs": { "closingLine": "收尾金句文字", "avatarCount": "小人数量" },
+  "tags": ["收尾", "比喻", "金句"]
+}

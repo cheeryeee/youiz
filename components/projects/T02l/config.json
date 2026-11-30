@@ -1,0 +1,13 @@
+{
+  "id": "T02l",
+  "category": "T08",
+  "sc": "list",
+  "name": "仓库页推近安装命令 → 三张工具卡逐张盖「命令行」章",
+  "duration": 14.433,
+  "fps": 30,
+  "durationInFrames": 433,
+  "action": "真实仓库页推近安装命令 → 三张新工具卡依次落下盖章",
+  "triggerWords": ["安装", "工具卡", "盖章"],
+  "inputs": { "command": "安装命令文本", "tools": "工具卡片名称数组" },
+  "tags": ["逐张盖章", "命令行", "工具"]
+}

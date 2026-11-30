@@ -9,7 +9,32 @@
       "nameEn": "Title Text",
       "description": "关键词强调、标题揭示、核心观点",
       "use": ["opening", "highlight", "keypoint"],
-      "components": []
+      "components": [
+        {
+          "id": "T01j",
+          "name": "实习生比喻：块一块块砸满主页，下方功能满格、审美很低",
+          "source": "components/projects/T01j/index.tsx",
+          "config": "components/projects/T01j/config.json",
+          "poster": "https://www.fred-fu.com/visual-library-app/objects/7454edbcb8d09c24ab84a12936d3a736339a2e49657eba68765e222382b08283.jpg",
+          "video": "https://www.fred-fu.com/visual-library-app/objects/cffb0217e57ec6dc4a595ca2ac263d470460084685a8334de9edf0cbe553df1c.mp4",
+          "external": true,
+          "duration": 10.433,
+          "sc": "headline",
+          "tags": ["强调", "比喻", "能力条", "general"]
+        },
+        {
+          "id": "T21f",
+          "name": "收尾比喻：一排小人原地，头像往前跳一大步",
+          "source": "components/projects/T21f/index.tsx",
+          "config": "components/projects/T21f/config.json",
+          "poster": "https://www.fred-fu.com/visual-library-app/objects/a76529f8d682b3574fc5ca3eecac3091402cb9f349637cf35a28a623fa3d565f.jpg",
+          "video": "",
+          "external": true,
+          "duration": 11.667,
+          "sc": "headline",
+          "tags": ["收尾", "比喻", "金句", "general"]
+        }
+      ]
     },
     {
       "id": "T03",
@@ -17,7 +42,32 @@
       "nameEn": "Step Flow",
       "description": "分步讲解、操作指引、流程串联",
       "use": ["tutorial", "guide", "process"],
-      "components": []
+      "components": [
+        {
+          "id": "T03g",
+          "name": "文件放进机器跑起来：下载 → 装上 → 运行中",
+          "source": "components/projects/T03g/index.tsx",
+          "config": "components/projects/T03g/config.json",
+          "poster": "https://www.fred-fu.com/visual-library-app/objects/32451a74db29a697a0b24394bf1dafd1e500ca9e22490742f2a0d4f37306d418.jpg",
+          "video": "https://www.fred-fu.com/visual-library-app/objects/b7f78389935c03d279a57b31443c324750fe7f502ae64b263c5b0c4b883f7067.mp4",
+          "external": true,
+          "duration": 5.933,
+          "sc": "process",
+          "tags": ["流程", "部署", "三步", "ai"]
+        },
+        {
+          "id": "T03i",
+          "name": "能力条从满降到很低 → 旧录音 → 工具 → 重建声音",
+          "source": "components/projects/T03i/index.tsx",
+          "config": "components/projects/T03i/config.json",
+          "poster": "https://www.fred-fu.com/visual-library-app/objects/07dcd5f462afa6be62c629cd75d681fab203bb48e62c0bc2da401e83a2bb7f51.jpg",
+          "video": "https://www.fred-fu.com/visual-library-app/objects/5423d150bcecb29f2b81cd2a307e384b237b64c9587c4c84da5092340f7e65ae.mp4",
+          "external": true,
+          "duration": 13.5,
+          "sc": "process",
+          "tags": ["能力条", "声音", "AI重建", "ai"]
+        }
+      ]
     },
     {
       "id": "T05",
@@ -25,7 +75,32 @@
       "nameEn": "Comparison",
       "description": "前后对照、工具对比、方案比较",
       "use": ["compare", "before-after", "versus"],
-      "components": []
+      "components": [
+        {
+          "id": "T05r",
+          "name": "播放窗展示实拍片段对比",
+          "source": "components/projects/T05r/index.tsx",
+          "config": "components/projects/T05r/config.json",
+          "poster": "https://www.fred-fu.com/visual-library-app/objects/30af21e57f2c7061a67f329e70fb4b41854006f17cc207c78cedb45ad8132eea.jpg",
+          "video": "",
+          "external": true,
+          "duration": 13.0,
+          "sc": "gallery",
+          "tags": ["视频", "对比", "作品", "general"]
+        },
+        {
+          "id": "T20u",
+          "name": "一排付费价签同时划掉 → 盖「免费·开源」章",
+          "source": "components/projects/T20u/index.tsx",
+          "config": "components/projects/T20u/config.json",
+          "poster": "https://www.fred-fu.com/visual-library-app/objects/b24897a93bcb05da1a499ac4c49f570133402543b1c2e47e0106207cf960880a.jpg",
+          "video": "",
+          "external": true,
+          "duration": 13.4,
+          "sc": "comparison",
+          "tags": ["价格", "免费", "对比", "ai"]
+        }
+      ]
     },
     {
       "id": "T08",
@@ -33,7 +108,56 @@
       "nameEn": "Key Points Card",
       "description": "信息归纳、要点列表、核心总结",
       "use": ["summary", "keypoints", "list"],
-      "components": []
+      "components": [
+        {
+          "id": "T02k",
+          "name": "Logo 一分为二：两张身份卡各自点亮要讲的事",
+          "source": "components/projects/T02k/index.tsx",
+          "config": "components/projects/T02k/config.json",
+          "poster": "https://www.fred-fu.com/visual-library-app/objects/30af21e57f2c7061a67f329e70fb4b41854006f17cc207c78cedb45ad8132eea.jpg",
+          "video": "https://www.fred-fu.com/visual-library-app/objects/8d0f6a47cb63559648202a8557e80376796787b048f9329f7db5583336642023.mp4",
+          "external": true,
+          "duration": 17.933,
+          "sc": "list",
+          "tags": ["开场", "身份", "Logo展开", "general"]
+        },
+        {
+          "id": "T02l",
+          "name": "仓库页推近安装命令 → 三张工具卡逐张盖「命令行」章",
+          "source": "components/projects/T02l/index.tsx",
+          "config": "components/projects/T02l/config.json",
+          "poster": "https://www.fred-fu.com/visual-library-app/objects/32451a74db29a697a0b24394bf1dafd1e500ca9e22490742f2a0d4f37306d418.jpg",
+          "video": "https://www.fred-fu.com/visual-library-app/objects/b7f78389935c03d279a57b31443c324750fe7f502ae64b263c5b0c4b883f7067.mp4",
+          "external": true,
+          "duration": 14.433,
+          "sc": "list",
+          "tags": ["逐张盖章", "命令行", "工具", "ai"]
+        },
+        {
+          "id": "T02m",
+          "name": "卡片逐张加入、整组始终居中，最后一张抬起成结论",
+          "source": "components/projects/T02m/index.tsx",
+          "config": "components/projects/T02m/config.json",
+          "poster": "https://www.fred-fu.com/visual-library-app/objects/b24897a93bcb05da1a499ac4c49f570133402543b1c2e47e0106207cf960880a.jpg",
+          "video": "https://www.fred-fu.com/visual-library-app/objects/77dacff94d92650fd04d47356dc94dc9b606fd5e36c6b17cae098a2c756b3ab7.mp4",
+          "external": true,
+          "duration": 9.667,
+          "sc": "list",
+          "tags": ["卡片", "逐张", "结论", "general"]
+        },
+        {
+          "id": "109-05-v2",
+          "name": "三行重点与左向箭头逐行聚焦",
+          "source": "components/projects/109-05-v2/index.tsx",
+          "config": "components/projects/109-05-v2/config.json",
+          "poster": "https://www.fred-fu.com/visual-library-app/objects/e9c1db3c62897c3be1fd163e3078b9da5a55a0c5c75f9405b67166290802c088.jpg",
+          "video": "",
+          "external": true,
+          "duration": 3.0,
+          "sc": "list",
+          "tags": ["要点", "聚焦", "三行", "general"]
+        }
+      ]
     },
     {
       "id": "T09",
@@ -41,7 +165,44 @@
       "nameEn": "Screen Recording",
       "description": "界面演示、操作录屏、交互展示",
       "use": ["demo", "screencast", "operation"],
-      "components": []
+      "components": [
+        {
+          "id": "T03h",
+          "name": "总览步骤轨收到顶部常驻，下方录屏逐步点亮",
+          "source": "components/projects/T03h/index.tsx",
+          "config": "components/projects/T03h/config.json",
+          "poster": "https://www.fred-fu.com/visual-library-app/objects/b3dd48cbd8375b1ca973cd2e2b153aa1aaad471bfbb29807da14839cbdaea491.jpg",
+          "video": "https://www.fred-fu.com/visual-library-app/objects/6a299db76d5f658825b3253748470061097dd3a0fa0821fe81df6943b7df6bb4.mp4",
+          "external": true,
+          "duration": 11.567,
+          "sc": "operation",
+          "tags": ["录屏", "进度轨", "教程", "ai"]
+        },
+        {
+          "id": "T09w",
+          "name": "一个任务窗 → 分裂成并发小窗 → 全部完成收回",
+          "source": "components/projects/T09w/index.tsx",
+          "config": "components/projects/T09w/config.json",
+          "poster": "https://www.fred-fu.com/visual-library-app/objects/b3dd48cbd8375b1ca973cd2e2b153aa1aaad471bfbb29807da14839cbdaea491.jpg",
+          "video": "",
+          "external": true,
+          "duration": 6.0,
+          "sc": "operation",
+          "tags": ["并发", "多窗口", "录屏", "ai"]
+        },
+        {
+          "id": "T09z",
+          "name": "@ 引用：输入 @，联想列表弹出，选中后变框内标签",
+          "source": "components/projects/T09z/index.tsx",
+          "config": "components/projects/T09z/config.json",
+          "poster": "https://www.fred-fu.com/visual-library-app/objects/32451a74db29a697a0b24394bf1dafd1e500ca9e22490742f2a0d4f37306d418.jpg",
+          "video": "",
+          "external": true,
+          "duration": 6.0,
+          "sc": "operation",
+          "tags": ["@引用", "联想", "录屏", "ai"]
+        }
+      ]
     },
     {
       "id": "T10",
@@ -50,6 +211,51 @@
       "description": "长回复提取要点、文档摘要",
       "use": ["extract", "highlight", "summary"],
       "components": []
+    },
+    {
+      "id": "T11",
+      "name": "图片作品",
+      "nameEn": "Image Gallery",
+      "description": "多图展示、作品墙、宫格播放",
+      "use": ["gallery", "showcase", "portfolio"],
+      "components": [
+        {
+          "id": "T11o",
+          "name": "四宫格同时播放，按口播逐格点亮当前格",
+          "source": "components/projects/T11o/index.tsx",
+          "config": "components/projects/T11o/config.json",
+          "poster": "https://www.fred-fu.com/visual-library-app/objects/30af21e57f2c7061a67f329e70fb4b41854006f17cc207c78cedb45ad8132eea.jpg",
+          "video": "",
+          "external": true,
+          "duration": 11.0,
+          "sc": "gallery",
+          "tags": ["宫格", "作品", "逐格点亮", "general"]
+        },
+        {
+          "id": "T11p",
+          "name": "三张视频卡并排 → 收进一个大窗口 → 窗内跳切",
+          "source": "components/projects/T11p/index.tsx",
+          "config": "components/projects/T11p/config.json",
+          "poster": "https://www.fred-fu.com/visual-library-app/objects/b24897a93bcb05da1a499ac4c49f570133402543b1c2e47e0106207cf960880a.jpg",
+          "video": "",
+          "external": true,
+          "duration": 10.0,
+          "sc": "gallery",
+          "tags": ["视频", "收合", "跳切", "general"]
+        },
+        {
+          "id": "E14-v2",
+          "name": "多组图片对比、局部特写与完整提示词",
+          "source": "components/projects/E14-v2/index.tsx",
+          "config": "components/projects/E14-v2/config.json",
+          "poster": "https://www.fred-fu.com/visual-library-app/objects/e9c1db3c62897c3be1fd163e3078b9da5a55a0c5c75f9405b67166290802c088.jpg",
+          "video": "",
+          "external": true,
+          "duration": 8.0,
+          "sc": "gallery",
+          "tags": ["图片", "对比", "AI绘图", "ai"]
+        }
+      ]
     },
     {
       "id": "T12",
@@ -65,7 +271,32 @@
       "nameEn": "Numbers & Pricing",
       "description": "价格展示、数字滚动、金额对比",
       "use": ["price", "number", "finance"],
-      "components": []
+      "components": [
+        {
+          "id": "T16f",
+          "name": "大号版本号逐格上翻落定",
+          "source": "components/projects/T16f/index.tsx",
+          "config": "components/projects/T16f/config.json",
+          "poster": "https://www.fred-fu.com/visual-library-app/objects/99e6f80c4532af0e1b68ab46900d5c9531156abd77ef12a515328ffa511a3a06.jpg",
+          "video": "",
+          "external": true,
+          "duration": 7.3,
+          "sc": "number",
+          "tags": ["版本号", "数字", "翻动", "ai"]
+        },
+        {
+          "id": "T16g",
+          "name": "时间轴往回擦：承诺被划掉，数字落定",
+          "source": "components/projects/T16g/index.tsx",
+          "config": "components/projects/T16g/config.json",
+          "poster": "https://www.fred-fu.com/visual-library-app/objects/99e6f80c4532af0e1b68ab46900d5c9531156abd77ef12a515328ffa511a3a06.jpg",
+          "video": "https://www.fred-fu.com/visual-library-app/objects/b23df1d184c4e1111301e1914fd6d63a9701411b9d29654a04850b6889619967.mp4",
+          "external": true,
+          "duration": 9.067,
+          "sc": "number",
+          "tags": ["时间线", "数据", "延期", "finance"]
+        }
+      ]
     },
     {
       "id": "T15",
@@ -89,7 +320,32 @@
       "nameEn": "Content Entrance",
       "description": "开场动画、内容交接、媒体进场",
       "use": ["entrance", "opening", "handoff"],
-      "components": []
+      "components": [
+        {
+          "id": "T20t",
+          "name": "旧物料一刀切走 → 成品浮起 → 计时圆盘画出",
+          "source": "components/projects/T20t/index.tsx",
+          "config": "components/projects/T20t/config.json",
+          "poster": "https://www.fred-fu.com/visual-library-app/objects/07dcd5f462afa6be62c629cd75d681fab203bb48e62c0bc2da401e83a2bb7f51.jpg",
+          "video": "",
+          "external": true,
+          "duration": 10.733,
+          "sc": "number",
+          "tags": ["开场", "计时", "承诺", "general"]
+        },
+        {
+          "id": "X032-v2",
+          "name": "手机侧移让出两行输入类型",
+          "source": "components/projects/X032-v2/index.tsx",
+          "config": "components/projects/X032-v2/config.json",
+          "poster": "https://www.fred-fu.com/visual-library-app/objects/e9c1db3c62897c3be1fd163e3078b9da5a55a0c5c75f9405b67166290802c088.jpg",
+          "video": "https://www.fred-fu.com/visual-library-app/objects/2b6cf05e2491b9a2b8006e7214f3809ea245a8af11cfa62f5315294751a05e9e.mp4",
+          "external": true,
+          "duration": 4.5,
+          "sc": "handoff",
+          "tags": ["手机", "交接", "输入", "general"]
+        }
+      ]
     }
   ],
   "tags": {

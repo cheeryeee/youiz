@@ -1,0 +1,13 @@
+{
+  "id": "T20t",
+  "category": "T20",
+  "sc": "number",
+  "name": "旧物料一刀切走 → 成品浮起 → 计时圆盘画出",
+  "duration": 10.733,
+  "fps": 30,
+  "durationInFrames": 322,
+  "action": "旧物料从右滑出画面 → 成品卡向上浮起 → 计时圆盘弧线画出",
+  "triggerWords": ["之前", "成品", "计时"],
+  "inputs": { "oldLabel": "旧物料标签", "newLabel": "成品标签", "timerText": "计时文字" },
+  "tags": ["开场", "计时", "承诺", "general"]
+}

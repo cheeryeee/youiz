@@ -1,0 +1,13 @@
+{
+  "id": "T20u",
+  "category": "T05",
+  "sc": "comparison",
+  "name": "一排付费价签同时划掉 → 盖「免费·开源」章",
+  "duration": 13.4,
+  "fps": 30,
+  "durationInFrames": 402,
+  "action": "五张仓库卡 → 付费价签被划掉 → 盖「免费·开源」章 → 效果图压上",
+  "triggerWords": ["付费", "划掉", "免费", "开源"],
+  "inputs": { "cards": "仓库卡片名称数组", "prices": "原价数组", "stamp": "印章文字" },
+  "tags": ["价格", "免费", "对比"]
+}

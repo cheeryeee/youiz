@@ -1,0 +1,13 @@
+{
+  "id": "E14-v2",
+  "category": "T11",
+  "sc": "gallery",
+  "name": "多组图片对比、局部特写与完整提示词",
+  "duration": 8.0,
+  "fps": 30,
+  "durationInFrames": 240,
+  "action": "左右两张AI生成图 → 右图局部放大 → 底部显示完整提示词",
+  "triggerWords": ["对比", "特写", "提示词"],
+  "inputs": { "pairs": "图片对组（含标签）", "prompt": "生成提示词" },
+  "tags": ["图片", "对比", "AI绘图", "ai"]
+}

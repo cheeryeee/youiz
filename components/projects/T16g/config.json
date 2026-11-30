@@ -1,0 +1,13 @@
+{
+  "id": "T16g",
+  "category": "T14",
+  "sc": "number",
+  "name": "时间轴往回擦：承诺被划掉，数字落定",
+  "duration": 9.067,
+  "fps": 30,
+  "durationInFrames": 272,
+  "action": "时间轴从右往左擦除 → 旧承诺文字被红线划掉 → 新数字从上落入",
+  "triggerWords": ["延期", "承诺", "时间"],
+  "inputs": { "oldPromise": "旧承诺文字", "newNumber": "落定数字" },
+  "tags": ["时间线", "数据", "延期", "finance"]
+}

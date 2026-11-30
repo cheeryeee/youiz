@@ -1,0 +1,13 @@
+{
+  "id": "T02k",
+  "category": "T08",
+  "sc": "list",
+  "name": "Logo 一分为二：两张身份卡各自点亮要讲的事",
+  "duration": 17.933,
+  "fps": 30,
+  "durationInFrames": 538,
+  "action": "黑胶囊收成黑圆点 → 圆点变成标志 → 两张身份卡从标志后展开",
+  "triggerWords": ["身份", "点亮", "要讲的"],
+  "inputs": { "logoText": "Logo 文字", "cardA": "身份卡A内容", "cardB": "身份卡B内容" },
+  "tags": ["开场", "身份", "Logo展开"]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "T03g",
+  "category": "T03",
+  "sc": "process",
+  "name": "文件放进机器跑起来：下载 → 装上 → 运行中",
+  "duration": 5.933,
+  "fps": 30,
+  "durationInFrames": 178,
+  "action": "模型文件卡下载 → 放进机架服务器 → 指示灯亮起「跑起来」",
+  "triggerWords": ["下载", "装上", "跑起来"],
+  "inputs": { "steps": "三步流程标签数组", "icon": "中心图标" },
+  "tags": ["流程", "部署", "三步"]
+}

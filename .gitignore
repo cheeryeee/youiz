@@ -21,8 +21,10 @@ Thumbs.db
 .idea/
 
 # Assets (large files, download separately)
-library/assets/
-library/videos/
+library/assets/*
+!library/assets/README.md
+library/videos/*
+!library/videos/manifest.json
 *.mp4
 *.mov
 *.wav

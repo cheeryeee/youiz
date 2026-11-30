@@ -1,0 +1,13 @@
+{
+  "id": "T02m",
+  "category": "T08",
+  "sc": "list",
+  "name": "卡片逐张加入、整组始终居中，最后一张抬起成结论",
+  "duration": 9.667,
+  "fps": 30,
+  "durationInFrames": 290,
+  "action": "卡片按口播逐张加入，整组平滑重新居中，最后一张抬起变结论",
+  "triggerWords": ["第一个", "第二个", "结论"],
+  "inputs": { "cards": "卡片内容数组", "conclusion": "结论卡片文字" },
+  "tags": ["卡片", "逐张", "结论"]
+}

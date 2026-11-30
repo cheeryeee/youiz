@@ -1,0 +1,13 @@
+{
+  "id": "109-05-v2",
+  "category": "T08",
+  "sc": "list",
+  "name": "三行重点与左向箭头逐行聚焦",
+  "duration": 3.0,
+  "fps": 30,
+  "durationInFrames": 90,
+  "action": "三行重点逐行聚焦，当前行全亮、其余退后",
+  "triggerWords": ["第一", "第二", "第三"],
+  "inputs": { "points": "要点文字数组（3项）" },
+  "tags": ["要点", "聚焦", "三行"]
+}

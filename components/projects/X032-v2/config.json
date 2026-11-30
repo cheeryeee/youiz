@@ -1,0 +1,13 @@
+{
+  "id": "X032-v2",
+  "category": "T20",
+  "sc": "handoff",
+  "name": "手机侧移让出两行输入类型",
+  "duration": 4.5,
+  "fps": 30,
+  "durationInFrames": 135,
+  "action": "手机mockup从中间侧移到左边 → 右边渐入两行输入类型标签",
+  "triggerWords": ["手机", "输入", "类型"],
+  "inputs": { "inputTypes": "输入类型数组（2项）" },
+  "tags": ["手机", "交接", "输入", "general"]
+}

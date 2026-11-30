@@ -1,0 +1,13 @@
+{
+  "id": "T09w",
+  "category": "T09",
+  "sc": "operation",
+  "name": "一个任务窗 → 分裂成并发小窗 → 全部完成收回",
+  "duration": 6.0,
+  "fps": 30,
+  "durationInFrames": 180,
+  "action": "一个任务窗口 → 分裂成 3–4 个小窗，各自进度独立 → 全部完成收回",
+  "triggerWords": ["并发", "同时", "完成"],
+  "inputs": { "taskName": "任务名称", "subTasks": "子任务名称数组" },
+  "tags": ["并发", "多窗口", "录屏"]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "T11p",
+  "category": "T11",
+  "sc": "gallery",
+  "name": "三张视频卡并排 → 收进一个大窗口 → 窗内跳切",
+  "duration": 10.0,
+  "fps": 30,
+  "durationInFrames": 300,
+  "action": "三张视频卡并排 → 中间卡长成大窗口 → 两侧卡滑入 → 窗内跳切",
+  "triggerWords": ["三个", "合并", "跳切"],
+  "inputs": { "videoLabels": "视频标签数组（3项）" },
+  "tags": ["视频", "收合", "跳切"]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "T01j",
+  "category": "T01",
+  "sc": "headline",
+  "name": "实习生比喻：块一块块砸满主页，下方功能满格、审美很低",
+  "duration": 10.433,
+  "fps": 30,
+  "durationInFrames": 313,
+  "action": "实习生工牌卡 → 各种块一块块砸进主页卡 → 下方两条能力条",
+  "triggerWords": ["实习生", "砸满", "功能满格"],
+  "inputs": {
+    "title": "主标题文字",
+    "subtitle": "副标题/描述",
+    "items": "要砸入的块元素列表",
+    "barLabels": "能力条标签"
+  },
+  "tags": ["强调", "比喻", "能力条"]
+}

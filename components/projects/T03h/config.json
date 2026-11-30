@@ -1,0 +1,13 @@
+{
+  "id": "T03h",
+  "category": "T09",
+  "sc": "operation",
+  "name": "总览步骤轨收到顶部常驻，下方录屏逐步点亮",
+  "duration": 11.567,
+  "fps": 30,
+  "durationInFrames": 347,
+  "action": "四步胶囊排开 → 缩到顶部成进度轨 → 下方录屏逐步点亮",
+  "triggerWords": ["第一步", "第二步", "第三步", "第四步"],
+  "inputs": { "steps": "步骤标签数组（4项）", "screencastSrc": "录屏素材路径" },
+  "tags": ["录屏", "进度轨", "教程"]
+}

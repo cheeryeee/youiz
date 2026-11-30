@@ -1,0 +1,13 @@
+{
+  "id": "T11o",
+  "category": "T11",
+  "sc": "gallery",
+  "name": "四宫格同时播放，按口播逐格点亮当前格",
+  "duration": 11.0,
+  "fps": 30,
+  "durationInFrames": 330,
+  "action": "四宫格同时播放四段演示，逐格点亮当前格",
+  "triggerWords": ["第一个", "第二个", "第三个", "第四个"],
+  "inputs": { "gridItems": "四宫格内容数组（4项）" },
+  "tags": ["宫格", "作品", "逐格点亮"]
+}

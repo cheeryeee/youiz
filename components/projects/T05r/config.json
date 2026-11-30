@@ -1,0 +1,13 @@
+{
+  "id": "T05r",
+  "category": "T05",
+  "sc": "gallery",
+  "name": "播放窗展示实拍片段对比",
+  "duration": 13.0,
+  "fps": 30,
+  "durationInFrames": 390,
+  "action": "播放窗展示实拍片段，逐个切换对比",
+  "triggerWords": ["对比", "切换", "效果"],
+  "inputs": { "clips": "视频/图片素材路径数组", "labels": "每个片段的标签" },
+  "tags": ["视频", "对比", "作品"]
+}

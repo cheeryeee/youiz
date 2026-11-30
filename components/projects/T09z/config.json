@@ -1,0 +1,13 @@
+{
+  "id": "T09z",
+  "category": "T09",
+  "sc": "operation",
+  "name": "@ 引用：输入 @，联想列表弹出，选中后变框内标签",
+  "duration": 6.0,
+  "fps": 30,
+  "durationInFrames": 180,
+  "action": "输入框打出 @ → 联想列表弹出 → 选中缩成框内标签",
+  "triggerWords": ["@", "引用", "选中"],
+  "inputs": { "suggestions": "联想候选项数组", "selected": "最终选中项" },
+  "tags": ["@引用", "联想", "录屏"]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "T16f",
+  "category": "T14",
+  "sc": "number",
+  "name": "大号版本号逐格上翻落定",
+  "duration": 7.3,
+  "fps": 30,
+  "durationInFrames": 219,
+  "action": "版本号数字逐位翻动落定，模拟机械翻页效果",
+  "triggerWords": ["版本", "更新", "升级"],
+  "inputs": { "version": "版本号字符串" },
+  "tags": ["版本号", "数字", "翻动", "ai"]
+}
