@@ -1,6 +1,6 @@
 # UI Kit：固定视觉元素
 
-跨视频通用的透明底 PNG 素材和使用规范。素材随仓库提交，组件源码在 `components/ui-kit/`。
+跨视频通用的透明底 PNG 素材、背景做法和使用规范。素材随仓库提交，组件源码在 `components/ui-kit/`。
 
 什么时候用哪个组件，见 `skills/youiz-remotion-output/COMPONENT-GUIDE.md`。
 
@@ -62,3 +62,47 @@
 ```tsx
 <GlassCard n={2} width={640} text="自己的账号" />
 ```
+
+## 3. 背景 `backgrounds/`
+
+B-roll 画面后面的底层有三种做法。整期选一种当默认底，另外两种按内容穿插。
+
+### 3.1 黑色网点底
+
+![参考](backgrounds/dot-grid-ref.png)
+
+纯黑底，铺满均匀的灰色小圆点，四角略压暗。不抢内容，适合任何 B-roll，当整期默认底最稳。
+
+```tsx
+<DotGrid />  // components/ui-kit/DotGrid.tsx，1080p 下点距 37px、点半径 2px
+```
+
+### 3.2 标题放大当背景
+
+讲到某个标题下的具体内容时，把这个标题放大铺在画面中间，透明度降到 6–10%，内容叠在上面。观众一眼知道现在讲的是哪一块。
+
+```tsx
+<BackdropTitle text="账号就是说明书" opacity={0.08} />  // components/ui-kit/RecedeStack.tsx
+```
+
+也可以换成和当前内容相关的素材图（产品界面、截图），压到 25–30% 不透明度当背景。
+
+### 3.3 退后叠层：讲过的内容退到后面
+
+![参考](backgrounds/recede-ref.png)
+
+讲到新内容时，新内容在最上层进场；刚讲过的内容不切走，而是压暗（约 28% 不透明度）、轻微模糊、略缩小，留在后面当背景。参考图里，上一句展示的作品宫格退到后面，新的输入框在前面。
+
+好处是上下文连续：观众能看到"刚才那个"和"现在这个"的关系，画面也不会每句都硬切。
+
+```tsx
+// components/ui-kit/RecedeStack.tsx；at 来自动作表的触发词帧
+<RecedeStack
+  layers={[
+    { at: 0, node: <WorksGrid /> },
+    { at: cue("还挺酷炫"), node: <PromptBox /> },
+  ]}
+/>
+```
+
+参数：`dim` 退后不透明度（默认 0.28）、`blur` 模糊 px（默认 6）、`scale` 缩放（默认 0.96）、`keep` 后面保留几层（默认 1，更早的淡出）。

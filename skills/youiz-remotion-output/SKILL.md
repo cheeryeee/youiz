@@ -85,7 +85,7 @@ const logoOpacity = interpolate(
 ### 第二步：选择组件
 
 1. **先读 `skills/youiz-remotion-output/COMPONENT-GUIDE.md`**，再读 `library/catalog.json` 了解可用组件。
-2. 按指南给每句找"内容信号"，按优先级选画面层组件；同时排好常驻层（章节标题卡、圆形头像、字幕）和强调动作。
+2. 按指南给每句找"内容信号"，按优先级选画面层组件；同时排好常驻层（章节标题卡、圆形头像、字幕）、背景和强调动作。
 3. 在逐句动作表中为每句标注内容信号和建议组件（1-3 个候选），说明选择理由；另列章节标题卡表（中文、英文、颜色）。
 4. 按指南第 5 节自检全片配比，再展示逐句动作表给用户确认。
 
@@ -137,6 +137,7 @@ const SCENE_END = toFrame(12.0);
 [ ] 颜色是否和所选 style 的 palette 一致？
 [ ] 每个章节是否挂了章节标题卡（ui-kit ChapterTitle），相邻章节颜色不同？
 [ ] 同屏并列 3–5 项时是否用了 GlassCard 或列表组件？
+[ ] 背景是否按指南选了网点底 / 标题放大 / 退后叠层，退后内容是否压暗到不抢前景？
 
 === 音频检查 ===
 [ ] 口播和音效是否分轨？
@@ -188,4 +189,4 @@ npx remotion render
 - 参考组件：`library/references/`（从参考视频提取的关键帧）
 - 组件源码：`components/projects/`
 - 字体文件：`library/fonts/`
-- 固定视觉元素：`library/ui-kit/`（章节标题卡、玻璃类别卡），组件在 `components/ui-kit/`，规范见 `library/ui-kit/README.md`。章节标题优先用章节标题卡；同屏并列多个类别时优先用玻璃类别卡
+- 固定视觉元素：`library/ui-kit/`（章节标题卡、玻璃类别卡、背景做法），组件在 `components/ui-kit/`，规范见 `library/ui-kit/README.md`。章节标题优先用章节标题卡；同屏并列多个类别时优先用玻璃类别卡

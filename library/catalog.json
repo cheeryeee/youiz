@@ -1570,6 +1570,51 @@
           "addedAt": "2026-11-30T15:51:44.424660+00:00"
         }
       ]
+    },
+    {
+      "id": "BG",
+      "name": "背景",
+      "nameEn": "Background",
+      "description": "B-roll 后面的底层：网点底、标题放大、退后叠层。选择规则见 COMPONENT-GUIDE.md 第 3 节「背景」",
+      "use": [
+        "background",
+        "context"
+      ],
+      "components": [
+        {
+          "id": "UI-DotGrid",
+          "name": "黑色网点底：纯黑底 + 均匀灰点，四角压暗",
+          "source": "components/ui-kit/DotGrid.tsx",
+          "poster": "library/ui-kit/backgrounds/dot-grid-ref.png",
+          "external": false,
+          "sc": "background",
+          "layer": "base",
+          "useWhen": "整期默认底；没有特别上下文的 B-roll 都铺这个",
+          "tags": ["背景", "网点", "ui-kit", "general"]
+        },
+        {
+          "id": "UI-BackdropTitle",
+          "name": "标题放大当背景：当前标题铺满画面，6–10% 透明度",
+          "source": "components/ui-kit/RecedeStack.tsx",
+          "poster": "",
+          "external": false,
+          "sc": "background",
+          "layer": "base",
+          "useWhen": "连续几句都在讲某个标题下的具体内容时，把这个标题放大垫在后面",
+          "tags": ["背景", "标题", "ui-kit", "general"]
+        },
+        {
+          "id": "UI-RecedeStack",
+          "name": "退后叠层：新内容在最上层进场，上一句画面压暗模糊退到后面",
+          "source": "components/ui-kit/RecedeStack.tsx",
+          "poster": "library/ui-kit/backgrounds/recede-ref.png",
+          "external": false,
+          "sc": "background",
+          "layer": "base",
+          "useWhen": "这一句是上一句的延续、细化或下一步（然后/接着/比如/这里面）；换章节时不用",
+          "tags": ["背景", "叠层", "转场", "ui-kit", "general"]
+        }
+      ]
     }
   ],
   "tags": {
