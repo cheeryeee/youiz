@@ -2,6 +2,8 @@
 
 跨视频通用的透明底 PNG 素材和使用规范。素材随仓库提交，组件源码在 `components/ui-kit/`。
 
+什么时候用哪个组件，见 `skills/youiz-remotion-output/COMPONENT-GUIDE.md`。
+
 在 Remotion 项目里使用时，把本目录复制到项目的 `public/ui-kit/`，再导入对应组件。
 
 ## 1. 章节标题卡 `chapter-title/`

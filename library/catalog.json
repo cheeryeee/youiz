@@ -338,6 +338,23 @@
       ],
       "components": [
         {
+          "id": "UI-GlassCard",
+          "name": "玻璃类别卡：5 种带图标透明卡片，右侧加字",
+          "source": "components/ui-kit/GlassCard.tsx",
+          "poster": "library/ui-kit/glass-cards/2-orange-gold-play.png",
+          "external": false,
+          "sc": "list",
+          "layer": "content",
+          "useWhen": "同屏并列 3–5 个同类名词/要点时一排排开；按图标含义配内容，同屏不重复",
+          "tags": [
+            "类别",
+            "并列",
+            "列表",
+            "ui-kit",
+            "general"
+          ]
+        },
+        {
           "id": "T02k",
           "name": "Logo 一分为二：两张身份卡各自点亮要讲的事",
           "source": "components/projects/T02k/index.tsx",
@@ -747,6 +764,23 @@
         "section"
       ],
       "components": [
+        {
+          "id": "UI-ChapterTitle",
+          "name": "章节标题卡：斜切发光底板 + 上中文下英文（青/红/蓝）",
+          "source": "components/ui-kit/ChapterTitle.tsx",
+          "poster": "library/ui-kit/chapter-title/example.png",
+          "external": false,
+          "sc": "chapter",
+          "layer": "overlay",
+          "useWhen": "进入新章节时挂在左上角并整章常驻；一章一色，风险/转折章用红",
+          "tags": [
+            "章节",
+            "标题",
+            "常驻",
+            "ui-kit",
+            "general"
+          ]
+        },
         {
           "id": "REF4-T12-001",
           "label": "T12x",
