@@ -1,5 +1,6 @@
 import React from "react";
 import { interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
+import { FONTS } from "./fonts";
 
 // 小类进度卡：左侧大字写大类标题，右侧一排竖卡是它下面的小类。
 // 红卡 = 还没讲，黄卡 = 已经讲到。每讲到一个小类，对应的卡由红变黄。
@@ -46,6 +47,7 @@ const Card: React.FC<{ item: Subtopic; index: number; lit: number; w: number; h:
         alignItems: "center",
         justifyContent: "center",
         color: text,
+        fontFamily: top ? FONTS.accent : FONTS.heading,
         fontSize: size,
         fontWeight: top ? 700 : 900,
         letterSpacing: size * 0.06,
@@ -81,6 +83,7 @@ const Card: React.FC<{ item: Subtopic; index: number; lit: number; w: number; h:
           alignItems: "center",
           justifyContent: "center",
           color: c.text,
+          fontFamily: FONTS.accent,
           fontSize: w * 0.3,
           fontWeight: 900,
         }}
@@ -159,6 +162,7 @@ export const SubtopicCards: React.FC<SubtopicCardsProps> = ({ title, items, widt
           flexDirection: "column",
           justifyContent: "center",
           color: "#FFFFFF",
+          fontFamily: FONTS.heading,
           fontSize: titleSize,
           fontWeight: 900,
           lineHeight: 1.15,

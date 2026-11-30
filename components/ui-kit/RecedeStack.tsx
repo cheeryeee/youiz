@@ -1,5 +1,6 @@
 import React from "react";
 import { AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
+import { FONTS } from "./fonts";
 
 // 退后叠层：讲到新内容时，新内容在最上层进场，刚讲过的内容压暗、轻微模糊缩小，留在后面当背景。
 // 规范见 library/ui-kit/README.md「背景」。layers 的 at 是相对本组件的帧号，应来自动作表的触发词时间。
@@ -52,7 +53,7 @@ export const RecedeStack: React.FC<RecedeStackProps> = ({ layers, dim = 0.28, bl
   );
 };
 
-// 标题放大当背景：把当前章节/小标题放大铺满，低透明度放在内容后面
+// 标题放大当背景：把当前章节/小标题放大铺满，低透明度放在内容后面；默认用玄宗体书法字
 export const BackdropTitle: React.FC<{ text: string; opacity?: number; color?: string }> = ({
   text,
   opacity = 0.08,
@@ -61,8 +62,8 @@ export const BackdropTitle: React.FC<{ text: string; opacity?: number; color?: s
   <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", overflow: "hidden" }}>
     <div
       style={{
+        fontFamily: FONTS.display,
         fontSize: Math.min(420, 1800 / Math.max(text.length, 1)),
-        fontWeight: 900,
         color,
         opacity,
         whiteSpace: "nowrap",

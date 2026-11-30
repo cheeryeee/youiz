@@ -3,6 +3,7 @@
 // 使用前把 library/ui-kit/glass-cards/*.png 复制到 Remotion 项目的 public/ui-kit/glass-cards/
 import React from "react";
 import { Img, staticFile } from "remotion";
+import { FONTS } from "./fonts";
 
 type Spec = { file: string; w: number; bbox: [number, number, number, number]; text: [number, number, number, number]; tilt: number };
 
@@ -32,7 +33,7 @@ export const GlassCard: React.FC<{
       <Img src={staticFile(s.file)} style={{ position: "absolute", left: -x0 * k, top: -y0 * k, width: s.w * k, maxWidth: "none" }} />
       <div style={{ position: "absolute", left: (tx0 - x0) * k, top: (ty0 - y0) * k, width: tw, height: (ty1 - ty0) * k,
         display: "flex", alignItems: "center", justifyContent: "center", textAlign: "center", 
-        fontSize: size ?? Math.round(tw / 6.5), fontWeight: 900, color: "#FFFFFF", lineHeight: 1.15,
+        fontFamily: FONTS.heading, fontSize: size ?? Math.round(tw / 6.5), fontWeight: 900, color: "#FFFFFF", lineHeight: 1.15,
         textShadow: "0 2px 0 rgba(0,0,0,.35), 0 0 18px rgba(0,0,0,.35)", transform: `rotate(${s.tilt}deg)` }}>
         {text}
       </div>

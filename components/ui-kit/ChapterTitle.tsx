@@ -1,5 +1,6 @@
 import React from "react";
 import { Img, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { FONTS } from "./fonts";
 
 // 章节标题卡：斜切发光底板 + 上中文大字 + 下英文小字（规范见 library/ui-kit/README.md）
 // 使用前把 library/ui-kit/chapter-title/*.png 复制到 Remotion 项目的 public/ui-kit/chapter-title/
@@ -57,10 +58,10 @@ export const ChapterTitle: React.FC<ChapterTitleProps> = ({
           color: "#FFFFFF",
         }}
       >
-        <div style={{ fontSize: titleSize, fontWeight: 900, lineHeight: 1, letterSpacing: titleSize * 0.08, whiteSpace: "nowrap" }}>
+        <div style={{ fontFamily: FONTS.heading, fontSize: titleSize, fontWeight: 900, lineHeight: 1, letterSpacing: titleSize * 0.08, whiteSpace: "nowrap" }}>
           {title}
         </div>
-        <div style={{ fontSize: height * 0.085, fontWeight: 500, letterSpacing: height * 0.03, whiteSpace: "nowrap", opacity: 0.92 }}>
+        <div style={{ fontFamily: FONTS.accent, fontSize: height * 0.085, fontWeight: 300, letterSpacing: height * 0.03, whiteSpace: "nowrap", opacity: 0.92 }}>
           {subtitle.toUpperCase()}
         </div>
       </div>
