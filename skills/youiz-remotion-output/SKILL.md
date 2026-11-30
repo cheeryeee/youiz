@@ -185,3 +185,4 @@ npx remotion render
 - 参考组件：`library/references/`（从参考视频提取的关键帧）
 - 组件源码：`components/projects/`
 - 字体文件：`library/fonts/`
+- 固定视觉元素：`library/ui-kit/`（章节标题卡、玻璃类别卡），组件在 `components/ui-kit/`，规范见 `library/ui-kit/README.md`。章节标题优先用章节标题卡；同屏并列多个类别时优先用玻璃类别卡
