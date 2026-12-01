@@ -516,6 +516,42 @@
             }
           },
           "addedAt": "2026-11-30T15:51:44.365391+00:00"
+        },
+        {
+          "id": "UI-ChromeCard",
+          "name": "深色科技卡：角标+◇装饰+大号序号，金=激活灰=未激活；三卡特征行/编号流程卡/竖排标签卡",
+          "source": "components/ui-kit/ChromeCard.tsx",
+          "poster": "library/ui-kit/chrome-cards/ref-feature-row.png",
+          "external": false,
+          "sc": "card",
+          "layer": "content",
+          "useWhen": "并列几项带图标/序号/英文副标题；layout=card 竖卡(特征行/流程卡)、layout=bar 横条(标签卡)；active 金色高亮正在讲的那张",
+          "tags": [
+            "特征",
+            "流程",
+            "标签",
+            "序号",
+            "ui-kit",
+            "general"
+          ]
+        },
+        {
+          "id": "UI-RankBars",
+          "name": "排行榜条形图：排名+图标+名称+数值，条按占比，第一名金色发光",
+          "source": "components/ui-kit/RankBars.tsx",
+          "poster": "library/ui-kit/chrome-cards/ref-rank-bars.png",
+          "external": false,
+          "sc": "number",
+          "layer": "content",
+          "useWhen": "多个对象比数值大小（星数/播放量/排行）；条从左生长，数值滚动到终值",
+          "tags": [
+            "排行",
+            "对比",
+            "数值",
+            "榜单",
+            "ui-kit",
+            "general"
+          ]
         }
       ]
     },

@@ -178,3 +178,54 @@ RecedeStack 的参数：`dim` 退后不透明度（默认 0.28）、`blur` 模�
 加 `watermark="?"` 适合"抛问题""悬念"这类画面；常规金句、定义不加水印就好。
 
 **板上文字配色**（和全片一致）：主词白色；想强调的关键词金色 `#F5C542` 或红色 `#EF4444`；英文/副标题用浅灰 `rgba(255,255,255,0.6)`、HarmonyOS 细体、全大写、宽字距。水印默认极淡的白（`rgba(255,255,255,0.07)`），别抢正文。
+
+## 6. 深色科技卡 `chrome-cards/`
+
+统一一套"外框语言"：角标、◇装饰线、大号序号水印、金=激活/灰=未激活。四组画面都由同一个 `ChromeCard` 组合出来，配色令牌在 `components/ui-kit/chrome.tsx`（金 `#F8C770`、深底 `#20242D`、灰条 `#2B2D35`）。全部 CSS 画，不贴图。
+
+### 6.1 通用卡 `ChromeCard`
+
+一个组件覆盖三种家族，用 props 切换。`layout="card"` 竖卡、`layout="bar"` 横条；`active` 走金色高亮，`accent` 选 `gold/blue/grey` 描边；`number` 大号序号水印，`icon` 图标圆，`pill` 底部药丸，`subtitle` 英文副标题（自动大写）。
+
+![三卡特征行](chrome-cards/ref-feature-row.png)
+
+**① 三卡特征行**（做动画 / 一句话出片 / 做自己的 skill）：三张竖卡并排，中间一张 `active` 金色高亮，`number` 大号序号垫底，`icon` 图标圆，`pill` 底部标签。
+
+```tsx
+<ChromeCard width={300} title="一句话出片" subtitle="One Prompt to Film" number="01" icon="✺" pill="video-toolkit" active />
+```
+
+![编号流程卡](chrome-cards/ref-process.png)
+
+**② 编号流程卡 01–06**（找选题 / 写稿 / 配音…）：一排竖卡，已做的 `active` 金色、未做的灰色，`number` 大号序号，`subtitle` 放英文 slug。相邻已做卡之间可连金色线（在布局层画）。
+
+```tsx
+<ChromeCard width={210} height={300} title="配音" subtitle="fred-voice-tts" number="03" active accent="gold" />
+<ChromeCard width={210} height={300} title="剪口误" subtitle="audio-subtitle-roughcut" number="04" accent="grey" />
+```
+
+![竖排标签卡](chrome-cards/ref-label-bars.png)
+
+**③ 竖排标签卡**（产品演示 / 更新介绍 / 竖屏短视频）：`layout="bar"` 横条，中文大字 + 英文副标题双行，蓝或金描边，底部两角带角标。
+
+```tsx
+<ChromeCard width={560} layout="bar" title="产品演示" subtitle="Product Demo" accent="blue" />
+<ChromeCard width={560} layout="bar" title="竖屏短视频" subtitle="Vertical Shorts" active />
+```
+
+### 6.2 排行榜 `RankBars`
+
+![排行榜](chrome-cards/ref-rank-bars.png)
+
+排名 + 图标 + 名称/副标题 + 数值的横向条形榜，条长按数值占比，第一名金色发光、数值落在金条内。条从左生长，数值等宽字体滚动到终值。适合"谁和谁比多少""星数/播放量排行"。
+
+```tsx
+<RankBars width={1500} title="5 个仓库的 GitHub 星数" subtitle="GitHub Stars · 2026-11-29"
+  note="单位：千星" source="Source: GitHub API"
+  items={[
+    { name: "anthropics/skills", sub: "Official", value: 202.1, icon: "AI" },
+    { name: "video-use", sub: "browser-use", value: 31.7, icon: "◎" },
+  ]} />
+```
+
+**配色/字体规律**：激活一律金 `#F8C770`，描边次级用蓝 `#5B8DEF`；大号序号和数值用斜体等宽、半透明垫底；中文标题数黑体加斜体，英文副标题 HarmonyOS 细体、全大写、宽字距、浅灰。`animateFrom` 给帧号即从该帧入场（卡上浮、条生长、数值滚动），传 `null` 不动。
