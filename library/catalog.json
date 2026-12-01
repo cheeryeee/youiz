@@ -339,9 +339,9 @@
       "components": [
         {
           "id": "UI-GlassCard",
-          "name": "玻璃类别卡：5 种带图标透明卡片，右侧加字",
+          "name": "玻璃类别卡（代码复刻）：5 种渐变磨砂卡，左图标右文字",
           "source": "components/ui-kit/GlassCard.tsx",
-          "poster": "library/ui-kit/glass-cards/2-orange-gold-play.png",
+          "poster": "library/ui-kit/glass-cards/ref.png",
           "external": false,
           "sc": "list",
           "layer": "content",
