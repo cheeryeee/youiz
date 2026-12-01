@@ -166,15 +166,15 @@ RecedeStack 的参数：`dim` 退后不透明度（默认 0.28）、`blur` 模�
 
 `width` 必填；`height` 不给按 2.28:1 算；`radius`、`color` 可调；`animate`（默认开）轻微放大淡入。
 
-**撕边毛框 + 水印变体**（参考图 `stitch-plate/ref-torn.png`）：加 `torn` 给底板套一圈撕下来似的粗糙亮边；`watermark` 在内容后面垫一个大号低透明度水印（问号、序号、关键字都行）；`sheen`（默认开）是一层缓慢漂移的低透明度渐变流光，让底板不死板。撕边用 SVG 位移滤镜现画，不用贴图。
+**水印 + 流光变体**：`watermark` 在内容后面垫一个大号低透明度水印（问号、序号、关键字都行）；`sheen`（默认开）是一层缓慢漂移的低透明度渐变流光，让底板不死板。都用 CSS 现画，不用贴图。
 
 ```tsx
-<StitchPlate width={1300} torn watermark="?">
+<StitchPlate width={1300} watermark="?">
   <div style={{ fontSize: 86, fontWeight: 900 }}>他到底在卖什么</div>
   <div style={{ fontSize: 44, fontWeight: 300, letterSpacing: 8, color: "rgba(255,255,255,0.6)" }}>WHAT IS HE SELLING</div>
 </StitchPlate>
 ```
 
-撕边毛框适合"抛问题""悬念""打码遮住答案"这类画面，比光板更有戏。常规金句、定义用不带 `torn` 的光板就好。
+加 `watermark="?"` 适合"抛问题""悬念"这类画面；常规金句、定义不加水印就好。
 
 **板上文字配色**（和全片一致）：主词白色；想强调的关键词金色 `#F5C542` 或红色 `#EF4444`；英文/副标题用浅灰 `rgba(255,255,255,0.6)`、HarmonyOS 细体、全大写、宽字距。水印默认极淡的白（`rgba(255,255,255,0.07)`），别抢正文。
