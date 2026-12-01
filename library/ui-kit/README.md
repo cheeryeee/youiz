@@ -71,7 +71,20 @@
 
 B-roll 画面后面的底层有三种做法。整期选一种当默认底，另外两种按内容穿插。
 
-### 3.1 黑色网点底
+### 3.1 流动渐变底（默认，推荐）
+
+![浅色](backgrounds/flow-light-ref.png)
+
+几团柔和色块缓慢漂移、重度模糊，形成流动的 mesh/极光效果。`tone="light"` 浅色基调（默认，深色卡在上面对比清晰），`tone="dark"` 深色基调（贴近深色体系、字幕可读）。也可传 `video`（模糊、降透明度的视频素材）当底，色块叠在上面。
+
+```tsx
+<FlowBg tone="light" />          // components/ui-kit/FlowBg.tsx
+<FlowBg tone="dark" video={<OffthreadVideo src={staticFile("broll/x.mp4")} />} />
+```
+
+B-roll 默认用这个，别再用下面的网点底（偏丑，仅保留兼容）。字幕压在浅底上时，字幕用深色描边或局部压暗。
+
+### 3.2 黑色网点底（旧，不推荐）
 
 ![参考](backgrounds/dot-grid-ref.png)
 

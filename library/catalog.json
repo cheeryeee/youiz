@@ -1655,6 +1655,23 @@
       ],
       "components": [
         {
+          "id": "UI-FlowBg",
+          "name": "流动渐变底：柔和色块漂移+模糊，浅/深两种基调，可叠模糊视频",
+          "source": "components/ui-kit/FlowBg.tsx",
+          "poster": "library/ui-kit/backgrounds/flow-light-ref.png",
+          "external": false,
+          "sc": "background",
+          "layer": "base",
+          "useWhen": "B-roll 默认底，替代网点底；tone=light 浅色(深卡对比好)、dark 深色(字幕可读)；可传 video 当模糊底",
+          "tags": [
+            "背景",
+            "流动",
+            "渐变",
+            "ui-kit",
+            "general"
+          ]
+        },
+        {
           "id": "UI-DotGrid",
           "name": "黑色网点底：纯黑底 + 均匀灰点，四角压暗",
           "source": "components/ui-kit/DotGrid.tsx",
