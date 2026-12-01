@@ -373,6 +373,24 @@
           ]
         },
         {
+          "id": "UI-StitchPlate",
+          "name": "缝线底板：深色磨砂圆角板 + 虚线缝线，托一句金句/定义/规范",
+          "source": "components/ui-kit/StitchPlate.tsx",
+          "poster": "library/ui-kit/stitch-plate/ref.png",
+          "external": false,
+          "sc": "card",
+          "layer": "content",
+          "useWhen": "想让观众停下来读的一句话——金句、定义、规范、引言、结论；一屏一块，别放长段落",
+          "tags": [
+            "金句",
+            "引言",
+            "定义",
+            "底板",
+            "ui-kit",
+            "general"
+          ]
+        },
+        {
           "id": "T02k",
           "name": "Logo 一分为二：两张身份卡各自点亮要讲的事",
           "source": "components/projects/T02k/index.tsx",
@@ -1608,7 +1626,12 @@
           "sc": "background",
           "layer": "base",
           "useWhen": "整期默认底；没有特别上下文的 B-roll 都铺这个",
-          "tags": ["背景", "网点", "ui-kit", "general"]
+          "tags": [
+            "背景",
+            "网点",
+            "ui-kit",
+            "general"
+          ]
         },
         {
           "id": "UI-BackdropTitle",
@@ -1619,7 +1642,12 @@
           "sc": "background",
           "layer": "base",
           "useWhen": "连续几句都在讲某个标题下的具体内容时，把这个标题放大垫在后面",
-          "tags": ["背景", "标题", "ui-kit", "general"]
+          "tags": [
+            "背景",
+            "标题",
+            "ui-kit",
+            "general"
+          ]
         },
         {
           "id": "UI-RecedeStack",
@@ -1630,7 +1658,13 @@
           "sc": "background",
           "layer": "base",
           "useWhen": "这一句是上一句的延续、细化或下一步（然后/接着/比如/这里面）；换章节时不用",
-          "tags": ["背景", "叠层", "转场", "ui-kit", "general"]
+          "tags": [
+            "背景",
+            "叠层",
+            "转场",
+            "ui-kit",
+            "general"
+          ]
         }
       ]
     }

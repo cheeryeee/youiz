@@ -138,3 +138,30 @@ RecedeStack 的参数：`dim` 退后不透明度（默认 0.28）、`blur` 模�
 ```
 
 `mode="progress"`（默认）：讲过的卡保持黄色，黄卡越来越多，看得出讲到第几个。`mode="focus"`：只有正在讲的那张是黄的，和参考图 1/2/3 一样。
+
+## 5. 缝线底板 `stitch-plate/`
+
+![参考](stitch-plate/ref.png)
+
+深色磨砂圆角板，细亮金属描边，内缩一圈虚线缝线，像一块皮质名牌。透明底。
+
+**用途**：郑重地托住**一句话**——金句、定义、规范、引言、一条结论。比普通暗色卡片更有分量，适合想让观众停下来读的那一句。不要塞进长段落或多行列表，那种用玻璃卡或面板。
+
+- 板上文字默认白色数黑体，大字号、居中。关键词可换成金色或红色。
+- 一屏最多一块，别和章节标题卡、玻璃卡挤在一起。
+- 深色板，放在网点底或暗背景上；别放在亮背景上，描边会看不清。
+
+**组件**：`components/ui-kit/StitchPlate.tsx`。用 CSS 画，不用 PNG：尺寸、圆角、底色能调，边缘也没有抠图毛边。参考图只用来对照颜色和比例。
+
+```tsx
+<StitchPlate width={1300}>
+  <div style={{ fontSize: 92, fontWeight: 900 }}>我给你的不是模板</div>
+  <div style={{ fontSize: 60, fontWeight: 900, color: "#F5C542" }}>是方法</div>
+</StitchPlate>
+
+<StitchPlate width={760} height={150} style={{ display: "flex" }}>  {/* 自定高度，当标签条 */}
+  <div style={{ fontSize: 56, fontWeight: 900 }}>记住这个规范</div>
+</StitchPlate>
+```
+
+`width` 必填；`height` 不给按 2.28:1 算；`radius`、`color` 可调；`animate`（默认开）轻微放大淡入。
