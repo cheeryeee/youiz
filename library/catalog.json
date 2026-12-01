@@ -374,17 +374,18 @@
         },
         {
           "id": "UI-StitchPlate",
-          "name": "缝线底板：深色磨砂圆角板 + 虚线缝线，托一句金句/定义/规范",
+          "name": "缝线底板：深色磨砂圆角板 + 虚线缝线；可选撕边毛框 + 大号水印",
           "source": "components/ui-kit/StitchPlate.tsx",
           "poster": "library/ui-kit/stitch-plate/ref.png",
           "external": false,
           "sc": "card",
           "layer": "content",
-          "useWhen": "想让观众停下来读的一句话——金句、定义、规范、引言、结论；一屏一块，别放长段落",
+          "useWhen": "想让观众停下来读的一句话——金句、定义、规范、引言、结论；加 torn+watermark 变体做抛问题/悬念。一屏一块，别放长段落",
           "tags": [
             "金句",
             "引言",
             "定义",
+            "悬念",
             "底板",
             "ui-kit",
             "general"
