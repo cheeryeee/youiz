@@ -32,3 +32,6 @@ library/videos/*
 
 # Member packages (downloaded separately)
 library/member-packages/
+
+# 卡片库展示站的循环演示片（自己渲染，体积小）
+!docs/gallery/clips/*.mp4
