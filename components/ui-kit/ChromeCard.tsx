@@ -67,7 +67,7 @@ export const ChromeCard: React.FC<ChromeCardProps> = ({
       }}
     >
       {/* 大号序号水印 */}
-      {number != null && (
+      {number != null && (bar || !icon) && (
         <div
           style={{
             position: "absolute",
@@ -98,7 +98,13 @@ export const ChromeCard: React.FC<ChromeCardProps> = ({
         <div style={{ position: "absolute", inset: pad, display: "flex", flexDirection: "column", alignItems: "center" }}>
           {showOrn && <div style={{ marginTop: 2 }}><Ornament width={width * 0.55} /></div>}
           {icon && (
-            <div style={{ marginTop: h * 0.07, width: width * 0.42, height: width * 0.42, borderRadius: "50%", border: `2.5px solid ${active ? CHROME.gold : "rgba(255,255,255,0.4)"}`, background: active ? "radial-gradient(circle, rgba(248,199,112,0.2), rgba(248,199,112,0.06))" : "rgba(255,255,255,0.07)", boxShadow: active ? "0 0 22px rgba(248,199,112,0.4), inset 0 0 18px rgba(248,199,112,0.15)" : "inset 0 0 14px rgba(255,255,255,0.06)", display: "flex", alignItems: "center", justifyContent: "center", fontSize: width * 0.24, color: active ? CHROME.gold : "#fff", position: "relative", zIndex: 2 }}>{icon}</div>
+            <div style={{ marginTop: h * 0.07, width: width * 0.42, height: width * 0.42, borderRadius: "50%", border: `2.5px solid ${active ? CHROME.gold : "rgba(255,255,255,0.4)"}`, background: active ? "radial-gradient(circle, rgba(248,199,112,0.2), rgba(248,199,112,0.06))" : "rgba(255,255,255,0.07)", boxShadow: active ? "0 0 22px rgba(248,199,112,0.4), inset 0 0 18px rgba(248,199,112,0.15)" : "inset 0 0 14px rgba(255,255,255,0.06)", display: "flex", alignItems: "center", justifyContent: "center", fontSize: width * 0.24, color: active ? CHROME.gold : "#fff", position: "relative", zIndex: 2 }}>
+              {/* 有图标时，序号淡淡地垫在圆心 */}
+              {number != null && (
+                <div style={{ position: "absolute", inset: 0, display: "flex", alignItems: "center", justifyContent: "center", fontStyle: "italic", fontWeight: 900, fontSize: width * 0.2, lineHeight: 1, letterSpacing: -2, color: active ? "rgba(248,199,112,0.16)" : "rgba(255,255,255,0.08)", zIndex: 0 }}>{number}</div>
+              )}
+              <span style={{ position: "relative", zIndex: 1 }}>{icon}</span>
+            </div>
           )}
           <div style={{ marginTop: "auto", fontStyle: "italic", fontWeight: 900, fontSize: h * 0.1, color: active ? CHROME.goldText : "rgba(255,255,255,0.88)", textAlign: "center", lineHeight: 1.1 }}>{title}</div>
           {subtitle && <div style={{ marginTop: h * 0.025, fontFamily: FONTS.accent, fontWeight: 400, fontSize: h * 0.033, letterSpacing: h * 0.008, color: "rgba(255,255,255,0.42)", textAlign: "center", whiteSpace: "nowrap" }}>{subtitle.toUpperCase()}</div>}
