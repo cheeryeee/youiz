@@ -77,9 +77,9 @@ export const ChromeCard: React.FC<ChromeCardProps> = ({
             transform: bar ? "translateY(-50%)" : "translateX(-50%)",
             fontStyle: "italic",
             fontWeight: 900,
-            fontSize: bar ? h * 0.5 : h * 0.26,
+            fontSize: bar ? h * 0.5 : h * 0.19,
             lineHeight: 1,
-            color: active ? "rgba(248,199,112,0.9)" : "rgba(255,255,255,0.14)",
+            color: active ? "rgba(248,199,112,0.22)" : "rgba(255,255,255,0.1)",
             letterSpacing: -2,
           }}
         >
@@ -98,7 +98,7 @@ export const ChromeCard: React.FC<ChromeCardProps> = ({
         <div style={{ position: "absolute", inset: pad, display: "flex", flexDirection: "column", alignItems: "center" }}>
           {showOrn && <div style={{ marginTop: 2 }}><Ornament width={width * 0.55} /></div>}
           {icon && (
-            <div style={{ marginTop: h * 0.06, width: width * 0.4, height: width * 0.4, borderRadius: "50%", border: `2px solid ${active ? CHROME.gold : "rgba(255,255,255,0.25)"}`, display: "flex", alignItems: "center", justifyContent: "center", fontSize: width * 0.2, color: active ? CHROME.gold : "rgba(255,255,255,0.85)" }}>{icon}</div>
+            <div style={{ marginTop: h * 0.07, width: width * 0.42, height: width * 0.42, borderRadius: "50%", border: `2.5px solid ${active ? CHROME.gold : "rgba(255,255,255,0.4)"}`, background: active ? "radial-gradient(circle, rgba(248,199,112,0.2), rgba(248,199,112,0.06))" : "rgba(255,255,255,0.07)", boxShadow: active ? "0 0 22px rgba(248,199,112,0.4), inset 0 0 18px rgba(248,199,112,0.15)" : "inset 0 0 14px rgba(255,255,255,0.06)", display: "flex", alignItems: "center", justifyContent: "center", fontSize: width * 0.24, color: active ? CHROME.gold : "#fff", position: "relative", zIndex: 2 }}>{icon}</div>
           )}
           <div style={{ marginTop: "auto", fontStyle: "italic", fontWeight: 900, fontSize: h * 0.1, color: active ? CHROME.goldText : "rgba(255,255,255,0.88)", textAlign: "center", lineHeight: 1.1 }}>{title}</div>
           {subtitle && <div style={{ marginTop: h * 0.025, fontFamily: FONTS.accent, fontWeight: 400, fontSize: h * 0.033, letterSpacing: h * 0.008, color: "rgba(255,255,255,0.42)", textAlign: "center", whiteSpace: "nowrap" }}>{subtitle.toUpperCase()}</div>}
