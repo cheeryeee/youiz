@@ -90,6 +90,9 @@ const logoOpacity = interpolate(
 4. 按指南第 5 节自检全片配比，再展示逐句动作表给用户确认。
 
 **选择规则：**
+- 每次制作必须先从本库选择并实际导入组件源码；不能用临时自写的 Card/Header 替代已有卡片，再宣称调用了组件库。FlowBg 只算背景，不算主要画面组件复用。
+- 动作表必须记录所用组件的仓库相对路径、实际 import 路径和适配项。优先检查 components/ui-kit/ 的 ChromeCard、GlassCard、SubtopicCards、ChapterTitle、AccentTitle、RecedeStack、StitchPlate，以及 components/projects/ 的既有实现。
+- 竖屏适配优先通过参数、容器或明确的尺寸适配完成；确需新增行为时，说明现有组件为何不适用。经用户认可的新卡片应回收到库，登记说明和预览；未批准的临时样式不冒充正式组件。
 - 优先使用与内容匹配度最高的组件
 - 相邻段落不用同一组件
 - 全片同一组件不超过 3 次
