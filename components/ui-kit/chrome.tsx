@@ -27,14 +27,15 @@ export const accentOf = (accent: "gold" | "blue" | "grey", active: boolean) => {
 };
 
 // 四角 L 形角标
-export const CornerBrackets: React.FC<{ color: string; size?: number; thickness?: number; inset?: number; corners?: ("tl" | "tr" | "bl" | "br")[] }> = ({
+export const CornerBrackets: React.FC<{ color: string; size?: number; thickness?: number; inset?: number; opacity?: number; corners?: ("tl" | "tr" | "bl" | "br")[] }> = ({
   color,
   size = 26,
   thickness = 3,
   inset = 14,
+  opacity = 1,
   corners = ["tl", "tr", "bl", "br"],
 }) => {
-  const base: React.CSSProperties = { position: "absolute", width: size, height: size, pointerEvents: "none" };
+  const base: React.CSSProperties = { position: "absolute", width: size, height: size, pointerEvents: "none", opacity };
   const seg = (o: React.CSSProperties, h: boolean) => (
     <div style={{ position: "absolute", background: color, ...(h ? { width: size, height: thickness } : { width: thickness, height: size }), ...o }} />
   );

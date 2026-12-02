@@ -101,14 +101,14 @@ export const ChromeCard: React.FC<ChromeCardProps> = ({
             <div style={{ marginTop: h * 0.06, width: width * 0.4, height: width * 0.4, borderRadius: "50%", border: `2px solid ${active ? CHROME.gold : "rgba(255,255,255,0.25)"}`, display: "flex", alignItems: "center", justifyContent: "center", fontSize: width * 0.2, color: active ? CHROME.gold : "rgba(255,255,255,0.85)" }}>{icon}</div>
           )}
           <div style={{ marginTop: "auto", fontStyle: "italic", fontWeight: 900, fontSize: h * 0.1, color: active ? CHROME.goldText : "rgba(255,255,255,0.88)", textAlign: "center", lineHeight: 1.1 }}>{title}</div>
-          {subtitle && <div style={{ marginTop: h * 0.02, fontFamily: FONTS.accent, fontWeight: 400, fontSize: h * 0.045, letterSpacing: h * 0.012, color: "rgba(255,255,255,0.42)", textAlign: "center" }}>{subtitle.toUpperCase()}</div>}
+          {subtitle && <div style={{ marginTop: h * 0.025, fontFamily: FONTS.accent, fontWeight: 400, fontSize: h * 0.033, letterSpacing: h * 0.008, color: "rgba(255,255,255,0.42)", textAlign: "center", whiteSpace: "nowrap" }}>{subtitle.toUpperCase()}</div>}
           {pill && (
             <div style={{ marginTop: h * 0.05, padding: `${h * 0.02}px ${h * 0.05}px`, borderRadius: 10, background: "rgba(255,255,255,0.08)", border: "1px solid rgba(255,255,255,0.14)", fontSize: h * 0.05, color: active ? CHROME.goldText : "#CBD3E6", fontFamily: FONTS.accent, fontWeight: 500 }}>{pill}</div>
           )}
         </div>
       )}
 
-      {brackets && <CornerBrackets color={a.line} size={Math.min(h, width) * 0.1} inset={pad * 0.5} corners={bar ? ["bl", "br"] : ["bl", "br"]} />}
+      {brackets && <CornerBrackets color={a.line} opacity={0.45} size={Math.min(h, width) * 0.075} inset={pad * 0.5} corners={["bl", "br"]} />}
     </div>
   );
 };
