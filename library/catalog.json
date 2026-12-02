@@ -1648,7 +1648,7 @@
       "id": "BG",
       "name": "背景",
       "nameEn": "Background",
-      "description": "B-roll 后面的底层：网点底、标题放大、退后叠层。选择规则见 COMPONENT-GUIDE.md 第 3 节「背景」",
+      "description": "B-roll 后面的底层：浅色流动底、标题放大、退后叠层。选择规则见 COMPONENT-GUIDE.md 第 3 节「背景」",
       "use": [
         "background",
         "context"
@@ -1656,33 +1656,17 @@
       "components": [
         {
           "id": "UI-FlowBg",
-          "name": "流动渐变底：柔和色块漂移+模糊，浅/深两种基调，可叠模糊视频",
+          "name": "浅色流动渐变底：柔和色块漂移+模糊，可叠模糊视频",
           "source": "components/ui-kit/FlowBg.tsx",
           "poster": "library/ui-kit/backgrounds/flow-light-ref.png",
           "external": false,
           "sc": "background",
           "layer": "base",
-          "useWhen": "B-roll 默认底，替代网点底；tone=light 浅色(深卡对比好)、dark 深色(字幕可读)；可传 video 当模糊底",
+          "useWhen": "B-roll 默认底（只用浅色，不用黑底）；可传 video 当模糊底",
           "tags": [
             "背景",
             "流动",
             "渐变",
-            "ui-kit",
-            "general"
-          ]
-        },
-        {
-          "id": "UI-DotGrid",
-          "name": "黑色网点底：纯黑底 + 均匀灰点，四角压暗",
-          "source": "components/ui-kit/DotGrid.tsx",
-          "poster": "library/ui-kit/backgrounds/dot-grid-ref.png",
-          "external": false,
-          "sc": "background",
-          "layer": "base",
-          "useWhen": "整期默认底；没有特别上下文的 B-roll 都铺这个",
-          "tags": [
-            "背景",
-            "网点",
             "ui-kit",
             "general"
           ]

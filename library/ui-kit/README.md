@@ -75,24 +75,14 @@ B-roll 画面后面的底层有三种做法。整期选一种当默认底，另�
 
 ![浅色](backgrounds/flow-light-ref.png)
 
-几团柔和色块缓慢漂移、重度模糊，形成流动的 mesh/极光效果。`tone="light"` 浅色基调（默认，深色卡在上面对比清晰），`tone="dark"` 深色基调（贴近深色体系、字幕可读）。也可传 `video`（模糊、降透明度的视频素材）当底，色块叠在上面。
+几团柔和色块缓慢漂移、重度模糊，形成浅色流动的 mesh/极光效果，深色卡放在上面对比清晰。也可传 `video`（模糊、降透明度的视频素材）当底，色块叠在上面。
 
 ```tsx
-<FlowBg tone="light" />          // components/ui-kit/FlowBg.tsx
-<FlowBg tone="dark" video={<OffthreadVideo src={staticFile("broll/x.mp4")} />} />
+<FlowBg />          // components/ui-kit/FlowBg.tsx
+<FlowBg video={<OffthreadVideo src={staticFile("broll/x.mp4")} />} />
 ```
 
-B-roll 默认用这个，别再用下面的网点底（偏丑，仅保留兼容）。字幕压在浅底上时，字幕用深色描边或局部压暗。
-
-### 3.2 黑色网点底（旧，不推荐）
-
-![参考](backgrounds/dot-grid-ref.png)
-
-纯黑底，铺满均匀的灰色小圆点，四角略压暗。不抢内容，适合任何 B-roll，当整期默认底最稳。
-
-```tsx
-<DotGrid />  // components/ui-kit/DotGrid.tsx，1080p 下点距 37px、点半径 2px
-```
+B-roll 默认用这个。黑色网点底、深色流动底已删除。字幕压在浅底上时，字幕用深色描边或局部压暗。
 
 ### 3.2 标题放大当背景
 
@@ -166,7 +156,7 @@ RecedeStack 的参数：`dim` 退后不透明度（默认 0.28）、`blur` 模�
 
 - 板上文字默认白色数黑体，大字号、居中。关键词可换成金色或红色。
 - 一屏最多一块，别和章节标题卡、玻璃卡挤在一起。
-- 深色板，放在网点底或暗背景上；别放在亮背景上，描边会看不清。
+- 深色板，放在浅色流动底上，靠自带投影和描边立住。
 
 **组件**：`components/ui-kit/StitchPlate.tsx`。用 CSS 画，不用 PNG：尺寸、圆角、底色能调，边缘也没有抠图毛边。参考图只用来对照颜色和比例。
 

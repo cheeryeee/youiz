@@ -1,0 +1,34 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>youiz 卡片库</title>
+<style>
+body{margin:0;font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif;color:#1d2230;background:linear-gradient(135deg,#EDEFF5,#F4EFE8 55%,#EAEFF4);min-height:100vh}
+header{padding:48px 6vw 12px}h1{margin:0;font-size:40px}header p{color:#5a6070}
+nav{display:flex;gap:10px;flex-wrap:wrap;padding:8px 6vw 24px}nav button{border:1px solid #cfd4de;background:#fff8;padding:8px 16px;border-radius:999px;cursor:pointer;font-size:14px}nav button.on{background:#20242D;color:#F8C770;border-color:#20242D}
+main{display:grid;grid-template-columns:repeat(auto-fill,minmax(460px,1fr));gap:28px;padding:0 6vw 60px}
+article{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 10px 30px #0001}video{width:100%;display:block;aspect-ratio:16/9}
+.b{padding:16px 20px 20px}.tag{font-size:12px;color:#B98A2E;font-weight:600}h3{margin:4px 0 6px}p{margin:0 0 12px;color:#4a5060;line-height:1.6}
+pre{margin:0;background:#20242D;color:#e7e9ee;padding:12px 14px;border-radius:10px;font-size:12.5px;overflow-x:auto}
+</style></head><body>
+<header><h1>youiz 卡片库</h1><p>全部是代码复刻（CSS 画，不贴 PNG）的 Remotion 组件，源码在 <code>components/ui-kit/</code>。每段是组件实际渲染的 4 秒循环动画（入场、高亮、条形生长、红变黄），背景统一用浅色 FlowBg 流动渐变。</p></header>
+<nav><button class="on" data-f="all">全部</button><button data-f="chrome">深色科技卡</button><button data-f="glass">玻璃卡</button><button data-f="stitch">缝线底板</button><button data-f="sub">进度卡</button><button data-f="title">标题</button></nav>
+<main><article data-g="chrome"><video src="clips/feature.mp4" poster="clips/feature.jpg" autoplay muted loop playsinline preload="metadata"></video>
+<div class="b"><span class="tag">深色科技卡 ChromeCard</span><h3>三卡特征行</h3><p>中间一张金色高亮，序号淡淡垫在图标圆心，底部药丸标签。用于并列 3 个功能/特点。</p><pre><code>&lt;ChromeCard width={320} title=&quot;一句话出片&quot; subtitle=&quot;One Prompt to Film&quot;
+  number=&quot;02&quot; icon=&quot;✺&quot; pill=&quot;video-toolkit&quot; active /&gt;</code></pre></div></article><article data-g="chrome"><video src="clips/process.mp4" poster="clips/process.jpg" autoplay muted loop playsinline preload="metadata"></video>
+<div class="b"><span class="tag">深色科技卡 ChromeCard</span><h3>编号流程卡 01–06</h3><p>已做的金色、未做的灰色，序号在卡片上方。用于讲步骤、流程进度。</p><pre><code>&lt;ChromeCard width={250} height={350} title=&quot;配音&quot; subtitle=&quot;fred-voice-tts&quot;
+  number=&quot;03&quot; active accent=&quot;gold&quot; /&gt;</code></pre></div></article><article data-g="chrome"><video src="clips/bars.mp4" poster="clips/bars.jpg" autoplay muted loop playsinline preload="metadata"></video>
+<div class="b"><span class="tag">深色科技卡 ChromeCard</span><h3>竖排标签卡</h3><p>横条，中文大字 + 英文副标题，蓝或金描边。用于列出类型、分类。</p><pre><code>&lt;ChromeCard width={640} layout=&quot;bar&quot; title=&quot;产品演示&quot;
+  subtitle=&quot;Product Demo&quot; accent=&quot;blue&quot; /&gt;</code></pre></div></article><article data-g="chrome"><video src="clips/rank.mp4" poster="clips/rank.jpg" autoplay muted loop playsinline preload="metadata"></video>
+<div class="b"><span class="tag">深色科技卡 ChromeCard</span><h3>排行榜 RankBars</h3><p>条长按数值占比，第一名金色发光，数值滚动到终值。用于数据对比、排行。</p><pre><code>&lt;RankBars width={1500} title=&quot;5 个仓库的 GitHub 星数&quot;
+  items={[{ name: &quot;anthropics/skills&quot;, value: 202.1, icon: &quot;AI&quot; }, ...]} /&gt;</code></pre></div></article><article data-g="glass"><video src="clips/glass.mp4" poster="clips/glass.jpg" autoplay muted loop playsinline preload="metadata"></video>
+<div class="b"><span class="tag">玻璃类别卡 GlassCard</span><h3>5 种配色</h3><p>渐变磨砂卡，左侧图标圆。按图标含义配内容，同一画面不重复。</p><pre><code>&lt;GlassCard n={2} width={520} text=&quot;视频动画&quot; /&gt;</code></pre></div></article><article data-g="stitch"><video src="clips/stitch.mp4" poster="clips/stitch.jpg" autoplay muted loop playsinline preload="metadata"></video>
+<div class="b"><span class="tag">缝线底板 StitchPlate</span><h3>金句底板</h3><p>郑重托住一句话：金句、定义、结论。一屏一块，放在浅色流动底上。</p><pre><code>&lt;StitchPlate width={1100}&gt;
+  &lt;div&gt;我给你的不是模板&lt;/div&gt;
+  &lt;div style={{ color: &quot;#F5C542&quot; }}&gt;是方法&lt;/div&gt;
+&lt;/StitchPlate&gt;</code></pre></div></article><article data-g="stitch"><video src="clips/stitchq.mp4" poster="clips/stitchq.jpg" autoplay muted loop playsinline preload="metadata"></video>
+<div class="b"><span class="tag">缝线底板 StitchPlate</span><h3>问号水印变体</h3><p>垫一个大号低透明度水印，用于抛问题、制造悬念。</p><pre><code>&lt;StitchPlate width={1100} watermark=&quot;?&quot;&gt;…&lt;/StitchPlate&gt;</code></pre></div></article><article data-g="sub"><video src="clips/subtopic.mp4" poster="clips/subtopic.jpg" autoplay muted loop playsinline preload="metadata"></video>
+<div class="b"><span class="tag">小类进度卡 SubtopicCards</span><h3>进度卡</h3><p>红卡＝还没讲，黄卡＝讲到了。讲到哪个小类，对应卡由红变黄。</p><pre><code>&lt;SubtopicCards title={&quot;三种
+变现方式&quot;} items={[
+  { name: &quot;接广告&quot;, litAt: cue(&quot;先说广告&quot;) }, ...]} /&gt;</code></pre></div></article><article data-g="title"><video src="clips/chapter.mp4" poster="clips/chapter.jpg" autoplay muted loop playsinline preload="metadata"></video>
+<div class="b"><span class="tag">标题</span><h3>章节标题卡 ChapterTitle</h3><p>每章固定一种颜色：青绿 / 蓝 / 红（风险、转折）。</p><pre><code>&lt;ChapterTitle title=&quot;为什么自己做&quot; subtitle=&quot;Why do it yourself&quot; color=&quot;teal&quot; /&gt;</code></pre></div></article><article data-g="title"><video src="clips/accent.mp4" poster="clips/accent.jpg" autoplay muted loop playsinline preload="metadata"></video>
+<div class="b"><span class="tag">标题</span><h3>英文点缀标题 AccentTitle</h3><p>中文大字配细体英文，英文在下方或右侧竖排。</p><pre><code>&lt;AccentTitle title=&quot;方法论&quot; accent=&quot;Method&quot; font=&quot;display&quot; placement=&quot;side&quot; /&gt;</code></pre></div></article></main>
+<script>document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{document.querySelectorAll("nav button").forEach(x=>x.classList.toggle("on",x==b));document.querySelectorAll("article").forEach(a=>a.style.display=b.dataset.f=="all"||a.dataset.g==b.dataset.f?"":"none")})</script>
+</body></html>
