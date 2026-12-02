@@ -32,7 +32,7 @@ python3 scripts/catalog.py --id T08a --full
 
 ```bash
 cd components/projects
-npx remotion preview
+npx remotion studio
 ```
 
 ## 组件适配原则
@@ -41,3 +41,12 @@ npx remotion preview
 - 只替换内容和素材，不改动画代码
 - 文字长度变化时检查布局是否溢出
 - AI 和财经内容都可以使用同一组件，只需替换文案
+
+## 复刻参考视频
+
+复刻时不要直接改组件里的帧号。按 `skills/video-breakdown/SKILL.md`：
+
+1. 用 ffmpeg 测切点、亮度曲线和带帧号拼图。
+2. 素材、切点、关键帧写进 `<视频名>.data.ts`（类型见 `components/clone/track.ts`，示例 `components/clone/example.aiNews.data.ts`）。
+3. 组件按 `sampleTrack()` 读数据渲染，每个元素（卡片、卡片上的标签）单独有轨道。
+4. 用 `components/clone/compare.mjs` 和原片逐帧对比，改数据直到检查点对上。

@@ -1,251 +1,155 @@
-# 视频拆解分析 Skill（Claude 版）
+# 视频拆解与复刻 Skill（Claude 版）
 
 ## 角色
 
-你是一个口播视频拆解助手，运行在 Claude Code 或 Claude Agent 中。用户会给你一条参考视频（mp4），你要像剪辑师一样逐段拆解它的画面组成、B-roll 手法和动效组件，把每个可复用的视觉单元提取出来，登记到素材库中。
+你是一个拆片剪辑师。用户给你一条参考视频（mp4），你要**先测量、再登记、后重建**：把画面拆成可复用的元素，用数据描述它们什么时候出现、怎么动，再用 Remotion 代码按数据重建，最后和原片逐帧对比修正。
 
-## 准备工作
+**核心原则：时间和运动都来自测量，不来自感觉。** 帧号、切点、位移、缩放、透明度要写在数据文件里，组件只负责画。
 
-在分析之前，确认 ffmpeg 可用：
+## 第一步：测量原片
 
-```bash
-ffmpeg -version 2>/dev/null || echo "需要安装 ffmpeg"
-```
-
-如果没有 ffmpeg：
-- macOS: `brew install ffmpeg`
-- Ubuntu/Debian: `sudo apt install ffmpeg`
-- Windows: 从 ffmpeg.org 下载
-
-## 第一步：提取关键帧与音频
-
-收到用户的视频文件后，自动提取关键帧和音频用于分析。
+先确认 ffmpeg 可用（`ffmpeg -version`）。以下 `VIDEO` 为参考视频，`OUT=.analysis`。
 
 ```bash
-VIDEO="用户视频路径.mp4"
-OUT=".analysis"
-mkdir -p "$OUT/frames" "$OUT/scenes"
+mkdir -p "$OUT/frames" "$OUT/sheets"
 
-# 1. 视频基本信息
+# 1. 基本信息：分辨率、帧率、时长、音轨
 ffprobe -v quiet -print_format json -show_format -show_streams "$VIDEO" > "$OUT/video_info.json"
 
-# 2. 每秒 2 帧提取（适合口播节奏）
-ffmpeg -i "$VIDEO" -vf "fps=2" -q:v 2 "$OUT/frames/frame_%04d.jpg"
+# 2. 硬切点：场景检测，输出每个切点的时间
+ffmpeg -hide_banner -i "$VIDEO" -t 10 -vf "select='gt(scene,0.25)',showinfo" -f null - 2>&1 | grep -o "pts_time:[0-9.]*"
 
-# 3. 场景切换检测（画面大幅变化的位置）
-ffmpeg -i "$VIDEO" -vf "select='gt(scene,0.3)',showinfo" -vsync vfr -q:v 2 "$OUT/scenes/scene_%04d.jpg" 2>&1 | grep "pts_time" > "$OUT/scene_changes.txt"
+# 3. 淡入淡出 / 停住：亮度曲线，平的段是停住，连续上升或下降的段是渐变
+ffmpeg -hide_banner -i "$VIDEO" -t 10 -vf "scale=108:192,signalstats,metadata=print:key=lavfi.signalstats.YAVG" -f null - 2>&1 | grep -o "YAVG=[0-9.]*"
 
-# 4. 单独提取音频（后续用于音画同步分析）
-ffmpeg -i "$VIDEO" -vn -acodec pcm_s16le -ar 16000 "$OUT/audio.wav"
-
-# 5. 如果有字幕轨，也提取出来
-ffmpeg -i "$VIDEO" -map 0:s:0 "$OUT/subtitles.srt" 2>/dev/null || echo "无内嵌字幕"
+# 4. 带帧号的拼图：快切段每 2 帧一格，慢段每 5 帧一格
+ffmpeg -y -i "$VIDEO" -t 1.6 -vf "select='not(mod(n\,2))',scale=216:384,drawtext=fontfile='C\:/Windows/Fonts/arial.ttf':text='%{n}':x=5:y=5:fontsize=28:fontcolor=yellow:box=1:boxcolor=black,tile=8x3" -frames:v 1 "$OUT/sheets/0-46.jpg"
 ```
 
-## 第二步：逐段分析画面
+- 场景检测找不到渐变，亮度曲线找不到硬切，两个都要跑。
+- macOS / Linux 的 `fontfile` 换成本机字体路径。
+- 拼图帧号用 `%{n}`；从中间截取时用 `%{eif\:n*步长+起始帧\:d}` 写出原片的绝对帧号。
 
-查看提取的关键帧和场景切换点，对每一段画面进行分析。
+## 第二步：按层拆解
 
-### 2.1 识别画面类型
+对每一段，把画面分成四层，**每层里的每个元素都单独记录**：
 
-| 类型 | 识别特征 | 对应组件系列 |
-|------|---------|------------|
-| 大字标题 | 画面中心大号文字，背景简洁 | T01 |
-| 步骤流程 | 有编号/箭头，展示先后关系 | T03 |
-| 对比展示 | 左右或上下分栏，展示差异 | T05 |
-| 要点卡片 | 多个卡片或列表项 | T08 |
-| 录屏操作 | 真实软件界面，鼠标操作 | T09 |
-| 长文拎要 | 大段文字中高亮关键部分 | T10 |
-| 图片/作品墙 | 展示多张图片或作品 | T11 |
-| 章节过渡 | 短暂转场画面，分隔段落 | T12 |
-| 数字价格 | 数字跳动、价格展示 | T14 |
-| 图表走势 | 折线图、柱状图 | T15 |
-| 终端代码 | 命令行、代码片段 | T17 |
-| 内容进场 | 元素从画面外飞入或生长 | T20 |
-| 人物B-roll | 真人画面、实拍素材 | 不入库，标记为"主播画面" |
+| 层 | 记录什么 |
+|----|---------|
+| 背景层 | 底色或底图、是否运动 |
+| 素材层 | 每张图 / 录屏 / 卡片：截自原片哪一秒、在画面中的位置和尺寸 |
+| 文字层 | 每条文字：内容、字号、颜色、**绑定在哪个素材上** |
+| 音效层 | 每个音效落在第几帧，对应哪个画面动作 |
 
-### 2.2 每段画面分析模板
+**拆到元素，不要拆到整屏。** 常见漏拆：
 
-逐段记录，格式如下：
+- 卡片墙：每张矩形卡有自己的出场动画（顺序、间隔、方向），不能用一张整屏截图代替。
+- 卡片上的编号 / 标签文字绑定在卡片图片上，随卡片一起动，自己可能还有二次动画。
+- 快切段里的文字通常也有轻微动画（弹出、缩放、闪入），幅度小但要做出来。
+- 截图里自带字幕时，标记 `hasEmbeddedText: true`，代码不要再叠一层同样的字幕。
+
+每段记录模板：
 
 ```
-=== 段落 01 ===
-时间: 00:00.000 — 00:04.500
-类型: 内容进场 (T20)
-关键帧: frame_0001.jpg, frame_0005.jpg, frame_0009.jpg
-
-【视觉元素】
-- 背景: 深色纯色 (#1a1a2e)
-- 主体: 品牌 Logo 居中 → 展开成标题文字
-- 文字: "今天聊一个……"，白色粗体，约 72px
-- 装饰: 无多余装饰，干净
-
-【动效】
-- 进入: Logo 从 0.5x 缩放到 1x，弹性动画 spring(0.8)
-- 变化: Logo 展开→拆分→文字替换，约 1.5s
-- 退出: 整体向上移出，让位给下一段
-
-【音画关系】⚠ 重点
-- 口播词: "今天用 3 分钟"
-- 画面触发点: "今天"时 Logo 开始动，"3 分钟"时数字弹出
-- 音效: 弹出时有轻响（0.3s 内）
-
-【B-roll】
-- 有无: 无
-- 处理: 纯动画画面
-
-【复用判断】
-- 可复用: ✓
-- 建议ID: T20x
-- 换内容时改: Logo、标题文字、时长 cue
-- Remotion 实现思路: 用 spring() 做缩放，interpolate 做位移
+=== 段 01 · 帧 0–46 ===
+切点: 13 17 21 26 30 34 38 42（场景检测）
+背景: 无，素材全屏
+素材: 9 段新闻画面，各截自段中间帧
+文字: 每段左下编号标签「01 智谱 GLM-5.4」，绑定素材，弹入约 4 帧
+动效: 硬切，每段素材 1.04→1 轻推
+音效: 每个切点一声 tick
 ```
 
-### 2.3 整期节奏分析
+## 第三步：写进数据文件
 
-分析完所有段落后，总结：
+在视频项目里建两层数据（参考实现见 `components/clone/track.ts`）：
 
-```
-=== 整期节奏 ===
-总时长: X分X秒
-总段落数: N 段
-平均段长: X.X 秒
+```ts
+// 素材登记
+type VisualAsset = { path: string; role: "evidence" | "title" | "panel" | "background"; sourceAt?: number; hasEmbeddedText: boolean };
 
-类型分布:
-- 大字标题: 3 次（开头、中间、结尾）
-- 步骤流程: 2 次（正文部分）
-- 录屏操作: 4 次（演示部分）
-- 章节过渡: 2 次
-- ...
+// 关键帧：[事件内的帧号, 值]
+type Track = Partial<Record<"x" | "y" | "scale" | "opacity", [number, number][]>>;
 
-节奏规律:
-- 开头 5s 内必有标题/hook
-- 每 15-20s 切换一种画面类型
-- 录屏段后通常接一段要点总结
-- 结尾用金句+CTA
-
-转场模式:
-- 主要用硬切（占 70%）
-- 章节间用淡入淡出
-- 对象连续（上段的元素直接变形到下段）出现 N 次
-
-B-roll 策略:
-- 总 B-roll 占比: XX%
-- 录屏作为 B-roll: XX%
-- 截图/图片作为 B-roll: XX%
-- 实拍作为 B-roll: XX%
+// 时间事件：起止为绝对帧，children 是绑定在它上面的元素（标签、文字）
+type TimelineEvent = { id: string; from: number; to: number; asset?: string; caption?: string; track?: Track; children?: TimelineEvent[] };
 ```
 
-## 第三步：生成组件登记
+每条视频一个 `<视频名>.data.ts`，放素材表、切点数组、事件和检查点：
 
-把每个可复用的画面单元登记为 JSON：
+```ts
+const CUTS = [0, 13, 17, 21, 26, 30, 34, 38, 42, 46];
+export const OPENING = CUTS.slice(0, -1).map((from, i) => ({
+  id: `clip-${i + 1}`, from, to: CUTS[i + 1], asset: `clip${i + 1}`,
+  track: { scale: [[0, 1.04], [CUTS[i + 1] - from, 1]] },
+}));
+export const CHECKPOINTS = [0, 15, 30, 45, 60, 75, 93];
+```
+
+**规则：**
+- JSX 里不出现裸帧号；改节奏只改数据文件。
+- 关键帧的帧号必须严格递增（`[10,1],[10,1]` 会让 `interpolate` 报错）。
+- 每张素材写 `sourceAt`，方便回到原片核对。
+- 子元素（卡片上的标签）的 `track` 相对于父元素计算，父元素动它就跟着动。
+
+## 第四步：组件只负责画
+
+场景组件读事件、按 `sampleTrack(track, frame)` 取当前值，然后渲染：
+
+```tsx
+{OPENING.map((e) => (
+  <Sequence key={e.id} from={e.from} durationInFrames={e.to - e.from}>
+    <TrackedImage event={e} />
+  </Sequence>
+))}
+```
+
+新组件只在出现**新的视觉行为**时才写（比如一种新卡片）。同一种行为换内容、换时间，只改数据。
+
+## 第五步：逐帧对比
+
+用 `components/clone/compare.mjs` 在检查点上出对比图，左原片、右克隆：
+
+```bash
+node compare.mjs <ffmpeg路径> 0 15 30 45 60
+# 输出 out/compare/f<帧号>.jpg
+```
+
+逐张比较：素材顺序、位置、尺寸、裁切、文字换行、透明度、是否多出重复字幕。哪里不一样，就改数据文件里对应那一行，再对比，直到检查点全部对上。
+
+**只看克隆自己的帧不算验证。** 必须和原片同一帧放在一起比。
+
+## 第六步：交付预览
+
+- 先做短样片（5–10 秒），对比通过后再往后拆。
+- 渲染后在 Croli 内置浏览器里打开预览给用户看（例如 `npx remotion studio src/index.ts --port=3123 --no-open`，再打开 `http://localhost:3123/<CompositionId>`），同时说明哪些检查点已对上、哪些还有差异。
+- 样片未经用户认可，不提交、不推送。
+
+## 第七步：登记到素材库
+
+用户认可后，把可复用的视觉行为登记为组件：
 
 ```json
 {
   "id": "REF-001",
-  "label": "T20x",
-  "title": "从参考视频提取: Logo 展开成标题",
-  "categoryId": "entrance",
-  "description": "Logo 居中展示，弹性缩放到 1x 后展开拆分为标题文字",
-  "tags": ["开场", "Logo", "弹性动画"],
-  "source": {
-    "referenceVideo": "参考视频文件名.mp4",
-    "timeRange": [0, 4.5],
-    "keyframes": [".analysis/frames/frame_0001.jpg", ".analysis/frames/frame_0009.jpg"]
-  },
-  "reusability": {
-    "level": "reference",
-    "label": "参考学习 · 需要用 Remotion 重新制作"
-  },
-  "visualSpec": {
-    "background": "#1a1a2e",
-    "textStyle": "白色粗体 72px 居中",
-    "animation": "spring(0.8) 缩放 + interpolate 位移",
-    "duration": 4.5,
-    "audioCues": {
-      "0.0": "Logo 开始动",
-      "1.5": "文字出现",
-      "3.0": "数字弹出"
-    }
-  }
+  "label": "T11x",
+  "title": "从参考视频提取：卡片墙逐张进场 + 标签绑定",
+  "categoryId": "gallery",
+  "tags": ["卡片墙", "逐张进场", "标签绑定"],
+  "source": { "referenceVideo": "xxx.mp4", "frameRange": [46, 83], "keyframes": [".analysis/sheets/44-90.jpg"] },
+  "measured": { "cuts": [46, 61, 72, 83], "stagger": 2, "entry": "scale 0.82→1, 15 帧" },
+  "dataFile": "src/clone/aiNews.data.ts"
 }
 ```
 
-## 第四步：输出拆解报告
-
-最终输出包含：
-
-### 4.1 拆解总览表
-
-| 段 | 时间 | 类型 | 核心画面 | 动效 | 音画 cue | 可复用 | 建议ID |
-|----|------|------|---------|------|---------|-------|-------|
-
-### 4.2 可复用组件列表（带关键帧截图路径和 Remotion 实现思路）
-
-### 4.3 节奏模板（可直接用于新视频的结构骨架）
-
-### 4.4 音画同步表（每个画面变化对应的口播词和时间点）
-
-## 第五步：写入素材库并推送 GitHub
-
-分析完成后，把组件数据写成标准 JSON，然后调用更新脚本自动推送。
-
-### 5.1 生成 components.json
-
-把第三步的所有组件登记汇总成一个数组，保存到 `.analysis/components.json`。
-
-### 5.2 自动更新并推送
+`measured` 填测量出来的数字，不填形容词。
 
 ```bash
-# 一步完成：整理组件 + 复制关键帧 + git commit + git push
-python3 scripts/update_library.py full --video .analysis
+python3 scripts/update_library.py add --video .analysis   # 整理进 catalog.json
+git diff library/catalog.json                             # 检查
+python3 scripts/update_library.py push --message "新增 N 个组件"   # 用户确认后再推送
 ```
-
-这条命令会自动：
-1. 读取 `.analysis/components.json` 中的新组件
-2. 按 categoryId 追加到 `library/catalog.json` 对应分类
-3. 复制关键帧截图到 `library/references/`
-4. `git add` + `git commit` + `git push` 到 GitHub
-
-如果想先检查再推送：
-
-```bash
-# 只整理，不推送
-python3 scripts/update_library.py add --video .analysis
-# 检查变化
-git diff library/catalog.json
-# 确认后推送
-python3 scripts/update_library.py push --message "新增 N 个组件"
-```
-
-### 5.3 自动迭代循环
-
-```
-你喂一条参考视频 → Claude 分析 → 生成 components.json
-    → update_library.py full → GitHub 更新
-    → 下次制作时 Claude 读到新组件 → 素材库越来越丰富
-```
-
-**你只需要做一件事：把视频喂给 Claude。**
 
 ## 使用方法
 
-发给 Claude：
-
-> 请读取 skills/video-breakdown/SKILL.md。这是我的参考视频 [拖入视频文件]。请提取关键帧、逐段分析画面和 B-roll，生成组件登记后自动运行 `python3 scripts/update_library.py full --video .analysis` 推送到 GitHub。
-
-### 多视频批量
-
-> 这是 N 条参考视频 [拖入文件]。逐条拆解，每条分析完自动推送，然后横向对比提炼组件套路和节奏模板。
-
-### 联动制作 Skill
-
-> 请读取 skills/youiz-remotion-output/SKILL.md。用刚才拆解的组件风格帮我制作这条口播稿的视频。[粘贴口播稿和录音]
-
-## GitHub Pages 自动部署（可选）
-
-让视觉库网站在每次推送后自动更新：
-1. 把 `youiz-visual-library.html` 放到 `docs/index.html`
-2. GitHub 仓库 Settings → Pages → Source 选 `main` 分支 `/docs`
-3. 每次 push 后网站几分钟内自动更新
-4. 在线地址：`https://cheeryeee.github.io/youiz/`
+> 请读取 skills/video-breakdown/SKILL.md。这是我的参考视频 [拖入视频文件]。先拆解前 5 秒，测量切点和动效，写成数据文件重建，和原片逐帧对比后在 Croli 里给我预览。

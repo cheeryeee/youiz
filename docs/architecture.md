@@ -6,6 +6,7 @@
 youiz/
 ├── apps/library/              # 在线视觉库前端（Next.js）
 ├── components/projects/       # Remotion 组件源码
+├── components/clone/          # 复刻工具：数据类型 track.ts、逐帧对比 compare.mjs、示例数据
 ├── docs/                      # 项目文档
 ├── library/                   # 素材库数据与资源
 │   ├── catalog.json           # 组件注册目录（核心）

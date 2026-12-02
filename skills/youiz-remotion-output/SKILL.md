@@ -95,6 +95,7 @@ const logoOpacity = interpolate(
 - 全片同一组件不超过 3 次
 - 候选组件要说明：为什么选、为什么不选其他
 - 如果视觉库中有从参考视频提取的组件（`library/references/`），优先考虑
+- 用户要求复刻参考视频时，改走 `skills/video-breakdown/SKILL.md`：先测量、写数据文件、逐帧对比，不要凭感觉写帧号
 
 ### 第三步：生成关键帧
 
@@ -153,8 +154,8 @@ const SCENE_END = toFrame(12.0);
 渲染：
 
 ```bash
-# 预览
-npx remotion preview
+# 预览：启动 Studio，并在 Croli 内置浏览器打开 http://localhost:3123/<CompositionId> 给用户看
+npx remotion studio src/index.ts --port=3123 --no-open
 
 # 渲染（先渲一小段检查音画同步）
 npx remotion render --frames=0-150  # 只渲前 5 秒检查

@@ -23,5 +23,5 @@
 ## 输出
 
 - 默认输出 1920×1080 / 30fps / H.264。
-- 渲染前用 `npx remotion preview` 检查效果。
+- 渲染前用 `npx remotion studio` 检查效果，并在 Croli 内置浏览器里打开预览。
 - 最终输出用 `npx remotion render` 生成。
