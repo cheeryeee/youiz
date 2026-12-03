@@ -1,0 +1,17 @@
+{
+  "id": "CURSOR-SITE",
+  "category": "CASE",
+  "sc": "case",
+  "name": "指尖工坊：免费鼠标皮肤网站介绍片（31.7 秒整片案例）",
+  "duration": 31.7,
+  "fps": 60,
+  "durationInFrames": 1902,
+  "action": "按口播逐句推进：系统默认白箭头 → 网站首页 → 九套皮肤网格 → 八种状态切换 → 下载与 PowerShell 安装 → 自制鼠标概念演示 → 结尾换肤",
+  "triggerWords": ["白色箭头", "指尖工坊", "九套", "八种完整状态", "一键下载", "自制鼠标", "换个心情"],
+  "inputs": {
+    "voice": "public/cursor/voice.mp3（用户自录，31.634s）",
+    "skins": "奶蛙/可莉 GIF 转雪碧图，老吴取安装包 runtime/128 PNG",
+    "site": "按 cursor.douyouai.xyz 的 CSS 复刻的首页/热门/详情三页"
+  },
+  "tags": ["整片案例", "鼠标皮肤", "网站介绍", "流式光标", "多场景"]
+}

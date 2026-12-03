@@ -1705,6 +1705,35 @@
           ]
         }
       ]
+    },
+    {
+      "id": "CASE",
+      "name": "整片案例",
+      "nameEn": "Full Episodes",
+      "description": "按口播推进的完整成片，用来展示组件在真实节奏里的组合效果",
+      "use": [
+        "showcase",
+        "case"
+      ],
+      "components": [
+        {
+          "id": "CURSOR-SITE",
+          "name": "指尖工坊：免费鼠标皮肤网站介绍片（整片案例）",
+          "source": "components/projects/CURSOR-SITE/index.tsx",
+          "config": "components/projects/CURSOR-SITE/config.json",
+          "poster": "docs/gallery/clips/zhijian-cursor.jpg",
+          "video": "docs/gallery/clips/zhijian-cursor.mp4",
+          "external": false,
+          "duration": 31.7,
+          "sc": "case",
+          "tags": [
+            "整片案例",
+            "鼠标皮肤",
+            "网站介绍",
+            "多场景"
+          ]
+        }
+      ]
     }
   ],
   "tags": {

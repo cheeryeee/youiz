@@ -1,25 +1,110 @@
 {
   "description": "Video assets are NOT stored in git. This manifest lists external URLs for each component's demo video.",
   "videos": [
-    { "id": "T01j", "url": "https://www.fred-fu.com/visual-library-app/objects/cffb0217e57ec6dc4a595ca2ac263d470460084685a8334de9edf0cbe553df1c.mp4", "duration": 10.433 },
-    { "id": "T21f", "url": "", "duration": 11.667 },
-    { "id": "T03g", "url": "https://www.fred-fu.com/visual-library-app/objects/b7f78389935c03d279a57b31443c324750fe7f502ae64b263c5b0c4b883f7067.mp4", "duration": 5.933 },
-    { "id": "T03i", "url": "https://www.fred-fu.com/visual-library-app/objects/5423d150bcecb29f2b81cd2a307e384b237b64c9587c4c84da5092340f7e65ae.mp4", "duration": 13.5 },
-    { "id": "T05r", "url": "", "duration": 13.0 },
-    { "id": "T20u", "url": "", "duration": 13.4 },
-    { "id": "T02k", "url": "https://www.fred-fu.com/visual-library-app/objects/8d0f6a47cb63559648202a8557e80376796787b048f9329f7db5583336642023.mp4", "duration": 17.933 },
-    { "id": "T02l", "url": "https://www.fred-fu.com/visual-library-app/objects/b7f78389935c03d279a57b31443c324750fe7f502ae64b263c5b0c4b883f7067.mp4", "duration": 14.433 },
-    { "id": "T02m", "url": "https://www.fred-fu.com/visual-library-app/objects/77dacff94d92650fd04d47356dc94dc9b606fd5e36c6b17cae098a2c756b3ab7.mp4", "duration": 9.667 },
-    { "id": "109-05-v2", "url": "", "duration": 3.0 },
-    { "id": "T03h", "url": "https://www.fred-fu.com/visual-library-app/objects/6a299db76d5f658825b3253748470061097dd3a0fa0821fe81df6943b7df6bb4.mp4", "duration": 11.567 },
-    { "id": "T09w", "url": "", "duration": 6.0 },
-    { "id": "T09z", "url": "", "duration": 6.0 },
-    { "id": "T11o", "url": "", "duration": 11.0 },
-    { "id": "T11p", "url": "", "duration": 10.0 },
-    { "id": "E14-v2", "url": "", "duration": 8.0 },
-    { "id": "T16f", "url": "", "duration": 7.3 },
-    { "id": "T16g", "url": "https://www.fred-fu.com/visual-library-app/objects/b23df1d184c4e1111301e1914fd6d63a9701411b9d29654a04850b6889619967.mp4", "duration": 9.067 },
-    { "id": "T20t", "url": "", "duration": 10.733 },
-    { "id": "X032-v2", "url": "https://www.fred-fu.com/visual-library-app/objects/2b6cf05e2491b9a2b8006e7214f3809ea245a8af11cfa62f5315294751a05e9e.mp4", "duration": 4.5 }
+    {
+      "id": "T01j",
+      "url": "https://www.fred-fu.com/visual-library-app/objects/cffb0217e57ec6dc4a595ca2ac263d470460084685a8334de9edf0cbe553df1c.mp4",
+      "duration": 10.433
+    },
+    {
+      "id": "T21f",
+      "url": "",
+      "duration": 11.667
+    },
+    {
+      "id": "T03g",
+      "url": "https://www.fred-fu.com/visual-library-app/objects/b7f78389935c03d279a57b31443c324750fe7f502ae64b263c5b0c4b883f7067.mp4",
+      "duration": 5.933
+    },
+    {
+      "id": "T03i",
+      "url": "https://www.fred-fu.com/visual-library-app/objects/5423d150bcecb29f2b81cd2a307e384b237b64c9587c4c84da5092340f7e65ae.mp4",
+      "duration": 13.5
+    },
+    {
+      "id": "T05r",
+      "url": "",
+      "duration": 13.0
+    },
+    {
+      "id": "T20u",
+      "url": "",
+      "duration": 13.4
+    },
+    {
+      "id": "T02k",
+      "url": "https://www.fred-fu.com/visual-library-app/objects/8d0f6a47cb63559648202a8557e80376796787b048f9329f7db5583336642023.mp4",
+      "duration": 17.933
+    },
+    {
+      "id": "T02l",
+      "url": "https://www.fred-fu.com/visual-library-app/objects/b7f78389935c03d279a57b31443c324750fe7f502ae64b263c5b0c4b883f7067.mp4",
+      "duration": 14.433
+    },
+    {
+      "id": "T02m",
+      "url": "https://www.fred-fu.com/visual-library-app/objects/77dacff94d92650fd04d47356dc94dc9b606fd5e36c6b17cae098a2c756b3ab7.mp4",
+      "duration": 9.667
+    },
+    {
+      "id": "109-05-v2",
+      "url": "",
+      "duration": 3.0
+    },
+    {
+      "id": "T03h",
+      "url": "https://www.fred-fu.com/visual-library-app/objects/6a299db76d5f658825b3253748470061097dd3a0fa0821fe81df6943b7df6bb4.mp4",
+      "duration": 11.567
+    },
+    {
+      "id": "T09w",
+      "url": "",
+      "duration": 6.0
+    },
+    {
+      "id": "T09z",
+      "url": "",
+      "duration": 6.0
+    },
+    {
+      "id": "T11o",
+      "url": "",
+      "duration": 11.0
+    },
+    {
+      "id": "T11p",
+      "url": "",
+      "duration": 10.0
+    },
+    {
+      "id": "E14-v2",
+      "url": "",
+      "duration": 8.0
+    },
+    {
+      "id": "T16f",
+      "url": "",
+      "duration": 7.3
+    },
+    {
+      "id": "T16g",
+      "url": "https://www.fred-fu.com/visual-library-app/objects/b23df1d184c4e1111301e1914fd6d63a9701411b9d29654a04850b6889619967.mp4",
+      "duration": 9.067
+    },
+    {
+      "id": "T20t",
+      "url": "",
+      "duration": 10.733
+    },
+    {
+      "id": "X032-v2",
+      "url": "https://www.fred-fu.com/visual-library-app/objects/2b6cf05e2491b9a2b8006e7214f3809ea245a8af11cfa62f5315294751a05e9e.mp4",
+      "duration": 4.5
+    },
+    {
+      "id": "CURSOR-SITE",
+      "url": "docs/gallery/clips/zhijian-cursor.mp4",
+      "duration": 31.7
+    }
   ]
 }
