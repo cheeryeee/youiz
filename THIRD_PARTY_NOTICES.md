@@ -19,3 +19,7 @@
 第三方音效、图片和视频素材按各自原始许可使用。自行添加素材时请确认使用权限。
 
 - `library/sfx/`：来自 [Mixkit Free Sound Effects](https://mixkit.co/free-sound-effects/)，按 [Mixkit 音效免费许可](https://mixkit.co/license/#sfxFree) 使用。可用于视频作品；不得把单个音效作为素材库或独立素材再次分发或出售，因此仓库不包含音效文件，只有规范和本地生成脚本。
+
+## 镜头预设
+
+- `presets/shotcraft/`：导入自 [video-shotcraft](https://github.com/vincentwei1021/video-shotcraft)（提交 c358f0c），按 Apache License 2.0 使用，许可证全文与改动说明见该目录的 `LICENSE` 和 `NOTICE.md`。
