@@ -105,6 +105,56 @@
       "id": "CURSOR-SITE",
       "url": "docs/gallery/clips/zhijian-cursor.mp4",
       "duration": 31.7
+    },
+    {
+      "id": "UI-GlassCard",
+      "url": "docs/gallery/clips/ui-glasscard.mp4",
+      "duration": 8.0
+    },
+    {
+      "id": "UI-SubtopicCards",
+      "url": "docs/gallery/clips/ui-subtopiccards.mp4",
+      "duration": 7.0
+    },
+    {
+      "id": "UI-StitchPlate",
+      "url": "docs/gallery/clips/ui-stitchplate.mp4",
+      "duration": 6.0
+    },
+    {
+      "id": "UI-ChromeCard",
+      "url": "docs/gallery/clips/ui-chromecard.mp4",
+      "duration": 10.0
+    },
+    {
+      "id": "UI-RankBars",
+      "url": "docs/gallery/clips/ui-rankbars.mp4",
+      "duration": 7.0
+    },
+    {
+      "id": "UI-ChapterTitle",
+      "url": "docs/gallery/clips/ui-chaptertitle.mp4",
+      "duration": 9.0
+    },
+    {
+      "id": "UI-FlowBg",
+      "url": "docs/gallery/clips/ui-flowbg.mp4",
+      "duration": 6.0
+    },
+    {
+      "id": "UI-BackdropTitle",
+      "url": "docs/gallery/clips/ui-backdroptitle.mp4",
+      "duration": 6.0
+    },
+    {
+      "id": "UI-RecedeStack",
+      "url": "docs/gallery/clips/ui-recedestack.mp4",
+      "duration": 7.0
+    },
+    {
+      "id": "UI-AccentTitle",
+      "url": "docs/gallery/clips/ui-accenttitle.mp4",
+      "duration": 7.0
     }
   ]
 }

@@ -129,6 +129,25 @@
             }
           },
           "addedAt": "2026-11-30T15:51:44.353280+00:00"
+        },
+        {
+          "id": "UI-AccentTitle",
+          "name": "大标题 + 英文点缀：中文大字，英文小字下置或右侧竖排",
+          "source": "components/ui-kit/AccentTitle.tsx",
+          "poster": "docs/gallery/clips/ui-accenttitle.jpg",
+          "external": false,
+          "sc": "title",
+          "layer": "content",
+          "useWhen": "章节或观点的大标题，需要一点英文装饰时；placement=below 下置，side 右侧竖排",
+          "tags": [
+            "标题",
+            "大字",
+            "英文点缀",
+            "ui-kit",
+            "general"
+          ],
+          "video": "docs/gallery/clips/ui-accenttitle.mp4",
+          "duration": 7.0
         }
       ]
     },
@@ -341,7 +360,7 @@
           "id": "UI-GlassCard",
           "name": "玻璃类别卡（代码复刻）：5 种渐变磨砂卡，左图标右文字",
           "source": "components/ui-kit/GlassCard.tsx",
-          "poster": "library/ui-kit/glass-cards/ref.png",
+          "poster": "docs/gallery/clips/ui-glasscard.jpg",
           "external": false,
           "sc": "list",
           "layer": "content",
@@ -352,13 +371,15 @@
             "列表",
             "ui-kit",
             "general"
-          ]
+          ],
+          "video": "docs/gallery/clips/ui-glasscard.mp4",
+          "duration": 8.0
         },
         {
           "id": "UI-SubtopicCards",
           "name": "小类进度卡：左侧大类标题 + 一排竖卡，讲到一项变黄一张",
           "source": "components/ui-kit/SubtopicCards.tsx",
-          "poster": "library/ui-kit/subtopic-cards/ref-1-lit.png",
+          "poster": "docs/gallery/clips/ui-subtopiccards.jpg",
           "external": false,
           "sc": "list",
           "layer": "content",
@@ -370,13 +391,15 @@
             "导航",
             "ui-kit",
             "general"
-          ]
+          ],
+          "video": "docs/gallery/clips/ui-subtopiccards.mp4",
+          "duration": 7.0
         },
         {
           "id": "UI-StitchPlate",
           "name": "缝线底板：深色磨砂圆角板 + 虚线缝线；可选大号水印 + 流光",
           "source": "components/ui-kit/StitchPlate.tsx",
-          "poster": "library/ui-kit/stitch-plate/ref.png",
+          "poster": "docs/gallery/clips/ui-stitchplate.jpg",
           "external": false,
           "sc": "card",
           "layer": "content",
@@ -389,7 +412,9 @@
             "底板",
             "ui-kit",
             "general"
-          ]
+          ],
+          "video": "docs/gallery/clips/ui-stitchplate.mp4",
+          "duration": 6.0
         },
         {
           "id": "T02k",
@@ -521,7 +546,7 @@
           "id": "UI-ChromeCard",
           "name": "深色科技卡：角标+◇装饰+大号序号，金=激活灰=未激活；三卡特征行/编号流程卡/竖排标签卡",
           "source": "components/ui-kit/ChromeCard.tsx",
-          "poster": "library/ui-kit/chrome-cards/ref-feature-row.png",
+          "poster": "docs/gallery/clips/ui-chromecard.jpg",
           "external": false,
           "sc": "card",
           "layer": "content",
@@ -533,13 +558,15 @@
             "序号",
             "ui-kit",
             "general"
-          ]
+          ],
+          "video": "docs/gallery/clips/ui-chromecard.mp4",
+          "duration": 10.0
         },
         {
           "id": "UI-RankBars",
           "name": "排行榜条形图：排名+图标+名称+数值，条按占比，第一名金色发光",
           "source": "components/ui-kit/RankBars.tsx",
-          "poster": "library/ui-kit/chrome-cards/ref-rank-bars.png",
+          "poster": "docs/gallery/clips/ui-rankbars.jpg",
           "external": false,
           "sc": "number",
           "layer": "content",
@@ -551,7 +578,9 @@
             "榜单",
             "ui-kit",
             "general"
-          ]
+          ],
+          "video": "docs/gallery/clips/ui-rankbars.mp4",
+          "duration": 7.0
         }
       ]
     },
@@ -841,7 +870,7 @@
           "id": "UI-ChapterTitle",
           "name": "章节标题卡：斜切发光底板 + 上中文下英文（青/红/蓝）",
           "source": "components/ui-kit/ChapterTitle.tsx",
-          "poster": "library/ui-kit/chapter-title/example.png",
+          "poster": "docs/gallery/clips/ui-chaptertitle.jpg",
           "external": false,
           "sc": "chapter",
           "layer": "overlay",
@@ -852,7 +881,9 @@
             "常驻",
             "ui-kit",
             "general"
-          ]
+          ],
+          "video": "docs/gallery/clips/ui-chaptertitle.mp4",
+          "duration": 9.0
         },
         {
           "id": "REF4-T12-001",
@@ -1658,7 +1689,7 @@
           "id": "UI-FlowBg",
           "name": "浅色流动渐变底：柔和色块漂移+模糊，可叠模糊视频",
           "source": "components/ui-kit/FlowBg.tsx",
-          "poster": "library/ui-kit/backgrounds/flow-light-ref.png",
+          "poster": "docs/gallery/clips/ui-flowbg.jpg",
           "external": false,
           "sc": "background",
           "layer": "base",
@@ -1669,13 +1700,15 @@
             "渐变",
             "ui-kit",
             "general"
-          ]
+          ],
+          "video": "docs/gallery/clips/ui-flowbg.mp4",
+          "duration": 6.0
         },
         {
           "id": "UI-BackdropTitle",
           "name": "标题放大当背景：当前标题铺满画面，6–10% 透明度",
           "source": "components/ui-kit/RecedeStack.tsx",
-          "poster": "",
+          "poster": "docs/gallery/clips/ui-backdroptitle.jpg",
           "external": false,
           "sc": "background",
           "layer": "base",
@@ -1685,13 +1718,15 @@
             "标题",
             "ui-kit",
             "general"
-          ]
+          ],
+          "video": "docs/gallery/clips/ui-backdroptitle.mp4",
+          "duration": 6.0
         },
         {
           "id": "UI-RecedeStack",
           "name": "退后叠层：新内容在最上层进场，上一句画面压暗模糊退到后面",
           "source": "components/ui-kit/RecedeStack.tsx",
-          "poster": "library/ui-kit/backgrounds/recede-ref.png",
+          "poster": "docs/gallery/clips/ui-recedestack.jpg",
           "external": false,
           "sc": "background",
           "layer": "base",
@@ -1702,7 +1737,9 @@
             "转场",
             "ui-kit",
             "general"
-          ]
+          ],
+          "video": "docs/gallery/clips/ui-recedestack.mp4",
+          "duration": 7.0
         }
       ]
     },
