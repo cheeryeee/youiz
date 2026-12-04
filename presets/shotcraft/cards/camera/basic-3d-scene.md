@@ -11,8 +11,8 @@ name: basic-3d-scene
 
 | 项 | 内容 |
 | --- | --- |
-| 状态 | 已改 → `components/ui-kit/SpaceSteps.tsx` |
-| 我的名字 | 空间三步 SpaceSteps |
+| 状态 | 已改 → `components/ui-kit/CameraFlight.tsx` |
+| 我的名字 | 镜头飞行 CameraFlight |
 | 什么时候用（口播说到什么） | 口播按顺序讲 2–4 步：“第一步/然后/最后”“先…再…”；每说到一步，相机飞到那张卡；讲完说“总结一下/这就是”时拉远总览 |
 | 不要用的情况 | 步骤之间没有先后关系（用 GlassCard 并排）；一步要讲很久（用 SubtopicCards 点亮）；一条视频里用一次就够 |
 | 背景 | 浅色 FlowBg（不用黑底） |

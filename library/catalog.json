@@ -29,7 +29,8 @@
             "比喻",
             "能力条",
             "general"
-          ]
+          ],
+          "status": "external"
         },
         {
           "id": "T21f",
@@ -46,7 +47,8 @@
             "比喻",
             "金句",
             "general"
-          ]
+          ],
+          "status": "external"
         },
         {
           "id": "REF4-T01-001",
@@ -88,7 +90,9 @@
               "1.5": "下一句开始即硬切回主播"
             }
           },
-          "addedAt": "2026-11-30T15:51:44.351152+00:00"
+          "addedAt": "2026-11-30T15:51:44.351152+00:00",
+          "status": "reference",
+          "external": false
         },
         {
           "id": "REF4-T01-002",
@@ -128,7 +132,9 @@
               "2.0": "‘你知道吗’时切走"
             }
           },
-          "addedAt": "2026-11-30T15:51:44.353280+00:00"
+          "addedAt": "2026-11-30T15:51:44.353280+00:00",
+          "status": "reference",
+          "external": false
         },
         {
           "id": "UI-AccentTitle",
@@ -147,7 +153,8 @@
             "general"
           ],
           "video": "docs/gallery/clips/ui-accenttitle.mp4",
-          "duration": 7.0
+          "duration": 7.0,
+          "status": "ready"
         }
       ]
     },
@@ -177,7 +184,8 @@
             "部署",
             "三步",
             "ai"
-          ]
+          ],
+          "status": "external"
         },
         {
           "id": "T03i",
@@ -194,7 +202,8 @@
             "声音",
             "AI重建",
             "ai"
-          ]
+          ],
+          "status": "external"
         },
         {
           "id": "REF4-T03-001",
@@ -251,7 +260,9 @@
               "20.4": "‘站在字节链条角度’拉回全景"
             }
           },
-          "addedAt": "2026-11-30T15:51:44.355037+00:00"
+          "addedAt": "2026-11-30T15:51:44.355037+00:00",
+          "status": "reference",
+          "external": false
         }
       ]
     },
@@ -281,7 +292,8 @@
             "对比",
             "作品",
             "general"
-          ]
+          ],
+          "status": "external"
         },
         {
           "id": "T20u",
@@ -298,7 +310,8 @@
             "免费",
             "对比",
             "ai"
-          ]
+          ],
+          "status": "external"
         },
         {
           "id": "REF4-T05-001",
@@ -341,7 +354,9 @@
               "3.0": "切 38.1% 大数字"
             }
           },
-          "addedAt": "2026-11-30T15:51:44.363649+00:00"
+          "addedAt": "2026-11-30T15:51:44.363649+00:00",
+          "status": "reference",
+          "external": false
         }
       ]
     },
@@ -373,7 +388,8 @@
             "general"
           ],
           "video": "docs/gallery/clips/ui-glasscard.mp4",
-          "duration": 8.0
+          "duration": 8.0,
+          "status": "ready"
         },
         {
           "id": "UI-SubtopicCards",
@@ -393,7 +409,8 @@
             "general"
           ],
           "video": "docs/gallery/clips/ui-subtopiccards.mp4",
-          "duration": 7.0
+          "duration": 7.0,
+          "status": "ready"
         },
         {
           "id": "UI-StitchPlate",
@@ -414,7 +431,8 @@
             "general"
           ],
           "video": "docs/gallery/clips/ui-stitchplate.mp4",
-          "duration": 6.0
+          "duration": 6.0,
+          "status": "ready"
         },
         {
           "id": "T02k",
@@ -431,7 +449,8 @@
             "身份",
             "Logo展开",
             "general"
-          ]
+          ],
+          "status": "external"
         },
         {
           "id": "T02l",
@@ -448,7 +467,8 @@
             "命令行",
             "工具",
             "ai"
-          ]
+          ],
+          "status": "external"
         },
         {
           "id": "T02m",
@@ -465,7 +485,8 @@
             "逐张",
             "结论",
             "general"
-          ]
+          ],
+          "status": "external"
         },
         {
           "id": "109-05-v2",
@@ -482,7 +503,8 @@
             "聚焦",
             "三行",
             "general"
-          ]
+          ],
+          "status": "external"
         },
         {
           "id": "REF4-T08-001",
@@ -540,7 +562,9 @@
               "64.0": "‘总结下来看这三块’全景"
             }
           },
-          "addedAt": "2026-11-30T15:51:44.365391+00:00"
+          "addedAt": "2026-11-30T15:51:44.365391+00:00",
+          "status": "reference",
+          "external": false
         },
         {
           "id": "UI-ChromeCard",
@@ -560,7 +584,8 @@
             "general"
           ],
           "video": "docs/gallery/clips/ui-chromecard.mp4",
-          "duration": 10.0
+          "duration": 10.0,
+          "status": "ready"
         },
         {
           "id": "UI-RankBars",
@@ -580,19 +605,21 @@
             "general"
           ],
           "video": "docs/gallery/clips/ui-rankbars.mp4",
-          "duration": 7.0
+          "duration": 7.0,
+          "status": "ready"
         },
         {
-          "id": "UI-SpaceSteps",
-          "name": "空间三步：卡片散在 3D 空间，讲到哪步相机飞到哪张，最后拉远总览",
-          "source": "components/ui-kit/SpaceSteps.tsx",
-          "poster": "docs/gallery/clips/ui-spacesteps.jpg",
-          "video": "docs/gallery/clips/ui-spacesteps.mp4",
+          "id": "UI-CameraFlight",
+          "name": "镜头飞行：任意卡片/文字散在 3D 空间，讲到哪步相机飞到哪张，最后拉远总览",
+          "source": "components/ui-kit/CameraFlight.tsx",
+          "poster": "docs/gallery/clips/ui-cameraflight.jpg",
+          "video": "docs/gallery/clips/ui-cameraflight.mp4",
           "external": false,
+          "status": "ready",
           "duration": 9.0,
           "sc": "list",
           "layer": "content",
-          "useWhen": "口播按顺序讲 2–4 步（第一步/然后/最后）；每步的 at 设为说到该步的帧，讲完总结时 overviewAt 拉远；一条视频用一次",
+          "useWhen": "口播按顺序讲 2–5 步，每步的 at 设为说到该步的帧，讲完总结时 overviewAt 拉远；节点可以是 ChromeCard、文字或图片；一条视频用一次",
           "basedOn": "presets/shotcraft/cards/camera/basic-3d-scene.md",
           "tags": [
             "步骤",
@@ -631,7 +658,8 @@
             "进度轨",
             "教程",
             "ai"
-          ]
+          ],
+          "status": "external"
         },
         {
           "id": "T09w",
@@ -648,7 +676,8 @@
             "多窗口",
             "录屏",
             "ai"
-          ]
+          ],
+          "status": "external"
         },
         {
           "id": "T09z",
@@ -665,7 +694,8 @@
             "联想",
             "录屏",
             "ai"
-          ]
+          ],
+          "status": "external"
         },
         {
           "id": "REF4-T09-001",
@@ -711,7 +741,9 @@
               "32.0": "‘这15秒大概花了8块钱’白卡"
             }
           },
-          "addedAt": "2026-11-30T15:51:44.373622+00:00"
+          "addedAt": "2026-11-30T15:51:44.373622+00:00",
+          "status": "reference",
+          "external": false
         }
       ]
     },
@@ -769,7 +801,9 @@
               "17.0": "‘AI界的骆驼祥子’刷红条"
             }
           },
-          "addedAt": "2026-11-30T15:51:44.379540+00:00"
+          "addedAt": "2026-11-30T15:51:44.379540+00:00",
+          "status": "reference",
+          "external": false
         }
       ]
     },
@@ -799,7 +833,8 @@
             "作品",
             "逐格点亮",
             "general"
-          ]
+          ],
+          "status": "external"
         },
         {
           "id": "T11p",
@@ -816,7 +851,8 @@
             "收合",
             "跳切",
             "general"
-          ]
+          ],
+          "status": "external"
         },
         {
           "id": "E14-v2",
@@ -833,7 +869,8 @@
             "对比",
             "AI绘图",
             "ai"
-          ]
+          ],
+          "status": "external"
         },
         {
           "id": "REF4-T11-001",
@@ -872,7 +909,9 @@
               "0.0": "‘为什么自己做呢’后的第一句‘虽然那时候字节很赚钱’"
             }
           },
-          "addedAt": "2026-11-30T15:51:44.382726+00:00"
+          "addedAt": "2026-11-30T15:51:44.382726+00:00",
+          "status": "reference",
+          "external": false
         }
       ]
     },
@@ -904,7 +943,8 @@
             "general"
           ],
           "video": "docs/gallery/clips/ui-chaptertitle.mp4",
-          "duration": 9.0
+          "duration": 9.0,
+          "status": "ready"
         },
         {
           "id": "REF4-T12-001",
@@ -952,7 +992,9 @@
               "24.7": "‘为什么免费’卡片回归并换标签"
             }
           },
-          "addedAt": "2026-11-30T15:51:44.383813+00:00"
+          "addedAt": "2026-11-30T15:51:44.383813+00:00",
+          "status": "reference",
+          "external": false
         },
         {
           "id": "REF4-T12-002",
@@ -991,7 +1033,9 @@
               "0.0": "‘番茄怎么打’前一拍"
             }
           },
-          "addedAt": "2026-11-30T15:51:44.389586+00:00"
+          "addedAt": "2026-11-30T15:51:44.389586+00:00",
+          "status": "reference",
+          "external": false
         },
         {
           "id": "REF4-T12-003",
@@ -1029,7 +1073,9 @@
               "0.0": "‘那问题就来了’前"
             }
           },
-          "addedAt": "2026-11-30T15:51:44.390634+00:00"
+          "addedAt": "2026-11-30T15:51:44.390634+00:00",
+          "status": "reference",
+          "external": false
         }
       ]
     },
@@ -1059,7 +1105,8 @@
             "数字",
             "翻动",
             "ai"
-          ]
+          ],
+          "status": "external"
         },
         {
           "id": "T16g",
@@ -1076,7 +1123,8 @@
             "数据",
             "延期",
             "finance"
-          ]
+          ],
+          "status": "external"
         },
         {
           "id": "REF4-T14-001",
@@ -1117,7 +1165,9 @@
               "0.7": "‘0.52元’数字定格"
             }
           },
-          "addedAt": "2026-11-30T15:51:44.391282+00:00"
+          "addedAt": "2026-11-30T15:51:44.391282+00:00",
+          "status": "reference",
+          "external": false
         },
         {
           "id": "REF4-T14-002",
@@ -1160,7 +1210,9 @@
               "2.0": "‘使用的时候也有一些隐藏条件’"
             }
           },
-          "addedAt": "2026-11-30T15:51:44.392622+00:00"
+          "addedAt": "2026-11-30T15:51:44.392622+00:00",
+          "status": "reference",
+          "external": false
         },
         {
           "id": "REF4-T14-003",
@@ -1200,7 +1252,9 @@
               "0.0": "‘每天签到看剧就会给你金币’"
             }
           },
-          "addedAt": "2026-11-30T15:51:44.394467+00:00"
+          "addedAt": "2026-11-30T15:51:44.394467+00:00",
+          "status": "reference",
+          "external": false
         },
         {
           "id": "REF4-T14-004",
@@ -1242,7 +1296,9 @@
               "5.8": "‘几十上百块’"
             }
           },
-          "addedAt": "2026-11-30T15:51:44.397404+00:00"
+          "addedAt": "2026-11-30T15:51:44.397404+00:00",
+          "status": "reference",
+          "external": false
         }
       ]
     },
@@ -1304,7 +1360,9 @@
               "7.5": "‘60块钱都进了字节的口袋’字节层发红光"
             }
           },
-          "addedAt": "2026-11-30T15:51:44.400404+00:00"
+          "addedAt": "2026-11-30T15:51:44.400404+00:00",
+          "status": "reference",
+          "external": false
         },
         {
           "id": "REF4-T15-002",
@@ -1345,7 +1403,9 @@
               "2.0": "‘四个平台加起来还要多’"
             }
           },
-          "addedAt": "2026-11-30T15:51:44.409242+00:00"
+          "addedAt": "2026-11-30T15:51:44.409242+00:00",
+          "status": "reference",
+          "external": false
         }
       ]
     },
@@ -1387,7 +1447,8 @@
             "计时",
             "承诺",
             "general"
-          ]
+          ],
+          "status": "external"
         },
         {
           "id": "X032-v2",
@@ -1404,7 +1465,8 @@
             "交接",
             "输入",
             "general"
-          ]
+          ],
+          "status": "external"
         },
         {
           "id": "REF4-T20-001",
@@ -1445,7 +1507,9 @@
               "0.0": "‘那红果是怎么做起来的呢’"
             }
           },
-          "addedAt": "2026-11-30T15:51:44.412043+00:00"
+          "addedAt": "2026-11-30T15:51:44.412043+00:00",
+          "status": "reference",
+          "external": false
         },
         {
           "id": "REF4-T20-002",
@@ -1487,7 +1551,9 @@
               "0.0": "章节 B-roll 开始即出现，右上常驻至 102s（另见 205.5s ‘咱也不知道他自己家人投广告’头像放大居中）"
             }
           },
-          "addedAt": "2026-11-30T15:51:44.413793+00:00"
+          "addedAt": "2026-11-30T15:51:44.413793+00:00",
+          "status": "reference",
+          "external": false
         },
         {
           "id": "REF4-T20-003",
@@ -1527,7 +1593,9 @@
               "0.0": "‘红果’"
             }
           },
-          "addedAt": "2026-11-30T15:51:44.418178+00:00"
+          "addedAt": "2026-11-30T15:51:44.418178+00:00",
+          "status": "reference",
+          "external": false
         },
         {
           "id": "REF4-T20-004",
@@ -1566,7 +1634,9 @@
               "0.0": "‘字节的王牌应用’"
             }
           },
-          "addedAt": "2026-11-30T15:51:44.420519+00:00"
+          "addedAt": "2026-11-30T15:51:44.420519+00:00",
+          "status": "reference",
+          "external": false
         },
         {
           "id": "REF4-T20-005",
@@ -1606,7 +1676,9 @@
               "1.5": "‘莫言’"
             }
           },
-          "addedAt": "2026-11-30T15:51:44.421665+00:00"
+          "addedAt": "2026-11-30T15:51:44.421665+00:00",
+          "status": "reference",
+          "external": false
         },
         {
           "id": "REF4-T20-006",
@@ -1647,7 +1719,9 @@
               "4.0": "‘吃遍全球’"
             }
           },
-          "addedAt": "2026-11-30T15:51:44.423064+00:00"
+          "addedAt": "2026-11-30T15:51:44.423064+00:00",
+          "status": "reference",
+          "external": false
         },
         {
           "id": "REF4-T20-007",
@@ -1692,7 +1766,9 @@
               "2.5": "‘就超过了1亿’"
             }
           },
-          "addedAt": "2026-11-30T15:51:44.424660+00:00"
+          "addedAt": "2026-11-30T15:51:44.424660+00:00",
+          "status": "reference",
+          "external": false
         }
       ]
     },
@@ -1723,7 +1799,8 @@
             "general"
           ],
           "video": "docs/gallery/clips/ui-flowbg.mp4",
-          "duration": 6.0
+          "duration": 6.0,
+          "status": "ready"
         },
         {
           "id": "UI-BackdropTitle",
@@ -1741,7 +1818,8 @@
             "general"
           ],
           "video": "docs/gallery/clips/ui-backdroptitle.mp4",
-          "duration": 6.0
+          "duration": 6.0,
+          "status": "ready"
         },
         {
           "id": "UI-RecedeStack",
@@ -1760,7 +1838,8 @@
             "general"
           ],
           "video": "docs/gallery/clips/ui-recedestack.mp4",
-          "duration": 7.0
+          "duration": 7.0,
+          "status": "ready"
         }
       ]
     },
@@ -1789,7 +1868,8 @@
             "鼠标皮肤",
             "网站介绍",
             "多场景"
-          ]
+          ],
+          "status": "ready"
         }
       ]
     }
@@ -1798,5 +1878,7 @@
     "ai": "AI 工具与产品相关",
     "finance": "财经与数据分析相关",
     "general": "通用，两个方向均可使用"
-  }
+  },
+  "design": "library/DESIGN.md",
+  "rule": "画面只能使用 status 为 ready 的组件，或在它们基础上改；reference 与 external 不能用于新片。背景只用浅色 FlowBg，不用黑底。设计规则见 library/DESIGN.md。"
 }

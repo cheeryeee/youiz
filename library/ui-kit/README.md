@@ -236,3 +236,28 @@ RecedeStack 的参数：`dim` 退后不透明度（默认 0.28）、`blur` 模�
 ```
 
 **配色/字体规律**：激活一律金 `#F8C770`，描边次级用蓝 `#5B8DEF`；大号序号和数值用斜体等宽、半透明垫底；中文标题数黑体加斜体，英文副标题 HarmonyOS 细体、全大写、宽字距、浅灰。`animateFrom` 给帧号即从该帧入场（卡上浮、条生长、数值滚动），传 `null` 不动。
+
+## 7. 镜头飞行 `CameraFlight`
+
+任意节点（卡片、文字、图片）散在 3D 空间里，口播讲到哪一步，相机就飞到哪个节点把它正对屏幕，最后拉远成总览。一个组件覆盖“分步讲流程”的所有画面。改编自 shotcraft 的 basic-3d-scene，规范见 `library/DESIGN.md` 第 2.4 节。
+
+![镜头飞行](backgrounds/cameraflight-ref.jpg)
+
+```tsx
+<CameraFlight
+  nodes={[
+    { at: 0, width: 1000, height: 400, children: <ChromeCard width={1000} height={400} layout="bar" title="先选题" subtitle="PLAN" number="01" active accent="gold" animateFrom={null} /> },
+    { at: toFrame(3.2), width: 1000, height: 400, children: <ChromeCard ... title="再制作" subtitle="BUILD" number="02" ... /> },
+  ]}
+  overviewAt={toFrame(8.0)}
+  overviewTitle="三步做完一条视频"
+/>
+```
+
+- `at`：开始飞向该节点的帧，取口播说到这一步的时间；第一张通常 0。
+- `width/height`：节点原生尺寸，相机对正时就是屏幕像素，字不会糊。
+- `pose`：可选，手动给位置/旋转/缩放；不传就按圆弧自动排（第一张在下方正中，其余在上方散开）。
+- `overviewAt`：拉远总览的帧；`overviewTitle` 在下方出一行大字。总览取景自动按所有节点的包围盒计算。
+- `fly`：每段飞行帧数，默认 30；有旋转的段不要短于 28。
+- `children` 可以是任何 React 节点：`ChromeCard`、`GlassCard`、一段文字 `div`、`Img`。
+- 只负责相机；节点内容自己做入场，`animateFrom` 建议传 `null`，由相机运动承担。

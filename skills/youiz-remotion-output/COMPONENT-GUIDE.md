@@ -2,10 +2,17 @@
 
 制作 Skill 第二步必读。按本文件给逐句动作表里的每一句选组件。
 
-组件 ID 对应 `library/catalog.json`：
-- `REF4-*` 是从参考视频 4.mp4 拆出来的 reference 组件，只有规格和关键帧，第一次用要按 `visualSpec` 现写；
-- `T*` / `109-*` 等是已有源码的组件，在 `components/projects/`；
-- `ui-kit` 组件在 `components/ui-kit/`，素材在 `library/ui-kit/`，规范见 `library/ui-kit/README.md`。
+组件 ID 对应 `library/catalog.json`，每条有 `status`：
+
+| status | 是什么 | 能不能用 |
+| --- | --- | --- |
+| `ready` | `components/ui-kit/` 的通用组件、`components/projects/` 里自己做的整片案例 | **能直接用**，只有这层能做进片子 |
+| `reference` | `REF4-*` 参考视频拆解、`presets/shotcraft/` 镜头卡 | 只能参考手法，不能当成品 |
+| `external` | Fred 的组件（T01j 等） | 不用于新片 |
+
+**本文下面出现的 REF4-* / T* 编号都只作“这类内容可以怎么表达”的参考。真正落地时，从上表 `ready` 的 12 个组件里选；选不到就报告缺口，不要拿 reference 顶替。**
+
+`ready` 组件（2026-12）：`ChapterTitle`、`GlassCard`、`SubtopicCards`、`StitchPlate`、`ChromeCard`、`RankBars`、`RecedeStack`、`BackdropTitle`、`AccentTitle`、`FlowBg`、`Subtitle`、`CameraFlight`。源码在 `components/ui-kit/`，用法见 `library/ui-kit/README.md` 和 `library/DESIGN.md`。
 
 ## 1. 先分三层，再逐句选
 
