@@ -31,20 +31,20 @@
 
 ## 画面预览
 
-从文字强调、步骤讲解，到录屏聚焦和数据图表，按你要表达的内容选择画面。
+全部组件都在浅色流动背景上，按口播里的触发词出场。每个都有源码和演示视频（`docs/gallery/clips/`）。
 
-| 组件 | 说明 | 适用 |
-|------|------|------|
-| T01 系列 | 大字标题、关键词强调 | 开场、要点 |
-| T03 系列 | 步骤流程、分步讲解 | 教程、操作指引 |
-| T05 系列 | 对比展示、前后对照 | 工具对比、效果对比 |
-| T08 系列 | 要点卡片、信息归纳 | 总结、核心观点 |
-| T09 系列 | 录屏操作、界面演示 | 工具演示、实操 |
-| T12 系列 | 章节过渡、段落切换 | 结构化长视频 |
-| T14 系列 | 数字/价格、数据展示 | 财经数据、价格对比 |
-| T15 系列 | 图表走势、趋势变化 | 行业分析、数据解读 |
-| T17 系列 | 终端/代码运行 | 技术演示 |
-| T20 系列 | 内容进场、交接动画 | 开场、段落过渡 |
+| 组件 | 观众看到的变化 | 口播在讲 |
+|------|---------------|---------|
+| `CameraFlight` 镜头飞行 | 相机在空间里飞到每一步，最后拉远看全貌 | 第一步、然后、最后 |
+| `SubtopicCards` 小类进度卡 | 一排红卡，讲到哪项哪张变黄 | 一个大类下的几个小类 |
+| `GlassCard` 玻璃类别卡 | 3–5 张彩色卡依次弹出 | 并列列举几个同类 |
+| `ChromeCard` 深色科技卡 | 几张卡并列，正在讲的那张变金 | 带图标、序号、英文名的几项 |
+| `RankBars` 排行榜 | 条形按比例生长，数值滚到终值 | 谁比谁多、排名 |
+| `StitchPlate` 缝线底板 | 一句话托在深色板上 | 金句、定义、结论、抛问题 |
+| `ChapterTitle` 章节标题卡 | 左上角挂出章节名 | 换章节 |
+| `AccentTitle` 大标题 | 中文大字加英文点缀 | 开场、章节大字 |
+| `BackdropTitle` / `RecedeStack` | 标题垫底 / 上一句退后 | 连续讲同一主题 / 承接上一句 |
+| `FlowBg` / `Subtitle` / `Sfx` | 背景 / 字幕 / 音效 | 每期都用 |
 
 ## 怎么制作一条视频
 
@@ -54,74 +54,60 @@
 
 ## 快速开始
 
-**只想先看效果？** 浏览 `library/catalog.json` 查看可用组件列表。
-
-**想在本地使用？** 准备 Python 3.11+、Node.js 22+、npm 和 Git，然后运行：
-
 ```bash
 git clone https://github.com/cheeryeee/youiz.git
 cd youiz
-cd apps/library
-npm ci
-npm run build
-cd ../..
-python3 scripts/library_server.py
+python3 scripts/catalog.py                 # 列出可用组件
 ```
 
-打开 http://127.0.0.1:3061/design/。端口被占用时，加上 `--port 3063`。
+在线看组件效果：打开 `docs/gallery/clips/` 里的演示视频，或个人站的组件页。
 
-### 下载预览与素材
-
-```bash
-python3 scripts/assets.py status
-python3 scripts/assets.py download
-python3 scripts/assets.py verify
-```
+字体和音效：把 `library/fonts/` 复制到 Remotion 项目的 `public/fonts/`，`library/ui-kit/` 复制到 `public/ui-kit/`；音效按 `library/sfx/README.md` 在本地生成。
 
 ## 使用 Skill
 
-在下载好的仓库中，让 Codex 或其他编程 Agent 读取 `skills/youiz-remotion-output/SKILL.md`。保留仓库目录结构，方便 Agent 找到组件、素材和工具。
+让 Claude Code、Codex 或其他编程 Agent 读取 `skills/youiz-remotion-output/SKILL.md`。保留仓库目录结构，方便 Agent 找到组件、素材和工具。
 
 可以从这句话开始：
 
-> 请读取 skills/youiz-remotion-output/SKILL.md。这是我的口播稿、录音和素材。请根据每段内容，从视觉库选择合适的组件，展示参考并说明理由。方向确定后，生成真实内容关键帧供我检查，再继续制作视频。
+> 请读取 skills/youiz-remotion-output/SKILL.md。这是我的口播稿、录音和素材。请根据每段内容，从组件库选择合适的组件，展示候选并说明理由。方向确定后，生成真实内容关键帧供我检查，再继续制作视频。
+
+网页版 GPT 等不能读仓库的 AI：把 `skills/gpt-instructions/LIBRARY-GPT.md` 发给它。
 
 音频和字幕处理入口：`skills/audio-subtitle-roughcut/SKILL.md`。
 
-### 按用途查找组件
+### 按画面查找组件
 
 ```bash
-python3 scripts/catalog.py --use explain --query "三个要点列表" --limit 3
-python3 scripts/catalog.py --query "两个工具价格对比" --limit 5
-python3 scripts/catalog.py --id T14a --full
+python3 scripts/catalog.py --query "三个步骤 流程"
+python3 scripts/catalog.py --id UI-CameraFlight
+python3 scripts/catalog.py --status all --query 价格   # 含参考条目，只作参考
 ```
 
 ## 项目结构
 
 ```
 youiz/
-├── apps/library/          # 在线视觉库前端
-├── components/projects/   # 组件项目文件
-├── docs/                  # 文档
-│   ├── assets.md          # 素材安装说明
-│   ├── reuse.md           # 源码使用指南
-│   └── architecture.md    # 项目结构说明
-├── library/               # 素材库数据
-│   ├── catalog.json       # 组件目录（核心）
-│   ├── demo/              # 示例文件
-│   └── fonts/             # 字体文件
-├── scripts/               # 工具脚本
-│   ├── catalog.py         # 组件检索
-│   ├── assets.py          # 素材管理
-│   └── library_server.py  # 本地预览服务器
-├── skills/                # Agent Skill
+├── components/
+│   ├── ui-kit/            # 通用组件源码（ready）
+│   └── projects/          # 整片案例；Fred 的组件（external）
+├── library/
+│   ├── catalog.json       # 组件目录，唯一事实源；每条带 status
+│   ├── ui-kit/            # 组件素材与用法
+│   ├── fonts/  sfx/       # 字体、音效
+│   └── videos/manifest.json
+├── skills/
 │   ├── youiz-remotion-output/    # 视频制作 Skill
+│   │   ├── SKILL.md              # 入口与硬规则
+│   │   ├── DESIGN.md             # 设计语言
+│   │   └── references/           # 组件选择、组件手册、音画同步、交付门禁、新做组件
+│   ├── gpt-instructions/         # 给网页版 GPT 的单文件说明
+│   ├── video-breakdown/          # 参考视频拆解与复刻
 │   ├── audio-subtitle-roughcut/  # 音频字幕粗剪
-│   └── remotion-best-practices/  # Remotion 最佳实践
-├── tests/                 # 测试
-├── .gitignore
-├── LICENSE
-└── README.md
+│   └── fredtalk-spec/            # FredTalk 规范副本（参考）
+├── presets/shotcraft/     # 124 张镜头卡，逐张改写成自己的组件
+├── docs/gallery/clips/    # 组件演示视频与封面
+└── scripts/catalog.py     # 组件检索
 ```
 
 ## 更多文档

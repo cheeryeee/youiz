@@ -1776,7 +1776,7 @@
       "id": "BG",
       "name": "背景",
       "nameEn": "Background",
-      "description": "B-roll 后面的底层：浅色流动底、标题放大、退后叠层。选择规则见 COMPONENT-GUIDE.md 第 3 节「背景」",
+      "description": "B-roll 后面的底层：浅色流动底、标题放大、退后叠层。选择规则见 skills/youiz-remotion-output/references/component-guide.md 第 3 节",
       "use": [
         "background",
         "context"
@@ -1879,6 +1879,6 @@
     "finance": "财经与数据分析相关",
     "general": "通用，两个方向均可使用"
   },
-  "design": "library/DESIGN.md",
-  "rule": "画面只能使用 status 为 ready 的组件，或在它们基础上改；reference 与 external 不能用于新片。背景只用浅色 FlowBg，不用黑底。设计规则见 library/DESIGN.md。"
+  "design": "skills/youiz-remotion-output/DESIGN.md",
+  "rule": "画面只能使用 status 为 ready 的组件，或在它们基础上改；reference 与 external 不能用于新片。背景只用浅色 FlowBg，不用黑底。设计规则见 skills/youiz-remotion-output/DESIGN.md，入口 skills/youiz-remotion-output/SKILL.md。"
 }

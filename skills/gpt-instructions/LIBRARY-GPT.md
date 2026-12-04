@@ -2,15 +2,18 @@
 
 把这一份连同 GitHub 链接一起发给 GPT。它讲的是：这个库是什么、画面必须遵守什么规则、能用哪些组件、每个组件长什么样、做个人站展示页时怎么排。
 
+文字资料用 raw.githubusercontent 链接（总是最新）；视频和封面用 jsDelivr CDN 链接（适合网页播放，更新后最多 12 小时生效）。
+
 ## 1. 这是什么库
 
 柚子 youiz 是一套口播视频组件库：每个组件是一个 Remotion React 组件，统一浅色流动背景、统一字体和配色，按口播里的触发词出场。
 
-- 仓库：https://github.com/cheeryeee/youiz （公开，分支 `docs/require-library-reuse`）
-- 组件目录（事实源）：https://cdn.jsdelivr.net/gh/cheeryeee/youiz@docs/require-library-reuse/library/catalog.json
-- 设计规则：https://cdn.jsdelivr.net/gh/cheeryeee/youiz@docs/require-library-reuse/library/DESIGN.md
-- 组件用法：https://cdn.jsdelivr.net/gh/cheeryeee/youiz@docs/require-library-reuse/library/ui-kit/README.md
-- 选组件指南：https://cdn.jsdelivr.net/gh/cheeryeee/youiz@docs/require-library-reuse/skills/youiz-remotion-output/COMPONENT-GUIDE.md
+- 仓库：https://github.com/cheeryeee/youiz （公开，`main` 分支）
+- 组件目录（事实源）：https://raw.githubusercontent.com/cheeryeee/youiz/main/library/catalog.json
+- 制作入口与硬规则：https://raw.githubusercontent.com/cheeryeee/youiz/main/skills/youiz-remotion-output/SKILL.md
+- 设计规则：https://raw.githubusercontent.com/cheeryeee/youiz/main/skills/youiz-remotion-output/DESIGN.md
+- 组件手册（每个组件的写法）：https://raw.githubusercontent.com/cheeryeee/youiz/main/skills/youiz-remotion-output/references/components.md
+- 选组件指南：https://raw.githubusercontent.com/cheeryeee/youiz/main/skills/youiz-remotion-output/references/component-guide.md
 
 ## 2. 硬规则
 
@@ -28,18 +31,18 @@
 
 | 组件 | 用在哪 | 演示视频 | 封面 |
 | --- | --- | --- | --- |
-| UI-GlassCard | 并列列举 3–5 个同类名词，讲完就过 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@docs/require-library-reuse/docs/gallery/clips/ui-glasscard.mp4 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@docs/require-library-reuse/docs/gallery/clips/ui-glasscard.jpg |
-| UI-SubtopicCards | 一个大类下有 2–5 个小类，后面要逐项展开 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@docs/require-library-reuse/docs/gallery/clips/ui-subtopiccards.mp4 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@docs/require-library-reuse/docs/gallery/clips/ui-subtopiccards.jpg |
-| UI-StitchPlate | 一句要被读进去的金句、定义、结论；抛问题加水印 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@docs/require-library-reuse/docs/gallery/clips/ui-stitchplate.mp4 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@docs/require-library-reuse/docs/gallery/clips/ui-stitchplate.jpg |
-| UI-ChromeCard | 并列几项带图标、序号、英文名；金=正在讲 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@docs/require-library-reuse/docs/gallery/clips/ui-chromecard.mp4 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@docs/require-library-reuse/docs/gallery/clips/ui-chromecard.jpg |
-| UI-RankBars | 几个对象比数值大小、排名 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@docs/require-library-reuse/docs/gallery/clips/ui-rankbars.mp4 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@docs/require-library-reuse/docs/gallery/clips/ui-rankbars.jpg |
-| UI-ChapterTitle | 进入新章节，一章一色，常驻左上 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@docs/require-library-reuse/docs/gallery/clips/ui-chaptertitle.mp4 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@docs/require-library-reuse/docs/gallery/clips/ui-chaptertitle.jpg |
-| UI-CameraFlight | 按顺序讲 2–5 步，讲到哪步飞哪张 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@docs/require-library-reuse/docs/gallery/clips/ui-cameraflight.mp4 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@docs/require-library-reuse/docs/gallery/clips/ui-cameraflight.jpg |
-| UI-AccentTitle | 页面上的大标题 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@docs/require-library-reuse/docs/gallery/clips/ui-accenttitle.mp4 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@docs/require-library-reuse/docs/gallery/clips/ui-accenttitle.jpg |
-| UI-BackdropTitle | 标题放大当背景，讲这个标题下的细节时用 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@docs/require-library-reuse/docs/gallery/clips/ui-backdroptitle.mp4 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@docs/require-library-reuse/docs/gallery/clips/ui-backdroptitle.jpg |
-| UI-RecedeStack | 新内容盖上来，上一句压暗退后 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@docs/require-library-reuse/docs/gallery/clips/ui-recedestack.mp4 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@docs/require-library-reuse/docs/gallery/clips/ui-recedestack.jpg |
-| UI-FlowBg | 所有画面的底，浅色流动渐变 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@docs/require-library-reuse/docs/gallery/clips/ui-flowbg.mp4 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@docs/require-library-reuse/docs/gallery/clips/ui-flowbg.jpg |
-| CURSOR-SITE | 整片案例，说明多场景怎么串 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@docs/require-library-reuse/docs/gallery/clips/zhijian-cursor.mp4 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@docs/require-library-reuse/docs/gallery/clips/zhijian-cursor.jpg |
+| UI-GlassCard | 并列列举 3–5 个同类名词，讲完就过 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-glasscard.mp4 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-glasscard.jpg |
+| UI-SubtopicCards | 一个大类下有 2–5 个小类，后面要逐项展开 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-subtopiccards.mp4 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-subtopiccards.jpg |
+| UI-StitchPlate | 一句要被读进去的金句、定义、结论；抛问题加水印 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-stitchplate.mp4 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-stitchplate.jpg |
+| UI-ChromeCard | 并列几项带图标、序号、英文名；金=正在讲 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-chromecard.mp4 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-chromecard.jpg |
+| UI-RankBars | 几个对象比数值大小、排名 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-rankbars.mp4 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-rankbars.jpg |
+| UI-ChapterTitle | 进入新章节，一章一色，常驻左上 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-chaptertitle.mp4 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-chaptertitle.jpg |
+| UI-CameraFlight | 按顺序讲 2–5 步，讲到哪步飞哪张 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-cameraflight.mp4 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-cameraflight.jpg |
+| UI-AccentTitle | 页面上的大标题 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-accenttitle.mp4 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-accenttitle.jpg |
+| UI-BackdropTitle | 标题放大当背景，讲这个标题下的细节时用 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-backdroptitle.mp4 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-backdroptitle.jpg |
+| UI-RecedeStack | 新内容盖上来，上一句压暗退后 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-recedestack.mp4 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-recedestack.jpg |
+| UI-FlowBg | 所有画面的底，浅色流动渐变 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-flowbg.mp4 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-flowbg.jpg |
+| CURSOR-SITE | 整片案例，说明多场景怎么串 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/zhijian-cursor.mp4 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/zhijian-cursor.jpg |
 
 所有视频都是 1920×1080、无音轨、可直接在网页里循环播放。
 

@@ -1,0 +1,155 @@
+# 组件手册（12 个 ready 组件）
+
+每个组件写清：观众看懂的变化、什么时候用、什么时候不用、最少的调用写法。源码都在 `components/ui-kit/`，演示视频在 `docs/gallery/clips/ui-*.mp4`。素材和图示见 `library/ui-kit/README.md`。
+
+使用前：把 `library/fonts/` 复制到 Remotion 项目的 `public/fonts/`，`library/ui-kit/` 复制到 `public/ui-kit/`。
+
+所有尺寸按 1080p 写。所有时间（`at`、`litAt`、`animateFrom`）都从逐句动作表的触发词换算成帧，不手写数字。
+
+---
+
+## FlowBg 浅色流动底 `UI-FlowBg`
+
+**变化**：无，底层氛围。四团浅色色块缓慢漂移。
+**用**：每一个画面的最底层。
+**不用**：没有不用的情况；不要换成黑底、灰底、纯白底。
+
+```tsx
+<AbsoluteFill><FlowBg /> {/* 其他层 */}</AbsoluteFill>
+<FlowBg video={<OffthreadVideo src={...} />} /> // 要用视频当模糊底时
+```
+
+## ChapterTitle 章节标题卡 `UI-ChapterTitle`
+
+**变化**：进入新章节 → 左上角挂出本章名字，整章常驻。
+**用**：口播换话题、“先看/再看/最后”、文案里的章节标记。一期最多 5 章，开场和结尾不挂。
+**不用**：一章里不换色；相邻章节不同色；风险、转折章用 `red`。
+
+```tsx
+<ChapterTitle title="为什么自己做" subtitle="Why do it yourself" color="teal" width={520} />
+```
+
+## GlassCard 玻璃类别卡 `UI-GlassCard`
+
+**变化**：一句话里列出的 3–5 个同类名词 → 一排卡片依次弹出。
+**用**：顿号串、“比如 A、B、C”，这句说完就过。
+**不用**：后面每项还要展开讲（用 SubtopicCards）；有先后顺序（用 CameraFlight）。
+**配色按语义**：`n=1` 风格/封面，`2` 视频/动画，`3` 素材/案例，`4` 完成/结果，`5` 流程/字幕。同屏不重复。
+
+```tsx
+<GlassCard n={2} width={620} text="视频与动画" size={48} />
+```
+
+## SubtopicCards 小类进度卡 `UI-SubtopicCards`
+
+**变化**：一个大类下的几个小类 → 红卡全部亮出；讲到第几个，第几张变黄。
+**用**：“需要三样东西：剧、观众、广告”，后面几句逐项展开。每个小类开讲前回到这张卡点亮一张。
+**不用**：只是一句话列举完就过（用 GlassCard）。
+
+```tsx
+<SubtopicCards width={1500} title={"一条\n工作流"} items={[
+  { name: "选工具", litAt: f(t.xuan) }, { name: "做练习", litAt: f(t.lian) }, { name: "可复用", litAt: f(t.fu) },
+]} />
+```
+
+## StitchPlate 缝线底板 `UI-StitchPlate`
+
+**变化**：画面停下来，一句话被托在深色板上让观众读。
+**用**：金句、定义、规范、结论；抛问题加 `watermark="?"`。关键词用金 `#F5C542` 或橙 `#FFC48A`。
+**不用**：长段落、多行列表；一屏只放一块。
+
+```tsx
+<StitchPlate width={1240} watermark="?">
+  <div style={{ fontFamily: FONTS.heading, fontSize: 84, color: "#fff" }}>先完成一次<span style={{ color: "#FFC48A" }}>具体的交付</span></div>
+</StitchPlate>
+```
+
+## ChromeCard 深色科技卡 `UI-ChromeCard`
+
+**变化**：几项并列，正在讲的那张变金。
+**用**：每项有图标、序号或英文名；`layout="card"` 竖卡（特征行、编号流程），`layout="bar"` 横条（标签）。
+**不用**：没有序号和英文名的纯名词并列（用 GlassCard）。
+
+```tsx
+<ChromeCard width={400} title="制作" subtitle="BUILD" number="02" icon="◆" pill="BUILD" active accent="gold" animateFrom={f(t.zhizuo)} />
+<ChromeCard width={980} layout="bar" title="封装" subtitle="PACKAGE" active />
+```
+
+## RankBars 排行榜 `UI-RankBars`
+
+**变化**：几个对象的数值 → 条形按比例生长、数值滚到终值，第一名金色。
+**用**：“谁比谁多”“星数、播放量排行”。items 先按从大到小排。
+**不用**：只有一个数字；数值差太小（条看不出差别）。最大值和第二名差距太小时，第二名的数值会压到条尾，先看关键帧。
+
+```tsx
+<RankBars width={1240} title="本周素材类型" subtitle="ASSET MIX" note="单位：条" source="示例数据"
+  items={[{ name: "录屏", sub: "SCREEN", value: 100, icon: "▣" }, { name: "动画", sub: "MOTION", value: 46, icon: "✦" }]} animateFrom={f(t.paihang)} />
+```
+
+## CameraFlight 镜头飞行 `UI-CameraFlight`
+
+**变化**：几个节点散在 3D 空间里；讲到哪一步，相机飞过去把它正对屏幕；最后拉远看全貌。
+**用**：按顺序讲 2–5 步（第一步、然后、最后），讲完说“总结一下”时拉远。一期用一次。
+**不用**：几项没有先后（用 GlassCard）；一步要讲很久（用 SubtopicCards）。
+**节点**：任何 React 节点，常用 `ChromeCard layout="bar"`。`width/height` 写节点原生尺寸；`pose` 不传就自动排成圆弧。
+
+```tsx
+<CameraFlight
+  nodes={[
+    { at: 0, width: 1000, height: 400, children: <ChromeCard width={1000} height={400} layout="bar" title="先选题" subtitle="PLAN" number="01" active animateFrom={null} /> },
+    { at: f(t.zaizhizuo), width: 1000, height: 400, children: <ChromeCard ... title="再制作" ... /> },
+  ]}
+  overviewAt={f(t.zongjie)} overviewTitle="三步做完一条视频" />
+```
+
+## AccentTitle 大标题加英文点缀 `UI-AccentTitle`
+
+**变化**：中文大字出现，英文小字随后拉开字距。
+**用**：开场标题、章节大字。`placement="below"` 英文在下，`"side"` 英文在右侧竖排。
+**不用**：只有标题、没有任何其他层的整屏（那就是纯大字页）——至少要有 FlowBg 和一块内容或 BackdropTitle。
+
+```tsx
+<AccentTitle title="把想法做成作品" accent="FROM IDEA" size={132} font="heading" placement="below" color="#1d1d22" accentColor="#F07A1A" align="center" />
+```
+
+## BackdropTitle 标题垫底 `UI-BackdropTitle`
+
+**变化**：当前标题放大铺满，6–10% 透明度垫在内容后面。
+**用**：连续几句都在讲同一个标题下的内容。在浅底上用墨色 `color="#1d1d22"`。
+**不用**：内容本身已经很满。
+
+```tsx
+<BackdropTitle text="开始创作" opacity={0.1} color="#1d1d22" />
+```
+
+## RecedeStack 退后叠层 `UI-RecedeStack`
+
+**变化**：新内容盖上来，上一句的画面压暗、模糊、缩小退到后面。
+**用**：这句是上一句的延续、细化、下一步（然后、接着、比如、这里面）。
+**不用**：换章节（直接切）。每层内容要错开位置，完全重叠时退后看不出来。
+
+```tsx
+<RecedeStack keep={2} layers={[{ at: 0, node: <A /> }, { at: f(t.ranhou), node: <B /> }]} />
+```
+
+## Subtitle 字幕 `Subtitle`
+
+得意黑，白字黑描边，底部居中。cues 用秒，来自逐字稿。每期都用，不改字号。
+
+```tsx
+<Subtitle cues={[{ start: 0.2, end: 2.4, text: "今天用三分钟" }]} />
+```
+
+## Sfx 音效 `Sfx`
+
+用 `cue` 取组件动作的默认音效（chapterTitle、glassCard、subtopicLit、recede、confirm 等，见 `SFX_CUES`），音量用默认值，上限 0.3。全期不超过 15 个。滴答类要给 `duration`。
+
+```tsx
+<Sfx at={f(t.zhangjie)} cue="chapterTitle" />
+```
+
+---
+
+## 整片案例
+
+`CURSOR-SITE`（`components/projects/CURSOR-SITE/`）：指尖工坊介绍片，31.7 秒 60fps。看它怎么把多个场景、口播触发词、字幕和音效串起来；不要直接复制它的网站界面去做别的片子。

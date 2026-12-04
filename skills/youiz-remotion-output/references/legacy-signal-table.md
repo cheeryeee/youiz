@@ -1,3 +1,5 @@
+> **旧版对照表，只作手法参考。** 下面的 REF4-* / T* 编号大多不是 ready 组件。日常选组件读 [component-guide.md](component-guide.md)。
+
 # 组件选择指南：口播内容 → 画面组件
 
 制作 Skill 第二步必读。按本文件给逐句动作表里的每一句选组件。
@@ -12,7 +14,7 @@
 
 **本文下面出现的 REF4-* / T* 编号都只作“这类内容可以怎么表达”的参考。真正落地时，从上表 `ready` 的 12 个组件里选；选不到就报告缺口，不要拿 reference 顶替。**
 
-`ready` 组件（2026-12）：`ChapterTitle`、`GlassCard`、`SubtopicCards`、`StitchPlate`、`ChromeCard`、`RankBars`、`RecedeStack`、`BackdropTitle`、`AccentTitle`、`FlowBg`、`Subtitle`、`CameraFlight`。源码在 `components/ui-kit/`，用法见 `library/ui-kit/README.md` 和 `library/DESIGN.md`。
+`ready` 组件（2026-12）：`ChapterTitle`、`GlassCard`、`SubtopicCards`、`StitchPlate`、`ChromeCard`、`RankBars`、`RecedeStack`、`BackdropTitle`、`AccentTitle`、`FlowBg`、`Subtitle`、`CameraFlight`。源码在 `components/ui-kit/`，用法见 [组件手册](components.md) 和 [DESIGN.md](../DESIGN.md)。
 
 ## 1. 先分三层，再逐句选
 

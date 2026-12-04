@@ -2,7 +2,7 @@
 
 跨视频通用的透明底 PNG 素材、背景做法和使用规范。素材随仓库提交，组件源码在 `components/ui-kit/`。
 
-什么时候用哪个组件，见 `skills/youiz-remotion-output/COMPONENT-GUIDE.md`。
+什么时候用哪个组件，见 `skills/youiz-remotion-output/references/component-guide.md`；每个组件的写法见 `references/components.md`；设计规则见 `skills/youiz-remotion-output/DESIGN.md`。
 
 在 Remotion 项目里使用时，把本目录复制到项目的 `public/ui-kit/`，把 `library/fonts/` 复制到 `public/fonts/`，再导入对应组件。字体分工见 `library/fonts/README.md`。
 
@@ -239,7 +239,7 @@ RecedeStack 的参数：`dim` 退后不透明度（默认 0.28）、`blur` 模�
 
 ## 7. 镜头飞行 `CameraFlight`
 
-任意节点（卡片、文字、图片）散在 3D 空间里，口播讲到哪一步，相机就飞到哪个节点把它正对屏幕，最后拉远成总览。一个组件覆盖“分步讲流程”的所有画面。改编自 shotcraft 的 basic-3d-scene，规范见 `library/DESIGN.md` 第 2.4 节。
+任意节点（卡片、文字、图片）散在 3D 空间里，口播讲到哪一步，相机就飞到哪个节点把它正对屏幕，最后拉远成总览。一个组件覆盖“分步讲流程”的所有画面。改编自 shotcraft 的 basic-3d-scene，规范见 `skills/youiz-remotion-output/DESIGN.md` 第 2.4 节。
 
 ![镜头飞行](backgrounds/cameraflight-ref.jpg)
 

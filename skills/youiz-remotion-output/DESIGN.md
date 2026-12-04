@@ -58,7 +58,7 @@
 | 每元素一个动作 | 一次入场只做一个变换 | 不同时位移+缩放+旋转 |
 | 停留 | 落位后至少 30 帧（1 秒）不动 | 读字时间不够就加停留，不要减飞行 |
 | 相机移动 | 只在 `CameraFlight` 这类“空间”画面里用 | 普通画面不做推拉摇移 |
-| 依据 | 所有时间点来自逐句动作表（口播触发词），不按比例分配 | 见 `skills/youiz-remotion-output/SKILL.md` |
+| 依据 | 所有时间点来自逐句动作表（口播触发词），不按比例分配 | 见 [制作流程与音画同步](references/workflow-and-av-sync.md) |
 
 ### 2.5 呈现
 
@@ -86,7 +86,7 @@
 
 ## 4. 怎么选组件
 
-完整对照表见 `skills/youiz-remotion-output/COMPONENT-GUIDE.md`。判断顺序：
+完整对照表见 [组件选择](references/component-guide.md)，写法见 [组件手册](references/components.md)。判断顺序：
 
 1. 这句在讲**一个要被读进去的结论** → `StitchPlate`。
 2. 这句在**按顺序讲几步** → `CameraFlight`（每步一张卡，相机飞过去）或 `SubtopicCards`（先列小类，再逐项展开）。
@@ -110,7 +110,7 @@
 
 1. 换个说法再查一遍（把口播拆成“对象 + 动作”）。
 2. 还是没有：在逐句动作表里标“缺口”，写清要什么动作，**不要**自己写一个临时卡片顶上。
-3. 用户同意后再新做：按 `skills/youiz-remotion-output/SKILL.md` 的流程，做进 `components/ui-kit/`，配演示视频，登记 `catalog.json`。
+3. 用户同意后再新做：按 [新做组件流程](references/new-component-workflow.md)，做进 `components/ui-kit/`，配演示视频，登记 `catalog.json`。
 
 ## 6. 看画面时检查什么
 
