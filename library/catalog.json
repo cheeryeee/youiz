@@ -581,6 +581,27 @@
           ],
           "video": "docs/gallery/clips/ui-rankbars.mp4",
           "duration": 7.0
+        },
+        {
+          "id": "UI-SpaceSteps",
+          "name": "空间三步：卡片散在 3D 空间，讲到哪步相机飞到哪张，最后拉远总览",
+          "source": "components/ui-kit/SpaceSteps.tsx",
+          "poster": "docs/gallery/clips/ui-spacesteps.jpg",
+          "video": "docs/gallery/clips/ui-spacesteps.mp4",
+          "external": false,
+          "duration": 9.0,
+          "sc": "list",
+          "layer": "content",
+          "useWhen": "口播按顺序讲 2–4 步（第一步/然后/最后）；每步的 at 设为说到该步的帧，讲完总结时 overviewAt 拉远；一条视频用一次",
+          "basedOn": "presets/shotcraft/cards/camera/basic-3d-scene.md",
+          "tags": [
+            "步骤",
+            "流程",
+            "3D",
+            "镜头运动",
+            "ui-kit",
+            "general"
+          ]
         }
       ]
     },

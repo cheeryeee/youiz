@@ -7,7 +7,7 @@
 
 | 状态 | 卡 | 一句话 | 预览 |
 | --- | --- | --- | --- |
-| 待改 | [basic-3d-scene](cards/camera/basic-3d-scene.md) | impress.js 式空间演示：卡片以不同位置/旋转/缩放散布 3D 空间，相机取各步姿态之逆依次飞行对齐，末步拉到  | 1 |
+| 已改 | [basic-3d-scene](cards/camera/basic-3d-scene.md) | impress.js 式空间演示：卡片以不同位置/旋转/缩放散布 3D 空间，相机取各步姿态之逆依次飞行对齐，末步拉到  | 1 |
 | 待改 | [crash-zoom-punch](cards/camera/crash-zoom-punch.md) | 全景一拍急推到目标特写（6f），落位二选一——过冲回弹（弹性）或撞停震屏（重量） | 1 |
 | 待改 | [cursor-flyover](cards/camera/cursor-flyover.md) | 整页俯瞰后，相机依次飞到四个功能区 zoom-in 特写，SVG 光标先一步到位指点、点击留下涟漪并触发界面响应，最后拉 | 1 |
 | 待改 | [depth-layer-moves](cards/camera/depth-layer-moves.md) | 分层深度运镜——多层视差滑轨：3 层速度梯度横移出纵深，滑轨落定时主角浮起 | 1 |

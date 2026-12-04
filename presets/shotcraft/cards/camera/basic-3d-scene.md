@@ -11,13 +11,13 @@ name: basic-3d-scene
 
 | 项 | 内容 |
 | --- | --- |
-| 状态 | 待改 |
-| 我的名字 | |
-| 什么时候用（口播说到什么） | |
-| 不要用的情况 | |
+| 状态 | 已改 → `components/ui-kit/SpaceSteps.tsx` |
+| 我的名字 | 空间三步 SpaceSteps |
+| 什么时候用（口播说到什么） | 口播按顺序讲 2–4 步：“第一步/然后/最后”“先…再…”；每说到一步，相机飞到那张卡；讲完说“总结一下/这就是”时拉远总览 |
+| 不要用的情况 | 步骤之间没有先后关系（用 GlassCard 并排）；一步要讲很久（用 SubtopicCards 点亮）；一条视频里用一次就够 |
 | 背景 | 浅色 FlowBg（不用黑底） |
 | 主色 | 橙 #F07A1A |
-| 我的改动 | |
+| 我的改动 | 黑底换成浅色 FlowBg；章节卡换成 ChromeCard 横条（金=当前步）；去掉品牌落版和浮尘、运动模糊；每一步的触发帧由口播时间传入；总览自动算位置，下方可加一行中文大字 |
 
 上游预览：
 - [basic-3d-scene](https://github.com/vincentwei1021/video-shotcraft/releases/download/gallery-media/basic-3d-scene.mp4)
