@@ -248,6 +248,23 @@
       ],
       "components": [
         {
+          "id": "T05s",
+          "name": "两句话反差：一方面要钱，另一方面要脸",
+          "source": "components/projects/T05s/index.tsx",
+          "config": "components/projects/T05s/config.json",
+          "poster": "library/videos/T05s-poster.jpg",
+          "video": "",
+          "external": false,
+          "duration": 5.2,
+          "sc": "comparison",
+          "tags": [
+            "对照",
+            "反差",
+            "转折",
+            "general"
+          ]
+        },
+        {
           "id": "T05r",
           "name": "播放窗展示实拍片段对比",
           "source": "components/projects/T05r/index.tsx",

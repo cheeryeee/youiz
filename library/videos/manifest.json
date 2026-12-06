@@ -1,6 +1,7 @@
 {
   "description": "Video assets are NOT stored in git. This manifest lists external URLs for each component's demo video.",
   "videos": [
+    { "id": "T05s", "url": "", "duration": 5.2 },
     { "id": "T01j", "url": "https://www.fred-fu.com/visual-library-app/objects/cffb0217e57ec6dc4a595ca2ac263d470460084685a8334de9edf0cbe553df1c.mp4", "duration": 10.433 },
     { "id": "T21f", "url": "", "duration": 11.667 },
     { "id": "T03g", "url": "https://www.fred-fu.com/visual-library-app/objects/b7f78389935c03d279a57b31443c324750fe7f502ae64b263c5b0c4b883f7067.mp4", "duration": 5.933 },
