@@ -6,6 +6,8 @@
 
 在 Remotion 项目里使用时，把本目录复制到项目的 `public/ui-kit/`，把 `library/fonts/` 复制到 `public/fonts/`，再导入对应组件。字体分工见 `library/fonts/README.md`。
 
+**名词展示卡的默认用法**：使用图文卡或已确认的卡片模板展示工具、品牌、人物或物品时，每张卡的矩形尽量只用与名称对应的产品图、官方图标或对象照片；卡上只放用户指定的名称，不擅自加解释小字、计数或底部说明，不加 video-shotcraft / videoshot 水印。保留已确认模板的构图与动画，只替换名称和配图。完整规则与 Codex / DOT / Claude 示例见[组件选择指南「名词展示卡」](../../skills/youiz-remotion-output/COMPONENT-GUIDE.md#名词展示卡配图与文字的默认规则)。
+
 ## 0. 固定句槽 + 声音队列
 
 本例来自 `UI-AvatarBracketCarousel`，源码在 `components/projects/UI-AvatarBracketCarousel/`，预览见 `docs/gallery/clips/ui-avatarbracketcarousel.jpg`。
