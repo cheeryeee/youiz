@@ -1,0 +1,37 @@
+{
+  "id": "UI-BezierSourceConvergeMerge",
+  "category": "T08",
+  "sc": "list",
+  "name": "四要素汇聚为一个功能：聊天、生图、代码、视频 → DOT",
+  "duration": 5.6,
+  "fps": 30,
+  "durationInFrames": 168,
+  "action": "沿用原 bezier-source-converge-merge 的四条贝塞尔曲线、数据包、汇聚吞并、擦除和相机平移；仅将四个来源替换为聊天、生图、代码、视频，将汇聚点替换为 DOT。",
+  "triggerWords": [
+    "四个要素",
+    "聊天",
+    "生图",
+    "代码",
+    "视频",
+    "合并",
+    "汇聚",
+    "DOT"
+  ],
+  "inputs": {
+    "sources": [
+      "聊天",
+      "生图",
+      "代码",
+      "视频"
+    ],
+    "target": "DOT"
+  },
+  "tags": [
+    "四要素",
+    "汇聚",
+    "功能归属",
+    "合并",
+    "Shotcraft改编",
+    "general"
+  ]
+}

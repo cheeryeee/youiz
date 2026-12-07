@@ -12,7 +12,13 @@
 
 用于口播提到某对象的具体方面、并以固定短句突出该方面的镜头，例如“视频质感的第一要素，你的声音处理”。保持原 Shotcraft 对焦框和垂直轮播，只替换句子和声音图标。
 
-## 1. 章节标题卡 `chapter-title/`
+## 1. 四要素汇聚卡 `UI-BezierSourceConvergeMerge`
+
+源码在 `components/projects/UI-BezierSourceConvergeMerge/`，预览见 `docs/gallery/clips/ui-bezier-source-converge-merge.jpg`。
+
+当四个要素合并为一个功能，或四个项目属于同一个功能时使用；示例为“聊天、生图、代码、视频 → DOT”。保留原 Shotcraft 汇聚卡动画，只替换节点内容。
+
+## 2. 章节标题卡 `chapter-title/`
 
 ![样例](chapter-title/example.png)
 
@@ -141,7 +147,8 @@ RecedeStack 的参数：`dim` 退后不透明度（默认 0.28）、`blur` 模�
 
 ```tsx
 <SubtopicCards
-  title={"三种\n变现方式"}
+  title={"三种
+变现方式"}
   items={[
     { name: "接广告", litAt: cue("先说广告") },
     { name: "卖课程", litAt: cue("再说课程") },

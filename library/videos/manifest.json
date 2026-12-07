@@ -22,6 +22,7 @@
     { "id": "T16g", "url": "https://www.fred-fu.com/visual-library-app/objects/b23df1d184c4e1111301e1914fd6d63a9701411b9d29654a04850b6889619967.mp4", "duration": 9.067 },
     { "id": "T20t", "url": "", "duration": 10.733 },
     { "id": "X032-v2", "url": "https://www.fred-fu.com/visual-library-app/objects/2b6cf05e2491b9a2b8006e7214f3809ea245a8af11cfa62f5315294751a05e9e.mp4", "duration": 4.5 },
-    { "id": "UI-AvatarBracketCarousel", "url": "docs/gallery/clips/ui-avatarbracketcarousel.mp4", "duration": 5.2 }
+    { "id": "UI-AvatarBracketCarousel", "url": "docs/gallery/clips/ui-avatarbracketcarousel.mp4", "duration": 5.2 },
+    { "id": "UI-BezierSourceConvergeMerge", "url": "docs/gallery/clips/ui-bezier-source-converge-merge.mp4", "duration": 5.6 }
   ]
 }

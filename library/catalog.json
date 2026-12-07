@@ -590,6 +590,28 @@
             "ui-kit",
             "general"
           ]
+        },
+        {
+          "id": "UI-BezierSourceConvergeMerge",
+          "name": "\u56db\u8981\u7d20\u6c47\u805a\u4e3a\u4e00\u4e2a\u529f\u80fd\uff1a\u804a\u5929\u3001\u751f\u56fe\u3001\u4ee3\u7801\u3001\u89c6\u9891 \u2192 DOT",
+          "source": "components/projects/UI-BezierSourceConvergeMerge/index.tsx",
+          "config": "components/projects/UI-BezierSourceConvergeMerge/config.json",
+          "poster": "docs/gallery/clips/ui-bezier-source-converge-merge.jpg",
+          "video": "docs/gallery/clips/ui-bezier-source-converge-merge.mp4",
+          "duration": 5.6,
+          "status": "ready",
+          "external": false,
+          "sc": "list",
+          "useWhen": "\u56db\u4e2a\u8981\u7d20\u5408\u5e76\u6210\u4e00\u4e2a\u529f\u80fd\uff0c\u6216\u56db\u4e2a\u9879\u76ee\u5c5e\u4e8e\u540c\u4e00\u4e2a\u529f\u80fd\u65f6\uff1b\u4f8b\u5982\u804a\u5929\u3001\u751f\u56fe\u3001\u4ee3\u7801\u3001\u89c6\u9891\u6c47\u805a\u6210 DOT\u3002",
+          "basedOn": "video-shotcraft/bezier-source-converge-merge",
+          "tags": [
+            "\u56db\u8981\u7d20",
+            "\u6c47\u805a",
+            "\u529f\u80fd\u5f52\u5c5e",
+            "\u5408\u5e76",
+            "Shotcraft\u6539\u7f16",
+            "general"
+          ]
         }
       ]
     },
