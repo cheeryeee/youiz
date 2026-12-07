@@ -6,6 +6,12 @@
 
 在 Remotion 项目里使用时，把本目录复制到项目的 `public/ui-kit/`，把 `library/fonts/` 复制到 `public/fonts/`，再导入对应组件。字体分工见 `library/fonts/README.md`。
 
+## 0. 固定句槽 + 声音队列
+
+本例来自 `UI-AvatarBracketCarousel`，源码在 `components/projects/UI-AvatarBracketCarousel/`，预览见 `docs/gallery/clips/ui-avatarbracketcarousel.jpg`。
+
+用于口播提到某对象的具体方面、并以固定短句突出该方面的镜头，例如“视频质感的第一要素，你的声音处理”。保持原 Shotcraft 对焦框和垂直轮播，只替换句子和声音图标。
+
 ## 1. 章节标题卡 `chapter-title/`
 
 ![样例](chapter-title/example.png)
