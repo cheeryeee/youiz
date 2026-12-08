@@ -1105,6 +1105,36 @@
           "addedAt": "2026-11-30T15:51:44.390634+00:00",
           "status": "reference",
           "external": false
+        },
+        {
+          "id": "UI-CircleIrisTransition",
+          "name": "圆形扩张转场：从列表或数据界面进入圆环指标详情页",
+          "source": "components/ui-kit/CircleIrisTransition.tsx",
+          "poster": "docs/gallery/clips/ui-circleiristransition.jpg",
+          "video": "docs/gallery/clips/ui-circleiristransition.mp4",
+          "external": false,
+          "duration": 10.0,
+          "fps": 30,
+          "frames": 300,
+          "sc": "transition",
+          "layer": "content",
+          "useWhen": "口播从一个界面过渡到另一个界面：先展示主题下的一行行数据，再用圆形扩张切入其中一个指标或比率的详情。",
+          "basedOn": "presets/shotcraft/cards/transition/circle-match-iris.md#用户确认规范",
+          "upstream": "https://github.com/vincentwei1021/video-shotcraft/blob/c05d484/demos/transition/circle-match-iris/CircleMatchIris.tsx",
+          "editPolicy": "只替换原文字与数据，统一粗体 MiSans，触发帧对齐口播，前后可加阅读停留；保留原列表、指标页布局、灰阶配色、同心圆位置和动画，不加水印、logo 或额外小字。原第二页深灰整屏为用户确认例外，不套用 FlowBg。",
+          "tags": [
+            "转场",
+            "圆形",
+            "圆心匹配",
+            "列表",
+            "数据",
+            "百分比",
+            "圆环",
+            "MiSans",
+            "ui-kit",
+            "general"
+          ],
+          "status": "ready"
         }
       ]
     },
@@ -1939,5 +1969,5 @@
     "general": "通用，两个方向均可使用"
   },
   "design": "skills/youiz-remotion-output/DESIGN.md",
-  "rule": "画面只能使用 status 为 ready 的组件，或在它们基础上改；reference 与 external 不能用于新片。背景只用浅色 FlowBg，不用黑底。设计规则见 skills/youiz-remotion-output/DESIGN.md，入口 skills/youiz-remotion-output/SKILL.md。 AxisRescaleCard 为用户确认的原卡例外：保留原浅灰底、白卡、琥珀色和粗体 MiSans，只改文字数字。 OptionSelectCard 为用户确认的原卡例外：3～5 个要素，讲到哪项就选中哪项并在下方解释；保留原灰底、黑白选项和粗体 MiSans。"
+  "rule": "画面只能使用 status 为 ready 的组件，或在它们基础上改；reference 与 external 不能用于新片。背景只用浅色 FlowBg，不用黑底。设计规则见 skills/youiz-remotion-output/DESIGN.md，入口 skills/youiz-remotion-output/SKILL.md。 AxisRescaleCard 为用户确认的原卡例外：保留原浅灰底、白卡、琥珀色和粗体 MiSans，只改文字数字。 OptionSelectCard 为用户确认的原卡例外：3～5 个要素，讲到哪项就选中哪项并在下方解释；保留原灰底、黑白选项和粗体 MiSans。 CircleIrisTransition 为用户确认的转场原卡例外：保留浅灰列表页到深灰指标页的原布局、配色和同心圆动画，文字用粗体 MiSans。"
 }

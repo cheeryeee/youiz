@@ -111,7 +111,7 @@
 | 待改 | [bottom-push-stack-wipe](cards/transition/bottom-push-stack-wipe.md) | 底边上推换章——新场景连底色整屏从底边向上推入，把旧场景物理顶出画外，连推数章各配一种饱和底色，内容钉死在各自色底坐标系 | 1 |
 | 待改 | [card-flip-reveal](cards/transition/card-flip-reveal.md) | 功能卡 3D 翻面揭示——卡片沿 Y 轴翻 180°，正面 UI 翻到侧棱最薄处掠过一道随角度移动的受光，背面揭出大号结 | 1 |
 | 待改 | [card-flock-tumble](cards/transition/card-flock-tumble.md) | 三张 UI 页卡从侧棱薄边 3D 翻飞成阶梯站定（全程清晰、样条连续丝滑），站定后保持慢转不停，快速收束吸入中心，炸出单 | 1 |
-| 待改 | [circle-match-iris](cards/transition/circle-match-iris.md) | 圆心匹配光圈切——光圈从页面上圆形元素的圆心炸开，圈内新页的圆形图表接在同一个圆上；匹配剪辑给光圈一个语义锚点 | 1 |
+| 已改 | [circle-match-iris](cards/transition/circle-match-iris.md) | 圆形扩张转场：列表或数据页进入指标页；CircleIrisTransition 保留原布局、灰阶和粗体 MiSans | 1 |
 | 待改 | [gradient-transition](cards/transition/gradient-transition.md) | 背景在 linear、radial、conic 三类 CSS 渐变间平滑过渡——角度、色标、中心、半径逐参数插值，段间交 | 1 |
 | 待改 | [line-carry-transition](cards/transition/line-carry-transition.md) | 线条接力横移转场——场景 A 的进度条延伸出画，镜头跟线横移，线在移动中拐角围出场景 B 的卡框，全程无剪切 | 1 |
 | 待改 | [mosaic-reframe](cards/transition/mosaic-reframe.md) | 12 张瓦片在规则网格、feature mosaic、对角瀑布串三种排版间连续变形，位置宽高各自插值、逐片微错峰，段间留 | 1 |

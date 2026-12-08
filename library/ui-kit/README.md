@@ -329,3 +329,49 @@ import {OptionSelectCard, OPTION_SELECT_CARD_DURATION} from '../../components/ui
 文案保持简短；先精简过长解释，不通过改布局、缩字或添加图层来容纳。预览中的行情表述仅是演示文案。完整使用规则见 [原卡的用户确认规范](../../presets/shotcraft/cards/interaction/chip-grid-single-select-blackout.md#用户确认规范)。
 
 上游来源：[video-shotcraft c05d484](https://github.com/vincentwei1021/video-shotcraft/blob/c05d484/demos/interaction/chip-grid-single-select-blackout/ChipGridSingleSelectBlackout.tsx) 和同提交的 `Motion.tsx`，Apache-2.0。
+
+## CircleIrisTransition 圆形扩张转场
+
+![确认版](../../docs/gallery/clips/ui-circleiristransition.jpg)
+
+[播放用户确认的实例](../../docs/gallery/clips/ui-circleiristransition.mp4)
+
+用于从一个页面过渡到另一个页面。例如讲“钢铁是怎样炼成的”，先按原片列表布局展示一行行数据，再从第二行的圆形扩张转入“每年死亡比率”界面。当前可复用组件包含这两页：列表页、圆环指标页。按口播更换内容，不把它误当作仅展示百分比的静态卡。
+
+保留原片灰阶、白色列表、深灰指标页、全部位置和动画，文字统一粗体 MiSans。此卡明确允许第二页沿用原深灰整屏，不套用 FlowBg、橙色或其他标题字体；不增加 logo、水印和额外说明层。
+
+```tsx
+import {CircleIrisTransition, CIRCLE_IRIS_TRANSITION_DURATION} from '../../components/ui-kit/CircleIrisTransition';
+
+// 1920×1080 / 30fps，默认 300 帧（10 秒）。默认完整实例可直接使用：
+<CircleIrisTransition />
+
+// 对齐口播切换的那一句；其他内容参数按本期真实数据同步替换。
+<CircleIrisTransition
+  title="钢铁是怎样炼成的"
+  heading="每年死亡比率 · 示意数据"
+  percent={0.8}
+  decimals={1}
+  ringLabel="2025 年"
+  transitionAt={105}
+/>
+```
+
+| 参数 | 内容 |
+| --- | --- |
+| `title`、`badge` | 第一页标题与原右上角文字槽 |
+| `rows` | 固定五行 `readonly [标签, 数值][]`，沿用原列表布局；第二行圆形为转场锚点 |
+| `heading` | 第二页右侧标题 |
+| `detailLines` | 第二页右侧三行具体内容 |
+| `metrics` | 下方三张统计卡，每项 `{label, value}` |
+| `percent` | 0～100 的占比，圆环和中央数字共同驱动；`0.8` 表示 `0.8%` |
+| `decimals` | 数字保留 0、1 或 2 位小数，默认 1 |
+| `ringLabel` | 圆环下方原标签位置，如年份 |
+| `transitionAt` | 光圈开始扩张的本地帧号，默认 105，最早为 30；前 30 帧保留原脉冲引导 |
+| `fontSrc` | 相同 MiSans Heavy 字体文件的 URL，默认 `staticFile('fonts/misans/MiSans-Heavy.otf')` |
+
+复制 `library/fonts/misans/` 到项目 `public/fonts/misans/`，组件自动等待字体加载。`CIRCLE_IRIS_TRANSITION_MOTION_DURATION=140`；默认 `CIRCLE_IRIS_TRANSITION_DURATION=300` 包含前后阅读停留。`transitionAt+45` 完成扩张、`transitionAt+70` 完成圆环读数；延后触发时延长 Sequence，给最终数字留至少一秒阅读时间，动画本身不拉伸。
+
+圆心固定 `(308, 384.8)`，两页圆形、遮罩和圆环严格同心。只改原有文字、数据和口播触发时刻，不改变布局、配色、比例、圆角、间距或转场路径。默认钢铁数据全部为演示值；实际使用需同步替换人数、百分比、年份、下方统计和数据标识。完整规范见 [原卡的用户确认规范](../../presets/shotcraft/cards/transition/circle-match-iris.md#用户确认规范)。
+
+上游来源：[video-shotcraft c05d484](https://github.com/vincentwei1021/video-shotcraft/blob/c05d484/demos/transition/circle-match-iris/CircleMatchIris.tsx) 和同提交 `demos/_fixtures/Fixtures.tsx`，Apache-2.0。

@@ -74,4 +74,4 @@
 
 ## MiSans：原卡片的粗体文字
 
-`misans/MiSans-Heavy.otf` 随 AxisRescaleCard 和 OptionSelectCard 组件使用，用于中英文和数字，保持用户确认的粗字形。这两张卡是其他字体分工的明确例外。复制到项目 `public/fonts/misans/`；组件自动加载，避免依赖机器上是否装了 MiSans。字体原许可一并保留于 `misans/MiSans-License.txt`。
+`misans/MiSans-Heavy.otf` 随 AxisRescaleCard、OptionSelectCard 和 CircleIrisTransition 组件使用，用于中英文和数字，保持用户确认的粗字形。这些原卡是其他字体分工的明确例外。复制到项目 `public/fonts/misans/`；组件自动加载，避免依赖机器上是否装了 MiSans。字体原许可一并保留于 `misans/MiSans-License.txt`。

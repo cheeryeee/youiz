@@ -185,3 +185,16 @@ import {OptionSelectCard} from '../../../components/ui-kit/OptionSelectCard';
 ```
 
 1920×1080、30fps、默认 240 帧；复制 `library/fonts/misans/` 到项目 `public/fonts/misans/`。`selectedIndex` 从 0 开始，`selectAt` 为说到该项的本地帧号；可复用此卡解释其他项。全部参数见 `library/ui-kit/README.md`，原版与用途规范见 `presets/shotcraft/cards/interaction/chip-grid-single-select-blackout.md`。
+
+## CircleIrisTransition 圆形扩张转场 `UI-CircleIrisTransition`
+
+**变化**：界面 A 的一行行数据 → 第二行圆形脉冲引导 → 同圆心扩张转场 → 界面 B 的圆环指标与具体内容。
+**用**：口播从一个页面进入另一个页面，特别是从主题数据列表转到某个指标或比率。**不用**：只在同页切换选中项、纯列举、没有换页需求的单独数字。
+**改写边界**：只替换原有标题、行数据、右侧内容、统计卡和百分比，全部粗体 MiSans；转场触发对齐口播，前后可加阅读停留。保留原灰阶、两页布局、圆心坐标、脉冲、遮罩和圆环动画，不加水印或解释小字，不换后续新版。原第二页深灰整屏是用户指定例外，不套用 FlowBg 或统一配色。
+
+```tsx
+import {CircleIrisTransition} from '../../../components/ui-kit/CircleIrisTransition';
+<CircleIrisTransition transitionAt={105} percent={0.8} decimals={1} />
+```
+
+1920×1080、30fps、默认 300 帧；复制 `library/fonts/misans/` 到项目 `public/fonts/misans/`。`percent` 同时驱动圆环与中央数值。默认五行数据、三行详情、三张统计卡均可替换，但数量和原布局保留。参数见 `library/ui-kit/README.md`；用途及确认版见 `presets/shotcraft/cards/transition/circle-match-iris.md`。

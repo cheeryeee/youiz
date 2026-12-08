@@ -14,3 +14,7 @@
 ## 用户确认的原版 chip-grid-single-select-blackout
 
 `components/ui-kit/OptionSelectCard.tsx` 采用上游 `c05d484` 的 `demos/interaction/chip-grid-single-select-blackout/ChipGridSingleSelectBlackout.tsx` 和 `_fixtures/Motion.tsx` 的布局与运动逻辑，按 Apache-2.0 使用。修改为可复用的标题、3～5 个选项、选中索引和下方解释，增加口播触发帧、粗体 MiSans 字体加载和末尾阅读停留；选中下排选项同样收束到原展示位置。预览位于 `docs/gallery/clips/ui-optionselectcard.mp4`，其原灰底、黑白选项和动画经用户确认保留，与本目录后续结账海报版本不同。
+
+## 用户确认的原版 circle-match-iris
+
+`components/ui-kit/CircleIrisTransition.tsx` 采用上游 `c05d484` 的 `demos/transition/circle-match-iris/CircleMatchIris.tsx` 和 `demos/_fixtures/Fixtures.tsx`，按 Apache-2.0 使用。保留两页布局、灰阶、锚点圆心、遮罩扩张和圆环动画；修改为内容／数据 props、口播转场触发帧、粗体 MiSans 字体加载及前后阅读停留。预览为 `docs/gallery/clips/ui-circleiristransition.mp4`，对应用户看到并确认的旧版，而非本目录后续荧光绿排行版本。默认钢铁统计为示意数据。
