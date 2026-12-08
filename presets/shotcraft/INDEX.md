@@ -23,7 +23,7 @@
 | 状态 | 卡 | 一句话 | 预览 |
 | --- | --- | --- | --- |
 | 待改 | [before-after-slider-scrub](cards/data/before-after-slider-scrub.md) | 前后对比拉杆——"处理前/后"两版叠放，分割杆先猛甩后慢扫，杆过处新版"显影"揭出 | 1 |
-| 待改 | [chart-live-moves](cards/data/chart-live-moves.md) | 活体图表三式——oscilloscope-stream 示波流线（曲线右端实时写入+突发尖峰）、unit-dot-swa | 3 |
+| 已改（C 式） | [chart-live-moves](cards/data/chart-live-moves.md) | 超出预期的数据：AxisRescaleCard 保留原版浅灰底和白卡，只替换文字数字，统一粗体 MiSans | 3 |
 | 待改 | [gauge-readout-moves](cards/data/gauge-readout-moves.md) | 仪表读数两式——needle-sweep-selftest 满弧扫针（点火自检指针甩满全弧再回落真值）与 tape-sc | 2 |
 | 待改 | [scroll-brake-moves](cards/data/scroll-brake-moves.md) | 长卷急刹两式——changelog-scroll-brake 基本款（高速长卷指数减速精准停位+目标抬升）与 brake | 2 |
 | 待改 | [timeline-travel](cards/data/timeline-travel.md) | 时间轴横移——镜头沿水平刻度轴加速掠过版本刻度，每过一格卡片弹立短停，末刻度急停推近 | 1 |

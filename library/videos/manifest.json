@@ -160,6 +160,11 @@
       "id": "UI-CameraFlight",
       "url": "docs/gallery/clips/ui-cameraflight.mp4",
       "duration": 9.0
+    },
+    {
+      "id": "UI-AxisRescaleCard",
+      "url": "docs/gallery/clips/ui-axisrescalecard.mp4",
+      "duration": 5.333333333333333
     }
   ]
 }
