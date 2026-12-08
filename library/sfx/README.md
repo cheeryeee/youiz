@@ -157,3 +157,10 @@ python scripts/build_sfx.py <解压后的音效包目录>
 来自 Mixkit Free Sound Effects（https://mixkit.co/free-sound-effects/ ），按 Mixkit 音效免费许可使用（https://mixkit.co/license/#sfxFree ）：可用于个人和商业视频，通常不要求署名；不得把单个音效作为素材库、模板源文件或独立素材再次分发或出售。
 
 旧预览补声报告：`docs/gallery/card-sound-validation.json` 记录 14 个已确认实例的落点音轨能量、最终峰值和视频数据校验。Windows 系统版 FFmpeg 转 AAC 卡住时，可给混音脚本传 `--ffmpeg <Remotion工程>/node_modules/@remotion/compositor-win32-x64-msvc/ffmpeg.exe`。解码与画面校验使用 PyAV。
+
+
+## 用户暂定的每期背景音乐
+
+默认曲目：`M500003PruGp0Y5Qkr.mp3`（67.43 秒，MP3 128 kb/s，立体声），由用户指定为临时默认曲目。按成片长度循环/截断；原文件实测 RMS -15.8 dBFS、峰值 -0.54 dBFS，导入后须压低。混音优先级为口播 > BGM > 新增卡片音效；语音期间 duck BGM，始终保留原素材和卡片自带音效。每个项目实际导出后检查响度和人声可懂度。
+
+本次演示 BGM 线性增益 0.25（约 -12 dB），效果轨增益上限 0.08；它们只是初始混音值，实际每期按人声调整。该 MP3 暂为用户本机素材，不复制到公开仓库或 gallery，以免在未核实发行权前再次分发；渲染任务中从用户提供的本地路径读取。
