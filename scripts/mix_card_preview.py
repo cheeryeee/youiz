@@ -1,6 +1,6 @@
 """Add a cue profile to an approved preview without re-encoding its picture.
 
-Refuses to replace audible source audio unless --replace-audio is explicit.
+Preserves native audio by default. Add missing cues only with explicit ownership.
 Use the React CardSfx layer for new renders; this adapter is for archived clips.
 """
 import argparse
@@ -18,7 +18,7 @@ import av
 
 ROOT = Path(__file__).resolve().parents[1]
 RATE = 48000
-GAIN = {'pop': .1, 'swipe': .08, 'merge': .14}
+GAIN = {'pop': .045, 'swipe': .035, 'merge': .045}
 FFMPEG = os.environ.get('YOUIZ_FFMPEG', 'ffmpeg')
 
 
@@ -30,12 +30,12 @@ def run(args):
 
 def decode(path):
     chunks = []
-    resampler = av.AudioResampler(format='fltp', layout='mono', rate=RATE)
+    resampler = av.AudioResampler(format='fltp', layout='stereo', rate=RATE)
     with av.open(str(path)) as container:
         for frame in container.decode(audio=0):
-            chunks.extend(f.to_ndarray().flatten() for f in resampler.resample(frame))
-        chunks.extend(f.to_ndarray().flatten() for f in resampler.resample(None))
-    return np.concatenate(chunks) if chunks else np.zeros(0, dtype=np.float32)
+            chunks.extend(f.to_ndarray().T for f in resampler.resample(frame))
+        chunks.extend(f.to_ndarray().T for f in resampler.resample(None))
+    return np.concatenate(chunks) if chunks else np.zeros((0, 2), dtype=np.float32)
 
 
 def video_hash(path):
@@ -48,28 +48,36 @@ def video_hash(path):
     return digest.hexdigest()
 
 
-def mix(source, output, profile, assets, replace_audio=False):
+def mix(source, output, profile, assets, replace_audio=False, add_to_native=False):
     info = json.loads(run(['ffprobe', '-v', 'error', '-show_streams', '-of', 'json', str(source)]))
     video = next(s for s in info['streams'] if s['codec_type'] == 'video')
     numerator, denominator = map(int, video['avg_frame_rate'].split('/'))
     fps = numerator / denominator
     duration = int(video['nb_frames']) / fps if video.get('nb_frames', '').isdigit() else float(video['duration'])
-    original = decode(source) if any(s['codec_type'] == 'audio' for s in info['streams']) else np.zeros(0)
+    original = decode(source) if any(s['codec_type'] == 'audio' for s in info['streams']) else np.zeros((0, 2))
     original_peak = float(np.max(np.abs(original), initial=0))
-    if original_peak > 1e-5 and not replace_audio:
-        raise ValueError(f'{source}: audible source audio; preserve narration separately or explicitly replace only its old effects')
-    mixdown = np.zeros(math.ceil(duration * RATE), dtype=np.float64)
+    if original_peak > 1e-5 and not replace_audio and not add_to_native:
+        # Unknown audible source belongs to its creator: do not overwrite or double it.
+        output.parent.mkdir(parents=True, exist_ok=True)
+        if source.resolve() != output.resolve():
+            output.write_bytes(source.read_bytes())
+        return {'profile': profile.get('id'), 'nativeAudioPreserved': True, 'audioStreamCopied': True,
+                'pictureUnchanged': True, 'videoSha256': video_hash(source), 'events': []}
+    mixdown = np.zeros((math.ceil(duration * RATE), 2), dtype=np.float64)
+    if not replace_audio:
+        count = min(len(original), len(mixdown))
+        mixdown[:count] = original[:count]
     events = []
     for cue in profile['cues']:
         at = max(0, round(cue['at'] * fps / 30))
         if at >= round(duration * fps):
             continue
-        sample = decode(assets / f"card-{cue['action']}.wav")
-        volume = min(.3, max(0, cue.get('volume', GAIN[cue['action']])))
+        sample = decode(assets / f"card-{cue.get('sound', cue['action'])}.wav")
+        volume = min(.08, max(0, cue.get('volume', GAIN[cue['action']])))
         start = round(at / fps * RATE)
         count = min(len(sample), len(mixdown) - start)
         mixdown[start:start+count] += sample[:count] * volume
-        events.append({'frame': at, 'action': cue['action'], 'volume': volume})
+        events.append({'frame': at, 'action': cue['action'], 'sound': cue.get('sound', cue['action']), 'volume': volume})
     peak = float(np.max(np.abs(mixdown), initial=0))
     if peak >= .95:
         raise ValueError(f'Overlapping effects need lower gain: peak {peak}')
@@ -78,7 +86,7 @@ def mix(source, output, profile, assets, replace_audio=False):
     with tempfile.TemporaryDirectory(prefix='youiz-card-mix-') as tmp:
         wav = Path(tmp) / 'mix.wav'
         with wave.open(str(wav), 'wb') as w:
-            w.setnchannels(1); w.setsampwidth(2); w.setframerate(RATE)
+            w.setnchannels(2); w.setsampwidth(2); w.setframerate(RATE)
             w.writeframes((mixdown * 32767).astype('<i2').tobytes())
         encoded = Path(tmp) / 'result.mp4'
         run(['ffmpeg', '-v', 'error', '-y', '-i', str(source), '-i', str(wav),
@@ -95,6 +103,8 @@ def mix(source, output, profile, assets, replace_audio=False):
         assert actual_peak < .99, 'Clipped final audio'
         output.write_bytes(encoded.read_bytes())
     return {'profile': profile.get('id'), 'videoSha256': before_hash,
+        'nativeAudioPreserved': bool(original_peak > 1e-5 and not replace_audio),
+        'nativePeakDbfs': round(20*math.log10(max(original_peak, 1e-12)), 2),
         'pictureUnchanged': True, 'fps': fps, 'frames': round(duration * fps),
         'width': video['width'], 'height': video['height'],
         'peakDbfs': round(20*math.log10(max(actual_peak, 1e-12)), 2), 'events': events}
@@ -106,11 +116,12 @@ if __name__ == '__main__':
     parser.add_argument('output', type=Path)
     parser.add_argument('--profile', required=True)
     parser.add_argument('--assets', required=True, type=Path)
-    parser.add_argument('--replace-audio', action='store_true')
+    parser.add_argument('--replace-audio', action='store_true', help='Only for a verified generated-effects-only track, never native audio or speech')
+    parser.add_argument('--add-to-native', action='store_true', help='Explicit missing cues only; source audio retained at unity')
     parser.add_argument('--ffmpeg', help='Optional tested FFmpeg executable; can also set YOUIZ_FFMPEG')
     args = parser.parse_args()
     if args.ffmpeg:
         FFMPEG = args.ffmpeg
     profiles = json.loads((ROOT/'library/sfx/card-cues.json').read_text(encoding='utf8'))
-    result = mix(args.source, args.output, {'id': args.profile, **profiles['cards'][args.profile]}, args.assets, args.replace_audio)
+    result = mix(args.source, args.output, {'id': args.profile, **profiles['cards'][args.profile]}, args.assets, args.replace_audio, args.add_to_native)
     print(json.dumps(result, ensure_ascii=False, indent=2))

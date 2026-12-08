@@ -152,7 +152,7 @@ export const SubtopicCards: React.FC<SubtopicCardsProps> = ({ title, items, widt
         transform: `translateY(${(1 - enter) * 40}px)`,
       }}
     >
-      <CardSfx cues={[{at: 0, action: 'pop'}, ...items.flatMap(item => item.litAt === undefined ? [] : [{at: item.litAt, action: 'merge' as const}])]} />
+      <CardSfx cues={[{at: 0, action: 'pop' as const, sound: 'soft-card'}, ...items.flatMap(item => item.litAt === undefined ? [] : [{at: item.litAt, action: 'merge' as const, sound: 'ui-tick' as const}])]} />
       <div
         style={{
           position: "absolute",

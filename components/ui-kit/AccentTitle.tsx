@@ -74,7 +74,7 @@ export const AccentTitle: React.FC<AccentTitleProps> = ({
         transform: `translateY(${(1 - p) * 20}px)`,
       }}
     >
-      <CardSfx enabled={animate} cues={[{at: 0, action: 'pop'}]} />
+      <CardSfx enabled={animate} cues={[{at: 0, action: 'pop' as const, sound: 'text-tap'}]} />
       {parts}
     </div>
   );

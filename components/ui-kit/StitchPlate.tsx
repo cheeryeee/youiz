@@ -65,7 +65,7 @@ export const StitchPlate: React.FC<StitchPlateProps> = ({
         ...style,
       }}
     >
-      <CardSfx enabled={animate} cues={[{at: 0, action: 'pop'}]} />
+      <CardSfx enabled={animate} cues={[{at: 0, action: 'pop' as const, sound: 'text-tap'}]} />
       {/* 大号低透明度水印，垫在最底 */}
       {watermark != null && (
         <div

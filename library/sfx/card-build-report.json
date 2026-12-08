@@ -34,5 +34,41 @@
     "sourceRmsDb": -39.08,
     "gainDb": 18.95,
     "outputPeakDb": -3.0
+  },
+  {
+    "action": "text-tap",
+    "source": "Original deterministic synthesis in prepare_card_sfx.py",
+    "sha256": "2430b36094ae9e86501bbc1fbf1bef2247b1afb27a40829a8154bfc68f4c166a",
+    "seconds": 0.045
+  },
+  {
+    "action": "text-air",
+    "source": "Original deterministic synthesis in prepare_card_sfx.py",
+    "sha256": "678447e8cddc67e1a8e7cf18659d321d4e2126a9d48585c5d7ff86b42e8890f1",
+    "seconds": 0.16
+  },
+  {
+    "action": "paper",
+    "source": "Original deterministic synthesis in prepare_card_sfx.py",
+    "sha256": "6b4c266922db149dd196e81f31d3e85e0d269df57e2383ecfdc70b2fd8ed86e3",
+    "seconds": 0.12
+  },
+  {
+    "action": "soft-card",
+    "source": "Original deterministic synthesis in prepare_card_sfx.py",
+    "sha256": "7f6bccaae503f70299fe674dbf254152765b5ff307e79292e12e553caff5519e",
+    "seconds": 0.14
+  },
+  {
+    "action": "ui-tick",
+    "source": "Original deterministic synthesis in prepare_card_sfx.py",
+    "sha256": "e09e67023fc188057caf61b56a9d384cd87c8a881e8f92444630581f7d10f054",
+    "seconds": 0.065
+  },
+  {
+    "action": "soft-land",
+    "source": "Original deterministic synthesis in prepare_card_sfx.py",
+    "sha256": "a1d4e3cbe3536d341bc1a093ba88e0e81e7314cdf8c796f669aea7468cd96564",
+    "seconds": 0.19
   }
 ]

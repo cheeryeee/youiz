@@ -42,7 +42,7 @@ export const ChapterTitle: React.FC<ChapterTitleProps> = ({
 
   return (
     <div style={{ position: "relative", width, height, transform: `translateX(${(1 - p) * -width * 1.2}px)`, opacity: p }}>
-      <CardSfx enabled={animate} cues={[{at: 0, action: 'swipe'}]} />
+      <CardSfx enabled={animate} cues={[{at: 0, action: 'swipe' as const, sound: 'text-air'}]} />
       <Img
         src={staticFile(plate.file)}
         style={{ position: "absolute", left: -x0 * k, top: -y0 * k, width: plate.w * k, maxWidth: "none" }}

@@ -25,7 +25,7 @@ export const RecedeStack: React.FC<RecedeStackProps> = ({ layers, dim = 0.28, bl
 
   return (
     <AbsoluteFill>
-      <CardSfx cues={layers.map(layer => ({at: layer.at, action: 'swipe'}))} />
+      <CardSfx cues={layers.map(layer => ({at: layer.at, action: 'swipe' as const, sound: 'paper'}))} />
       {layers.map((layer, i) => {
         if (frame < layer.at) return null;
         const enter = spring({ frame: frame - layer.at, fps, config: { damping: 18, stiffness: 150 } });
