@@ -35,3 +35,7 @@ library/member-packages/
 
 # 卡片库展示站的循环演示片（自己渲染，体积小）
 !docs/gallery/clips/*.mp4
+
+# Optional pinned reference implementations; restore with scripts/reference_sources.py.
+presets/shotcraft/demos/
+presets/shotcraft/lib/

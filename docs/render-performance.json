@@ -1,0 +1,47 @@
+{
+  "baseline": {
+    "variant": "baseline",
+    "frames": 150,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "concurrency": 1,
+    "crf": 17,
+    "bundleSeconds": 15.5337692,
+    "compositionSeconds": 12.5399509,
+    "renderSeconds": 91.339333,
+    "totalSeconds": 119.4130531
+  },
+  "optimized": {
+    "variant": "optimized",
+    "frames": 150,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "concurrency": 2,
+    "crf": 17,
+    "bundleSeconds": 3.5507405,
+    "compositionSeconds": 3.7780729999999996,
+    "renderSeconds": 13.983897100000002,
+    "totalSeconds": 21.312710600000003
+  },
+  "cliWarmRun": {
+    "frames": 150,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "concurrency": 2,
+    "crf": 17,
+    "bundleSeconds": 1.5345984000000004,
+    "compositionSeconds": 1.633136,
+    "renderSeconds": 13.7953046,
+    "totalSeconds": 16.963039000000002
+  },
+  "codeLinesBefore": 46098,
+  "codeLinesAfter": 5292,
+  "readyComponentsRetained": 15,
+  "shotCardsRetained": 124,
+  "optionalReferenceFiles": 167,
+  "referenceRecoveryVerified": true,
+  "scope": "Single local comparison; baseline concurrency=1, optimized concurrency=2; encoding/resolution/frame count unchanged. Warm run includes cache effects. Not a 100x end-to-end speed claim."
+}

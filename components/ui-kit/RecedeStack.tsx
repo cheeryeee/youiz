@@ -53,7 +53,7 @@ export const RecedeStack: React.FC<RecedeStackProps> = ({ layers, dim = 0.28, bl
   );
 };
 
-// 标题放大当背景：把当前章节/小标题放大铺满，低透明度放在内容后面；默认用玄宗体书法字
+// 标题放大当背景：把当前章节/小标题放大铺满，低透明度放在内容后面；用粗体 MiSans
 export const BackdropTitle: React.FC<{ text: string; opacity?: number; color?: string }> = ({
   text,
   opacity = 0.08,
@@ -63,6 +63,7 @@ export const BackdropTitle: React.FC<{ text: string; opacity?: number; color?: s
     <div
       style={{
         fontFamily: FONTS.display,
+        fontWeight: 900,
         fontSize: Math.min(420, 1800 / Math.max(text.length, 1)),
         color,
         opacity,

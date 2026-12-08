@@ -3,6 +3,8 @@
 共 124 张卡。逐张打开 `cards/` 里的文件，在顶部“我的版本”表里填什么时候用、改动，并把状态改成 已改 或 不用。
 改好的卡再按 youiz 规范重做成 `components/ui-kit/` 组件并登记 catalog。
 
+镜头卡、用户规范、许可和上游视频链接始终保留。未被成片组件导入的参考实现 `demos/`、`lib/` 改为按需恢复：需要查看或复刻原源码前，运行 `python scripts/reference_sources.py`（从仓库根目录）。脚本按 `reference-sources.json` 固定提交和文件校验和恢复到原路径；有本地 Git 历史时无需联网，不覆盖已修改的文件。`python scripts/reference_sources.py --check` 核验恢复结果。已入库的 ready 组件不需要这一步。
+
 ## 镜头运动 `camera`（10）
 
 | 状态 | 卡 | 一句话 | 预览 |

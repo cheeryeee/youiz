@@ -16,7 +16,7 @@
 - `status: "reference"`：只有描述和关键帧（`REF4-*`、shotcraft 卡），**不能**直接做进片子当成品，只能当参考手法。
 - `status: "external"`：来自 Fred 的组件，属于另一套设计语言，不用于新片。
 - 不允许自己写临时卡片、临时标题页顶上已有组件的位置。没有合适的就报告“缺口”，不硬凑。
-- 视觉规则见 [DESIGN.md](../DESIGN.md)：浅色 FlowBg 打底、不用黑底、主色橙 `#F07A1A`、字体只用 `library/fonts/`。违反这些的画面不算通过。
+- 视觉规则见 [DESIGN.md](../DESIGN.md)：默认 FlowBg 黑底微弱渐变；标题大号粗体 MiSans，白字配黄色重要名词，不加英文装饰小字。原卡保留各自背景和布局，字体只用 `library/fonts/`。
 
 
 ## 音画同步机制（核心）
@@ -151,12 +151,12 @@ const SCENE_END = toFrame(12.0);
 [ ] 相邻段落是否用了不同组件？
 [ ] 录屏段是否聚焦了操作区域？
 [ ] 文字密度是否合理（不过密也不过疏）？
-[ ] 颜色是否符合 DESIGN.md：浅色 FlowBg、深色只在卡片里、一处橙色重点？
-[ ] 字体是否按分工：大标题玄宗体、二级标题数黑体、字幕得意黑、英文点缀 HarmonyOS 细体？有没有字掉到回退字体？
+[ ] 标题是否白字配黄色重要名词，背景黑色加微弱渐变？原卡是否保留自身配色与布局？
+[ ] 标题是否为大号粗体 MiSans，字幕得意黑，没有额外英文小字？有没有字掉到回退字体？
 [ ] 每个章节是否挂了章节标题卡（ui-kit ChapterTitle），相邻章节颜色不同？
 [ ] 同屏并列 3–5 项时是否用了 GlassCard 或列表组件？
 [ ] 大类下逐项展开的小类，是否用了 SubtopicCards，每讲到一项对应卡片变黄？
-[ ] 背景是否按指南选了浅色流动底 / 标题放大 / 退后叠层，退后内容是否压暗到不抢前景？
+[ ] 背景是否按指南使用当前偏蓝黑底极淡橙红渐变 / 标题放大 / 退后叠层，退后内容是否压暗到不抢前景？用户确认的原卡是否保留自身背景？
 
 === 音频检查 ===
 [ ] 口播和音效是否分轨？
@@ -196,6 +196,12 @@ npx remotion render
 - 组件目录：`library/catalog.json`
 - 参考组件：`library/references/`（从参考视频提取的关键帧）
 - 组件源码：`components/projects/`
-- 字体文件：`library/fonts/`，整个复制到项目 `public/fonts/`，由 `components/ui-kit/fonts.ts` 加载。分工：大标题玄宗体、二级标题阿里妈妈数黑体、口播字幕得意黑、英文点缀 HarmonyOS Sans 细体，见 `library/fonts/README.md`
+- 字体文件：`library/fonts/`，整个复制到项目 `public/fonts/`，由 `components/ui-kit/fonts.ts` 加载。大标题和二级标题用粗体 MiSans，用户提供的原有英文内容也用 MiSans；不自动添加英文装饰。口播字幕得意黑，见 `library/fonts/README.md`。
+
+### 导出性能
+
+在已有 Remotion 项目根目录可用 `node /path/to/youiz/scripts/render-video.mjs --entry src/index.tsx --composition ID --output out/video.mp4`。保持原 composition、音轨和 props；默认两路并行、H.264 CRF 17、yuv420p，输出帧率和分辨率跟随 composition。`--props-file` 接收原始 JSON props，`--browser` 指定现有 Chrome，`--timing-file` 保存本次实际耗时。
+
+默认保留整个 public 目录以兼容任意组件；明确知道所需素材时，可重复传 `--asset` 只暂存这些相对 public 路径，减少打包拷贝。例如仅有标题与 FlowBg 的场景需要 `--asset fonts/misans/MiSans-Heavy.otf --asset fonts/smiley-sans/SmileySans-Oblique.ttf.woff2`。含图片、章节底板、音效或视频时必须一并列入，或使用默认完整 public；不能用缺素材换速度。参考实测与限制见 `docs/render-performance.md`，不宣称所有视频都能加速 100 倍。
 - 音效：`library/sfx/`（24 个，已统一响度；文件不随仓库提交，没有时先按 `library/sfx/README.md` 第 6 节在本地生成），复制到项目 `public/sfx/`，用 `components/ui-kit/Sfx.tsx`。哪些画面配什么、音量和频率见 `library/sfx/README.md`
 - 固定视觉元素：`library/ui-kit/`（章节标题卡、玻璃类别卡、背景做法、小类进度卡），组件在 `components/ui-kit/`，规范见 `library/ui-kit/README.md`。章节标题优先用章节标题卡；同屏并列多个类别时优先用玻璃类别卡

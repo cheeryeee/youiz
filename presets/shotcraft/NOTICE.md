@@ -3,7 +3,7 @@
 本目录导入自 https://github.com/vincentwei1021/video-shotcraft （提交 `c358f0c`，Apache License 2.0，全文见 `LICENSE`）。
 
 - `cards/`：上游 `references/shots/` 的镜头卡。每张卡顶部新增了“我的版本”改写区，其余为上游原文。
-- `demos/`、`lib/`：上游 `demos/`（不含 `_legacy`）与 `assets/lib/` 的参考实现，原样复制，未接入 youiz 的 Remotion 工程。
+- `demos/`、`lib/`：上游 `demos/`（不含 `_legacy`）与 `assets/lib/` 的参考实现，未接入 youiz 的 Remotion 工程。现在作为可选参考源码，不随默认工作目录重复存放；运行 `python scripts/reference_sources.py` 可从固定 youiz 提交 `9d412d27146fea348d7c94b85bad686a082e8022` 恢复到原路径。逐文件校验和见 `reference-sources.json`；原上游来源与许可不变。
 - 预览视频不在仓库里，卡片链接到上游 `gallery-media` release。
 - 上游自己的来源说明见 `ATTRIBUTION-upstream.md`。
 
