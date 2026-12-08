@@ -45,6 +45,7 @@ AI 常见问题是只用熟悉的两三个组件，或者直接写大字页。�
 | --- | --- |
 | 一句结论、定义、金句 | `StitchPlate`；抛问题加 `watermark="?"` |
 | 按顺序讲 2–5 步 | `CameraFlight`（讲到哪步飞哪张）；步骤要逐个展开讲时用 `SubtopicCards` |
+| 3～5 个选项或要素，开始具体讲某一项 | `OptionSelectCard`，所讲项反黑，下方显示解释 |
 | 并列列举 3–5 个同类 | `GlassCard` 一排 |
 | 几项各有图标、序号、英文名 | `ChromeCard`（card 竖卡 / bar 横条） |
 | 比数值大小、排名 | `RankBars` |
@@ -78,3 +79,5 @@ AI 常见问题是只用熟悉的两三个组件，或者直接写大字页。�
 - 1920×1080 横屏或 1080×1920 竖屏，按用户要求；30fps；H.264 / AAC。
 - 不用 BGM；轻音效用 `Sfx` 默认音量。
 - 预览：`npx remotion studio src/index.ts --port=3123 --no-open`，在 Croli 内置浏览器打开给用户看。
+
+**用户确认的原卡例外**：`OptionSelectCard` 按其手册保留原浅灰底、黑白选项、布局和动画，只替换标题、3～5 个选项和下方解释，全部用粗体 MiSans；讲第几项选中第几项。对此卡不套用 FlowBg、橙色或其他标题字体，不加 logo、水印、额外小字。

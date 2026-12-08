@@ -167,3 +167,21 @@ import {AxisRescaleCard} from '../../../components/ui-kit/AxisRescaleCard';
 ```
 
 1920×1080、30fps、160 帧；默认数据为示意。调用与全部内容字段见 `library/ui-kit/README.md` 的 AxisRescaleCard 一节。复制 `library/fonts/misans/` 到项目 `public/fonts/misans/` 后，组件自动等待 MiSans 字体加载。
+
+## OptionSelectCard 要素单选展开 `UI-OptionSelectCard`
+
+**变化**：3～5 个选项全部出现 → 所讲项灰闪后反黑，其余在原位降淡 → 所讲项上移居中 → 下方显现具体解释。
+**用**：口播列举 3～5 个选项、原因或要素，再讲某一项。讲第几项就选中第几项，不只选第一项。**不用**：超过 5 项、同时多选、纯列举不展开或数值排名。
+**改写边界**：只替换原有标题、选项和下方文字，全部粗体 MiSans；数量、索引、触发帧按口播设置，末尾可加阅读停留。保留原灰底、黑白选项、布局、阴影、圆角和动画，不加 logo、水印、额外小字，不换新版模板。此卡是 FlowBg、橙色和全局字体规则的用户指定例外。
+
+```tsx
+import {OptionSelectCard} from '../../../components/ui-kit/OptionSelectCard';
+<OptionSelectCard
+  title="英伟达股价上涨有五个原因"
+  options={['时间', '地点', '人物', '环境', '政治']}
+  selectedIndex={0}
+  detail="时间点很关键： 财报发布后， 市场上调了 未来的增长预期。"
+/>
+```
+
+1920×1080、30fps、默认 240 帧；复制 `library/fonts/misans/` 到项目 `public/fonts/misans/`。`selectedIndex` 从 0 开始，`selectAt` 为说到该项的本地帧号；可复用此卡解释其他项。全部参数见 `library/ui-kit/README.md`，原版与用途规范见 `presets/shotcraft/cards/interaction/chip-grid-single-select-blackout.md`。

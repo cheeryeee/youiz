@@ -11,13 +11,33 @@ name: chip-grid-single-select-blackout
 
 | 项 | 内容 |
 | --- | --- |
-| 状态 | 待改 |
-| 我的名字 | |
-| 什么时候用（口播说到什么） | |
-| 不要用的情况 | |
-| 背景 | 浅色 FlowBg（不用黑底） |
-| 主色 | 橙 #F07A1A |
-| 我的改动 | |
+| 状态 | 已改 |
+| 我的名字 | 要素单选展开 · OptionSelectCard |
+| 什么时候用（口播说到什么） | 有 3～5 个选项、原因或要素；先展示全部要素，开始讲第几项就选中第几项，下方展示该项的具体内容 |
+| 不要用的情况 | 不需要展开的纯列举、超过 5 项、同时多选、数值排名或数据走势图 |
+| 背景 | 保留原版浅灰 #F1F1F3，不套用 FlowBg |
+| 主色 | 保留原版黑白选项，选中项黑底白字，其余降淡 |
+| 我的改动 | 只替换原标题、3～5 个选项和下方内容；中英文、数字统一粗体 MiSans；所讲项由 selectedIndex 指定，选中触发对齐口播；保留原布局、材质和动画，结尾可延长阅读停留 |
+
+## 用户确认规范
+
+1. 口播出现“有三个／四个／五个原因（选项、要素）”时，先展示所有选项。3 项一行、4 项按 3+1、5 项按原版 3+2 居中排布，不另外设计布局。
+2. 讲到“第一点／第二点／……”时，选中对应项：`selectedIndex` 从 0 开始。**第几项都可以选中，不固定为第一项。** 单帧灰闪后反黑、轻回弹，其他项在原位降淡，再收束。
+3. 下方显示当前项的具体解释，用原版下方内容区的逐组加深动画。解释来自口播；实例允许配一句演示文字，不顺手添加其他小字、结论、logo 或水印。
+4. **保留用户看到的旧版原卡**：浅灰背景、黑白选项、3+2 排列、原位置、间距、圆角、描边、阴影、灰闪、回弹、降淡、上移和逐词显现。不换成新版带品牌和大价格的结账海报，不加光标或勾选图标。
+5. 只替换标题、选项、下方解释并统一粗体 MiSans。数量限 3～5；选中索引和触发帧随口播设置，选中项收束到相同位置。结尾可加阅读停留，不拉慢原动画。
+6. 这是用户指定的原卡保留例外：不套用全局 FlowBg、橙色或其他标题字体。文案过长先精简，不靠改布局、缩字或添加说明层来容纳。
+
+### 已确认实例
+
+- 口播：“英伟达股价上涨有五个原因：时间、地点、人物、环境、政治。第一点，时间。”
+- 标题：英伟达股价上涨有五个原因。
+- 五项：时间、地点、人物、环境、政治；选中“时间”（`selectedIndex={0}`）。
+- 下方示例：“时间点很关键：财报发布后，市场上调了未来的增长预期。”这句话用于演示卡片，没有对应某次真实行情的数据结论。
+- [用户确认的预览](../../../../docs/gallery/clips/ui-optionselectcard.mp4) · [封面](../../../../docs/gallery/clips/ui-optionselectcard.jpg)。
+- 源码：`components/ui-kit/OptionSelectCard.tsx`，目录 ID：`UI-OptionSelectCard`，状态 `ready`。
+- 1920×1080、30fps，共 240 帧（8 秒）；前 165 帧保留原预览的动作，末尾增加阅读停留。
+- 参考源码：[video-shotcraft c05d484](https://github.com/vincentwei1021/video-shotcraft/blob/c05d484/demos/interaction/chip-grid-single-select-blackout/ChipGridSingleSelectBlackout.tsx)，Apache-2.0。下方上游原文说明的是后续新版，不能据此替换本节确认的旧版。
 
 上游预览：
 - [chip-grid-single-select-blackout](https://github.com/vincentwei1021/video-shotcraft/releases/download/gallery-media/chip-grid-single-select-blackout.mp4)

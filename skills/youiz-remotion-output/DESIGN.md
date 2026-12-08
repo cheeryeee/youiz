@@ -120,3 +120,7 @@
 - 每个动作是不是踩在一个真实的触发词上。
 - 落位后有没有停够 1 秒让人读完。
 - 相邻两句是不是换了组件。
+
+## 用户确认的原卡例外：OptionSelectCard
+
+用户已确认 `OptionSelectCard` 原版实例并授权入库。该组件保留浅灰 #F1F1F3 背景、黑白选项、原有布局、圆角、阴影和动效，全部文字使用粗体 MiSans，不套用本文件的 FlowBg、橙色和其他字体规定。只替换原标题、3～5 个选项和下方内容；所讲项与选中项一致，触发帧对齐口播，结尾可加阅读停留。不额外增加水印、logo 或解释小字。详见 `presets/shotcraft/cards/interaction/chip-grid-single-select-blackout.md` 的用户确认规范。

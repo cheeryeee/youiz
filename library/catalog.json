@@ -629,6 +629,35 @@
             "ui-kit",
             "general"
           ]
+        },
+        {
+          "id": "UI-OptionSelectCard",
+          "name": "要素单选展开：3～5 个选项，讲到哪项就选中哪项，下方展示具体解释",
+          "source": "components/ui-kit/OptionSelectCard.tsx",
+          "poster": "docs/gallery/clips/ui-optionselectcard.jpg",
+          "video": "docs/gallery/clips/ui-optionselectcard.mp4",
+          "external": false,
+          "duration": 8.0,
+          "fps": 30,
+          "frames": 240,
+          "sc": "list",
+          "layer": "content",
+          "useWhen": "口播列出 3～5 个选项、原因或要素后展开其中一项；讲第一项选第一项，讲第二项选第二项，下方展示该项的具体内容，选中时刻对齐口播。",
+          "basedOn": "presets/shotcraft/cards/interaction/chip-grid-single-select-blackout.md#用户确认规范",
+          "upstream": "https://github.com/vincentwei1021/video-shotcraft/blob/c05d484/demos/interaction/chip-grid-single-select-blackout/ChipGridSingleSelectBlackout.tsx",
+          "editPolicy": "只替换原标题、3～5 个选项和下方解释，粗体 MiSans；索引与触发帧按口播设置，末尾可加停留。保留原灰底、黑白选项、布局、阴影、圆角和全部动画，不套用 FlowBg，不加水印、logo 或额外解释小字。",
+          "tags": [
+            "要素",
+            "原因",
+            "选项",
+            "单选",
+            "逐项展开",
+            "口播",
+            "MiSans",
+            "ui-kit",
+            "general"
+          ],
+          "status": "ready"
         }
       ]
     },
@@ -1910,5 +1939,5 @@
     "general": "通用，两个方向均可使用"
   },
   "design": "skills/youiz-remotion-output/DESIGN.md",
-  "rule": "画面只能使用 status 为 ready 的组件，或在它们基础上改；reference 与 external 不能用于新片。背景只用浅色 FlowBg，不用黑底。设计规则见 skills/youiz-remotion-output/DESIGN.md，入口 skills/youiz-remotion-output/SKILL.md。 AxisRescaleCard 为用户确认的原卡例外：保留原浅灰底、白卡、琥珀色和粗体 MiSans，只改文字数字。"
+  "rule": "画面只能使用 status 为 ready 的组件，或在它们基础上改；reference 与 external 不能用于新片。背景只用浅色 FlowBg，不用黑底。设计规则见 skills/youiz-remotion-output/DESIGN.md，入口 skills/youiz-remotion-output/SKILL.md。 AxisRescaleCard 为用户确认的原卡例外：保留原浅灰底、白卡、琥珀色和粗体 MiSans，只改文字数字。 OptionSelectCard 为用户确认的原卡例外：3～5 个要素，讲到哪项就选中哪项并在下方解释；保留原灰底、黑白选项和粗体 MiSans。"
 }
