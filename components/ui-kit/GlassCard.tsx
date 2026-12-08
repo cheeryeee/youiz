@@ -48,7 +48,7 @@ export const GlassCard: React.FC<{
         ...style,
       }}
     >
-      <CardSfx cues={[{at: 0, action: 'pop' as const, sound: 'ui-tick'}]} />
+      <CardSfx cues={[{at: 0, action: 'pop' as const, sound: 'glass-tap'}]} />
       {/* 玻璃高光：左上斜向亮条 */}
       <div style={{ position: "absolute", inset: 0, background: "linear-gradient(150deg, rgba(255,255,255,0.28) 0%, transparent 38%)", pointerEvents: "none" }} />
       {/* 左侧图标圆 */}

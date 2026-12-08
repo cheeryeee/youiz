@@ -20,65 +20,74 @@
         {
           "frame": 10,
           "action": "pop",
-          "sound": "paper",
-          "volume": 0.045,
-          "decodedPeakDbfs": -32.64
+          "sound": "card-touch",
+          "volume": 0.035,
+          "audibleOffsetSeconds": 0.002646,
+          "decodedPeakDbfs": -32.54
         },
         {
           "frame": 15,
           "action": "pop",
-          "sound": "paper",
-          "volume": 0.045,
-          "decodedPeakDbfs": -35.7
+          "sound": "card-touch",
+          "volume": 0.035,
+          "audibleOffsetSeconds": 0.002646,
+          "decodedPeakDbfs": -34.32
         },
         {
           "frame": 19,
           "action": "pop",
-          "sound": "paper",
-          "volume": 0.045,
-          "decodedPeakDbfs": -35.93
+          "sound": "card-touch",
+          "volume": 0.035,
+          "audibleOffsetSeconds": 0.002646,
+          "decodedPeakDbfs": -35.1
         },
         {
           "frame": 23,
           "action": "pop",
-          "sound": "paper",
-          "volume": 0.045,
-          "decodedPeakDbfs": -36.0
+          "sound": "card-touch",
+          "volume": 0.035,
+          "audibleOffsetSeconds": 0.002646,
+          "decodedPeakDbfs": -35.14
         },
         {
           "frame": 27,
           "action": "pop",
-          "sound": "paper",
-          "volume": 0.045,
-          "decodedPeakDbfs": -35.96
+          "sound": "card-touch",
+          "volume": 0.035,
+          "audibleOffsetSeconds": 0.002646,
+          "decodedPeakDbfs": -35.31
         },
         {
           "frame": 31,
           "action": "pop",
-          "sound": "paper",
-          "volume": 0.045,
-          "decodedPeakDbfs": -35.98
+          "sound": "card-touch",
+          "volume": 0.035,
+          "audibleOffsetSeconds": 0.002646,
+          "decodedPeakDbfs": -35.08
         },
         {
           "frame": 35,
           "action": "pop",
-          "sound": "paper",
-          "volume": 0.045,
-          "decodedPeakDbfs": -35.91
+          "sound": "card-touch",
+          "volume": 0.035,
+          "audibleOffsetSeconds": 0.002646,
+          "decodedPeakDbfs": -35.1
         },
         {
           "frame": 39,
           "action": "pop",
-          "sound": "paper",
-          "volume": 0.045,
-          "decodedPeakDbfs": -36.22
+          "sound": "card-touch",
+          "volume": 0.035,
+          "audibleOffsetSeconds": 0.002646,
+          "decodedPeakDbfs": -35.14
         },
         {
           "frame": 44,
           "action": "pop",
-          "sound": "paper",
-          "volume": 0.045,
-          "decodedPeakDbfs": -36.19
+          "sound": "card-touch",
+          "volume": 0.035,
+          "audibleOffsetSeconds": 0.002646,
+          "decodedPeakDbfs": -35.21
         }
       ],
       "name": "网站展示",
@@ -94,28 +103,31 @@
       "frames": 156,
       "width": 1920,
       "height": 1080,
-      "peakDbfs": -37.98,
+      "peakDbfs": -35.15,
       "events": [
         {
           "frame": 0,
           "action": "pop",
           "sound": "text-tap",
           "volume": 0.035,
-          "decodedPeakDbfs": -38.33
+          "audibleOffsetSeconds": 0.002146,
+          "decodedPeakDbfs": -35.83
         },
         {
           "frame": 89,
           "action": "swipe",
           "sound": "text-air",
           "volume": 0.035,
-          "decodedPeakDbfs": -42.39
+          "audibleOffsetSeconds": 0.024292,
+          "decodedPeakDbfs": -41.71
         },
         {
           "frame": 109,
           "action": "pop",
           "sound": "text-tap",
           "volume": 0.035,
-          "decodedPeakDbfs": -37.98
+          "audibleOffsetSeconds": 0.002146,
+          "decodedPeakDbfs": -35.15
         }
       ],
       "name": "两句反差",
@@ -131,77 +143,87 @@
       "frames": 180,
       "width": 1920,
       "height": 1080,
-      "peakDbfs": -36.26,
+      "peakDbfs": -32.86,
       "events": [
         {
           "frame": 27,
           "action": "pop",
           "sound": "soft-card",
           "volume": 0.045,
-          "decodedPeakDbfs": -37.93
+          "audibleOffsetSeconds": 0.002771,
+          "decodedPeakDbfs": -35.1
         },
         {
           "frame": 29,
           "action": "pop",
           "sound": "soft-card",
           "volume": 0.045,
-          "decodedPeakDbfs": -38.39
+          "audibleOffsetSeconds": 0.002771,
+          "decodedPeakDbfs": -35.11
         },
         {
           "frame": 31,
           "action": "pop",
           "sound": "soft-card",
           "volume": 0.045,
-          "decodedPeakDbfs": -38.41
+          "audibleOffsetSeconds": 0.002771,
+          "decodedPeakDbfs": -35.05
         },
         {
           "frame": 33,
           "action": "pop",
           "sound": "soft-card",
           "volume": 0.045,
-          "decodedPeakDbfs": -38.39
+          "audibleOffsetSeconds": 0.002771,
+          "decodedPeakDbfs": -35.1
         },
         {
           "frame": 35,
           "action": "pop",
           "sound": "soft-card",
           "volume": 0.045,
-          "decodedPeakDbfs": -38.4
+          "audibleOffsetSeconds": 0.002771,
+          "decodedPeakDbfs": -35.1
         },
         {
           "frame": 48,
           "action": "merge",
-          "sound": "ui-tick",
+          "sound": "card-touch",
           "volume": 0.045,
-          "decodedPeakDbfs": -36.27
+          "audibleOffsetSeconds": 0.002646,
+          "decodedPeakDbfs": -32.97
         },
         {
           "frame": 69,
           "action": "merge",
-          "sound": "ui-tick",
+          "sound": "card-touch",
           "volume": 0.045,
-          "decodedPeakDbfs": -36.43
+          "audibleOffsetSeconds": 0.002646,
+          "decodedPeakDbfs": -32.93
         },
         {
           "frame": 90,
           "action": "merge",
-          "sound": "ui-tick",
+          "sound": "card-touch",
           "volume": 0.045,
-          "decodedPeakDbfs": -36.39
+          "audibleOffsetSeconds": 0.002646,
+          "decodedPeakDbfs": -32.96
         },
         {
           "frame": 111,
           "action": "merge",
-          "sound": "ui-tick",
+          "sound": "card-touch",
           "volume": 0.045,
-          "decodedPeakDbfs": -36.37
+          "audibleOffsetSeconds": 0.002646,
+          "decodedPeakDbfs": -32.88
         },
         {
           "frame": 132,
           "action": "merge",
-          "sound": "ui-tick",
+          "sound": "card-touch",
           "volume": 0.045,
-          "decodedPeakDbfs": -36.26
+          "audibleOffsetSeconds": 0.002646,
+          "decodedPeakDbfs": -32.86
         }
       ],
       "name": "五个步骤",
@@ -217,56 +239,63 @@
       "frames": 156,
       "width": 1920,
       "height": 1080,
-      "peakDbfs": -37.98,
+      "peakDbfs": -38.75,
       "events": [
         {
           "frame": 3,
           "action": "pop",
-          "sound": "text-tap",
+          "sound": "text-air",
           "volume": 0.035,
-          "decodedPeakDbfs": -37.98
+          "audibleOffsetSeconds": 0.024292,
+          "decodedPeakDbfs": -41.75
         },
         {
           "frame": 8,
           "action": "pop",
-          "sound": "text-tap",
+          "sound": "text-air",
           "volume": 0.035,
-          "decodedPeakDbfs": -38.18
+          "audibleOffsetSeconds": 0.024292,
+          "decodedPeakDbfs": -41.61
         },
         {
           "frame": 13,
           "action": "pop",
-          "sound": "text-tap",
+          "sound": "text-air",
           "volume": 0.035,
-          "decodedPeakDbfs": -37.98
+          "audibleOffsetSeconds": 0.024292,
+          "decodedPeakDbfs": -41.59
         },
         {
           "frame": 17,
           "action": "pop",
-          "sound": "text-tap",
+          "sound": "text-air",
           "volume": 0.035,
-          "decodedPeakDbfs": -38.03
+          "audibleOffsetSeconds": 0.024292,
+          "decodedPeakDbfs": -41.67
         },
         {
           "frame": 37,
           "action": "swipe",
           "sound": "text-air",
           "volume": 0.035,
-          "decodedPeakDbfs": -42.34
+          "audibleOffsetSeconds": 0.024292,
+          "decodedPeakDbfs": -41.67
         },
         {
           "frame": 71,
           "action": "swipe",
           "sound": "text-air",
           "volume": 0.035,
-          "decodedPeakDbfs": -42.14
+          "audibleOffsetSeconds": 0.024292,
+          "decodedPeakDbfs": -41.75
         },
         {
           "frame": 105,
           "action": "swipe",
           "sound": "text-air",
           "volume": 0.035,
-          "decodedPeakDbfs": -42.25
+          "audibleOffsetSeconds": 0.024292,
+          "decodedPeakDbfs": -41.68
         }
       ],
       "name": "固定句槽",
@@ -282,56 +311,63 @@
       "frames": 168,
       "width": 1920,
       "height": 1080,
-      "peakDbfs": -32.92,
+      "peakDbfs": -34.27,
       "events": [
         {
           "frame": 4,
           "action": "pop",
-          "sound": "ui-tick",
+          "sound": "soft-card",
           "volume": 0.045,
-          "decodedPeakDbfs": -36.36
+          "audibleOffsetSeconds": 0.002771,
+          "decodedPeakDbfs": -35.27
         },
         {
           "frame": 11,
           "action": "pop",
-          "sound": "ui-tick",
+          "sound": "soft-card",
           "volume": 0.045,
-          "decodedPeakDbfs": -36.64
+          "audibleOffsetSeconds": 0.002771,
+          "decodedPeakDbfs": -35.1
         },
         {
           "frame": 17,
           "action": "pop",
-          "sound": "ui-tick",
+          "sound": "soft-card",
           "volume": 0.045,
-          "decodedPeakDbfs": -36.37
+          "audibleOffsetSeconds": 0.002771,
+          "decodedPeakDbfs": -35.1
         },
         {
           "frame": 24,
           "action": "pop",
-          "sound": "ui-tick",
+          "sound": "soft-card",
           "volume": 0.045,
-          "decodedPeakDbfs": -36.38
+          "audibleOffsetSeconds": 0.002771,
+          "decodedPeakDbfs": -35.16
         },
         {
           "frame": 27,
           "action": "pop",
-          "sound": "ui-tick",
+          "sound": "soft-card",
           "volume": 0.045,
-          "decodedPeakDbfs": -36.64
+          "audibleOffsetSeconds": 0.002771,
+          "decodedPeakDbfs": -35.1
         },
         {
           "frame": 57,
           "action": "swipe",
-          "sound": "swipe",
+          "sound": "card-slide",
           "volume": 0.045,
-          "decodedPeakDbfs": -48.79
+          "audibleOffsetSeconds": 0.021229,
+          "decodedPeakDbfs": -43.82
         },
         {
           "frame": 124,
           "action": "merge",
           "sound": "soft-land",
           "volume": 0.045,
-          "decodedPeakDbfs": -37.73
+          "audibleOffsetSeconds": 0.003104,
+          "decodedPeakDbfs": -34.27
         }
       ],
       "name": "四要素合一",
@@ -347,84 +383,95 @@
       "frames": 150,
       "width": 1920,
       "height": 1080,
-      "peakDbfs": -30.42,
+      "peakDbfs": -34.79,
       "events": [
         {
           "frame": 2,
           "action": "pop",
-          "sound": "paper",
+          "sound": "card-touch",
           "volume": 0.025,
-          "decodedPeakDbfs": -41.21
+          "audibleOffsetSeconds": 0.002646,
+          "decodedPeakDbfs": -38.06
         },
         {
           "frame": 21,
           "action": "pop",
-          "sound": "paper",
+          "sound": "card-touch",
           "volume": 0.025,
-          "decodedPeakDbfs": -41.5
+          "audibleOffsetSeconds": 0.002646,
+          "decodedPeakDbfs": -38.08
         },
         {
           "frame": 33,
           "action": "pop",
-          "sound": "paper",
+          "sound": "card-touch",
           "volume": 0.025,
-          "decodedPeakDbfs": -41.35
+          "audibleOffsetSeconds": 0.002646,
+          "decodedPeakDbfs": -38.08
         },
         {
           "frame": 38,
           "action": "pop",
-          "sound": "paper",
-          "volume": 0.025,
-          "decodedPeakDbfs": -41.28
+          "sound": "card-touch",
+          "volume": 0.012,
+          "audibleOffsetSeconds": 0.002646,
+          "decodedPeakDbfs": -44.56
         },
         {
           "frame": 40,
           "action": "pop",
-          "sound": "paper",
-          "volume": 0.025,
-          "decodedPeakDbfs": -41.22
+          "sound": "card-touch",
+          "volume": 0.012,
+          "audibleOffsetSeconds": 0.002646,
+          "decodedPeakDbfs": -44.52
         },
         {
           "frame": 41,
           "action": "pop",
-          "sound": "paper",
-          "volume": 0.025,
-          "decodedPeakDbfs": -37.88
+          "sound": "card-touch",
+          "volume": 0.012,
+          "audibleOffsetSeconds": 0.002646,
+          "decodedPeakDbfs": -34.79
         },
         {
           "frame": 42,
           "action": "pop",
-          "sound": "paper",
-          "volume": 0.025,
-          "decodedPeakDbfs": -30.42
+          "sound": "card-touch",
+          "volume": 0.012,
+          "audibleOffsetSeconds": 0.002646,
+          "decodedPeakDbfs": -34.79
         },
         {
           "frame": 42,
           "action": "pop",
-          "sound": "paper",
-          "volume": 0.025,
-          "decodedPeakDbfs": -30.42
+          "sound": "card-touch",
+          "volume": 0.012,
+          "audibleOffsetSeconds": 0.002646,
+          "decodedPeakDbfs": -34.79
         },
         {
           "frame": 42,
           "action": "pop",
-          "sound": "paper",
-          "volume": 0.025,
-          "decodedPeakDbfs": -30.42
+          "sound": "card-touch",
+          "volume": 0.012,
+          "audibleOffsetSeconds": 0.002646,
+          "decodedPeakDbfs": -34.79
         },
         {
           "frame": 68,
           "action": "swipe",
-          "sound": "paper",
+          "sound": "card-slide",
           "volume": 0.025,
-          "decodedPeakDbfs": -41.27
+          "audibleOffsetSeconds": 0.021229,
+          "decodedPeakDbfs": -48.96
         },
         {
           "frame": 120,
           "action": "merge",
           "sound": "soft-land",
           "volume": 0.025,
-          "decodedPeakDbfs": -42.76
+          "audibleOffsetSeconds": 0.003104,
+          "decodedPeakDbfs": -39.39
         }
       ],
       "name": "名词配图卡",
@@ -440,42 +487,47 @@
       "frames": 168,
       "width": 1920,
       "height": 1080,
-      "peakDbfs": -32.97,
+      "peakDbfs": -33.23,
       "events": [
         {
           "frame": 0,
           "action": "pop",
-          "sound": "soft-card",
+          "sound": "card-touch",
           "volume": 0.045,
-          "decodedPeakDbfs": -38.63
+          "audibleOffsetSeconds": 0.002646,
+          "decodedPeakDbfs": -33.23
         },
         {
           "frame": 16,
           "action": "swipe",
-          "sound": "swipe",
+          "sound": "card-slide",
           "volume": 0.045,
-          "decodedPeakDbfs": -48.74
+          "audibleOffsetSeconds": 0.021229,
+          "decodedPeakDbfs": -43.7
         },
         {
           "frame": 58,
           "action": "swipe",
-          "sound": "swipe",
+          "sound": "card-slide",
           "volume": 0.045,
-          "decodedPeakDbfs": -48.8
+          "audibleOffsetSeconds": 0.021229,
+          "decodedPeakDbfs": -43.87
         },
         {
           "frame": 100,
           "action": "swipe",
-          "sound": "swipe",
+          "sound": "card-slide",
           "volume": 0.045,
-          "decodedPeakDbfs": -48.71
+          "audibleOffsetSeconds": 0.021229,
+          "decodedPeakDbfs": -43.9
         },
         {
           "frame": 142,
           "action": "swipe",
-          "sound": "swipe",
+          "sound": "card-slide",
           "volume": 0.045,
-          "decodedPeakDbfs": -48.8
+          "audibleOffsetSeconds": 0.021229,
+          "decodedPeakDbfs": -43.6
         }
       ],
       "name": "竖版例子列举",
@@ -491,35 +543,39 @@
       "frames": 165,
       "width": 1920,
       "height": 1080,
-      "peakDbfs": -36.34,
+      "peakDbfs": -34.06,
       "events": [
         {
           "frame": 0,
           "action": "pop",
           "sound": "text-tap",
           "volume": 0.035,
-          "decodedPeakDbfs": -38.33
+          "audibleOffsetSeconds": 0.002146,
+          "decodedPeakDbfs": -35.83
         },
         {
           "frame": 46,
           "action": "swipe",
-          "sound": "ui-tick",
+          "sound": "data-tick",
           "volume": 0.045,
-          "decodedPeakDbfs": -36.36
+          "audibleOffsetSeconds": 0.001125,
+          "decodedPeakDbfs": -38.58
         },
         {
           "frame": 70,
           "action": "pop",
-          "sound": "text-tap",
+          "sound": "data-tick",
           "volume": 0.035,
-          "decodedPeakDbfs": -38.21
+          "audibleOffsetSeconds": 0.001125,
+          "decodedPeakDbfs": -40.79
         },
         {
           "frame": 118,
           "action": "merge",
-          "sound": "ui-tick",
+          "sound": "data-land",
           "volume": 0.045,
-          "decodedPeakDbfs": -36.34
+          "audibleOffsetSeconds": 0.00275,
+          "decodedPeakDbfs": -34.06
         }
       ],
       "name": "涨跌波动",
@@ -535,35 +591,39 @@
       "frames": 180,
       "width": 1920,
       "height": 1080,
-      "peakDbfs": -36.19,
+      "peakDbfs": -33.23,
       "events": [
         {
           "frame": 0,
           "action": "pop",
-          "sound": "ui-tick",
+          "sound": "text-tap",
           "volume": 0.045,
-          "decodedPeakDbfs": -36.27
+          "audibleOffsetSeconds": 0.002146,
+          "decodedPeakDbfs": -33.67
         },
         {
           "frame": 28,
           "action": "swipe",
-          "sound": "paper",
+          "sound": "ui-tick",
           "volume": 0.045,
-          "decodedPeakDbfs": -36.21
+          "audibleOffsetSeconds": 0.000104,
+          "decodedPeakDbfs": -33.23
         },
         {
           "frame": 76,
           "action": "swipe",
-          "sound": "paper",
+          "sound": "ui-tick",
           "volume": 0.045,
-          "decodedPeakDbfs": -36.19
+          "audibleOffsetSeconds": 0.000104,
+          "decodedPeakDbfs": -33.23
         },
         {
           "frame": 112,
           "action": "merge",
-          "sound": "merge",
+          "sound": "data-land",
           "volume": 0.045,
-          "decodedPeakDbfs": -36.21
+          "audibleOffsetSeconds": 0.00275,
+          "decodedPeakDbfs": -34.23
         }
       ],
       "name": "不同数据",
@@ -579,35 +639,39 @@
       "frames": 160,
       "width": 1920,
       "height": 1080,
-      "peakDbfs": -32.97,
+      "peakDbfs": -34.23,
       "events": [
         {
           "frame": 0,
           "action": "pop",
-          "sound": "text-tap",
+          "sound": "text-air",
           "volume": 0.035,
-          "decodedPeakDbfs": -38.33
+          "audibleOffsetSeconds": 0.024292,
+          "decodedPeakDbfs": -41.77
         },
         {
           "frame": 48,
           "action": "swipe",
-          "sound": "swipe",
+          "sound": "sweep",
           "volume": 0.045,
-          "decodedPeakDbfs": -48.75
+          "audibleOffsetSeconds": 0.074125,
+          "decodedPeakDbfs": -45.92
         },
         {
           "frame": 78,
           "action": "swipe",
-          "sound": "swipe",
+          "sound": "sweep",
           "volume": 0.045,
-          "decodedPeakDbfs": -48.83
+          "audibleOffsetSeconds": 0.074125,
+          "decodedPeakDbfs": -45.87
         },
         {
           "frame": 108,
           "action": "merge",
-          "sound": "soft-land",
+          "sound": "data-land",
           "volume": 0.045,
-          "decodedPeakDbfs": -37.73
+          "audibleOffsetSeconds": 0.00275,
+          "decodedPeakDbfs": -34.23
         }
       ],
       "name": "突破预期",
@@ -623,56 +687,63 @@
       "frames": 240,
       "width": 1920,
       "height": 1080,
-      "peakDbfs": -36.34,
+      "peakDbfs": -33.31,
       "events": [
         {
           "frame": 8,
           "action": "pop",
           "sound": "soft-card",
           "volume": 0.045,
-          "decodedPeakDbfs": -37.7
+          "audibleOffsetSeconds": 0.002771,
+          "decodedPeakDbfs": -35.13
         },
         {
           "frame": 13,
           "action": "pop",
           "sound": "soft-card",
           "volume": 0.045,
-          "decodedPeakDbfs": -37.53
+          "audibleOffsetSeconds": 0.002771,
+          "decodedPeakDbfs": -35.1
         },
         {
           "frame": 17,
           "action": "pop",
           "sound": "soft-card",
           "volume": 0.045,
-          "decodedPeakDbfs": -37.54
+          "audibleOffsetSeconds": 0.002771,
+          "decodedPeakDbfs": -35.1
         },
         {
           "frame": 22,
           "action": "pop",
           "sound": "soft-card",
           "volume": 0.045,
-          "decodedPeakDbfs": -37.52
+          "audibleOffsetSeconds": 0.002771,
+          "decodedPeakDbfs": -35.13
         },
         {
           "frame": 27,
           "action": "pop",
           "sound": "soft-card",
           "volume": 0.045,
-          "decodedPeakDbfs": -37.93
+          "audibleOffsetSeconds": 0.002771,
+          "decodedPeakDbfs": -35.1
         },
         {
           "frame": 72,
           "action": "merge",
           "sound": "ui-tick",
           "volume": 0.045,
-          "decodedPeakDbfs": -36.34
+          "audibleOffsetSeconds": 0.000104,
+          "decodedPeakDbfs": -33.31
         },
         {
           "frame": 121,
           "action": "swipe",
           "sound": "text-air",
           "volume": 0.035,
-          "decodedPeakDbfs": -42.25
+          "audibleOffsetSeconds": 0.024292,
+          "decodedPeakDbfs": -41.71
         }
       ],
       "name": "要素选择",
@@ -688,28 +759,31 @@
       "frames": 300,
       "width": 1920,
       "height": 1080,
-      "peakDbfs": -32.82,
+      "peakDbfs": -34.13,
       "events": [
         {
           "frame": 0,
           "action": "pop",
-          "sound": "text-tap",
+          "sound": "text-air",
           "volume": 0.035,
-          "decodedPeakDbfs": -38.33
+          "audibleOffsetSeconds": 0.024292,
+          "decodedPeakDbfs": -41.77
         },
         {
           "frame": 105,
           "action": "swipe",
-          "sound": "swipe",
+          "sound": "sweep",
           "volume": 0.045,
-          "decodedPeakDbfs": -48.82
+          "audibleOffsetSeconds": 0.074125,
+          "decodedPeakDbfs": -46.12
         },
         {
           "frame": 175,
           "action": "merge",
-          "sound": "soft-land",
+          "sound": "data-land",
           "volume": 0.045,
-          "decodedPeakDbfs": -37.76
+          "audibleOffsetSeconds": 0.00275,
+          "decodedPeakDbfs": -34.13
         }
       ],
       "name": "圆形转场",
@@ -725,14 +799,15 @@
       "frames": 150,
       "width": 1920,
       "height": 1080,
-      "peakDbfs": -38.68,
+      "peakDbfs": -38.83,
       "events": [
         {
           "frame": 0,
           "action": "pop",
           "sound": "text-air",
           "volume": 0.035,
-          "decodedPeakDbfs": -42.62
+          "audibleOffsetSeconds": 0.024292,
+          "decodedPeakDbfs": -41.77
         }
       ],
       "name": "MiSans 标题",
@@ -742,83 +817,93 @@
       "profile": "cloner-depth-echo",
       "videoSha256": "8dc9d92d6660eadd30c04c65a43d0d4df2df0d7bbe1342550e5229d287624723",
       "nativeAudioPreserved": false,
-      "nativePeakDbfs": -24.48,
+      "nativePeakDbfs": -40.78,
       "pictureUnchanged": true,
       "fps": 30.0,
       "frames": 138,
       "width": 1920,
       "height": 1080,
-      "peakDbfs": -40.78,
+      "peakDbfs": -36.88,
       "events": [
         {
           "frame": 0,
           "action": "pop",
-          "sound": "pop",
+          "sound": "card-touch",
           "volume": 0.025,
-          "decodedPeakDbfs": -41.98
+          "audibleOffsetSeconds": 0.002646,
+          "decodedPeakDbfs": -38.34
         },
         {
           "frame": 24,
           "action": "pop",
-          "sound": "pop",
+          "sound": "soft-card",
           "volume": 0.025,
-          "decodedPeakDbfs": -41.99
+          "audibleOffsetSeconds": 0.002771,
+          "decodedPeakDbfs": -40.35
         },
         {
           "frame": 26,
           "action": "pop",
-          "sound": "pop",
+          "sound": "soft-card",
           "volume": 0.025,
-          "decodedPeakDbfs": -41.56
+          "audibleOffsetSeconds": 0.002771,
+          "decodedPeakDbfs": -40.22
         },
         {
           "frame": 28,
           "action": "pop",
-          "sound": "pop",
+          "sound": "soft-card",
           "volume": 0.025,
-          "decodedPeakDbfs": -41.49
+          "audibleOffsetSeconds": 0.002771,
+          "decodedPeakDbfs": -40.18
         },
         {
           "frame": 31,
           "action": "pop",
-          "sound": "pop",
+          "sound": "soft-card",
           "volume": 0.025,
-          "decodedPeakDbfs": -40.78
+          "audibleOffsetSeconds": 0.002771,
+          "decodedPeakDbfs": -40.21
         },
         {
           "frame": 33,
           "action": "pop",
-          "sound": "pop",
+          "sound": "soft-card",
           "volume": 0.025,
-          "decodedPeakDbfs": -41.5
+          "audibleOffsetSeconds": 0.002771,
+          "decodedPeakDbfs": -40.21
         },
         {
           "frame": 35,
           "action": "pop",
-          "sound": "pop",
+          "sound": "soft-card",
           "volume": 0.025,
-          "decodedPeakDbfs": -41.54
+          "audibleOffsetSeconds": 0.002771,
+          "decodedPeakDbfs": -40.21
         },
         {
           "frame": 37,
           "action": "pop",
-          "sound": "pop",
+          "sound": "soft-card",
           "volume": 0.025,
-          "decodedPeakDbfs": -41.53
+          "audibleOffsetSeconds": 0.002771,
+          "decodedPeakDbfs": -40.15
         },
         {
           "frame": 76,
           "action": "swipe",
-          "sound": "paper",
+          "sound": "gather",
           "volume": 0.025,
-          "decodedPeakDbfs": -40.79
+          "audibleOffsetSeconds": 0.179792,
+          "decodedPeakDbfs": -53.2
         },
         {
           "frame": 86,
           "action": "merge",
           "sound": "soft-land",
           "volume": 0.025,
-          "decodedPeakDbfs": -42.85
+          "audibleOffsetSeconds": 0.003104,
+          "decodedPeakDbfs": -36.88
         }
       ],
       "name": "Claude 八种用法",
@@ -826,21 +911,33 @@
       "replacedGeneratedEffectsOnly": true
     }
   ],
-  "nativeAudit": {
-    "website": "Original audio retained at unity; original frames 6/58/130 not duplicated",
-    "upstreamReferences": "axis/circle audio silent; option/cloner no audio stream",
-    "replacement": "Only previous generated cloner effects rebuilt; no native audio replaced"
-  },
   "preservationChecks": {
-    "nativeOnsetCorrelation": 0.9831407573405856,
+    "nativeOnsetCorrelation": 0.9831419316145085,
     "unknownAudibleSourceDefaultByteIdentical": true,
-    "distinctSampleHashes": 9
+    "distinctSampleHashes": 16
   },
   "componentChecks": {
     "typescript": "passed",
     "dynamicTriggers": "passed",
     "nestedNoDuplicate": true,
     "nativeOwnedAddsSilence": true,
-    "narrationDuckingAmplitudeRatio": 0.35002848505973816
+    "narrationDuckingAmplitudeRatio": 0.34998929500579834
+  },
+  "downloadedSourceChecks": {
+    "totalPreparedSounds": 16,
+    "distinctPreparedHashes": 16,
+    "sha256Verified": true,
+    "wyzowlPinnedRevision": "92780e7ab0cdfb557497a988089c47f46e8c7412",
+    "counts": {
+      "WyzowlCC0": 13,
+      "KenneyCC0": 1,
+      "MixkitRetained": 2
+    },
+    "generatedLocally": false,
+    "gatherSyncSeconds": 0.336
+  },
+  "nativeAudit": {
+    "website": "Original audio retained at unity; original frames 6/58/130 not duplicated",
+    "replacement": "Only our previously generated cloner effects rebuilt from the picture stream; no native audio replaced"
   }
 }

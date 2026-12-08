@@ -6,7 +6,7 @@ import profiles from '../../library/sfx/card-cues.json';
 import {SFX_MAX_VOLUME} from './Sfx';
 
 export type CardSoundAction = 'pop' | 'swipe' | 'merge';
-export type CardSoundId = 'pop' | 'swipe' | 'merge' | 'text-tap' | 'text-air' | 'paper' | 'soft-card' | 'ui-tick' | 'soft-land';
+export type CardSoundId = 'pop' | 'swipe' | 'merge' | 'text-tap' | 'text-air' | 'paper' | 'soft-card' | 'ui-tick' | 'soft-land' | 'card-slide' | 'card-touch' | 'glass-tap' | 'data-tick' | 'data-land' | 'gather' | 'sweep';
 export interface CardSoundCue {
   sound?: CardSoundId;
   /** Local frame in the owning scene. */
