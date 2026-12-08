@@ -8,11 +8,12 @@
 
 ---
 
-## FlowBg 浅色流动底 `UI-FlowBg`
+## FlowBg 黑底微弱渐变 `UI-FlowBg`
 
-**变化**：无，底层氛围。四团浅色色块缓慢漂移。
-**用**：每一个画面的最底层。
-**不用**：没有不用的情况；不要换成黑底、灰底、纯白底。
+**变化**：非常微弱的橙色、红色渐变缓慢变化，低透明度、高模糊、大范围扩散，整体保持黑色。默认右上橙色层约 8% 不透明度、270px 模糊，左下红色层约 5% 不透明度、342px 模糊（1080p），没有清晰边缘。
+底色略偏蓝 `#080B12`。模糊光层按宽高各 1/10 的画布缓存，再以位移保持漂移；只在尺寸或 blur 变化时重绘，文字不降分辨率。保留 blur、opacity 和视频模糊底。用户已确认此版为唯一通用背景，旧背景实现与用法已移除。
+**用**：标题和一般画面的默认底；默认 `theme="dark"`。
+**不用**：用户已确认原背景的卡片继续用自身背景。不得恢复旧浅色彩色流动底或纯橙渐变。
 
 ```tsx
 <AbsoluteFill><FlowBg /> {/* 其他层 */}</AbsoluteFill>
@@ -26,7 +27,7 @@
 **不用**：一章里不换色；相邻章节不同色；风险、转折章用 `red`。
 
 ```tsx
-<ChapterTitle title="为什么自己做" subtitle="Why do it yourself" color="teal" width={520} />
+<ChapterTitle title="为什么自己做" color="teal" width={520} />
 ```
 
 ## GlassCard 玻璃类别卡 `UI-GlassCard`
@@ -102,24 +103,31 @@
   overviewAt={f(t.zongjie)} overviewTitle="三步做完一条视频" />
 ```
 
-## AccentTitle 大标题加英文点缀 `UI-AccentTitle`
+## AccentTitle 大号 MiSans 标题 `UI-AccentTitle`
 
-**变化**：中文大字出现，英文小字随后拉开字距。
-**用**：开场标题、章节大字。`placement="below"` 英文在下，`"side"` 英文在右侧竖排。
-**不用**：只有标题、没有任何其他层的整屏（那就是纯大字页）——至少要有 FlowBg 和一块内容或 BackdropTitle。
+**变化**：一行大号粗体 MiSans 淡入并轻微上移。重要名词黄色，其余白色。
+**用**：开场标题、章节大字、核心标题。比如“Codex 全流程使用教学”中只将 Codex 标黄。默认搭配黑底微弱渐变，可只呈现标题，不必加卡片填空。
+**不用**：不再添加下方英文、侧边英文、解释小字或水印；不将此样式强行套进已确认的原卡。
 
 ```tsx
-<AccentTitle title="把想法做成作品" accent="FROM IDEA" size={132} font="heading" placement="below" color="#1d1d22" accentColor="#F07A1A" align="center" />
+<AbsoluteFill>
+  <FlowBg />
+  <AbsoluteFill style={{ justifyContent: 'center', alignItems: 'center', padding: 160 }}>
+    <AccentTitle title="Codex 全流程使用教学" highlight="Codex" size={148} />
+  </AbsoluteFill>
+</AbsoluteFill>
 ```
+
+`highlight` 接收最重要的名词字符串（也支持字符串数组）；不提供时全白。中英文均用粗体 MiSans，字号 1080p 下建议 132–160。`align` 可为 `center` 或 `left`，`animate={false}` 可关闭入场。旧 `accent`、`font`、`placement`、`accentColor` 仅兼容历史调用，不再控制字体或渲染装饰英文。`ChapterTitle.subtitle` 也不再必填，仅在用户明确提供该行内容时使用。
 
 ## BackdropTitle 标题垫底 `UI-BackdropTitle`
 
 **变化**：当前标题放大铺满，6–10% 透明度垫在内容后面。
-**用**：连续几句都在讲同一个标题下的内容。在浅底上用墨色 `color="#1d1d22"`。
+**用**：连续几句都在讲同一个标题下的内容。黑底上用默认白色低透明度；旧浅底场景才用墨色。
 **不用**：内容本身已经很满。
 
 ```tsx
-<BackdropTitle text="开始创作" opacity={0.1} color="#1d1d22" />
+<BackdropTitle text="开始创作" opacity={0.08} />
 ```
 
 ## RecedeStack 退后叠层 `UI-RecedeStack`

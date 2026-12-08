@@ -6,7 +6,7 @@
 
 ## 1. 这是什么库
 
-柚子 youiz 是一套口播视频组件库：每个组件是一个 Remotion React 组件，统一浅色流动背景、统一字体和配色，按口播里的触发词出场。
+柚子 youiz 是一套口播视频组件库：每个组件是一个 Remotion React 组件。默认黑底微弱渐变，标题用大号粗体 MiSans、白字配黄色重要名词，不添加英文装饰；原卡保留自身风格，按口播里的触发词出场。
 
 - 仓库：https://github.com/cheeryeee/youiz （公开，`main` 分支）
 - 组件目录（事实源）：https://raw.githubusercontent.com/cheeryeee/youiz/main/library/catalog.json
@@ -18,9 +18,9 @@
 ## 2. 硬规则
 
 1. **画面只能用 `status: "ready"` 的组件。** `reference`（REF4-*、shotcraft 卡）只是参考，`external`（Fred 的组件）不用。
-2. **背景只用浅色流动渐变（FlowBg），不用黑底、深灰底、纯白平底。** 深色只出现在卡片里。
-3. **主色橙 `#F07A1A`**（深色卡上用 `#FFC48A`），墨色 `#1d1d22`。一屏只有一处橙色重点。
-4. 字体：大标题玄宗体、标题/卡片阿里妈妈数黑体、字幕得意黑、英文 HarmonyOS Sans。不要换字体，不要用系统默认字体做标题。
+2. **通用背景只使用 FlowBg 当前确认版：偏蓝黑底 `#080B12` 加极淡橙红渐变，低透明度、高模糊、大范围扩散。** 旧浅色彩色流动底和纯橙渐变已移除；用户确认的原卡保留原背景、布局和动画，不强制换底。
+3. **独立标题白字 `#F5F5F3`，重要名词黄 `#E9B94F`。** 如“Codex 全流程使用教学”中只将 Codex 标黄。原卡内部配色不随之修改。
+4. 标题用大号粗体 MiSans，中英文同用 MiSans；字幕得意黑。不添加英文装饰小字、副标题、解释、logo 或水印，不用系统回退字体代替真实字体文件。
 5. **不要自己写卡片、自己调颜色、自己写阴影或渐变**去替代已有组件。没有合适的就报告缺口。
 6. 每个动作必须挂在一个口播触发词上；落位后至少停 1 秒。
 7. 相邻两句不用同一个组件，同一组件全片不超过 3 次。
@@ -38,10 +38,10 @@
 | UI-RankBars | 几个对象比数值大小、排名 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-rankbars.mp4 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-rankbars.jpg |
 | UI-ChapterTitle | 进入新章节，一章一色，常驻左上 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-chaptertitle.mp4 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-chaptertitle.jpg |
 | UI-CameraFlight | 按顺序讲 2–5 步，讲到哪步飞哪张 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-cameraflight.mp4 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-cameraflight.jpg |
-| UI-AccentTitle | 页面上的大标题 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-accenttitle.mp4 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-accenttitle.jpg |
+| UI-AccentTitle | 大号粗体 MiSans 标题，白字配黄色重要名词，无英文小字 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-accenttitle.mp4 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-accenttitle.jpg |
 | UI-BackdropTitle | 标题放大当背景，讲这个标题下的细节时用 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-backdroptitle.mp4 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-backdroptitle.jpg |
 | UI-RecedeStack | 新内容盖上来，上一句压暗退后 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-recedestack.mp4 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-recedestack.jpg |
-| UI-FlowBg | 所有画面的底，浅色流动渐变 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-flowbg.mp4 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-flowbg.jpg |
+| UI-FlowBg | 默认黑色微弱渐变，原卡保留各自背景 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-flowbg.mp4 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-flowbg.jpg |
 | CURSOR-SITE | 整片案例，说明多场景怎么串 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/zhijian-cursor.mp4 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/zhijian-cursor.jpg |
 
 所有视频都是 1920×1080、无音轨、可直接在网页里循环播放。
@@ -52,13 +52,13 @@
 - 每张卡：标题 `name`、封面 `poster`、视频 `video`、时长 `duration`、标签 `tags`、分类。
 - 视频用 `<video muted loop playsinline preload="none" poster="封面">`；鼠标悬停或滚进视口时播放，离开暂停；不要一打开就加载全部视频。
 - 卡片 16:9，不裁切。
-- **页面本身也照库的风格做**：浅色流动底（可以 CSS 复刻：`linear-gradient(135deg,#EDEFF5,#F4EFE8 55%,#EAEFF4)` 加几团模糊色块）、深色卡片放在浅底上、橙色 `#F07A1A` 只做强调。不要黑底、不要紫色渐变、不要玻璃拟态以外的装饰。
-- 字体：标题用得意黑或思源黑体粗体，正文用系统黑体；不要用衬线字体做中文标题。
+- **页面本身也照库的风格做**：偏蓝黑色底加非常微弱的橙色、红色渐变，低透明度、高模糊、大范围扩散；标题白色配黄色重要名词。不新增英文装饰、强彩色渐变或其他装饰。视频中的原卡保留其本来背景。
+- 字体：标题用粗体 MiSans，英文同用 MiSans；不要用衬线字体做标题。
 
 ## 5. 常见错误
 
 - 把 `REF4-*` 当组件做进页面或视频——它们没有源码。
-- 用黑底展示视频。
+- 为标题自动添加英文装饰小字，或把原卡强制改成统一黑底。
 - 自己设计一套卡片样式去装视频。
 - 视频全部自动播放、同时加载。
 - 把卡片做成正方形或 4:3 裁掉画面。

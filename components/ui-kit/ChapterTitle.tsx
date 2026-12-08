@@ -2,7 +2,7 @@ import React from "react";
 import { Img, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { FONTS } from "./fonts";
 
-// 章节标题卡：斜切发光底板 + 上中文大字 + 下英文小字（规范见 library/ui-kit/README.md）
+// 章节标题卡：保留斜切发光底板，标题用粗体 MiSans，不自动添加英文小字。
 // 使用前把 library/ui-kit/chapter-title/*.png 复制到 Remotion 项目的 public/ui-kit/chapter-title/
 
 type Plate = { file: string; w: number; bbox: [number, number, number, number] };
@@ -16,7 +16,7 @@ export const CHAPTER_PLATES: Record<"teal" | "red" | "blue", Plate> = {
 
 interface ChapterTitleProps {
   title: string; // 中文，建议 2–8 字
-  subtitle: string; // 英文意译，自动转大写
+  subtitle?: string; // 仅在用户明确提供这一行内容时传入；不自动补英文意译
   color?: keyof typeof CHAPTER_PLATES;
   width?: number; // 底板宽度（px），高度按底板比例
   animate?: boolean; // 从左滑入
@@ -61,9 +61,9 @@ export const ChapterTitle: React.FC<ChapterTitleProps> = ({
         <div style={{ fontFamily: FONTS.heading, fontSize: titleSize, fontWeight: 900, lineHeight: 1, letterSpacing: titleSize * 0.08, whiteSpace: "nowrap" }}>
           {title}
         </div>
-        <div style={{ fontFamily: FONTS.accent, fontSize: height * 0.085, fontWeight: 300, letterSpacing: height * 0.03, whiteSpace: "nowrap", opacity: 0.92 }}>
-          {subtitle.toUpperCase()}
-        </div>
+        {subtitle && <div style={{ fontFamily: FONTS.accent, fontSize: height * 0.085, fontWeight: 900, letterSpacing: height * 0.03, whiteSpace: "nowrap", opacity: 0.92 }}>
+          {subtitle}
+        </div>}
       </div>
     </div>
   );

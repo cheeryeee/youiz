@@ -138,23 +138,24 @@
         },
         {
           "id": "UI-AccentTitle",
-          "name": "大标题 + 英文点缀：中文大字，英文小字下置或右侧竖排",
+          "name": "大号粗体 MiSans 标题：白字配黄色重要名词，无英文小字",
           "source": "components/ui-kit/AccentTitle.tsx",
           "poster": "docs/gallery/clips/ui-accenttitle.jpg",
           "external": false,
           "sc": "title",
           "layer": "content",
-          "useWhen": "章节或观点的大标题，需要一点英文装饰时；placement=below 下置，side 右侧竖排",
+          "useWhen": "开场、章节或观点的大标题；例如“Codex 全流程使用教学”中 Codex 标黄，其余白色；搭配黑色微弱渐变，不添加英文装饰或解释小字",
           "tags": [
             "标题",
-            "大字",
-            "英文点缀",
+            "MiSans",
+            "关键词",
             "ui-kit",
             "general"
           ],
           "video": "docs/gallery/clips/ui-accenttitle.mp4",
-          "duration": 7.0,
-          "status": "ready"
+          "duration": 5.0,
+          "status": "ready",
+          "editPolicy": "只替换标题和重要名词 highlight，按画面设置大字号和对齐。中英文固定粗体 MiSans，白字配黄色名词；不添加英文小字、logo、水印或额外解释。旧 accent/font/placement/accentColor 仅兼容调用，不再控制装饰英文或字体。"
         }
       ]
     },
@@ -957,13 +958,13 @@
       "components": [
         {
           "id": "UI-ChapterTitle",
-          "name": "章节标题卡：斜切发光底板 + 上中文下英文（青/红/蓝）",
+          "name": "章节标题卡：原斜切底板 + 粗体 MiSans 标题（青/红/蓝）",
           "source": "components/ui-kit/ChapterTitle.tsx",
           "poster": "docs/gallery/clips/ui-chaptertitle.jpg",
           "external": false,
           "sc": "chapter",
           "layer": "overlay",
-          "useWhen": "进入新章节时挂在左上角并整章常驻；一章一色，风险/转折章用红",
+          "useWhen": "进入新章节时挂在左上角并整章常驻；一章一色，风险/转折章用红；标题用粗体 MiSans，不自动补英文小字；subtitle 可选，仅使用用户明确提供的第二行内容",
           "tags": [
             "章节",
             "标题",
@@ -1865,7 +1866,7 @@
       "id": "BG",
       "name": "背景",
       "nameEn": "Background",
-      "description": "B-roll 后面的底层：浅色流动底、标题放大、退后叠层。选择规则见 skills/youiz-remotion-output/references/component-guide.md 第 3 节",
+      "description": "B-roll 后面的底层：偏蓝黑底极淡橙红渐变、标题放大、退后叠层。旧通用背景已移除；选择规则见 skills/youiz-remotion-output/references/component-guide.md 第 3 节",
       "use": [
         "background",
         "context"
@@ -1873,13 +1874,13 @@
       "components": [
         {
           "id": "UI-FlowBg",
-          "name": "浅色流动渐变底：柔和色块漂移+模糊，可叠模糊视频",
+          "name": "偏蓝黑底微弱橙红渐变：低透明度、高模糊、大范围扩散",
           "source": "components/ui-kit/FlowBg.tsx",
           "poster": "docs/gallery/clips/ui-flowbg.jpg",
           "external": false,
           "sc": "background",
           "layer": "base",
-          "useWhen": "B-roll 默认底（只用浅色，不用黑底）；可传 video 当模糊底",
+          "useWhen": "一般画面和标题的唯一通用背景：偏蓝黑底 #080B12 搭配非常微弱的橙色、红色渐变，低透明度、高模糊、大范围扩散。旧通用背景已移除；用户确认的原卡保留各自背景",
           "tags": [
             "背景",
             "流动",
@@ -1969,5 +1970,5 @@
     "general": "通用，两个方向均可使用"
   },
   "design": "skills/youiz-remotion-output/DESIGN.md",
-  "rule": "画面只能使用 status 为 ready 的组件，或在它们基础上改；reference 与 external 不能用于新片。背景只用浅色 FlowBg，不用黑底。设计规则见 skills/youiz-remotion-output/DESIGN.md，入口 skills/youiz-remotion-output/SKILL.md。 AxisRescaleCard 为用户确认的原卡例外：保留原浅灰底、白卡、琥珀色和粗体 MiSans，只改文字数字。 OptionSelectCard 为用户确认的原卡例外：3～5 个要素，讲到哪项就选中哪项并在下方解释；保留原灰底、黑白选项和粗体 MiSans。 CircleIrisTransition 为用户确认的转场原卡例外：保留浅灰列表页到深灰指标页的原布局、配色和同心圆动画，文字用粗体 MiSans。"
+  "rule": "画面只能使用 status 为 ready 的组件，或在它们基础上改；reference 与 external 不能用于新片。标题用大号粗体 MiSans，重要名词黄色、其余白色，不添加英文装饰小字；背景通常为 FlowBg 默认黑色加微弱渐变。用户确认的原卡保留自身背景、配色、布局和动画。设计规则见 skills/youiz-remotion-output/DESIGN.md，入口 skills/youiz-remotion-output/SKILL.md。 AxisRescaleCard 为用户确认的原卡例外：保留原浅灰底、白卡、琥珀色和粗体 MiSans，只改文字数字。 OptionSelectCard 为用户确认的原卡例外：3～5 个要素，讲到哪项就选中哪项并在下方解释；保留原灰底、黑白选项和粗体 MiSans。 CircleIrisTransition 为用户确认的转场原卡例外：保留浅灰列表页到深灰指标页的原布局、配色和同心圆动画，文字用粗体 MiSans。"
 }
