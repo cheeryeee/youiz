@@ -150,7 +150,7 @@ const CircleIrisContent: React.FC<Omit<CircleIrisTransitionProps, 'fontSrc'>> = 
 
   return (
     <div style={{ width: 1920, height: 1080, position: 'relative', overflow: 'hidden', background: G.bg }}>
-      <CardSfx cues={[{at: 0, action: 'pop' as const, sound: 'text-tap'}, {at: transitionAt, action: 'swipe' as const, sound: 'swipe'}, {at: transitionAt + 70, action: 'merge' as const, sound: 'soft-land'}]} />
+      <CardSfx cues={[{at: 0, action: 'pop' as const, sound: 'text-tap'}, {at: transitionAt, action: 'swipe' as const, sound: 'sweep'}, {at: transitionAt + 70, action: 'merge' as const, sound: 'data-land'}]} />
       {/* ===== 景 A:列表面板 ===== */}
       <ListPage title={title} badge={badge} rows={rows} />
       {/* 白色补丁盖住 fixture 自带的圆角方块,再叠真正的圆形头像 */}

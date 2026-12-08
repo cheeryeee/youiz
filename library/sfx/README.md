@@ -5,7 +5,7 @@
 - card-cues.json 每个动作指定 sound，action 只表示动作种类。保留每张弹出和最终合拢的落点；密集事件用更轻增益，避免叠加变响。
 - 新增效果默认增益约 0.025～0.045，CardSfx 上限 0.08；这些参数不是“低于人声”的保证。成片必须按实际口播校准：活跃语音期间音效响度至少低 12 dB，必要时进一步降低并使用 CardSfxNarration 的 ducking；合成后试听，确保人声始终清晰。无口播预览不得宣称已验证相对人声音量。
 - 离线混音默认完整保留有声音轨；只有显式 --add-to-native 才能在保留原立体声/口播的基础上补已确认缺失的点。--replace-audio 只可用于已核实为本工具生成的旧效果轨，禁止对原生音效或人声使用。
-- samples 中三个录制音效来自 Mixkit；另六种 text-tap/text-air/paper/soft-card/ui-tick/soft-land 为 prepare_card_sfx.py 中可复现的原创合成音色。不得把合成音色标为网上下载。
+- 音效优先从现成网站/开源库挑选，禁止临时自行合成后代替素材检索。本轮 16 种分别来自 Wyzowl SFX Kit、Kenney Interface Sounds 和 Mixkit；来源、原文件 SHA256、许可和适用动作见 library/sfx/card-sources.json。Wyzowl 上游本身为代码合成音效，明确标注，不冒充实录。
 
 # 音效 `library/sfx/`
 
@@ -13,7 +13,7 @@
 
 新卡片统一使用 `components/ui-kit/CardSfx.tsx`。原有 24 款 `Sfx.tsx` 音色仍可用于非重复的强调动作。
 
-**音效文件不在仓库里。** Mixkit 的许可不允许把音效作为素材库再分发，而本仓库是公开的，所以仓库只放规范、组件和处理脚本，`*.wav` 被 `.gitignore` 忽略。每台电脑第一次用时按第 6 节在本地生成一次。
+**按素材许可分别保存。** Mixkit 文件不随公开仓库分发，只保留下载来源与处理脚本。Wyzowl 和 Kenney 的 CC0 已选原文件保存在 `cc0-source/`，附原许可。首次使用运行 `prepare_card_sfx.py`，校验来源并准备文件，不临时合成声音。
 
 **总原则：音效只是点缀，声音很小，任何时候都不能比人声大。** 观众应该是"感觉到"音效，而不是"听到"音效。
 
@@ -113,7 +113,7 @@ pip install av numpy
 python scripts/prepare_card_sfx.py --output /path/to/remotion-project/public/sfx
 ```
 
-脚本从 `card-sources.json` 的在线来源下载、裁音头、淡出、统一到 48kHz；生成 `card-pop.wav`、`card-swipe.wav`、`card-merge.wav` 以及处理报告。独立音频不提交公开仓库。默认 volume 为 pop=0.045、swipe=0.035、merge=0.045，新增效果上限 0.08，另生成六种语义音色。
+脚本从 `card-sources.json` 的在线来源下载、裁音头、淡出、统一到 48kHz；生成 `card-pop.wav`、`card-swipe.wav`、`card-merge.wav` 以及处理报告。Mixkit 独立音频不提交公开仓库；CC0 已选原文件连同许可保存。默认 volume 为 pop=0.045、swipe=0.035、merge=0.045，新增效果上限 0.08，按来源表准备全部 16 种下载音效，不再临时合成。
 
 ```tsx
 import {CardSfx, ApprovedCardSfx} from './components/ui-kit/CardSfx';

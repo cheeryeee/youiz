@@ -1,6 +1,6 @@
 {
-  "license": "https://mixkit.co/license/#sfxFree",
-  "distribution": "Download locally for use in composed videos. Do not redistribute standalone samples or put them in public template source archives.",
+  "license": "Per-sample: CC0-1.0 (Wyzowl/Kenney) or Mixkit SFX Free (two legacy sounds)",
+  "distribution": "CC0 originals are vendored with their licenses; Mixkit samples are downloaded locally and only distributed within composed video.",
   "sampleRate": 48000,
   "samples": {
     "pop": {
@@ -8,33 +8,435 @@
       "page": "https://mixkit.co/free-sound-effects/pop/",
       "url": "https://assets.mixkit.co/active_storage/sfx/3005/3005-preview.mp3",
       "maxSeconds": 0.2,
-      "fadeSeconds": 0.025
+      "fadeSeconds": 0.025,
+      "license": "Mixkit SFX Free",
+      "licenseUrl": "https://mixkit.co/license/#sfxFree",
+      "provenance": "Existing online-source effect",
+      "sourceSha256": "966bc3f7f2d8c19570f8826562b987f4d701854c1b63b98aba2f2c86178022b0"
     },
     "merge": {
       "name": "Cool interface click tone",
       "page": "https://mixkit.co/free-sound-effects/interface/",
       "url": "https://assets.mixkit.co/active_storage/sfx/2568/2568-preview.mp3",
       "maxSeconds": 0.22,
-      "fadeSeconds": 0.035
+      "fadeSeconds": 0.035,
+      "license": "Mixkit SFX Free",
+      "licenseUrl": "https://mixkit.co/license/#sfxFree",
+      "provenance": "Existing online-source effect",
+      "sourceSha256": "1b41ec99c2791eb1d292e0f1b09355a3cf0c184db42458d34cd041e249951e4b"
     },
     "swipe": {
-      "name": "Cinematic whoosh fast transition",
-      "page": "https://mixkit.co/free-sound-effects/whoosh/",
-      "url": "https://assets.mixkit.co/active_storage/sfx/1492/1492-preview.mp3",
-      "maxSeconds": 0.55,
-      "fadeSeconds": 0.12
+      "name": "Whoosh, fast and soft",
+      "page": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-fast-soft.wav",
+      "url": "https://raw.githubusercontent.com/wyzowl/sfx-kit/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-fast-soft.wav",
+      "localSource": "library/sfx/cc0-source/wyzowl-whoosh-fast-soft.wav",
+      "sourceSha256": "ecc83a9cab2342eba9fa71dc321776156ffefbdcda2c672298fda385a4e0a103",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/LICENSE",
+      "upstreamId": "whoosh-fast-soft",
+      "upstreamRevision": "92780e7ab0cdfb557497a988089c47f46e8c7412",
+      "description": "A quick, gentle puff of air with a soft edge and no weight.",
+      "useFor": [
+        "Small icons or text sliding in",
+        "A line of text changing",
+        "Tooltips, chips and small UI panels moving",
+        "List items arriving one after another (at a lower gain)"
+      ],
+      "avoidFor": [
+        "Heavy objects",
+        "Big scene changes"
+      ],
+      "sync": {
+        "at": 0.099,
+        "meets": "move-peak",
+        "how": "Ease-in-out: put the sync point at the middle of the move. Ease-out (fast start, slowing to a stop): about a quarter of the way in. Ease-in (slow start, fast exit): about three quarters of the way in."
+      },
+      "underVoiceoverDb": -2,
+      "maxSeconds": 0.25,
+      "fadeSeconds": 0.025,
+      "provenance": "Downloaded from Wyzowl SFX Kit; upstream code-synthesized, not an acoustic recording"
+    },
+    "text-tap": {
+      "name": "Letter key, soft",
+      "page": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/keyboard/keyboard-letter-soft.wav",
+      "url": "https://raw.githubusercontent.com/wyzowl/sfx-kit/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/keyboard/keyboard-letter-soft.wav",
+      "localSource": "library/sfx/cc0-source/wyzowl-keyboard-letter-soft.wav",
+      "sourceSha256": "9df40ea662c67e9543f740834d0bd7b5be10812c62364da60bacc6405d0d7c2a",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/LICENSE",
+      "upstreamId": "keyboard-letter-soft",
+      "upstreamRevision": "92780e7ab0cdfb557497a988089c47f46e8c7412",
+      "description": "A soft keypress and its quiet release.",
+      "useFor": [
+        "One character appearing",
+        "A keyboard shortcut being pressed",
+        "Building your own typing to match on-screen text"
+      ],
+      "avoidFor": [
+        "Long runs of typing (use a typing run)"
+      ],
+      "sync": {
+        "at": 0.009,
+        "meets": "instant",
+        "how": "Put the sync point on the frame the character appears."
+      },
+      "underVoiceoverDb": -1,
+      "maxSeconds": 0.089,
+      "fadeSeconds": 0.010679999999999999,
+      "provenance": "Downloaded from Wyzowl SFX Kit; upstream code-synthesized, not an acoustic recording"
+    },
+    "text-air": {
+      "name": "Swish, soft",
+      "page": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/swishes-and-zips/swish-soft.wav",
+      "url": "https://raw.githubusercontent.com/wyzowl/sfx-kit/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/swishes-and-zips/swish-soft.wav",
+      "localSource": "library/sfx/cc0-source/wyzowl-swish-soft.wav",
+      "sourceSha256": "c18c581c43ac848b10c946e2a3c402b79370d99b057c2399b832d39f9d9236ab",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/LICENSE",
+      "upstreamId": "swish-soft",
+      "upstreamRevision": "92780e7ab0cdfb557497a988089c47f46e8c7412",
+      "description": "A soft, thin swish: something light flicked past.",
+      "useFor": [
+        "Text, icons or arrows flicked into place",
+        "Quick cuts, wipes and whip transitions",
+        "A line or pointer sweeping across"
+      ],
+      "avoidFor": [
+        "Big, heavy moves (use a whoosh)"
+      ],
+      "sync": {
+        "at": 0.085,
+        "meets": "move-peak",
+        "how": "Put the sync point where the move is fastest: the middle of an ease-in-out move."
+      },
+      "underVoiceoverDb": -2,
+      "maxSeconds": 0.223,
+      "fadeSeconds": 0.025,
+      "provenance": "Downloaded from Wyzowl SFX Kit; upstream code-synthesized, not an acoustic recording"
+    },
+    "paper": {
+      "name": "Paper touch",
+      "page": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/foley/foley-paper-touch.wav",
+      "url": "https://raw.githubusercontent.com/wyzowl/sfx-kit/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/foley/foley-paper-touch.wav",
+      "localSource": "library/sfx/cc0-source/wyzowl-foley-paper-touch.wav",
+      "sourceSha256": "37c6dd31840b0910df0f61b5714a8aba916c704a33eee6293a92603cea9e1360",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/LICENSE",
+      "upstreamId": "foley-paper-touch",
+      "upstreamRevision": "92780e7ab0cdfb557497a988089c47f46e8c7412",
+      "description": "A sheet of paper handled: a quick crinkle and rustle.",
+      "useFor": [
+        "Documents, letters and invoices appearing",
+        "Pages turning or notes being handled",
+        "Paperwork and forms",
+        "Something being touched, tapped or set down"
+      ],
+      "avoidFor": [
+        "Long movements (use slide)"
+      ],
+      "sync": {
+        "at": 0.022,
+        "meets": "instant",
+        "how": "Sync point on the frame of contact."
+      },
+      "underVoiceoverDb": -2,
+      "maxSeconds": 0.31,
+      "fadeSeconds": 0.025,
+      "provenance": "Downloaded from Wyzowl SFX Kit; upstream code-synthesized, not an acoustic recording"
+    },
+    "soft-card": {
+      "name": "Pop in, small",
+      "page": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/pops/pop-small-in.wav",
+      "url": "https://raw.githubusercontent.com/wyzowl/sfx-kit/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/pops/pop-small-in.wav",
+      "localSource": "library/sfx/cc0-source/wyzowl-pop-small-in.wav",
+      "sourceSha256": "917759c812aff57bca97627a3c89c7aa5f1b4be7c9494a352cd6ba1dc0984769",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/LICENSE",
+      "upstreamId": "pop-small-in",
+      "upstreamRevision": "92780e7ab0cdfb557497a988089c47f46e8c7412",
+      "description": "A tiny, bright pop that lifts as it appears.",
+      "useFor": [
+        "Elements appearing or scaling up into view",
+        "Icons, badges and stickers popping in",
+        "Points on a chart appearing",
+        "Small elements: dots, icons, badges"
+      ],
+      "avoidFor": [
+        "Things leaving the screen (use pop out)",
+        "Big shapes"
+      ],
+      "sync": {
+        "at": 0.01,
+        "meets": "instant",
+        "how": "Put the sync point where the element reaches full size (pop in, bubble) or where it vanishes (pop out). For a scale-up with overshoot, the sync point at the peak of the overshoot."
+      },
+      "underVoiceoverDb": -2,
+      "maxSeconds": 0.04,
+      "fadeSeconds": 0.0048,
+      "provenance": "Downloaded from Wyzowl SFX Kit; upstream code-synthesized, not an acoustic recording"
+    },
+    "soft-land": {
+      "name": "Impact, medium, on a soft surface",
+      "page": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/impacts/impact-medium-soft.wav",
+      "url": "https://raw.githubusercontent.com/wyzowl/sfx-kit/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/impacts/impact-medium-soft.wav",
+      "localSource": "library/sfx/cc0-source/wyzowl-impact-medium-soft.wav",
+      "sourceSha256": "88fa4920ffef8f6295df929e9f0d671fafdfb6f9d5a7f82840b755adf9fb7d7f",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/LICENSE",
+      "upstreamId": "impact-medium-soft",
+      "upstreamRevision": "92780e7ab0cdfb557497a988089c47f46e8c7412",
+      "description": "A soft, padded thud: something landing on fabric.",
+      "useFor": [
+        "Cards and panels landing",
+        "Objects dropping into frame",
+        "A title setting into place",
+        "Gentle, friendly landings"
+      ],
+      "avoidFor": [
+        "Tiny details",
+        "Moments that need a crisp edge"
+      ],
+      "sync": {
+        "at": 0.013,
+        "meets": "instant",
+        "how": "Put the sync point (the moment of contact) exactly where the thing lands: usually the last frame of its move, or the first frame it's at rest."
+      },
+      "underVoiceoverDb": -3,
+      "maxSeconds": 0.21,
+      "fadeSeconds": 0.025,
+      "provenance": "Downloaded from Wyzowl SFX Kit; upstream code-synthesized, not an acoustic recording"
+    },
+    "card-slide": {
+      "name": "Card slide",
+      "page": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/foley/foley-card-slide.wav",
+      "url": "https://raw.githubusercontent.com/wyzowl/sfx-kit/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/foley/foley-card-slide.wav",
+      "localSource": "library/sfx/cc0-source/wyzowl-foley-card-slide.wav",
+      "sourceSha256": "6d73b22aea80a5372da1449a8c213f6c528b24a3f6c923dbc173251d5e28a246",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/LICENSE",
+      "upstreamId": "foley-card-slide",
+      "upstreamRevision": "92780e7ab0cdfb557497a988089c47f46e8c7412",
+      "description": "A card slid across a table: a smooth little zip.",
+      "useFor": [
+        "Cards dealt or placed",
+        "Business or credit cards",
+        "Tickets and labels",
+        "Something sliding into or across the frame"
+      ],
+      "avoidFor": [
+        "Single taps (use touch)"
+      ],
+      "sync": {
+        "at": 0,
+        "meets": "action-start",
+        "how": "Start it with the move; its level follows a natural speed curve (fastest in the middle), so it suits an ease-in-out move of about the same length."
+      },
+      "underVoiceoverDb": -2,
+      "maxSeconds": 0.362,
+      "fadeSeconds": 0.025,
+      "provenance": "Downloaded from Wyzowl SFX Kit; upstream code-synthesized, not an acoustic recording"
+    },
+    "card-touch": {
+      "name": "Card touch",
+      "page": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/foley/foley-card-touch.wav",
+      "url": "https://raw.githubusercontent.com/wyzowl/sfx-kit/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/foley/foley-card-touch.wav",
+      "localSource": "library/sfx/cc0-source/wyzowl-foley-card-touch.wav",
+      "sourceSha256": "cf5e73c852c459bec22bcf6e2ba3c950957b36d2db6663679e47cd36e43bed01",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/LICENSE",
+      "upstreamId": "foley-card-touch",
+      "upstreamRevision": "92780e7ab0cdfb557497a988089c47f46e8c7412",
+      "description": "A stiff card set down: a short, crisp tack.",
+      "useFor": [
+        "Cards dealt or placed",
+        "Business or credit cards",
+        "Tickets and labels",
+        "Something being touched, tapped or set down"
+      ],
+      "avoidFor": [
+        "Long movements (use slide)"
+      ],
+      "sync": {
+        "at": 0.01,
+        "meets": "instant",
+        "how": "Sync point on the frame of contact."
+      },
+      "underVoiceoverDb": -2,
+      "maxSeconds": 0.05,
+      "fadeSeconds": 0.006,
+      "provenance": "Downloaded from Wyzowl SFX Kit; upstream code-synthesized, not an acoustic recording"
+    },
+    "glass-tap": {
+      "name": "Glass touch",
+      "page": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/foley/foley-glass-touch.wav",
+      "url": "https://raw.githubusercontent.com/wyzowl/sfx-kit/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/foley/foley-glass-touch.wav",
+      "localSource": "library/sfx/cc0-source/wyzowl-foley-glass-touch.wav",
+      "sourceSha256": "cf673adf193ee40cceefed956b500212b312397b43cfb18257584d42c8694953",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/LICENSE",
+      "upstreamId": "foley-glass-touch",
+      "upstreamRevision": "92780e7ab0cdfb557497a988089c47f46e8c7412",
+      "description": "A glass clink that rings out.",
+      "useFor": [
+        "Glasses and bottles",
+        "Glass screens and panels",
+        "A toast or a clink of success",
+        "Something being touched, tapped or set down"
+      ],
+      "avoidFor": [
+        "Long movements (use slide)",
+        "Rapid repeats: it rings"
+      ],
+      "sync": {
+        "at": 0.011,
+        "meets": "instant",
+        "how": "Sync point on the frame of contact."
+      },
+      "underVoiceoverDb": -2,
+      "maxSeconds": 0.47,
+      "fadeSeconds": 0.025,
+      "provenance": "Downloaded from Wyzowl SFX Kit; upstream code-synthesized, not an acoustic recording"
+    },
+    "data-tick": {
+      "name": "Count tick",
+      "page": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/data/data-tick.wav",
+      "url": "https://raw.githubusercontent.com/wyzowl/sfx-kit/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/data/data-tick.wav",
+      "localSource": "library/sfx/cc0-source/wyzowl-data-tick.wav",
+      "sourceSha256": "a60916f54e990d5c67be412e5791e889f6b82d96dcf9a9b8d6e91f20b01517ab",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/LICENSE",
+      "upstreamId": "data-tick",
+      "upstreamRevision": "92780e7ab0cdfb557497a988089c47f46e8c7412",
+      "description": "A single soft, woody tick: one step of a number changing.",
+      "useFor": [
+        "A number stepping up or down",
+        "Each value of a counter (repeat it, a little varied)",
+        "Chart points appearing one by one"
+      ],
+      "avoidFor": [
+        "Long counts (use a count-up run)"
+      ],
+      "sync": {
+        "at": 0.008,
+        "meets": "instant",
+        "how": "Sync point on each step of the number."
+      },
+      "underVoiceoverDb": -2,
+      "maxSeconds": 0.018,
+      "fadeSeconds": 0.0021599999999999996,
+      "provenance": "Downloaded from Wyzowl SFX Kit; upstream code-synthesized, not an acoustic recording"
+    },
+    "data-land": {
+      "name": "Number landing",
+      "page": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/data/data-number-land.wav",
+      "url": "https://raw.githubusercontent.com/wyzowl/sfx-kit/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/data/data-number-land.wav",
+      "localSource": "library/sfx/cc0-source/wyzowl-data-number-land.wav",
+      "sourceSha256": "5a8af582b3bea2dba401afa55b223cafa8d6a3d1259e72e57dc701b6fc0d82fa",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/LICENSE",
+      "upstreamId": "data-number-land",
+      "upstreamRevision": "92780e7ab0cdfb557497a988089c47f46e8c7412",
+      "description": "A woody knock with a small, bright ping: a number landing.",
+      "useFor": [
+        "The final number of a count-up landing",
+        "A key figure appearing",
+        "A result confirmed"
+      ],
+      "avoidFor": [
+        "Things that aren't data (use whooshes, pops or shimmers)"
+      ],
+      "sync": {
+        "at": 0.011,
+        "meets": "instant",
+        "how": "Sync point on the frame the final number appears."
+      },
+      "underVoiceoverDb": -2,
+      "maxSeconds": 0.233,
+      "fadeSeconds": 0.025,
+      "provenance": "Downloaded from Wyzowl SFX Kit; upstream code-synthesized, not an acoustic recording"
+    },
+    "gather": {
+      "name": "Reverse whoosh, short and soft",
+      "page": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/reverse-whooshes/reverse-whoosh-short-soft.wav",
+      "url": "https://raw.githubusercontent.com/wyzowl/sfx-kit/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/reverse-whooshes/reverse-whoosh-short-soft.wav",
+      "localSource": "library/sfx/cc0-source/wyzowl-reverse-whoosh-short-soft.wav",
+      "sourceSha256": "2fc7f9064b174d7d3be16797536f4bda51e4b3f497fe4558db190da2c555cb1d",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/LICENSE",
+      "upstreamId": "reverse-whoosh-short-soft",
+      "upstreamRevision": "92780e7ab0cdfb557497a988089c47f46e8c7412",
+      "description": "A short soft reverse whoosh: air drawn in, building to a sudden stop.",
+      "useFor": [
+        "Something collapsing or shrinking into a point",
+        "The build into a hard cut, a hit or a reveal",
+        "An element pulled back into a button or icon",
+        "A quick suck-in transition"
+      ],
+      "avoidFor": [
+        "Moments that should land softly (it stops dead)",
+        "Big, energetic moments (use strong)"
+      ],
+      "sync": {
+        "at": 0.336,
+        "meets": "arrival",
+        "how": "Place it so its end (the sync point) lands on the moment of collapse, the cut or the hit: start = that moment − sync.at."
+      },
+      "underVoiceoverDb": -3,
+      "maxSeconds": 0.509,
+      "fadeSeconds": 0.025,
+      "provenance": "Downloaded from Wyzowl SFX Kit; upstream code-synthesized, not an acoustic recording",
+      "preserveLeading": true
+    },
+    "sweep": {
+      "name": "Whoosh, medium and soft",
+      "page": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-medium-soft.wav",
+      "url": "https://raw.githubusercontent.com/wyzowl/sfx-kit/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-medium-soft.wav",
+      "localSource": "library/sfx/cc0-source/wyzowl-whoosh-medium-soft.wav",
+      "sourceSha256": "a114611a09e02ab26cfbd8d796279eac358b6df4c3923db3f269ac34c340eeac",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/LICENSE",
+      "upstreamId": "whoosh-medium-soft",
+      "upstreamRevision": "92780e7ab0cdfb557497a988089c47f46e8c7412",
+      "description": "A smooth, gentle sweep of air that rises and fades without an edge.",
+      "useFor": [
+        "Panels sliding in",
+        "Gentle card reveals",
+        "Backgrounds shifting",
+        "Calm transitions between explainer scenes"
+      ],
+      "avoidFor": [
+        "Snappy, quick moves",
+        "Energetic edits"
+      ],
+      "sync": {
+        "at": 0.229,
+        "meets": "move-peak",
+        "how": "Ease-in-out: put the sync point at the middle of the move. Ease-out (fast start, slowing to a stop): about a quarter of the way in. Ease-in (slow start, fast exit): about three quarters of the way in."
+      },
+      "underVoiceoverDb": -2,
+      "maxSeconds": 0.543,
+      "fadeSeconds": 0.025,
+      "provenance": "Downloaded from Wyzowl SFX Kit; upstream code-synthesized, not an acoustic recording"
+    },
+    "ui-tick": {
+      "name": "Kenney Interface Sounds / tick_001",
+      "page": "https://kenney.nl/assets/interface-sounds",
+      "localSource": "library/sfx/cc0-source/kenney-tick_001.ogg",
+      "sourceSha256": "9d057b918024c787bbe6c00beed13a7ef72a3fa0c259add3cef36582792f4230",
+      "archiveSha256": "f2193d072726d6758a5f7871b2dcc54dcce0d5c35c6f0a62f92549b327c81232",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "maxSeconds": 0.16,
+      "fadeSeconds": 0.015,
+      "useFor": [
+        "选项选中",
+        "按钮轻点"
+      ],
+      "avoidFor": [
+        "长转场",
+        "标题砸入"
+      ],
+      "provenance": "Downloaded original official Kenney Interface Sounds archive"
     }
-  },
-  "synthesized": {
-    "script": "scripts/prepare_card_sfx.py",
-    "license": "Original procedural synthesis; reproducible source included",
-    "sounds": [
-      "text-tap",
-      "text-air",
-      "paper",
-      "soft-card",
-      "ui-tick",
-      "soft-land"
-    ]
   }
 }

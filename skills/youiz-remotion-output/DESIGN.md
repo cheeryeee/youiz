@@ -145,4 +145,4 @@
 - card-cues.json 每个动作指定 sound，action 只表示动作种类。保留每张弹出和最终合拢的落点；密集事件用更轻增益，避免叠加变响。
 - 新增效果默认增益约 0.025～0.045，CardSfx 上限 0.08；这些参数不是“低于人声”的保证。成片必须按实际口播校准：活跃语音期间音效响度至少低 12 dB，必要时进一步降低并使用 CardSfxNarration 的 ducking；合成后试听，确保人声始终清晰。无口播预览不得宣称已验证相对人声音量。
 - 离线混音默认完整保留有声音轨；只有显式 --add-to-native 才能在保留原立体声/口播的基础上补已确认缺失的点。--replace-audio 只可用于已核实为本工具生成的旧效果轨，禁止对原生音效或人声使用。
-- samples 中三个录制音效来自 Mixkit；另六种 text-tap/text-air/paper/soft-card/ui-tick/soft-land 为 prepare_card_sfx.py 中可复现的原创合成音色。不得把合成音色标为网上下载。
+- 音效优先从现成网站/开源库挑选，禁止临时自行合成后代替素材检索。本轮 16 种分别来自 Wyzowl SFX Kit、Kenney Interface Sounds 和 Mixkit；来源、原文件 SHA256、许可和适用动作见 library/sfx/card-sources.json。Wyzowl 上游本身为代码合成音效，明确标注，不冒充实录。

@@ -7,56 +7,56 @@
         {
           "at": 10,
           "action": "pop",
-          "sound": "paper",
-          "volume": 0.045
+          "sound": "card-touch",
+          "volume": 0.035
         },
         {
           "at": 15,
           "action": "pop",
-          "sound": "paper",
-          "volume": 0.045
+          "sound": "card-touch",
+          "volume": 0.035
         },
         {
           "at": 19,
           "action": "pop",
-          "sound": "paper",
-          "volume": 0.045
+          "sound": "card-touch",
+          "volume": 0.035
         },
         {
           "at": 23,
           "action": "pop",
-          "sound": "paper",
-          "volume": 0.045
+          "sound": "card-touch",
+          "volume": 0.035
         },
         {
           "at": 27,
           "action": "pop",
-          "sound": "paper",
-          "volume": 0.045
+          "sound": "card-touch",
+          "volume": 0.035
         },
         {
           "at": 31,
           "action": "pop",
-          "sound": "paper",
-          "volume": 0.045
+          "sound": "card-touch",
+          "volume": 0.035
         },
         {
           "at": 35,
           "action": "pop",
-          "sound": "paper",
-          "volume": 0.045
+          "sound": "card-touch",
+          "volume": 0.035
         },
         {
           "at": 39,
           "action": "pop",
-          "sound": "paper",
-          "volume": 0.045
+          "sound": "card-touch",
+          "volume": 0.035
         },
         {
           "at": 44,
           "action": "pop",
-          "sound": "paper",
-          "volume": 0.045
+          "sound": "card-touch",
+          "volume": 0.035
         }
       ],
       "nativeAudio": true
@@ -120,31 +120,31 @@
         {
           "at": 48,
           "action": "merge",
-          "sound": "ui-tick",
+          "sound": "card-touch",
           "volume": 0.045
         },
         {
           "at": 69,
           "action": "merge",
-          "sound": "ui-tick",
+          "sound": "card-touch",
           "volume": 0.045
         },
         {
           "at": 90,
           "action": "merge",
-          "sound": "ui-tick",
+          "sound": "card-touch",
           "volume": 0.045
         },
         {
           "at": 111,
           "action": "merge",
-          "sound": "ui-tick",
+          "sound": "card-touch",
           "volume": 0.045
         },
         {
           "at": 132,
           "action": "merge",
-          "sound": "ui-tick",
+          "sound": "card-touch",
           "volume": 0.045
         }
       ]
@@ -155,25 +155,25 @@
         {
           "at": 3,
           "action": "pop",
-          "sound": "text-tap",
+          "sound": "text-air",
           "volume": 0.035
         },
         {
           "at": 8,
           "action": "pop",
-          "sound": "text-tap",
+          "sound": "text-air",
           "volume": 0.035
         },
         {
           "at": 13,
           "action": "pop",
-          "sound": "text-tap",
+          "sound": "text-air",
           "volume": 0.035
         },
         {
           "at": 17,
           "action": "pop",
-          "sound": "text-tap",
+          "sound": "text-air",
           "volume": 0.035
         },
         {
@@ -202,37 +202,37 @@
         {
           "at": 4,
           "action": "pop",
-          "sound": "ui-tick",
+          "sound": "soft-card",
           "volume": 0.045
         },
         {
           "at": 11,
           "action": "pop",
-          "sound": "ui-tick",
+          "sound": "soft-card",
           "volume": 0.045
         },
         {
           "at": 17,
           "action": "pop",
-          "sound": "ui-tick",
+          "sound": "soft-card",
           "volume": 0.045
         },
         {
           "at": 24,
           "action": "pop",
-          "sound": "ui-tick",
+          "sound": "soft-card",
           "volume": 0.045
         },
         {
           "at": 27,
           "action": "pop",
-          "sound": "ui-tick",
+          "sound": "soft-card",
           "volume": 0.045
         },
         {
           "at": 57,
           "action": "swipe",
-          "sound": "swipe",
+          "sound": "card-slide",
           "volume": 0.045
         },
         {
@@ -249,61 +249,61 @@
         {
           "at": 2,
           "action": "pop",
-          "sound": "paper",
+          "sound": "card-touch",
           "volume": 0.025
         },
         {
           "at": 21,
           "action": "pop",
-          "sound": "paper",
+          "sound": "card-touch",
           "volume": 0.025
         },
         {
           "at": 33,
           "action": "pop",
-          "sound": "paper",
+          "sound": "card-touch",
           "volume": 0.025
         },
         {
           "at": 38,
           "action": "pop",
-          "sound": "paper",
-          "volume": 0.025
+          "sound": "card-touch",
+          "volume": 0.012
         },
         {
           "at": 40,
           "action": "pop",
-          "sound": "paper",
-          "volume": 0.025
+          "sound": "card-touch",
+          "volume": 0.012
         },
         {
           "at": 41,
           "action": "pop",
-          "sound": "paper",
-          "volume": 0.025
+          "sound": "card-touch",
+          "volume": 0.012
         },
         {
           "at": 42,
           "action": "pop",
-          "sound": "paper",
-          "volume": 0.025
+          "sound": "card-touch",
+          "volume": 0.012
         },
         {
           "at": 42,
           "action": "pop",
-          "sound": "paper",
-          "volume": 0.025
+          "sound": "card-touch",
+          "volume": 0.012
         },
         {
           "at": 42,
           "action": "pop",
-          "sound": "paper",
-          "volume": 0.025
+          "sound": "card-touch",
+          "volume": 0.012
         },
         {
           "at": 68,
           "action": "swipe",
-          "sound": "paper",
+          "sound": "card-slide",
           "volume": 0.025
         },
         {
@@ -320,31 +320,31 @@
         {
           "at": 0,
           "action": "pop",
-          "sound": "soft-card",
+          "sound": "card-touch",
           "volume": 0.045
         },
         {
           "at": 16,
           "action": "swipe",
-          "sound": "swipe",
+          "sound": "card-slide",
           "volume": 0.045
         },
         {
           "at": 58,
           "action": "swipe",
-          "sound": "swipe",
+          "sound": "card-slide",
           "volume": 0.045
         },
         {
           "at": 100,
           "action": "swipe",
-          "sound": "swipe",
+          "sound": "card-slide",
           "volume": 0.045
         },
         {
           "at": 142,
           "action": "swipe",
-          "sound": "swipe",
+          "sound": "card-slide",
           "volume": 0.045
         }
       ]
@@ -361,19 +361,19 @@
         {
           "at": 46,
           "action": "swipe",
-          "sound": "ui-tick",
+          "sound": "data-tick",
           "volume": 0.045
         },
         {
           "at": 70,
           "action": "pop",
-          "sound": "text-tap",
+          "sound": "data-tick",
           "volume": 0.035
         },
         {
           "at": 118,
           "action": "merge",
-          "sound": "ui-tick",
+          "sound": "data-land",
           "volume": 0.045
         }
       ]
@@ -384,25 +384,25 @@
         {
           "at": 0,
           "action": "pop",
-          "sound": "ui-tick",
+          "sound": "text-tap",
           "volume": 0.045
         },
         {
           "at": 28,
           "action": "swipe",
-          "sound": "paper",
+          "sound": "ui-tick",
           "volume": 0.045
         },
         {
           "at": 76,
           "action": "swipe",
-          "sound": "paper",
+          "sound": "ui-tick",
           "volume": 0.045
         },
         {
           "at": 112,
           "action": "merge",
-          "sound": "merge",
+          "sound": "data-land",
           "volume": 0.045
         }
       ]
@@ -413,25 +413,25 @@
         {
           "at": 0,
           "action": "pop",
-          "sound": "text-tap",
+          "sound": "text-air",
           "volume": 0.035
         },
         {
           "at": 48,
           "action": "swipe",
-          "sound": "swipe",
+          "sound": "sweep",
           "volume": 0.045
         },
         {
           "at": 78,
           "action": "swipe",
-          "sound": "swipe",
+          "sound": "sweep",
           "volume": 0.045
         },
         {
           "at": 108,
           "action": "merge",
-          "sound": "soft-land",
+          "sound": "data-land",
           "volume": 0.045
         }
       ]
@@ -489,19 +489,19 @@
         {
           "at": 0,
           "action": "pop",
-          "sound": "text-tap",
+          "sound": "text-air",
           "volume": 0.035
         },
         {
           "at": 105,
           "action": "swipe",
-          "sound": "swipe",
+          "sound": "sweep",
           "volume": 0.045
         },
         {
           "at": 175,
           "action": "merge",
-          "sound": "soft-land",
+          "sound": "data-land",
           "volume": 0.045
         }
       ]
@@ -523,55 +523,55 @@
         {
           "at": 0,
           "action": "pop",
-          "sound": "pop",
+          "sound": "card-touch",
           "volume": 0.025
         },
         {
           "at": 24,
           "action": "pop",
-          "sound": "pop",
+          "sound": "soft-card",
           "volume": 0.025
         },
         {
           "at": 26,
           "action": "pop",
-          "sound": "pop",
+          "sound": "soft-card",
           "volume": 0.025
         },
         {
           "at": 28,
           "action": "pop",
-          "sound": "pop",
+          "sound": "soft-card",
           "volume": 0.025
         },
         {
           "at": 31,
           "action": "pop",
-          "sound": "pop",
+          "sound": "soft-card",
           "volume": 0.025
         },
         {
           "at": 33,
           "action": "pop",
-          "sound": "pop",
+          "sound": "soft-card",
           "volume": 0.025
         },
         {
           "at": 35,
           "action": "pop",
-          "sound": "pop",
+          "sound": "soft-card",
           "volume": 0.025
         },
         {
           "at": 37,
           "action": "pop",
-          "sound": "pop",
+          "sound": "soft-card",
           "volume": 0.025
         },
         {
           "at": 76,
           "action": "swipe",
-          "sound": "paper",
+          "sound": "gather",
           "volume": 0.025
         },
         {

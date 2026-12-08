@@ -198,7 +198,7 @@ export const AxisRescaleCard: React.FC<AxisRescaleCardProps> = ({
 
   return (
     <div style={{ width: 1920, height: 1080, background: G.bg, position: 'relative', overflow: 'hidden' }}>
-      <CardSfx cues={[{at: 0, action: 'pop' as const, sound: 'text-tap'}, {at: DRAW_END + 2, action: 'swipe' as const, sound: 'swipe'}, {at: BEAT, action: 'swipe' as const, sound: 'swipe'}, {at: VAL_END, action: 'merge' as const, sound: 'soft-land'}]} />
+      <CardSfx cues={[{at: 0, action: 'pop' as const, sound: 'text-tap'}, {at: DRAW_END + 2, action: 'swipe' as const, sound: 'sweep'}, {at: BEAT, action: 'swipe' as const, sound: 'sweep'}, {at: VAL_END, action: 'merge' as const, sound: 'data-land'}]} />
       <div style={{ position: 'absolute', top: 100, width: '100%', textAlign: 'center' }}>
         <TitleBlock text={title} size={72} />
       </div>

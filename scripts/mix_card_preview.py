@@ -77,7 +77,10 @@ def mix(source, output, profile, assets, replace_audio=False, add_to_native=Fals
         start = round(at / fps * RATE)
         count = min(len(sample), len(mixdown) - start)
         mixdown[start:start+count] += sample[:count] * volume
-        events.append({'frame': at, 'action': cue['action'], 'sound': cue.get('sound', cue['action']), 'volume': volume})
+        envelope = np.max(np.abs(sample), axis=1)
+        audible = np.flatnonzero(envelope > max(1e-8, float(envelope.max())*.1))
+        offset = int(audible[0]) if len(audible) else 0
+        events.append({'frame': at, 'action': cue['action'], 'sound': cue.get('sound', cue['action']), 'volume': volume, 'audibleOffsetSeconds': round(offset/RATE, 6)})
     peak = float(np.max(np.abs(mixdown), initial=0))
     if peak >= .95:
         raise ValueError(f'Overlapping effects need lower gain: peak {peak}')
@@ -96,7 +99,7 @@ def mix(source, output, profile, assets, replace_audio=False, add_to_native=Fals
         audio = decode(encoded)
         actual_peak = float(np.max(np.abs(audio), initial=0))
         for event in events:
-            begin = round(event['frame'] / fps * RATE)
+            begin = round((event['frame'] / fps + event['audibleOffsetSeconds']) * RATE)
             window = audio[begin:begin+round(.05*RATE)]
             event['decodedPeakDbfs'] = round(20*math.log10(max(1e-12, float(np.max(np.abs(window), initial=0)))), 2)
             assert event['decodedPeakDbfs'] > -65, f'Missing cue: {event}'
