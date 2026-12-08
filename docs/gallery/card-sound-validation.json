@@ -3,19 +3,31 @@
   "sampleRate": 48000,
   "method": "decoded AAC event energy; video stream SHA256 for audio-only retrofit",
   "voicePresent": false,
+  "bgm": {
+    "file": "M500003PruGp0Y5Qkr.mp3",
+    "durationSeconds": 67.427,
+    "sourceRmsDbfs": -15.8,
+    "sourcePeakDbfs": -0.54,
+    "previewLinearGain": 0.25,
+    "priority": "voice > bgm > sfx",
+    "loopAndTrim": true,
+    "note": "No narration in previews; final relative loudness requires voice-aware mix."
+  },
   "narrationRequirement": "Final voiced mix must keep effects at least 12 dB below active speech; apply ducking and listen back. Silent previews do not establish this.",
   "cards": [
     {
       "profile": "assemble-then-type-flyin",
       "videoSha256": "cac0ec663077c0c22b7d2a4e31016102910fe6c19c62254600db557b8fef9f5a",
       "nativeAudioPreserved": true,
+      "bgm": "C:\\Users\\Administrator\\Downloads\\M500003PruGp0Y5Qkr.mp3",
+      "bgmGain": 0.25,
       "nativePeakDbfs": -29.84,
       "pictureUnchanged": true,
       "fps": 30.0,
       "frames": 240,
       "width": 1920,
       "height": 1080,
-      "peakDbfs": -29.91,
+      "peakDbfs": -12.7,
       "events": [
         {
           "frame": 10,
@@ -23,7 +35,7 @@
           "sound": "card-touch",
           "volume": 0.035,
           "audibleOffsetSeconds": 0.002646,
-          "decodedPeakDbfs": -32.54
+          "decodedPeakDbfs": -22.16
         },
         {
           "frame": 15,
@@ -31,7 +43,7 @@
           "sound": "card-touch",
           "volume": 0.035,
           "audibleOffsetSeconds": 0.002646,
-          "decodedPeakDbfs": -34.32
+          "decodedPeakDbfs": -18.25
         },
         {
           "frame": 19,
@@ -39,7 +51,7 @@
           "sound": "card-touch",
           "volume": 0.035,
           "audibleOffsetSeconds": 0.002646,
-          "decodedPeakDbfs": -35.1
+          "decodedPeakDbfs": -23.34
         },
         {
           "frame": 23,
@@ -47,7 +59,7 @@
           "sound": "card-touch",
           "volume": 0.035,
           "audibleOffsetSeconds": 0.002646,
-          "decodedPeakDbfs": -35.14
+          "decodedPeakDbfs": -20.51
         },
         {
           "frame": 27,
@@ -55,7 +67,7 @@
           "sound": "card-touch",
           "volume": 0.035,
           "audibleOffsetSeconds": 0.002646,
-          "decodedPeakDbfs": -35.31
+          "decodedPeakDbfs": -21.13
         },
         {
           "frame": 31,
@@ -63,7 +75,7 @@
           "sound": "card-touch",
           "volume": 0.035,
           "audibleOffsetSeconds": 0.002646,
-          "decodedPeakDbfs": -35.08
+          "decodedPeakDbfs": -18.75
         },
         {
           "frame": 35,
@@ -71,7 +83,7 @@
           "sound": "card-touch",
           "volume": 0.035,
           "audibleOffsetSeconds": 0.002646,
-          "decodedPeakDbfs": -35.1
+          "decodedPeakDbfs": -16.43
         },
         {
           "frame": 39,
@@ -79,7 +91,7 @@
           "sound": "card-touch",
           "volume": 0.035,
           "audibleOffsetSeconds": 0.002646,
-          "decodedPeakDbfs": -35.14
+          "decodedPeakDbfs": -20.74
         },
         {
           "frame": 44,
@@ -87,7 +99,7 @@
           "sound": "card-touch",
           "volume": 0.035,
           "audibleOffsetSeconds": 0.002646,
-          "decodedPeakDbfs": -35.21
+          "decodedPeakDbfs": -16.55
         }
       ],
       "name": "网站展示",
@@ -97,13 +109,15 @@
       "profile": "contrastive-phrase",
       "videoSha256": "953219b708e0ec02648f388b7af415a69ea62e1bf6b27857cf38cd5210bfa03b",
       "nativeAudioPreserved": false,
+      "bgm": "C:\\Users\\Administrator\\Downloads\\M500003PruGp0Y5Qkr.mp3",
+      "bgmGain": 0.25,
       "nativePeakDbfs": -240.0,
       "pictureUnchanged": true,
       "fps": 30.0,
       "frames": 156,
       "width": 1920,
       "height": 1080,
-      "peakDbfs": -35.15,
+      "peakDbfs": -12.7,
       "events": [
         {
           "frame": 0,
@@ -111,7 +125,7 @@
           "sound": "text-tap",
           "volume": 0.035,
           "audibleOffsetSeconds": 0.002146,
-          "decodedPeakDbfs": -35.83
+          "decodedPeakDbfs": -17.29
         },
         {
           "frame": 89,
@@ -119,7 +133,7 @@
           "sound": "text-air",
           "volume": 0.035,
           "audibleOffsetSeconds": 0.024292,
-          "decodedPeakDbfs": -41.71
+          "decodedPeakDbfs": -18.73
         },
         {
           "frame": 109,
@@ -127,7 +141,7 @@
           "sound": "text-tap",
           "volume": 0.035,
           "audibleOffsetSeconds": 0.002146,
-          "decodedPeakDbfs": -35.15
+          "decodedPeakDbfs": -19.23
         }
       ],
       "name": "两句反差",
@@ -137,13 +151,15 @@
       "profile": "autolayout-gap-dial",
       "videoSha256": "1d231defa07423f7f4f60e4ab14e477e14a94089afc3c11ed374689e3fa29915",
       "nativeAudioPreserved": false,
+      "bgm": "C:\\Users\\Administrator\\Downloads\\M500003PruGp0Y5Qkr.mp3",
+      "bgmGain": 0.25,
       "nativePeakDbfs": -240.0,
       "pictureUnchanged": true,
       "fps": 30.0,
       "frames": 180,
       "width": 1920,
       "height": 1080,
-      "peakDbfs": -32.86,
+      "peakDbfs": -12.7,
       "events": [
         {
           "frame": 27,
@@ -151,7 +167,7 @@
           "sound": "soft-card",
           "volume": 0.045,
           "audibleOffsetSeconds": 0.002771,
-          "decodedPeakDbfs": -35.1
+          "decodedPeakDbfs": -21.06
         },
         {
           "frame": 29,
@@ -159,7 +175,7 @@
           "sound": "soft-card",
           "volume": 0.045,
           "audibleOffsetSeconds": 0.002771,
-          "decodedPeakDbfs": -35.11
+          "decodedPeakDbfs": -17.23
         },
         {
           "frame": 31,
@@ -167,7 +183,7 @@
           "sound": "soft-card",
           "volume": 0.045,
           "audibleOffsetSeconds": 0.002771,
-          "decodedPeakDbfs": -35.05
+          "decodedPeakDbfs": -18.66
         },
         {
           "frame": 33,
@@ -175,7 +191,7 @@
           "sound": "soft-card",
           "volume": 0.045,
           "audibleOffsetSeconds": 0.002771,
-          "decodedPeakDbfs": -35.1
+          "decodedPeakDbfs": -15.14
         },
         {
           "frame": 35,
@@ -183,7 +199,7 @@
           "sound": "soft-card",
           "volume": 0.045,
           "audibleOffsetSeconds": 0.002771,
-          "decodedPeakDbfs": -35.1
+          "decodedPeakDbfs": -16.28
         },
         {
           "frame": 48,
@@ -191,7 +207,7 @@
           "sound": "card-touch",
           "volume": 0.045,
           "audibleOffsetSeconds": 0.002646,
-          "decodedPeakDbfs": -32.97
+          "decodedPeakDbfs": -19.34
         },
         {
           "frame": 69,
@@ -199,7 +215,7 @@
           "sound": "card-touch",
           "volume": 0.045,
           "audibleOffsetSeconds": 0.002646,
-          "decodedPeakDbfs": -32.93
+          "decodedPeakDbfs": -16.44
         },
         {
           "frame": 90,
@@ -207,7 +223,7 @@
           "sound": "card-touch",
           "volume": 0.045,
           "audibleOffsetSeconds": 0.002646,
-          "decodedPeakDbfs": -32.96
+          "decodedPeakDbfs": -17.93
         },
         {
           "frame": 111,
@@ -215,7 +231,7 @@
           "sound": "card-touch",
           "volume": 0.045,
           "audibleOffsetSeconds": 0.002646,
-          "decodedPeakDbfs": -32.88
+          "decodedPeakDbfs": -18.08
         },
         {
           "frame": 132,
@@ -223,7 +239,7 @@
           "sound": "card-touch",
           "volume": 0.045,
           "audibleOffsetSeconds": 0.002646,
-          "decodedPeakDbfs": -32.86
+          "decodedPeakDbfs": -22.44
         }
       ],
       "name": "五个步骤",
@@ -233,13 +249,15 @@
       "profile": "avatar-bracket-carousel",
       "videoSha256": "8baca92588582f9aa0b9afa3b28c5b1d3f32ab69f0c8f6dce2020eca484c0f3e",
       "nativeAudioPreserved": false,
+      "bgm": "C:\\Users\\Administrator\\Downloads\\M500003PruGp0Y5Qkr.mp3",
+      "bgmGain": 0.25,
       "nativePeakDbfs": -240.0,
       "pictureUnchanged": true,
       "fps": 30.0,
       "frames": 156,
       "width": 1920,
       "height": 1080,
-      "peakDbfs": -38.75,
+      "peakDbfs": -12.7,
       "events": [
         {
           "frame": 3,
@@ -247,7 +265,7 @@
           "sound": "text-air",
           "volume": 0.035,
           "audibleOffsetSeconds": 0.024292,
-          "decodedPeakDbfs": -41.75
+          "decodedPeakDbfs": -21.84
         },
         {
           "frame": 8,
@@ -255,7 +273,7 @@
           "sound": "text-air",
           "volume": 0.035,
           "audibleOffsetSeconds": 0.024292,
-          "decodedPeakDbfs": -41.61
+          "decodedPeakDbfs": -21.83
         },
         {
           "frame": 13,
@@ -263,7 +281,7 @@
           "sound": "text-air",
           "volume": 0.035,
           "audibleOffsetSeconds": 0.024292,
-          "decodedPeakDbfs": -41.59
+          "decodedPeakDbfs": -18.21
         },
         {
           "frame": 17,
@@ -271,7 +289,7 @@
           "sound": "text-air",
           "volume": 0.035,
           "audibleOffsetSeconds": 0.024292,
-          "decodedPeakDbfs": -41.67
+          "decodedPeakDbfs": -22.7
         },
         {
           "frame": 37,
@@ -279,7 +297,7 @@
           "sound": "text-air",
           "volume": 0.035,
           "audibleOffsetSeconds": 0.024292,
-          "decodedPeakDbfs": -41.67
+          "decodedPeakDbfs": -19.9
         },
         {
           "frame": 71,
@@ -287,7 +305,7 @@
           "sound": "text-air",
           "volume": 0.035,
           "audibleOffsetSeconds": 0.024292,
-          "decodedPeakDbfs": -41.75
+          "decodedPeakDbfs": -20.65
         },
         {
           "frame": 105,
@@ -295,7 +313,7 @@
           "sound": "text-air",
           "volume": 0.035,
           "audibleOffsetSeconds": 0.024292,
-          "decodedPeakDbfs": -41.68
+          "decodedPeakDbfs": -15.81
         }
       ],
       "name": "固定句槽",
@@ -305,13 +323,15 @@
       "profile": "bezier-source-converge-merge",
       "videoSha256": "c9f24f82730eed32d81f096e83a220177bda8b0d189413b0ea4ee7438f98dc75",
       "nativeAudioPreserved": false,
+      "bgm": "C:\\Users\\Administrator\\Downloads\\M500003PruGp0Y5Qkr.mp3",
+      "bgmGain": 0.25,
       "nativePeakDbfs": -240.0,
       "pictureUnchanged": true,
       "fps": 30.0,
       "frames": 168,
       "width": 1920,
       "height": 1080,
-      "peakDbfs": -34.27,
+      "peakDbfs": -12.7,
       "events": [
         {
           "frame": 4,
@@ -319,7 +339,7 @@
           "sound": "soft-card",
           "volume": 0.045,
           "audibleOffsetSeconds": 0.002771,
-          "decodedPeakDbfs": -35.27
+          "decodedPeakDbfs": -22.17
         },
         {
           "frame": 11,
@@ -327,7 +347,7 @@
           "sound": "soft-card",
           "volume": 0.045,
           "audibleOffsetSeconds": 0.002771,
-          "decodedPeakDbfs": -35.1
+          "decodedPeakDbfs": -23.11
         },
         {
           "frame": 17,
@@ -335,7 +355,7 @@
           "sound": "soft-card",
           "volume": 0.045,
           "audibleOffsetSeconds": 0.002771,
-          "decodedPeakDbfs": -35.1
+          "decodedPeakDbfs": -25.05
         },
         {
           "frame": 24,
@@ -343,7 +363,7 @@
           "sound": "soft-card",
           "volume": 0.045,
           "audibleOffsetSeconds": 0.002771,
-          "decodedPeakDbfs": -35.16
+          "decodedPeakDbfs": -22.17
         },
         {
           "frame": 27,
@@ -351,7 +371,7 @@
           "sound": "soft-card",
           "volume": 0.045,
           "audibleOffsetSeconds": 0.002771,
-          "decodedPeakDbfs": -35.1
+          "decodedPeakDbfs": -21.08
         },
         {
           "frame": 57,
@@ -359,7 +379,7 @@
           "sound": "card-slide",
           "volume": 0.045,
           "audibleOffsetSeconds": 0.021229,
-          "decodedPeakDbfs": -43.82
+          "decodedPeakDbfs": -19.75
         },
         {
           "frame": 124,
@@ -367,7 +387,7 @@
           "sound": "soft-land",
           "volume": 0.045,
           "audibleOffsetSeconds": 0.003104,
-          "decodedPeakDbfs": -34.27
+          "decodedPeakDbfs": -19.61
         }
       ],
       "name": "四要素合一",
@@ -377,13 +397,15 @@
       "profile": "card-stack",
       "videoSha256": "90f0640c6a20ee2d13263831cabb18cb4629bc200c121a9c3f26f66ad9442675",
       "nativeAudioPreserved": false,
+      "bgm": "C:\\Users\\Administrator\\Downloads\\M500003PruGp0Y5Qkr.mp3",
+      "bgmGain": 0.25,
       "nativePeakDbfs": -240.0,
       "pictureUnchanged": true,
       "fps": 30.0,
       "frames": 150,
       "width": 1920,
       "height": 1080,
-      "peakDbfs": -34.79,
+      "peakDbfs": -13.88,
       "events": [
         {
           "frame": 2,
@@ -391,7 +413,7 @@
           "sound": "card-touch",
           "volume": 0.025,
           "audibleOffsetSeconds": 0.002646,
-          "decodedPeakDbfs": -38.06
+          "decodedPeakDbfs": -21.16
         },
         {
           "frame": 21,
@@ -399,7 +421,7 @@
           "sound": "card-touch",
           "volume": 0.025,
           "audibleOffsetSeconds": 0.002646,
-          "decodedPeakDbfs": -38.08
+          "decodedPeakDbfs": -17.57
         },
         {
           "frame": 33,
@@ -407,7 +429,7 @@
           "sound": "card-touch",
           "volume": 0.025,
           "audibleOffsetSeconds": 0.002646,
-          "decodedPeakDbfs": -38.08
+          "decodedPeakDbfs": -15.12
         },
         {
           "frame": 38,
@@ -415,7 +437,7 @@
           "sound": "card-touch",
           "volume": 0.012,
           "audibleOffsetSeconds": 0.002646,
-          "decodedPeakDbfs": -44.56
+          "decodedPeakDbfs": -20.02
         },
         {
           "frame": 40,
@@ -423,7 +445,7 @@
           "sound": "card-touch",
           "volume": 0.012,
           "audibleOffsetSeconds": 0.002646,
-          "decodedPeakDbfs": -44.52
+          "decodedPeakDbfs": -19.53
         },
         {
           "frame": 41,
@@ -431,7 +453,7 @@
           "sound": "card-touch",
           "volume": 0.012,
           "audibleOffsetSeconds": 0.002646,
-          "decodedPeakDbfs": -34.79
+          "decodedPeakDbfs": -20.74
         },
         {
           "frame": 42,
@@ -439,7 +461,7 @@
           "sound": "card-touch",
           "volume": 0.012,
           "audibleOffsetSeconds": 0.002646,
-          "decodedPeakDbfs": -34.79
+          "decodedPeakDbfs": -20.23
         },
         {
           "frame": 42,
@@ -447,7 +469,7 @@
           "sound": "card-touch",
           "volume": 0.012,
           "audibleOffsetSeconds": 0.002646,
-          "decodedPeakDbfs": -34.79
+          "decodedPeakDbfs": -20.23
         },
         {
           "frame": 42,
@@ -455,7 +477,7 @@
           "sound": "card-touch",
           "volume": 0.012,
           "audibleOffsetSeconds": 0.002646,
-          "decodedPeakDbfs": -34.79
+          "decodedPeakDbfs": -20.23
         },
         {
           "frame": 68,
@@ -463,7 +485,7 @@
           "sound": "card-slide",
           "volume": 0.025,
           "audibleOffsetSeconds": 0.021229,
-          "decodedPeakDbfs": -48.96
+          "decodedPeakDbfs": -16.55
         },
         {
           "frame": 120,
@@ -471,7 +493,7 @@
           "sound": "soft-land",
           "volume": 0.025,
           "audibleOffsetSeconds": 0.003104,
-          "decodedPeakDbfs": -39.39
+          "decodedPeakDbfs": -14.66
         }
       ],
       "name": "名词配图卡",
@@ -481,13 +503,15 @@
       "profile": "carousel-3d",
       "videoSha256": "c796e1671d4bdf629965ac0a467d0ca15babe10565bc3463e7f60f8f0d4fb3f0",
       "nativeAudioPreserved": false,
+      "bgm": "C:\\Users\\Administrator\\Downloads\\M500003PruGp0Y5Qkr.mp3",
+      "bgmGain": 0.25,
       "nativePeakDbfs": -240.0,
       "pictureUnchanged": true,
       "fps": 30.0,
       "frames": 168,
       "width": 1920,
       "height": 1080,
-      "peakDbfs": -33.23,
+      "peakDbfs": -12.66,
       "events": [
         {
           "frame": 0,
@@ -495,7 +519,7 @@
           "sound": "card-touch",
           "volume": 0.045,
           "audibleOffsetSeconds": 0.002646,
-          "decodedPeakDbfs": -33.23
+          "decodedPeakDbfs": -17.64
         },
         {
           "frame": 16,
@@ -503,7 +527,7 @@
           "sound": "card-slide",
           "volume": 0.045,
           "audibleOffsetSeconds": 0.021229,
-          "decodedPeakDbfs": -43.7
+          "decodedPeakDbfs": -22.06
         },
         {
           "frame": 58,
@@ -511,7 +535,7 @@
           "sound": "card-slide",
           "volume": 0.045,
           "audibleOffsetSeconds": 0.021229,
-          "decodedPeakDbfs": -43.87
+          "decodedPeakDbfs": -16.3
         },
         {
           "frame": 100,
@@ -519,7 +543,7 @@
           "sound": "card-slide",
           "volume": 0.045,
           "audibleOffsetSeconds": 0.021229,
-          "decodedPeakDbfs": -43.9
+          "decodedPeakDbfs": -17.84
         },
         {
           "frame": 142,
@@ -527,7 +551,7 @@
           "sound": "card-slide",
           "volume": 0.045,
           "audibleOffsetSeconds": 0.021229,
-          "decodedPeakDbfs": -43.6
+          "decodedPeakDbfs": -16.91
         }
       ],
       "name": "竖版例子列举",
@@ -537,13 +561,15 @@
       "profile": "chart-live-moves-a",
       "videoSha256": "48512652c31e3d6e144da0365c79420a7ff614e0769cf65a54469ba2a5d1dc7e",
       "nativeAudioPreserved": false,
+      "bgm": "C:\\Users\\Administrator\\Downloads\\M500003PruGp0Y5Qkr.mp3",
+      "bgmGain": 0.25,
       "nativePeakDbfs": -240.0,
       "pictureUnchanged": true,
       "fps": 30.0,
       "frames": 165,
       "width": 1920,
       "height": 1080,
-      "peakDbfs": -34.06,
+      "peakDbfs": -12.7,
       "events": [
         {
           "frame": 0,
@@ -551,7 +577,7 @@
           "sound": "text-tap",
           "volume": 0.035,
           "audibleOffsetSeconds": 0.002146,
-          "decodedPeakDbfs": -35.83
+          "decodedPeakDbfs": -17.29
         },
         {
           "frame": 46,
@@ -559,7 +585,7 @@
           "sound": "data-tick",
           "volume": 0.045,
           "audibleOffsetSeconds": 0.001125,
-          "decodedPeakDbfs": -38.58
+          "decodedPeakDbfs": -17.04
         },
         {
           "frame": 70,
@@ -567,7 +593,7 @@
           "sound": "data-tick",
           "volume": 0.035,
           "audibleOffsetSeconds": 0.001125,
-          "decodedPeakDbfs": -40.79
+          "decodedPeakDbfs": -20.04
         },
         {
           "frame": 118,
@@ -575,7 +601,7 @@
           "sound": "data-land",
           "volume": 0.045,
           "audibleOffsetSeconds": 0.00275,
-          "decodedPeakDbfs": -34.06
+          "decodedPeakDbfs": -20.28
         }
       ],
       "name": "涨跌波动",
@@ -585,13 +611,15 @@
       "profile": "chart-live-moves-b",
       "videoSha256": "1776cfaef97bcd5ebfca93a9f3335f5c3f8a6d350574c8a243c56143e0243d64",
       "nativeAudioPreserved": false,
+      "bgm": "C:\\Users\\Administrator\\Downloads\\M500003PruGp0Y5Qkr.mp3",
+      "bgmGain": 0.25,
       "nativePeakDbfs": -240.0,
       "pictureUnchanged": true,
       "fps": 30.0,
       "frames": 180,
       "width": 1920,
       "height": 1080,
-      "peakDbfs": -33.23,
+      "peakDbfs": -12.7,
       "events": [
         {
           "frame": 0,
@@ -599,7 +627,7 @@
           "sound": "text-tap",
           "volume": 0.045,
           "audibleOffsetSeconds": 0.002146,
-          "decodedPeakDbfs": -33.67
+          "decodedPeakDbfs": -17.29
         },
         {
           "frame": 28,
@@ -607,7 +635,7 @@
           "sound": "ui-tick",
           "volume": 0.045,
           "audibleOffsetSeconds": 0.000104,
-          "decodedPeakDbfs": -33.23
+          "decodedPeakDbfs": -21.54
         },
         {
           "frame": 76,
@@ -615,7 +643,7 @@
           "sound": "ui-tick",
           "volume": 0.045,
           "audibleOffsetSeconds": 0.000104,
-          "decodedPeakDbfs": -33.23
+          "decodedPeakDbfs": -20.26
         },
         {
           "frame": 112,
@@ -623,7 +651,7 @@
           "sound": "data-land",
           "volume": 0.045,
           "audibleOffsetSeconds": 0.00275,
-          "decodedPeakDbfs": -34.23
+          "decodedPeakDbfs": -16.04
         }
       ],
       "name": "不同数据",
@@ -633,13 +661,15 @@
       "profile": "axis-rescale-shock",
       "videoSha256": "374d62d7158f9bd52ecb36c1f4b58630b3ffcefa0d589d0abf3bc6aca79d2989",
       "nativeAudioPreserved": false,
+      "bgm": "C:\\Users\\Administrator\\Downloads\\M500003PruGp0Y5Qkr.mp3",
+      "bgmGain": 0.25,
       "nativePeakDbfs": -240.0,
       "pictureUnchanged": true,
       "fps": 30.0,
       "frames": 160,
       "width": 1920,
       "height": 1080,
-      "peakDbfs": -34.23,
+      "peakDbfs": -12.7,
       "events": [
         {
           "frame": 0,
@@ -647,7 +677,7 @@
           "sound": "text-air",
           "volume": 0.035,
           "audibleOffsetSeconds": 0.024292,
-          "decodedPeakDbfs": -41.77
+          "decodedPeakDbfs": -19.52
         },
         {
           "frame": 48,
@@ -655,7 +685,7 @@
           "sound": "sweep",
           "volume": 0.045,
           "audibleOffsetSeconds": 0.074125,
-          "decodedPeakDbfs": -45.92
+          "decodedPeakDbfs": -19.8
         },
         {
           "frame": 78,
@@ -663,7 +693,7 @@
           "sound": "sweep",
           "volume": 0.045,
           "audibleOffsetSeconds": 0.074125,
-          "decodedPeakDbfs": -45.87
+          "decodedPeakDbfs": -22.48
         },
         {
           "frame": 108,
@@ -671,7 +701,7 @@
           "sound": "data-land",
           "volume": 0.045,
           "audibleOffsetSeconds": 0.00275,
-          "decodedPeakDbfs": -34.23
+          "decodedPeakDbfs": -19.87
         }
       ],
       "name": "突破预期",
@@ -681,13 +711,15 @@
       "profile": "chip-grid-single-select-blackout",
       "videoSha256": "68ee45cd5b0102b628e0614fcc501a2a131d35698d8a51eef5e6a5beb73ccac2",
       "nativeAudioPreserved": false,
+      "bgm": "C:\\Users\\Administrator\\Downloads\\M500003PruGp0Y5Qkr.mp3",
+      "bgmGain": 0.25,
       "nativePeakDbfs": -240.0,
       "pictureUnchanged": true,
       "fps": 30.0,
       "frames": 240,
       "width": 1920,
       "height": 1080,
-      "peakDbfs": -33.31,
+      "peakDbfs": -12.7,
       "events": [
         {
           "frame": 8,
@@ -695,7 +727,7 @@
           "sound": "soft-card",
           "volume": 0.045,
           "audibleOffsetSeconds": 0.002771,
-          "decodedPeakDbfs": -35.13
+          "decodedPeakDbfs": -19.8
         },
         {
           "frame": 13,
@@ -703,7 +735,7 @@
           "sound": "soft-card",
           "volume": 0.045,
           "audibleOffsetSeconds": 0.002771,
-          "decodedPeakDbfs": -35.1
+          "decodedPeakDbfs": -24.67
         },
         {
           "frame": 17,
@@ -711,7 +743,7 @@
           "sound": "soft-card",
           "volume": 0.045,
           "audibleOffsetSeconds": 0.002771,
-          "decodedPeakDbfs": -35.1
+          "decodedPeakDbfs": -25.07
         },
         {
           "frame": 22,
@@ -719,7 +751,7 @@
           "sound": "soft-card",
           "volume": 0.045,
           "audibleOffsetSeconds": 0.002771,
-          "decodedPeakDbfs": -35.13
+          "decodedPeakDbfs": -17.6
         },
         {
           "frame": 27,
@@ -727,7 +759,7 @@
           "sound": "soft-card",
           "volume": 0.045,
           "audibleOffsetSeconds": 0.002771,
-          "decodedPeakDbfs": -35.1
+          "decodedPeakDbfs": -21.06
         },
         {
           "frame": 72,
@@ -735,7 +767,7 @@
           "sound": "ui-tick",
           "volume": 0.045,
           "audibleOffsetSeconds": 0.000104,
-          "decodedPeakDbfs": -33.31
+          "decodedPeakDbfs": -20.58
         },
         {
           "frame": 121,
@@ -743,7 +775,7 @@
           "sound": "text-air",
           "volume": 0.035,
           "audibleOffsetSeconds": 0.024292,
-          "decodedPeakDbfs": -41.71
+          "decodedPeakDbfs": -19.51
         }
       ],
       "name": "要素选择",
@@ -753,13 +785,15 @@
       "profile": "circle-match-iris",
       "videoSha256": "69fd5c9ba046b842fdd43943c19a4915905f766b03d0117ac2237c8bf0a76f60",
       "nativeAudioPreserved": false,
+      "bgm": "C:\\Users\\Administrator\\Downloads\\M500003PruGp0Y5Qkr.mp3",
+      "bgmGain": 0.25,
       "nativePeakDbfs": -240.0,
       "pictureUnchanged": true,
       "fps": 30.0,
       "frames": 300,
       "width": 1920,
       "height": 1080,
-      "peakDbfs": -34.13,
+      "peakDbfs": -12.7,
       "events": [
         {
           "frame": 0,
@@ -767,7 +801,7 @@
           "sound": "text-air",
           "volume": 0.035,
           "audibleOffsetSeconds": 0.024292,
-          "decodedPeakDbfs": -41.77
+          "decodedPeakDbfs": -19.52
         },
         {
           "frame": 105,
@@ -775,7 +809,7 @@
           "sound": "sweep",
           "volume": 0.045,
           "audibleOffsetSeconds": 0.074125,
-          "decodedPeakDbfs": -46.12
+          "decodedPeakDbfs": -20.31
         },
         {
           "frame": 175,
@@ -783,7 +817,7 @@
           "sound": "data-land",
           "volume": 0.045,
           "audibleOffsetSeconds": 0.00275,
-          "decodedPeakDbfs": -34.13
+          "decodedPeakDbfs": -16.77
         }
       ],
       "name": "圆形转场",
@@ -793,13 +827,15 @@
       "profile": "misans-title",
       "videoSha256": "fec72dc54dd9dbda5edf146712b3e8071fa01b48540479908e40993d18657859",
       "nativeAudioPreserved": false,
+      "bgm": "C:\\Users\\Administrator\\Downloads\\M500003PruGp0Y5Qkr.mp3",
+      "bgmGain": 0.25,
       "nativePeakDbfs": -240.0,
       "pictureUnchanged": true,
       "fps": 30.0,
       "frames": 150,
       "width": 1920,
       "height": 1080,
-      "peakDbfs": -38.83,
+      "peakDbfs": -13.88,
       "events": [
         {
           "frame": 0,
@@ -807,7 +843,7 @@
           "sound": "text-air",
           "volume": 0.035,
           "audibleOffsetSeconds": 0.024292,
-          "decodedPeakDbfs": -41.77
+          "decodedPeakDbfs": -19.52
         }
       ],
       "name": "MiSans 标题",
@@ -817,13 +853,15 @@
       "profile": "cloner-depth-echo",
       "videoSha256": "8dc9d92d6660eadd30c04c65a43d0d4df2df0d7bbe1342550e5229d287624723",
       "nativeAudioPreserved": false,
-      "nativePeakDbfs": -40.78,
+      "bgm": "C:\\Users\\Administrator\\Downloads\\M500003PruGp0Y5Qkr.mp3",
+      "bgmGain": 0.25,
+      "nativePeakDbfs": -13.88,
       "pictureUnchanged": true,
       "fps": 30.0,
       "frames": 138,
       "width": 1920,
       "height": 1080,
-      "peakDbfs": -36.88,
+      "peakDbfs": -13.88,
       "events": [
         {
           "frame": 0,
@@ -831,7 +869,7 @@
           "sound": "card-touch",
           "volume": 0.025,
           "audibleOffsetSeconds": 0.002646,
-          "decodedPeakDbfs": -38.34
+          "decodedPeakDbfs": -17.05
         },
         {
           "frame": 24,
@@ -839,7 +877,7 @@
           "sound": "soft-card",
           "volume": 0.025,
           "audibleOffsetSeconds": 0.002771,
-          "decodedPeakDbfs": -40.35
+          "decodedPeakDbfs": -22.12
         },
         {
           "frame": 26,
@@ -847,7 +885,7 @@
           "sound": "soft-card",
           "volume": 0.025,
           "audibleOffsetSeconds": 0.002771,
-          "decodedPeakDbfs": -40.22
+          "decodedPeakDbfs": -20.32
         },
         {
           "frame": 28,
@@ -855,7 +893,7 @@
           "sound": "soft-card",
           "volume": 0.025,
           "audibleOffsetSeconds": 0.002771,
-          "decodedPeakDbfs": -40.18
+          "decodedPeakDbfs": -22.95
         },
         {
           "frame": 31,
@@ -863,7 +901,7 @@
           "sound": "soft-card",
           "volume": 0.025,
           "audibleOffsetSeconds": 0.002771,
-          "decodedPeakDbfs": -40.21
+          "decodedPeakDbfs": -18.83
         },
         {
           "frame": 33,
@@ -871,7 +909,7 @@
           "sound": "soft-card",
           "volume": 0.025,
           "audibleOffsetSeconds": 0.002771,
-          "decodedPeakDbfs": -40.21
+          "decodedPeakDbfs": -15.14
         },
         {
           "frame": 35,
@@ -879,7 +917,7 @@
           "sound": "soft-card",
           "volume": 0.025,
           "audibleOffsetSeconds": 0.002771,
-          "decodedPeakDbfs": -40.21
+          "decodedPeakDbfs": -16.63
         },
         {
           "frame": 37,
@@ -887,7 +925,7 @@
           "sound": "soft-card",
           "volume": 0.025,
           "audibleOffsetSeconds": 0.002771,
-          "decodedPeakDbfs": -40.15
+          "decodedPeakDbfs": -20.02
         },
         {
           "frame": 76,
@@ -895,7 +933,7 @@
           "sound": "gather",
           "volume": 0.025,
           "audibleOffsetSeconds": 0.179792,
-          "decodedPeakDbfs": -53.2
+          "decodedPeakDbfs": -16.63
         },
         {
           "frame": 86,
@@ -903,7 +941,7 @@
           "sound": "soft-land",
           "volume": 0.025,
           "audibleOffsetSeconds": 0.003104,
-          "decodedPeakDbfs": -36.88
+          "decodedPeakDbfs": -23.83
         }
       ],
       "name": "Claude 八种用法",
@@ -911,33 +949,11 @@
       "replacedGeneratedEffectsOnly": true
     }
   ],
-  "preservationChecks": {
-    "nativeOnsetCorrelation": 0.9831419316145085,
-    "unknownAudibleSourceDefaultByteIdentical": true,
-    "distinctSampleHashes": 16
-  },
   "componentChecks": {
     "typescript": "passed",
     "dynamicTriggers": "passed",
     "nestedNoDuplicate": true,
     "nativeOwnedAddsSilence": true,
     "narrationDuckingAmplitudeRatio": 0.34998929500579834
-  },
-  "downloadedSourceChecks": {
-    "totalPreparedSounds": 16,
-    "distinctPreparedHashes": 16,
-    "sha256Verified": true,
-    "wyzowlPinnedRevision": "92780e7ab0cdfb557497a988089c47f46e8c7412",
-    "counts": {
-      "WyzowlCC0": 13,
-      "KenneyCC0": 1,
-      "MixkitRetained": 2
-    },
-    "generatedLocally": false,
-    "gatherSyncSeconds": 0.336
-  },
-  "nativeAudit": {
-    "website": "Original audio retained at unity; original frames 6/58/130 not duplicated",
-    "replacement": "Only our previously generated cloner effects rebuilt from the picture stream; no native audio replaced"
   }
 }
