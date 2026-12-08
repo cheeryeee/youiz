@@ -116,7 +116,7 @@ const OptionSelectContent: React.FC<Omit<OptionSelectCardProps, 'fontSrc'>> = ({
 
   return (
     <DesignStage bg={BG} raster="zoom">
-      <CardSfx cues={[...NAMES.map((_, i) => ({at: (0.05 + i * 0.028) * 164, action: 'pop' as const})), {at: selectAt, action: 'merge'}, {at: selectAt + 0.30 * 164, action: 'swipe'}]} />
+      <CardSfx cues={[...NAMES.map((_, i) => ({at: (0.05 + i * 0.028) * 164, action: 'pop' as const, sound: 'soft-card' as const})), {at: selectAt, action: 'merge' as const, sound: 'ui-tick'}, {at: selectAt + 0.30 * 164, action: 'swipe' as const, sound: 'text-air'}]} />
       {/* 页面 + 440×240 定尺画布（居中） */}
       <div
         style={{

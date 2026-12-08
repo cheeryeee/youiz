@@ -67,7 +67,7 @@ export const ChromeCard: React.FC<ChromeCardProps> = ({
         fontFamily: FONTS.heading,
       }}
     >
-      <CardSfx enabled={animateFrom !== null} cues={[{at: animateFrom ?? 0, action: 'pop'}]} />
+      <CardSfx enabled={animateFrom !== null} cues={[{at: animateFrom ?? 0, action: 'pop' as const, sound: 'soft-card'}]} />
       {/* 大号序号水印 */}
       {number != null && (bar || !icon) && (
         <div

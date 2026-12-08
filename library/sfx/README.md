@@ -1,3 +1,12 @@
+## 声音优先级与音量（2026-12-08 用户修订）
+
+- 自带音效优先：保留原音轨、音色和时点，不覆盖、不重复叠加。先审听、标记已有声音，再只补缺失动作。禁止为了统一而删除原 Sfx。
+- 按对象与动作选声，不能每张卡片套同一套：文字用短轻敲击或轻空气声；卡片按材质用软弹出、纸片声；数据用 UI 轻点；转场用轻 whoosh；合拢用独立低沉落定声。字幕和背景不逐字配声。
+- card-cues.json 每个动作指定 sound，action 只表示动作种类。保留每张弹出和最终合拢的落点；密集事件用更轻增益，避免叠加变响。
+- 新增效果默认增益约 0.025～0.045，CardSfx 上限 0.08；这些参数不是“低于人声”的保证。成片必须按实际口播校准：活跃语音期间音效响度至少低 12 dB，必要时进一步降低并使用 CardSfxNarration 的 ducking；合成后试听，确保人声始终清晰。无口播预览不得宣称已验证相对人声音量。
+- 离线混音默认完整保留有声音轨；只有显式 --add-to-native 才能在保留原立体声/口播的基础上补已确认缺失的点。--replace-audio 只可用于已核实为本工具生成的旧效果轨，禁止对原生音效或人声使用。
+- samples 中三个录制音效来自 Mixkit；另六种 text-tap/text-air/paper/soft-card/ui-tick/soft-land 为 prepare_card_sfx.py 中可复现的原创合成音色。不得把合成音色标为网上下载。
+
 # 音效 `library/sfx/`
 
 卡片默认必须有声音，包括此前用户已确认的卡片和以后新做的卡片。逐张弹出逐张配轻短 pop；移动/回收配短 swipe；最后重合、汇聚或落定另配一次 merge。只补声音，不改变已确认的画面、节奏或文案。
@@ -90,7 +99,7 @@
 
 - 每个卡片入场都要有声音，最终合拢/落定另有短确认声。声音触发帧与动画同帧对齐（实际音头允许 1 帧内），落点声对齐接触/合体帧。
 - 不设一期总数上限，也不设统一最小间隔。密集克隆如 2.2 帧错峰不能因此跳过；用更短音色、较低音量避免堆叠。
-- 每个动作只有一个声音来源。组件已经内置 `CardSfx` 时，删除调用方对应的旧 `<Sfx>`，不得内外各播一次。
+- 每个动作只有一个声音来源。已有原生 `<Sfx>` 或原音轨优先保留，禁用或移除重复的新增 CardSfx，不能删除原音效以统一音色。
 - 组合容器负责相机/回收声音时，用 `<CardSfxProvider enabled={false}>` 只包裹子卡视觉层；容器声音放在 Provider 外。只在有统一替代音轨时才能禁用内置声。
 - 背景、字幕不增加提示音。口播素材保留原声，合成后检查可懂度和峰值；不要直接用音效覆盖人声。
 - 降低过响的声音，不用删掉必要动作声音来满足旧数量限制。旧“一期最多 15 个/至少 1.5 秒/最多 5 次”的规则废止。
@@ -104,7 +113,7 @@ pip install av numpy
 python scripts/prepare_card_sfx.py --output /path/to/remotion-project/public/sfx
 ```
 
-脚本从 `card-sources.json` 的在线来源下载、裁音头、淡出、统一到 48kHz；生成 `card-pop.wav`、`card-swipe.wav`、`card-merge.wav` 以及处理报告。独立音频不提交公开仓库。默认 volume 为 pop=0.10、swipe=0.08、merge=0.14，上限 0.30。
+脚本从 `card-sources.json` 的在线来源下载、裁音头、淡出、统一到 48kHz；生成 `card-pop.wav`、`card-swipe.wav`、`card-merge.wav` 以及处理报告。独立音频不提交公开仓库。默认 volume 为 pop=0.045、swipe=0.035、merge=0.045，新增效果上限 0.08，另生成六种语义音色。
 
 ```tsx
 import {CardSfx, ApprovedCardSfx} from './components/ui-kit/CardSfx';
@@ -116,7 +125,7 @@ import {CardSfx, ApprovedCardSfx} from './components/ui-kit/CardSfx';
 
 `card-cues.json` 是已确认实例的节奏，不等于为 reference 卡片提供了 ready 源码。动态选项、圆形转场等组件使用自己的实时参数，不能重复叠加静态 profile。
 
-旧预览只补声可用 `scripts/mix_card_preview.py`：视频 stream copy，校验画面数据相同，并检查导出 AAC 的每个音效落点和峰值。它默认拒绝替换有声素材；仅确认旧音轨全是待替换音效时才加 `--replace-audio`。含口播必须在工程内保留口播后重新合成。
+旧预览只补声可用 `scripts/mix_card_preview.py`：视频 stream copy，校验画面数据相同，并检查导出 AAC 的每个音效落点和峰值。它默认原样保留有声素材；只补已知缺失动作时使用 `--add-to-native`，原音轨保持 unity 和立体声。禁止用 `--replace-audio` 覆盖原生音效或人声。
 
 ## 5. 用法
 

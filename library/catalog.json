@@ -160,7 +160,8 @@
             "required": true,
             "component": "components/ui-kit/CardSfx.tsx",
             "ownership": "built-in; do not duplicate externally",
-            "profile": "misans-title"
+            "profile": "misans-title",
+            "policy": "native-first; distinct text/card/data/transition timbres; quiet below narration; see library/sfx/README.md"
           }
         }
       ]
@@ -387,7 +388,8 @@
             "required": true,
             "component": "components/ui-kit/CardSfx.tsx",
             "ownership": "built-in; do not duplicate externally",
-            "profile": "contrastive-phrase"
+            "profile": "contrastive-phrase",
+            "policy": "native-first; distinct text/card/data/transition timbres; quiet below narration; see library/sfx/README.md"
           }
         }
       ]
@@ -425,7 +427,8 @@
           "sound": {
             "required": true,
             "component": "components/ui-kit/CardSfx.tsx",
-            "ownership": "built-in; do not duplicate externally"
+            "ownership": "built-in; do not duplicate externally",
+            "policy": "native-first; distinct text/card/data/transition timbres; quiet below narration; see library/sfx/README.md"
           }
         },
         {
@@ -451,7 +454,8 @@
           "sound": {
             "required": true,
             "component": "components/ui-kit/CardSfx.tsx",
-            "ownership": "built-in; do not duplicate externally"
+            "ownership": "built-in; do not duplicate externally",
+            "policy": "native-first; distinct text/card/data/transition timbres; quiet below narration; see library/sfx/README.md"
           }
         },
         {
@@ -478,7 +482,8 @@
           "sound": {
             "required": true,
             "component": "components/ui-kit/CardSfx.tsx",
-            "ownership": "built-in; do not duplicate externally"
+            "ownership": "built-in; do not duplicate externally",
+            "policy": "native-first; distinct text/card/data/transition timbres; quiet below narration; see library/sfx/README.md"
           }
         },
         {
@@ -636,7 +641,8 @@
           "sound": {
             "required": true,
             "component": "components/ui-kit/CardSfx.tsx",
-            "ownership": "built-in; do not duplicate externally"
+            "ownership": "built-in; do not duplicate externally",
+            "policy": "native-first; distinct text/card/data/transition timbres; quiet below narration; see library/sfx/README.md"
           }
         },
         {
@@ -662,7 +668,8 @@
           "sound": {
             "required": true,
             "component": "components/ui-kit/CardSfx.tsx",
-            "ownership": "built-in; do not duplicate externally"
+            "ownership": "built-in; do not duplicate externally",
+            "policy": "native-first; distinct text/card/data/transition timbres; quiet below narration; see library/sfx/README.md"
           }
         },
         {
@@ -689,7 +696,8 @@
           "sound": {
             "required": true,
             "component": "components/ui-kit/CardSfx.tsx",
-            "ownership": "built-in; do not duplicate externally"
+            "ownership": "built-in; do not duplicate externally",
+            "policy": "native-first; distinct text/card/data/transition timbres; quiet below narration; see library/sfx/README.md"
           }
         },
         {
@@ -724,7 +732,8 @@
             "required": true,
             "component": "components/ui-kit/CardSfx.tsx",
             "ownership": "built-in; do not duplicate externally",
-            "profile": "chip-grid-single-select-blackout"
+            "profile": "chip-grid-single-select-blackout",
+            "policy": "native-first; distinct text/card/data/transition timbres; quiet below narration; see library/sfx/README.md"
           }
         },
         {
@@ -751,7 +760,8 @@
             "required": true,
             "component": "components/ui-kit/CardSfx.tsx",
             "ownership": "built-in; do not duplicate externally",
-            "profile": "avatar-bracket-carousel"
+            "profile": "avatar-bracket-carousel",
+            "policy": "native-first; distinct text/card/data/transition timbres; quiet below narration; see library/sfx/README.md"
           }
         },
         {
@@ -779,7 +789,8 @@
             "required": true,
             "component": "components/ui-kit/CardSfx.tsx",
             "ownership": "built-in; do not duplicate externally",
-            "profile": "bezier-source-converge-merge"
+            "profile": "bezier-source-converge-merge",
+            "policy": "native-first; distinct text/card/data/transition timbres; quiet below narration; see library/sfx/README.md"
           }
         },
         {
@@ -810,7 +821,8 @@
             "required": true,
             "component": "components/ui-kit/CardSfx.tsx",
             "ownership": "built-in; do not duplicate externally",
-            "profile": "cloner-depth-echo"
+            "profile": "cloner-depth-echo",
+            "policy": "native-first; distinct text/card/data/transition timbres; quiet below narration; see library/sfx/README.md"
           }
         }
       ]
@@ -1131,7 +1143,8 @@
           "sound": {
             "required": true,
             "component": "components/ui-kit/CardSfx.tsx",
-            "ownership": "built-in; do not duplicate externally"
+            "ownership": "built-in; do not duplicate externally",
+            "policy": "native-first; distinct text/card/data/transition timbres; quiet below narration; see library/sfx/README.md"
           }
         },
         {
@@ -1298,7 +1311,8 @@
             "required": true,
             "component": "components/ui-kit/CardSfx.tsx",
             "ownership": "built-in; do not duplicate externally",
-            "profile": "circle-match-iris"
+            "profile": "circle-match-iris",
+            "policy": "native-first; distinct text/card/data/transition timbres; quiet below narration; see library/sfx/README.md"
           }
         }
       ]
@@ -1664,7 +1678,8 @@
             "required": true,
             "component": "components/ui-kit/CardSfx.tsx",
             "ownership": "built-in; do not duplicate externally",
-            "profile": "axis-rescale-shock"
+            "profile": "axis-rescale-shock",
+            "policy": "native-first; distinct text/card/data/transition timbres; quiet below narration; see library/sfx/README.md"
           }
         }
       ]
@@ -2103,7 +2118,8 @@
           "sound": {
             "required": true,
             "component": "components/ui-kit/CardSfx.tsx",
-            "ownership": "built-in; do not duplicate externally"
+            "ownership": "built-in; do not duplicate externally",
+            "policy": "native-first; distinct text/card/data/transition timbres; quiet below narration; see library/sfx/README.md"
           }
         }
       ]
@@ -2145,5 +2161,5 @@
     "general": "通用，两个方向均可使用"
   },
   "design": "skills/youiz-remotion-output/DESIGN.md",
-  "rule": "画面只能使用 status 为 ready 的组件，或在它们基础上改；reference 与 external 不能用于新片。标题用大号粗体 MiSans，重要名词黄色、其余白色，不添加英文装饰小字；背景通常为 FlowBg 默认黑色加微弱渐变。用户确认的原卡保留自身背景、配色、布局和动画。设计规则见 skills/youiz-remotion-output/DESIGN.md，入口 skills/youiz-remotion-output/SKILL.md。 AxisRescaleCard 为用户确认的原卡例外：保留原浅灰底、白卡、琥珀色和粗体 MiSans，只改文字数字。 OptionSelectCard 为用户确认的原卡例外：3～5 个要素，讲到哪项就选中哪项并在下方解释；保留原灰底、黑白选项和粗体 MiSans。 CircleIrisTransition 为用户确认的转场原卡例外：保留浅灰列表页到深灰指标页的原布局、配色和同心圆动画，文字用粗体 MiSans。 所有卡片默认必须配声音：每张弹出有短音效，最终重合/汇聚落定另有落点声；密集错峰不按旧数量或间隔规则漏配。每个动作只保留一个声音来源，保留口播。详见 library/sfx/README.md。"
+  "rule": "画面只能使用 status 为 ready 的组件，或在它们基础上改；reference 与 external 不能用于新片。标题用大号粗体 MiSans，重要名词黄色、其余白色，不添加英文装饰小字；背景通常为 FlowBg 默认黑色加微弱渐变。用户确认的原卡保留自身背景、配色、布局和动画。设计规则见 skills/youiz-remotion-output/DESIGN.md，入口 skills/youiz-remotion-output/SKILL.md。 AxisRescaleCard 为用户确认的原卡例外：保留原浅灰底、白卡、琥珀色和粗体 MiSans，只改文字数字。 OptionSelectCard 为用户确认的原卡例外：3～5 个要素，讲到哪项就选中哪项并在下方解释；保留原灰底、黑白选项和粗体 MiSans。 CircleIrisTransition 为用户确认的转场原卡例外：保留浅灰列表页到深灰指标页的原布局、配色和同心圆动画，文字用粗体 MiSans。 所有卡片默认必须配声音：每张弹出有短音效，最终重合/汇聚落定另有落点声；密集错峰不按旧数量或间隔规则漏配。每个动作只保留一个声音来源，保留口播。详见 library/sfx/README.md。 声音修订优先：保留自带音效，不覆盖不重复；文字、卡片、数据、转场和合拢分别选声，禁止所有卡片同一音色；新增效果低音量，成片活跃口播期间至少比人声低12dB，必要时duck。"
 }

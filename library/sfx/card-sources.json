@@ -24,5 +24,17 @@
       "maxSeconds": 0.55,
       "fadeSeconds": 0.12
     }
+  },
+  "synthesized": {
+    "script": "scripts/prepare_card_sfx.py",
+    "license": "Original procedural synthesis; reproducible source included",
+    "sounds": [
+      "text-tap",
+      "text-air",
+      "paper",
+      "soft-card",
+      "ui-tick",
+      "soft-land"
+    ]
   }
 }
