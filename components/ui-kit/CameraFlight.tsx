@@ -1,3 +1,4 @@
+import {CardSfx, CardSfxProvider} from './CardSfx';
 import React, { ReactNode } from "react";
 import { AbsoluteFill, Easing, interpolate, useCurrentFrame } from "remotion";
 import { FONTS } from "./fonts";
@@ -103,6 +104,7 @@ export const CameraFlight: React.FC<CameraFlightProps> = ({
 
   return (
     <AbsoluteFill style={{ perspective: cameraPerspective, overflow: "hidden" }}>
+      <CardSfx cues={[...nodes.map(node => ({at: node.at, action: 'swipe' as const})), ...(overviewAt === undefined ? [] : [{at: overviewAt + fly, action: 'merge' as const}])]} />
       <div style={{ position: "absolute", left: "50%", top: "50%", transformStyle: "preserve-3d", transform: camTransform(cam) }}>
         {nodes.map((node, i) => {
           const d = Math.min(1, Math.abs(Math.min(af, n - 1) - i));
@@ -117,7 +119,7 @@ export const CameraFlight: React.FC<CameraFlightProps> = ({
                 filter: focus < 0.98 ? `blur(${(1 - focus) * 7}px)` : undefined,
               }}
             >
-              {node.children}
+              <CardSfxProvider enabled={false}>{node.children}</CardSfxProvider>
             </div>
           );
         })}

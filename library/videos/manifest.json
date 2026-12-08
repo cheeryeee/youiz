@@ -1,5 +1,5 @@
 {
-  "description": "Video assets are NOT stored in git. This manifest lists external URLs for each component's demo video.",
+  "description": "External reference URLs and locally rendered gallery previews; composed previews may contain licensed sound, standalone samples are not redistributed.",
   "videos": [
     {
       "id": "T01j",
@@ -175,6 +175,26 @@
       "id": "UI-CircleIrisTransition",
       "url": "docs/gallery/clips/ui-circleiristransition.mp4",
       "duration": 10.0
+    },
+    {
+      "id": "T05s",
+      "url": "docs/gallery/clips/t05s-contrast.mp4",
+      "duration": 5.2
+    },
+    {
+      "id": "UI-AvatarBracketCarousel",
+      "url": "docs/gallery/clips/ui-avatarbracketcarousel.mp4",
+      "duration": 5.2
+    },
+    {
+      "id": "UI-BezierSourceConvergeMerge",
+      "url": "docs/gallery/clips/ui-bezier-source-converge-merge.mp4",
+      "duration": 5.6
+    },
+    {
+      "id": "UI-ClonerDepthEcho",
+      "url": "docs/gallery/clips/ui-clonerdepthecho.mp4",
+      "duration": 4.6
     }
   ]
 }

@@ -1,3 +1,4 @@
+import {CardSfx} from './CardSfx';
 import React from "react";
 import { spring, useCurrentFrame, useVideoConfig } from "remotion";
 import { FONTS } from "./fonts";
@@ -66,6 +67,7 @@ export const ChromeCard: React.FC<ChromeCardProps> = ({
         fontFamily: FONTS.heading,
       }}
     >
+      <CardSfx enabled={animateFrom !== null} cues={[{at: animateFrom ?? 0, action: 'pop'}]} />
       {/* 大号序号水印 */}
       {number != null && (bar || !icon) && (
         <div

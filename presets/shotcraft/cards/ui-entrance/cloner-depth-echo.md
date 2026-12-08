@@ -11,13 +11,13 @@ name: cloner-depth-echo
 
 | 项 | 内容 |
 | --- | --- |
-| 状态 | 待改 |
-| 我的名字 | |
-| 什么时候用（口播说到什么） | |
+| 状态 | 已改 |
+| 我的名字 | Claude 八种用法 |
+| 什么时候用（口播说到什么） | 一个对象有八个子集或多种用法 |
 | 不要用的情况 | |
-| 背景 | 浅色 FlowBg（不用黑底） |
-| 主色 | 橙 #F07A1A |
-| 我的改动 | |
+| 背景 | 保留原荧光绿暗场 |
+| 主色 | 保留原 lime 色 |
+| 我的改动 | 只替换 Claude 相关文字/图标与八个标签；逐张弹出有声，86 帧合拢有落点声；源码 components/projects/UI-ClonerDepthEcho/ |
 
 上游预览：
 - [cloner-depth-echo](https://github.com/vincentwei1021/video-shotcraft/releases/download/gallery-media/cloner-depth-echo.mp4)
@@ -60,3 +60,8 @@ Spline/C4D Cloner 语汇的 UI 翻译：一张主卡"啪"地复印出 7 个克�
 ## 参考实现
 demos/ui-entrance/cloner-depth-echo/
 （ClonerDepthEcho.tsx）
+
+
+## 用户确认的声音规范（2026-12-08）
+
+每张卡片弹出必须有轻短音效，移动/回收配短掠过，最终重合/汇聚落定另有落点声。保留已确认画面。实例声音配置：`cloner-depth-echo`，见 `library/sfx/card-cues.json`；不重复叠加内置和外部声音，密集错峰不漏配。试听：`docs/gallery/approved-sound.html`。原卡只有参考描述时不因补声变成 ready 源码。

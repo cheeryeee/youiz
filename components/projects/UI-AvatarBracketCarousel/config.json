@@ -1,0 +1,30 @@
+{
+  "id": "UI-AvatarBracketCarousel",
+  "category": "T08",
+  "sc": "list",
+  "name": "视频质感第一要素：固定句槽内轮换声音图标",
+  "duration": 5.2,
+  "fps": 30,
+  "durationInFrames": 156,
+  "action": "保留原卡片的四角对焦框、头像队列垂直 spring 三次轮换和 chip 标签；内容替换为‘视频质感的第一要素，你的’、‘声音’、‘处理’，头像圆内使用声音波形线性图标。",
+  "triggerWords": [
+    "视频质感",
+    "第一要素",
+    "声音",
+    "处理"
+  ],
+  "inputs": {
+    "leftText": "固定句干，默认‘视频质感的第一要素，你的’",
+    "role": "固定能力标签，默认‘声音’",
+    "rightText": "固定句尾，默认‘处理’"
+  },
+  "tags": [
+    "要点",
+    "声音",
+    "视频质感",
+    "固定句槽",
+    "Shotcraft改编",
+    "general"
+  ],
+  "soundProfile": "avatar-bracket-carousel"
+}

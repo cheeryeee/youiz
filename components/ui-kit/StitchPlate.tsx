@@ -1,3 +1,4 @@
+import {CardSfx} from './CardSfx';
 import React from "react";
 import { interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
 import { FONTS } from "./fonts";
@@ -64,6 +65,7 @@ export const StitchPlate: React.FC<StitchPlateProps> = ({
         ...style,
       }}
     >
+      <CardSfx enabled={animate} cues={[{at: 0, action: 'pop'}]} />
       {/* 大号低透明度水印，垫在最底 */}
       {watermark != null && (
         <div

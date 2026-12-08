@@ -1,0 +1,38 @@
+[
+  {
+    "action": "pop",
+    "name": "Explainer video pops whoosh light pop",
+    "source": "https://assets.mixkit.co/active_storage/sfx/3005/3005-preview.mp3",
+    "sourceSha256": "966bc3f7f2d8c19570f8826562b987f4d701854c1b63b98aba2f2c86178022b0",
+    "sha256": "42092e9638c79439a3e1143994941715b455b3f2fc71c61cf279ffebe6b7a13a",
+    "seconds": 0.174792,
+    "trimmedLeadSeconds": 0.005312,
+    "sourceRmsDb": -12.06,
+    "gainDb": -7.94,
+    "outputPeakDb": -6.92
+  },
+  {
+    "action": "merge",
+    "name": "Cool interface click tone",
+    "source": "https://assets.mixkit.co/active_storage/sfx/2568/2568-preview.mp3",
+    "sourceSha256": "1b41ec99c2791eb1d292e0f1b09355a3cf0c184db42458d34cd041e249951e4b",
+    "sha256": "ddd39e4bae6ddd6ab1a4d91ccb05ac8d9dd14c6d480da010d982b2e29b903b28",
+    "seconds": 0.199479,
+    "trimmedLeadSeconds": 0.0,
+    "sourceRmsDb": -20.29,
+    "gainDb": 0.29,
+    "outputPeakDb": -6.12
+  },
+  {
+    "action": "swipe",
+    "name": "Cinematic whoosh fast transition",
+    "source": "https://assets.mixkit.co/active_storage/sfx/1492/1492-preview.mp3",
+    "sourceSha256": "5a20424fb50af5c0eda1c8aecfa2836fd347f5072391c0b3c685dc03dab7ed0d",
+    "sha256": "a97dadf9258b9a938826d99d504f3f6441687397e31b9b1b35f9224e5b5373c5",
+    "seconds": 0.55,
+    "trimmedLeadSeconds": 0.0,
+    "sourceRmsDb": -39.08,
+    "gainDb": 18.95,
+    "outputPeakDb": -3.0
+  }
+]

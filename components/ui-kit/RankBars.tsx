@@ -1,3 +1,4 @@
+import {CardSfx} from './CardSfx';
 import React from "react";
 import { interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
 import { FONTS } from "./fonts";
@@ -53,6 +54,7 @@ export const RankBars: React.FC<RankBarsProps> = ({ title, subtitle, items, widt
         boxSizing: "border-box",
       }}
     >
+      <CardSfx enabled={animateFrom !== null} cues={items.map((_, i) => ({at: (animateFrom ?? 0) + 8 + i * 5, action: 'pop'}))} />
       {title && (
         <div style={{ position: "absolute", left: 0, right: 0, top: h * 0.04, display: "flex", flexDirection: "column", alignItems: "center", gap: 6 }}>
           <div style={{ display: "flex", alignItems: "center", gap: 18 }}>

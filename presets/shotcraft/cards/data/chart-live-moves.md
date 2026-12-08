@@ -90,3 +90,8 @@ C 轴爆表：折线正常爬升，新值顶破图表天花板规线冲出 226px
 ## 参考实现
 demos/data/chart-live-moves/
 （AxisRescaleShockV2.tsx / OscilloscopeStreamV2.tsx / UnitDotSwarmRegroupV2.tsx）
+
+
+## 用户确认的声音规范（2026-12-08）
+
+每张卡片弹出必须有轻短音效，移动/回收配短掠过，最终重合/汇聚落定另有落点声。保留已确认画面。实例声音配置：`chart-live-moves-a / chart-live-moves-b / axis-rescale-shock`，见 `library/sfx/card-cues.json`；不重复叠加内置和外部声音，密集错峰不漏配。试听：`docs/gallery/approved-sound.html`。原卡只有参考描述时不因补声变成 ready 源码。

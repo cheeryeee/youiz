@@ -1,0 +1,748 @@
+{
+  "date": "2026-12-08",
+  "sampleRate": 48000,
+  "method": "decoded AAC event energy; video stream SHA256 for audio-only retrofit",
+  "cards": [
+    {
+      "profile": "assemble-then-type-flyin",
+      "videoSha256": "cac0ec663077c0c22b7d2a4e31016102910fe6c19c62254600db557b8fef9f5a",
+      "pictureUnchanged": true,
+      "fps": 30.0,
+      "frames": 240,
+      "width": 1920,
+      "height": 1080,
+      "peakDbfs": -23.19,
+      "events": [
+        {
+          "frame": 6,
+          "action": "pop",
+          "volume": 0.1,
+          "decodedPeakDbfs": -26.98
+        },
+        {
+          "frame": 10,
+          "action": "pop",
+          "volume": 0.1,
+          "decodedPeakDbfs": -26.94
+        },
+        {
+          "frame": 15,
+          "action": "pop",
+          "volume": 0.1,
+          "decodedPeakDbfs": -27.0
+        },
+        {
+          "frame": 19,
+          "action": "pop",
+          "volume": 0.1,
+          "decodedPeakDbfs": -26.97
+        },
+        {
+          "frame": 23,
+          "action": "pop",
+          "volume": 0.1,
+          "decodedPeakDbfs": -26.96
+        },
+        {
+          "frame": 27,
+          "action": "pop",
+          "volume": 0.1,
+          "decodedPeakDbfs": -26.99
+        },
+        {
+          "frame": 31,
+          "action": "pop",
+          "volume": 0.1,
+          "decodedPeakDbfs": -26.94
+        },
+        {
+          "frame": 35,
+          "action": "pop",
+          "volume": 0.1,
+          "decodedPeakDbfs": -26.98
+        },
+        {
+          "frame": 39,
+          "action": "pop",
+          "volume": 0.1,
+          "decodedPeakDbfs": -26.96
+        },
+        {
+          "frame": 44,
+          "action": "pop",
+          "volume": 0.1,
+          "decodedPeakDbfs": -27.01
+        },
+        {
+          "frame": 58,
+          "action": "swipe",
+          "volume": 0.08,
+          "decodedPeakDbfs": -40.81
+        },
+        {
+          "frame": 130,
+          "action": "merge",
+          "volume": 0.14,
+          "decodedPeakDbfs": -23.19
+        }
+      ],
+      "name": "网站展示",
+      "preview": "clips/approved-website.mp4"
+    },
+    {
+      "profile": "contrastive-phrase",
+      "videoSha256": "953219b708e0ec02648f388b7af415a69ea62e1bf6b27857cf38cd5210bfa03b",
+      "pictureUnchanged": true,
+      "fps": 30.0,
+      "frames": 156,
+      "width": 1920,
+      "height": 1080,
+      "peakDbfs": -24.96,
+      "events": [
+        {
+          "frame": 0,
+          "action": "pop",
+          "volume": 0.1,
+          "decodedPeakDbfs": -26.97
+        },
+        {
+          "frame": 89,
+          "action": "swipe",
+          "volume": 0.08,
+          "decodedPeakDbfs": -40.56
+        },
+        {
+          "frame": 109,
+          "action": "pop",
+          "volume": 0.1,
+          "decodedPeakDbfs": -26.93
+        }
+      ],
+      "name": "两句反差",
+      "preview": "clips/t05s-contrast.mp4"
+    },
+    {
+      "profile": "autolayout-gap-dial",
+      "videoSha256": "1d231defa07423f7f4f60e4ab14e477e14a94089afc3c11ed374689e3fa29915",
+      "pictureUnchanged": true,
+      "fps": 30.0,
+      "frames": 180,
+      "width": 1920,
+      "height": 1080,
+      "peakDbfs": -23.19,
+      "events": [
+        {
+          "frame": 27,
+          "action": "pop",
+          "volume": 0.1,
+          "decodedPeakDbfs": -26.85
+        },
+        {
+          "frame": 29,
+          "action": "pop",
+          "volume": 0.1,
+          "decodedPeakDbfs": -26.52
+        },
+        {
+          "frame": 31,
+          "action": "pop",
+          "volume": 0.1,
+          "decodedPeakDbfs": -26.43
+        },
+        {
+          "frame": 33,
+          "action": "pop",
+          "volume": 0.1,
+          "decodedPeakDbfs": -26.45
+        },
+        {
+          "frame": 35,
+          "action": "pop",
+          "volume": 0.1,
+          "decodedPeakDbfs": -26.49
+        },
+        {
+          "frame": 48,
+          "action": "merge",
+          "volume": 0.14,
+          "decodedPeakDbfs": -23.19
+        },
+        {
+          "frame": 69,
+          "action": "merge",
+          "volume": 0.14,
+          "decodedPeakDbfs": -23.22
+        },
+        {
+          "frame": 90,
+          "action": "merge",
+          "volume": 0.14,
+          "decodedPeakDbfs": -23.21
+        },
+        {
+          "frame": 111,
+          "action": "merge",
+          "volume": 0.14,
+          "decodedPeakDbfs": -23.23
+        },
+        {
+          "frame": 132,
+          "action": "merge",
+          "volume": 0.14,
+          "decodedPeakDbfs": -23.19
+        }
+      ],
+      "name": "五个步骤",
+      "preview": "clips/approved-codex-five-steps.mp4"
+    },
+    {
+      "profile": "avatar-bracket-carousel",
+      "videoSha256": "8baca92588582f9aa0b9afa3b28c5b1d3f32ab69f0c8f6dce2020eca484c0f3e",
+      "pictureUnchanged": true,
+      "fps": 30.0,
+      "frames": 156,
+      "width": 1920,
+      "height": 1080,
+      "peakDbfs": -24.96,
+      "events": [
+        {
+          "frame": 3,
+          "action": "pop",
+          "volume": 0.1,
+          "decodedPeakDbfs": -27.0
+        },
+        {
+          "frame": 8,
+          "action": "pop",
+          "volume": 0.1,
+          "decodedPeakDbfs": -26.92
+        },
+        {
+          "frame": 13,
+          "action": "pop",
+          "volume": 0.1,
+          "decodedPeakDbfs": -26.93
+        },
+        {
+          "frame": 17,
+          "action": "pop",
+          "volume": 0.1,
+          "decodedPeakDbfs": -26.96
+        },
+        {
+          "frame": 37,
+          "action": "swipe",
+          "volume": 0.08,
+          "decodedPeakDbfs": -40.82
+        },
+        {
+          "frame": 71,
+          "action": "swipe",
+          "volume": 0.08,
+          "decodedPeakDbfs": -40.81
+        },
+        {
+          "frame": 105,
+          "action": "swipe",
+          "volume": 0.08,
+          "decodedPeakDbfs": -40.56
+        }
+      ],
+      "name": "固定句槽",
+      "preview": "clips/ui-avatarbracketcarousel.mp4"
+    },
+    {
+      "profile": "bezier-source-converge-merge",
+      "videoSha256": "c9f24f82730eed32d81f096e83a220177bda8b0d189413b0ea4ee7438f98dc75",
+      "pictureUnchanged": true,
+      "fps": 30.0,
+      "frames": 168,
+      "width": 1920,
+      "height": 1080,
+      "peakDbfs": -23.2,
+      "events": [
+        {
+          "frame": 4,
+          "action": "pop",
+          "volume": 0.1,
+          "decodedPeakDbfs": -26.94
+        },
+        {
+          "frame": 11,
+          "action": "pop",
+          "volume": 0.1,
+          "decodedPeakDbfs": -26.85
+        },
+        {
+          "frame": 17,
+          "action": "pop",
+          "volume": 0.1,
+          "decodedPeakDbfs": -26.91
+        },
+        {
+          "frame": 24,
+          "action": "pop",
+          "volume": 0.1,
+          "decodedPeakDbfs": -26.92
+        },
+        {
+          "frame": 27,
+          "action": "pop",
+          "volume": 0.1,
+          "decodedPeakDbfs": -25.86
+        },
+        {
+          "frame": 57,
+          "action": "swipe",
+          "volume": 0.08,
+          "decodedPeakDbfs": -40.56
+        },
+        {
+          "frame": 124,
+          "action": "merge",
+          "volume": 0.14,
+          "decodedPeakDbfs": -23.2
+        }
+      ],
+      "name": "四要素合一",
+      "preview": "clips/ui-bezier-source-converge-merge.mp4"
+    },
+    {
+      "profile": "card-stack",
+      "videoSha256": "90f0640c6a20ee2d13263831cabb18cb4629bc200c121a9c3f26f66ad9442675",
+      "pictureUnchanged": true,
+      "fps": 30.0,
+      "frames": 150,
+      "width": 1920,
+      "height": 1080,
+      "peakDbfs": -17.35,
+      "events": [
+        {
+          "frame": 2,
+          "action": "pop",
+          "volume": 0.1,
+          "decodedPeakDbfs": -26.88
+        },
+        {
+          "frame": 21,
+          "action": "pop",
+          "volume": 0.1,
+          "decodedPeakDbfs": -26.92
+        },
+        {
+          "frame": 33,
+          "action": "pop",
+          "volume": 0.1,
+          "decodedPeakDbfs": -26.9
+        },
+        {
+          "frame": 38,
+          "action": "pop",
+          "volume": 0.1,
+          "decodedPeakDbfs": -26.98
+        },
+        {
+          "frame": 40,
+          "action": "pop",
+          "volume": 0.1,
+          "decodedPeakDbfs": -26.55
+        },
+        {
+          "frame": 41,
+          "action": "pop",
+          "volume": 0.1,
+          "decodedPeakDbfs": -18.81
+        },
+        {
+          "frame": 42,
+          "action": "pop",
+          "volume": 0.1,
+          "decodedPeakDbfs": -17.35
+        },
+        {
+          "frame": 42,
+          "action": "pop",
+          "volume": 0.1,
+          "decodedPeakDbfs": -17.35
+        },
+        {
+          "frame": 42,
+          "action": "pop",
+          "volume": 0.1,
+          "decodedPeakDbfs": -17.35
+        },
+        {
+          "frame": 68,
+          "action": "swipe",
+          "volume": 0.08,
+          "decodedPeakDbfs": -40.76
+        },
+        {
+          "frame": 120,
+          "action": "merge",
+          "volume": 0.14,
+          "decodedPeakDbfs": -23.19
+        }
+      ],
+      "name": "名词配图卡",
+      "preview": "clips/approved-card-stack.mp4"
+    },
+    {
+      "profile": "carousel-3d",
+      "videoSha256": "c796e1671d4bdf629965ac0a467d0ca15babe10565bc3463e7f60f8f0d4fb3f0",
+      "pictureUnchanged": true,
+      "fps": 30.0,
+      "frames": 168,
+      "width": 1920,
+      "height": 1080,
+      "peakDbfs": -24.91,
+      "events": [
+        {
+          "frame": 0,
+          "action": "pop",
+          "volume": 0.1,
+          "decodedPeakDbfs": -26.97
+        },
+        {
+          "frame": 16,
+          "action": "swipe",
+          "volume": 0.08,
+          "decodedPeakDbfs": -40.72
+        },
+        {
+          "frame": 58,
+          "action": "swipe",
+          "volume": 0.08,
+          "decodedPeakDbfs": -40.73
+        },
+        {
+          "frame": 100,
+          "action": "swipe",
+          "volume": 0.08,
+          "decodedPeakDbfs": -40.72
+        },
+        {
+          "frame": 142,
+          "action": "swipe",
+          "volume": 0.08,
+          "decodedPeakDbfs": -40.72
+        }
+      ],
+      "name": "竖版例子列举",
+      "preview": "clips/approved-brand-carousel.mp4"
+    },
+    {
+      "profile": "chart-live-moves-a",
+      "videoSha256": "48512652c31e3d6e144da0365c79420a7ff614e0769cf65a54469ba2a5d1dc7e",
+      "pictureUnchanged": true,
+      "fps": 30.0,
+      "frames": 165,
+      "width": 1920,
+      "height": 1080,
+      "peakDbfs": -23.19,
+      "events": [
+        {
+          "frame": 0,
+          "action": "pop",
+          "volume": 0.1,
+          "decodedPeakDbfs": -26.97
+        },
+        {
+          "frame": 46,
+          "action": "swipe",
+          "volume": 0.08,
+          "decodedPeakDbfs": -40.73
+        },
+        {
+          "frame": 70,
+          "action": "pop",
+          "volume": 0.1,
+          "decodedPeakDbfs": -26.98
+        },
+        {
+          "frame": 118,
+          "action": "merge",
+          "volume": 0.14,
+          "decodedPeakDbfs": -23.19
+        }
+      ],
+      "name": "涨跌波动",
+      "preview": "clips/approved-chart-volatility.mp4"
+    },
+    {
+      "profile": "chart-live-moves-b",
+      "videoSha256": "1776cfaef97bcd5ebfca93a9f3335f5c3f8a6d350574c8a243c56143e0243d64",
+      "pictureUnchanged": true,
+      "fps": 30.0,
+      "frames": 180,
+      "width": 1920,
+      "height": 1080,
+      "peakDbfs": -23.19,
+      "events": [
+        {
+          "frame": 0,
+          "action": "pop",
+          "volume": 0.1,
+          "decodedPeakDbfs": -26.97
+        },
+        {
+          "frame": 28,
+          "action": "swipe",
+          "volume": 0.08,
+          "decodedPeakDbfs": -40.83
+        },
+        {
+          "frame": 76,
+          "action": "swipe",
+          "volume": 0.08,
+          "decodedPeakDbfs": -40.85
+        },
+        {
+          "frame": 112,
+          "action": "merge",
+          "volume": 0.14,
+          "decodedPeakDbfs": -23.19
+        }
+      ],
+      "name": "不同数据",
+      "preview": "clips/approved-chart-comparison.mp4"
+    },
+    {
+      "profile": "axis-rescale-shock",
+      "videoSha256": "374d62d7158f9bd52ecb36c1f4b58630b3ffcefa0d589d0abf3bc6aca79d2989",
+      "pictureUnchanged": true,
+      "fps": 30.0,
+      "frames": 160,
+      "width": 1920,
+      "height": 1080,
+      "peakDbfs": -23.2,
+      "events": [
+        {
+          "frame": 0,
+          "action": "pop",
+          "volume": 0.1,
+          "decodedPeakDbfs": -26.97
+        },
+        {
+          "frame": 48,
+          "action": "swipe",
+          "volume": 0.08,
+          "decodedPeakDbfs": -40.72
+        },
+        {
+          "frame": 78,
+          "action": "swipe",
+          "volume": 0.08,
+          "decodedPeakDbfs": -40.72
+        },
+        {
+          "frame": 108,
+          "action": "merge",
+          "volume": 0.14,
+          "decodedPeakDbfs": -23.2
+        }
+      ],
+      "name": "突破预期",
+      "preview": "clips/ui-axisrescalecard.mp4"
+    },
+    {
+      "profile": "chip-grid-single-select-blackout",
+      "videoSha256": "68ee45cd5b0102b628e0614fcc501a2a131d35698d8a51eef5e6a5beb73ccac2",
+      "pictureUnchanged": true,
+      "fps": 30.0,
+      "frames": 240,
+      "width": 1920,
+      "height": 1080,
+      "peakDbfs": -23.19,
+      "events": [
+        {
+          "frame": 8,
+          "action": "pop",
+          "volume": 0.1,
+          "decodedPeakDbfs": -26.92
+        },
+        {
+          "frame": 13,
+          "action": "pop",
+          "volume": 0.1,
+          "decodedPeakDbfs": -26.93
+        },
+        {
+          "frame": 17,
+          "action": "pop",
+          "volume": 0.1,
+          "decodedPeakDbfs": -26.97
+        },
+        {
+          "frame": 22,
+          "action": "pop",
+          "volume": 0.1,
+          "decodedPeakDbfs": -26.98
+        },
+        {
+          "frame": 27,
+          "action": "pop",
+          "volume": 0.1,
+          "decodedPeakDbfs": -26.85
+        },
+        {
+          "frame": 72,
+          "action": "merge",
+          "volume": 0.14,
+          "decodedPeakDbfs": -23.19
+        },
+        {
+          "frame": 121,
+          "action": "swipe",
+          "volume": 0.08,
+          "decodedPeakDbfs": -40.56
+        }
+      ],
+      "name": "要素选择",
+      "preview": "clips/ui-optionselectcard.mp4"
+    },
+    {
+      "profile": "circle-match-iris",
+      "videoSha256": "69fd5c9ba046b842fdd43943c19a4915905f766b03d0117ac2237c8bf0a76f60",
+      "pictureUnchanged": true,
+      "fps": 30.0,
+      "frames": 300,
+      "width": 1920,
+      "height": 1080,
+      "peakDbfs": -23.23,
+      "events": [
+        {
+          "frame": 0,
+          "action": "pop",
+          "volume": 0.1,
+          "decodedPeakDbfs": -26.97
+        },
+        {
+          "frame": 105,
+          "action": "swipe",
+          "volume": 0.08,
+          "decodedPeakDbfs": -40.56
+        },
+        {
+          "frame": 175,
+          "action": "merge",
+          "volume": 0.14,
+          "decodedPeakDbfs": -23.23
+        }
+      ],
+      "name": "圆形转场",
+      "preview": "clips/ui-circleiristransition.mp4"
+    },
+    {
+      "profile": "misans-title",
+      "videoSha256": "fec72dc54dd9dbda5edf146712b3e8071fa01b48540479908e40993d18657859",
+      "pictureUnchanged": true,
+      "fps": 30.0,
+      "frames": 150,
+      "width": 1920,
+      "height": 1080,
+      "peakDbfs": -26.97,
+      "events": [
+        {
+          "frame": 0,
+          "action": "pop",
+          "volume": 0.1,
+          "decodedPeakDbfs": -26.97
+        }
+      ],
+      "name": "MiSans 标题",
+      "preview": "clips/ui-accenttitle.mp4"
+    },
+    {
+      "name": "Claude 八种用法",
+      "profile": "cloner-depth-echo",
+      "preview": "clips/ui-clonerdepthecho.mp4",
+      "renderedFromComponent": true,
+      "frames": 138,
+      "fps": 30,
+      "width": 1920,
+      "height": 1080,
+      "peakDbfs": -21.47,
+      "events": [
+        {
+          "at": 0,
+          "action": "pop",
+          "decodedPeakDbfs": -62.41
+        },
+        {
+          "at": 24,
+          "action": "pop",
+          "decodedPeakDbfs": -62.54
+        },
+        {
+          "at": 26,
+          "action": "pop",
+          "decodedPeakDbfs": -26.88
+        },
+        {
+          "at": 28,
+          "action": "pop",
+          "decodedPeakDbfs": -26.13
+        },
+        {
+          "at": 31,
+          "action": "pop",
+          "decodedPeakDbfs": -35.15
+        },
+        {
+          "at": 33,
+          "action": "pop",
+          "decodedPeakDbfs": -25.68
+        },
+        {
+          "at": 35,
+          "action": "pop",
+          "decodedPeakDbfs": -26.12
+        },
+        {
+          "at": 37,
+          "action": "pop",
+          "decodedPeakDbfs": -26.13
+        },
+        {
+          "at": 76,
+          "action": "swipe",
+          "decodedPeakDbfs": -42.33
+        },
+        {
+          "at": 86,
+          "action": "merge",
+          "decodedPeakDbfs": -21.47
+        }
+      ]
+    }
+  ],
+  "dynamicComponentChecks": [
+    {
+      "composition": "ShiftOption",
+      "presentAtFrames": [
+        108,
+        157
+      ],
+      "silentAtOldFrames": [
+        72
+      ]
+    },
+    {
+      "composition": "ShiftIris",
+      "presentAtFrames": [
+        150,
+        220
+      ],
+      "silentAtOldFrames": [
+        105,
+        175
+      ]
+    },
+    {
+      "composition": "Nested CameraFlight with ChromeCard",
+      "sameAudioAsSingleSwipe": true,
+      "samples": 48000
+    }
+  ]
+}

@@ -34,8 +34,8 @@
 
 | 状态 | 卡 | 一句话 | 预览 |
 | --- | --- | --- | --- |
-| 待改 | [assemble-then-type-flyin](cards/effects/assemble-then-type-flyin.md) | 空的暗底网格上，无文字的组件骨架先从四面八方飞入贴合；随后各处文字逐字从 3D 空间旋转着飞来落位，先大标题后小标注，全 | 1 |
-| 待改 | [aurora-bloom-bg-flip](cards/effects/aurora-bloom-bg-flip.md) | 浅灰底从底部升起紫橙柔焦 blob，随后整个底色在约 0.36s 内压暗到近黑、blob 压成余晖；文案同步 blur- | 1 |
+| 已改 | [assemble-then-type-flyin](cards/effects/assemble-then-type-flyin.md) | 空的暗底网格上，无文字的组件骨架先从四面八方飞入贴合；随后各处文字逐字从 3D 空间旋转着飞来落位，先大标题后小标注，全 | 1 |
+| 已改 | [aurora-bloom-bg-flip](cards/effects/aurora-bloom-bg-flip.md) | 浅灰底从底部升起紫橙柔焦 blob，随后整个底色在约 0.36s 内压暗到近黑、blob 压成余晖；文案同步 blur- | 1 |
 | 待改 | [brand-frame-snap](cards/effects/brand-frame-snap.md) | 品牌色画框语法——一圈粗纯色画框先于内容长出包住全屏，录屏窗口落进框内；模式切换时整圈画框同帧硬翻色+窗内布局同帧换，一 | 1 |
 | 待改 | [fui-hud-moves](cards/effects/fui-hud-moves.md) | FUI/HUD 准星咬合——reticle-lock-on 四个 L 形角标组成的取景框从画外飞入、超调回弹后咬合锁定目 | 1 |
 | 待改 | [glow-flyline-moves](cards/effects/glow-flyline-moves.md) | 暗场光斑与飞线三式——glow-orb-ambient 光斑底噪、flyline-arc 飞线连接、orb-flylin | 3 |
@@ -54,7 +54,7 @@
 
 | 状态 | 卡 | 一句话 | 预览 |
 | --- | --- | --- | --- |
-| 待改 | [autolayout-gap-dial](cards/interaction/autolayout-gap-dial.md) | 间距拨盘驱动布局——一排链接块带框选描边+缝隙间距标注，徽章数字逐格跳动、块被参数实时推开再弹簧回弹归位；"参数驱动布局 | 1 |
+| 已改 | [autolayout-gap-dial](cards/interaction/autolayout-gap-dial.md) | 间距拨盘驱动布局——一排链接块带框选描边+缝隙间距标注，徽章数字逐格跳动、块被参数实时推开再弹簧回弹归位；"参数驱动布局 | 1 |
 | 待改 | [canvas-materialize-moves](cards/interaction/canvas-materialize-moves.md) | 内容"物化上画布"两式——panel-to-canvas 行倒卡（面板表格行沿弧线飞出、跨容器变形成画布卡片）与 dia | 2 |
 | 已改 | [chip-grid-single-select-blackout](cards/interaction/chip-grid-single-select-blackout.md) | 3～5 个要素：讲到哪项就选中哪项，下方解释；OptionSelectCard 保留原版灰底、黑白选项和粗体 MiSans | 1 |
 | 待改 | [collab-cursor-moves](cards/interaction/collab-cursor-moves.md) | 协作光标当演员——cast-ensemble 五光标群演氛围层（错峰飞入+正弦漂移+打字 cameo+聚拢围观） | 1 |
@@ -157,11 +157,11 @@
 
 | 状态 | 卡 | 一句话 | 预览 |
 | --- | --- | --- | --- |
-| 待改 | [avatar-bracket-carousel](cards/ui-entrance/avatar-bracket-carousel.md) | "Your ___ agent" 填空排版，四角对焦框钉在句中不动，头像队列在框内垂直 spring 轮换三次，入框放大 | 1 |
-| 待改 | [bezier-source-converge-merge](cards/ui-entrance/bezier-source-converge-merge.md) | 左侧四个来源节点各有一条细贝塞尔曲线连向右侧同一汇聚点，曲线先错峰由左向右 draw-on，节点沿自己的曲线滑向汇聚点并 | 1 |
-| 待改 | [card-stack](cards/ui-entrance/card-stack.md) | 一组模板卡（demo 9 张）从屏幕下方逐张 spring 弹入、越落越快叠成一摞，全员落位后整摞一次性展成扇面——每张 | 1 |
-| 待改 | [carousel-3d](cards/ui-entrance/carousel-3d.md) | 8 张卡排成圆环整环自转一圈（匀速底 + 每 45° 一次停靠的分步），每卡只绕 Y 公转、自身 billboard 朝 | 1 |
-| 待改 | [cloner-depth-echo](cards/ui-entrance/cloner-depth-echo.md) | 克隆纵队——主卡瞬间"复印"出 7 个半透明分身沿斜向纵深排开成队，停一拍后全体加速吸回本体合一+弹跳 | 1 |
+| 已改 | [avatar-bracket-carousel](cards/ui-entrance/avatar-bracket-carousel.md) | "Your ___ agent" 填空排版，四角对焦框钉在句中不动，头像队列在框内垂直 spring 轮换三次，入框放大 | 1 |
+| 已改 | [bezier-source-converge-merge](cards/ui-entrance/bezier-source-converge-merge.md) | 左侧四个来源节点各有一条细贝塞尔曲线连向右侧同一汇聚点，曲线先错峰由左向右 draw-on，节点沿自己的曲线滑向汇聚点并 | 1 |
+| 已改 | [card-stack](cards/ui-entrance/card-stack.md) | 一组模板卡（demo 9 张）从屏幕下方逐张 spring 弹入、越落越快叠成一摞，全员落位后整摞一次性展成扇面——每张 | 1 |
+| 已改 | [carousel-3d](cards/ui-entrance/carousel-3d.md) | 8 张卡排成圆环整环自转一圈（匀速底 + 每 45° 一次停靠的分步），每卡只绕 Y 公转、自身 billboard 朝 | 1 |
+| 已改 | [cloner-depth-echo](cards/ui-entrance/cloner-depth-echo.md) | 克隆纵队——主卡瞬间"复印"出 7 个半透明分身沿斜向纵深排开成队，停一拍后全体加速吸回本体合一+弹跳 | 1 |
 | 待改 | [deck-deal-flyin](cards/ui-entrance/deck-deal-flyin.md) | 暗色石墨桌面上的实体牌堆特写环绕开局，灯从牌堆亮到旁边的页面板，一摞卡像发牌一样硬加速甩进网格，相机追着发牌升起后仰、落 | 1 |
 | 待改 | [doc-park-left-pill-deal](cards/ui-entrance/doc-park-left-pill-deal.md) | 文档不淡出而是向左滑出只露约 35% 宽并微缩到 0.92，右侧按旁白节奏慢速发牌三张白底描边药丸（outBack 弹入 | 1 |
 | 待改 | [draw-svg-trace](cards/ui-entrance/draw-svg-trace.md) | 描边生长圈注——一条带笔头的墨线沿元素轮廓跑一圈把它"画"出来，闭合瞬间闪黑交棒、内容淡入；同套路可给标题画下划线 | 1 |

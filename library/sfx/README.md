@@ -1,6 +1,8 @@
 # 音效 `library/sfx/`
 
-卡片、标题、强调动作出现时配的短音效。24 个，6 类，每类 4 个。组件 `components/ui-kit/Sfx.tsx`。
+卡片默认必须有声音，包括此前用户已确认的卡片和以后新做的卡片。逐张弹出逐张配轻短 pop；移动/回收配短 swipe；最后重合、汇聚或落定另配一次 merge。只补声音，不改变已确认的画面、节奏或文案。
+
+新卡片统一使用 `components/ui-kit/CardSfx.tsx`。原有 24 款 `Sfx.tsx` 音色仍可用于非重复的强调动作。
 
 **音效文件不在仓库里。** Mixkit 的许可不允许把音效作为素材库再分发，而本仓库是公开的，所以仓库只放规范、组件和处理脚本，`*.wav` 被 `.gitignore` 忽略。每台电脑第一次用时按第 6 节在本地生成一次。
 
@@ -67,15 +69,15 @@
 
 ## 3. 哪些画面配什么音效
 
-只有下表里的动作配音效。主播出镜、字幕、背景、普通切镜头都不配。
+所有卡片必须按实际动画配置声音，下表保留旧音色的对应关系。主播出镜、字幕、纯背景、普通切镜头不额外配声。
 
 | 画面动作 | 组件 | 音效（`SFX_CUES` 键） | 触发时间 |
 |---|---|---|---|
 | 章节标题卡滑入 | ui-kit ChapterTitle | `whoosh-01`（`chapterTitle`） | 卡片开始滑入那一帧 |
-| 玻璃卡弹出 | ui-kit GlassCard | `pop-04`（`glassCard`） | 每张卡出现时各一次，最多 5 次，间隔不小于 4 帧 |
+| 玻璃卡弹出 | ui-kit GlassCard | `pop-04`（`glassCard`） | 每张卡出现时各一次；密集错峰也逐张配声，不用最小间隔删减 |
 | 小类进度卡出场 | ui-kit SubtopicCards | `whoosh-02`（`subtopicEnter`） | 进度卡出现 |
 | 小类卡变黄 | ui-kit SubtopicCards | `ding-03`（`subtopicLit`） | 每张卡的 `litAt` |
-| 退后叠层新内容进场 | ui-kit RecedeStack | `whoosh-02`（`recede`） | 新一层的 `at`，同一段连续承接时只配第一次 |
+| 退后叠层新内容进场 | ui-kit RecedeStack | `whoosh-02`（`recede`） | 每一新层的 `at` |
 | 盖章 | T20u / T02l | `stamp-04`（`stamp`） | 章落下接触的那一帧，不是开始动的那一帧 |
 | 划掉 | 划线动作 | `whoosh-03`（`strike`） | 划线开始 |
 | 3D 金字、大字弹出 | REF4-T01-001 | `pop-03`（`popWord`） | 字弹出 |
@@ -84,13 +86,37 @@
 | 彩条 gag | REF4-T12-002 | `glitch-01`（`colorBars`） | 彩条出现 |
 | 对勾、完成、结果 | 带对勾的卡片 | `ding-03`（`confirm`） | 对勾出现 |
 
-## 4. 频率
+## 4. 动作密度与唯一归属
 
-- **一期最多 15 个音效**。玻璃卡一排算 1 个，数字滚动的滴答加叮算 1 个。
-- 两个音效之间至少隔 1.5 秒，例外是同一排玻璃卡、同一张进度卡这种连续动作。
-- 同一个音效不要连续三次用在相邻的三个动作上，可以在同类里换一个。
-- 滴答每次最长 2 秒，超过就截断。
-- `whoosh-04`、`glitch-02`、`tick-04` 刺激性强，一期最多各 1 次。
+- 每个卡片入场都要有声音，最终合拢/落定另有短确认声。声音触发帧与动画同帧对齐（实际音头允许 1 帧内），落点声对齐接触/合体帧。
+- 不设一期总数上限，也不设统一最小间隔。密集克隆如 2.2 帧错峰不能因此跳过；用更短音色、较低音量避免堆叠。
+- 每个动作只有一个声音来源。组件已经内置 `CardSfx` 时，删除调用方对应的旧 `<Sfx>`，不得内外各播一次。
+- 组合容器负责相机/回收声音时，用 `<CardSfxProvider enabled={false}>` 只包裹子卡视觉层；容器声音放在 Provider 外。只在有统一替代音轨时才能禁用内置声。
+- 背景、字幕不增加提示音。口播素材保留原声，合成后检查可懂度和峰值；不要直接用音效覆盖人声。
+- 降低过响的声音，不用删掉必要动作声音来满足旧数量限制。旧“一期最多 15 个/至少 1.5 秒/最多 5 次”的规则废止。
+
+### 卡片声音用法
+
+第一次在 Remotion 工程渲染前运行（仓库路径与工程路径按实际调整）：
+
+```bash
+pip install av numpy
+python scripts/prepare_card_sfx.py --output /path/to/remotion-project/public/sfx
+```
+
+脚本从 `card-sources.json` 的在线来源下载、裁音头、淡出、统一到 48kHz；生成 `card-pop.wav`、`card-swipe.wav`、`card-merge.wav` 以及处理报告。独立音频不提交公开仓库。默认 volume 为 pop=0.10、swipe=0.08、merge=0.14，上限 0.30。
+
+```tsx
+import {CardSfx, ApprovedCardSfx} from './components/ui-kit/CardSfx';
+// 动态组件使用真实触发帧，改变动画触发帧时声音一起移动。
+<CardSfx cues={[{at: appearAt, action:'pop'}, {at: mergeAt, action:'merge'}]} />
+// 已确认原卡的 30fps 时间表；运行时按工程 fps 换算。
+<ApprovedCardSfx card="cloner-depth-echo" />
+```
+
+`card-cues.json` 是已确认实例的节奏，不等于为 reference 卡片提供了 ready 源码。动态选项、圆形转场等组件使用自己的实时参数，不能重复叠加静态 profile。
+
+旧预览只补声可用 `scripts/mix_card_preview.py`：视频 stream copy，校验画面数据相同，并检查导出 AAC 的每个音效落点和峰值。它默认拒绝替换有声素材；仅确认旧音轨全是待替换音效时才加 `--replace-audio`。含口播必须在工程内保留口播后重新合成。
 
 ## 5. 用法
 
@@ -119,3 +145,5 @@ python scripts/build_sfx.py <解压后的音效包目录>
 ## 7. 来源和许可
 
 来自 Mixkit Free Sound Effects（https://mixkit.co/free-sound-effects/ ），按 Mixkit 音效免费许可使用（https://mixkit.co/license/#sfxFree ）：可用于个人和商业视频，通常不要求署名；不得把单个音效作为素材库、模板源文件或独立素材再次分发或出售。
+
+旧预览补声报告：`docs/gallery/card-sound-validation.json` 记录 14 个已确认实例的落点音轨能量、最终峰值和视频数据校验。Windows 系统版 FFmpeg 转 AAC 卡住时，可给混音脚本传 `--ffmpeg <Remotion工程>/node_modules/@remotion/compositor-win32-x64-msvc/ffmpeg.exe`。解码与画面校验使用 PyAV。
