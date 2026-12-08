@@ -170,6 +170,11 @@
       "id": "UI-OptionSelectCard",
       "url": "docs/gallery/clips/ui-optionselectcard.mp4",
       "duration": 8.0
+    },
+    {
+      "id": "UI-CircleIrisTransition",
+      "url": "docs/gallery/clips/ui-circleiristransition.mp4",
+      "duration": 10.0
     }
   ]
 }

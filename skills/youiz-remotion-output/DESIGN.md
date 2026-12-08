@@ -124,3 +124,9 @@
 ## 用户确认的原卡例外：OptionSelectCard
 
 用户已确认 `OptionSelectCard` 原版实例并授权入库。该组件保留浅灰 #F1F1F3 背景、黑白选项、原有布局、圆角、阴影和动效，全部文字使用粗体 MiSans，不套用本文件的 FlowBg、橙色和其他字体规定。只替换原标题、3～5 个选项和下方内容；所讲项与选中项一致，触发帧对齐口播，结尾可加阅读停留。不额外增加水印、logo 或解释小字。详见 `presets/shotcraft/cards/interaction/chip-grid-single-select-blackout.md` 的用户确认规范。
+
+## 用户确认的原卡例外：CircleIrisTransition
+
+用户已确认钢铁数据实例并授权 `CircleIrisTransition` 入库，用于两界面之间的圆形扩张转场。此卡保留原浅灰列表页、白色数据行和第二页深灰 #2f2f2f 整屏、灰阶圆环、原布局及动画；所有文字和数字用粗体 MiSans。此处明确优先于上文的统一 FlowBg、深灰整屏限制、橙色和字体规定，不能因此改掉用户确认的原片。
+
+只替换原有文字与数据，按口播设置转场帧，前后可加阅读停留；不改变圆心坐标、配色、几何、扩张路径和动画时长，不增加 logo、水印或额外说明层。详见 `presets/shotcraft/cards/transition/circle-match-iris.md` 的用户确认规范。

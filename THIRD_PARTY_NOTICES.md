@@ -30,3 +30,5 @@
 - `library/fonts/misans/MiSans-Heavy.otf` 为 MiSans 字体，权利归小米科技有限责任公司；此软件使用 MiSans 字体，原协议随附于 `library/fonts/misans/MiSans-License.txt`。
 
 - `components/ui-kit/OptionSelectCard.tsx` 改编自 [video-shotcraft c05d484 的 ChipGridSingleSelectBlackout](https://github.com/vincentwei1021/video-shotcraft/blob/c05d484/demos/interaction/chip-grid-single-select-blackout/ChipGridSingleSelectBlackout.tsx) 以及同提交的 `demos/_fixtures/Motion.tsx`，按 Apache License 2.0 使用；全文见 `presets/shotcraft/LICENSE`。保留原外观和动画，修改为可复用的内容、3～5 项、选中索引、口播触发帧、MiSans 字体加载和末尾阅读停留。
+
+- `components/ui-kit/CircleIrisTransition.tsx` 改编自 [video-shotcraft c05d484 的 CircleMatchIris](https://github.com/vincentwei1021/video-shotcraft/blob/c05d484/demos/transition/circle-match-iris/CircleMatchIris.tsx) 及同提交 `demos/_fixtures/Fixtures.tsx`，按 Apache License 2.0 使用；全文见 `presets/shotcraft/LICENSE`。保留原两页布局、配色和动画，修改为可替换文字、数据、口播触发帧、MiSans 加载和阅读停留。

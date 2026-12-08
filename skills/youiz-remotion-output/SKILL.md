@@ -49,6 +49,7 @@ AI 常见问题是只用熟悉的两三个组件，或者直接写大字页。�
 | 并列列举 3–5 个同类 | `GlassCard` 一排 |
 | 几项各有图标、序号、英文名 | `ChromeCard`（card 竖卡 / bar 横条） |
 | 比数值大小、排名 | `RankBars` |
+| 从列表／数据页过渡到另一指标页 | `CircleIrisTransition`，同心圆扩张换页 |
 | 进入新章节 | `ChapterTitle`，一章一色，常驻左上 |
 | 页面大标题 | `AccentTitle` |
 | 连续几句讲同一个标题下的内容 | `BackdropTitle` 垫底 |
@@ -81,3 +82,5 @@ AI 常见问题是只用熟悉的两三个组件，或者直接写大字页。�
 - 预览：`npx remotion studio src/index.ts --port=3123 --no-open`，在 Croli 内置浏览器打开给用户看。
 
 **用户确认的原卡例外**：`OptionSelectCard` 按其手册保留原浅灰底、黑白选项、布局和动画，只替换标题、3～5 个选项和下方解释，全部用粗体 MiSans；讲第几项选中第几项。对此卡不套用 FlowBg、橙色或其他标题字体，不加 logo、水印、额外小字。
+
+**圆形转场原卡例外**：`CircleIrisTransition` 保留用户确认的浅灰列表页、深灰指标页、同心圆扩张和圆环读数动画，文字用粗体 MiSans。只改原文字数据、口播触发帧和前后停留；原第二页深灰整屏为明确例外，不套用 FlowBg、橙色或其他标题字体，不加 logo、水印及额外小字。
