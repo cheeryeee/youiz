@@ -292,3 +292,40 @@ import {AxisRescaleCard, AXIS_RESCALE_CARD_DURATION} from '../../components/ui-k
 只开放内容字段：`title`、`heading`、`subheading`、`data`、`labels`、`initialRange`、`finalRange`、`ticksBefore`、`ticksAfter`、`zeroLabel`、`peakLabel`；`fontSrc` 仅用于指定相同 MiSans 字体文件的位置。固定 12 个点和 12 个日期标签；每组刻度 4 个。修改量程时同步修改两组刻度，检查文字不重叠，不改原布局来容纳长文。
 
 上游来源：[video-shotcraft cc4cdf4](https://github.com/vincentwei1021/video-shotcraft/blob/cc4cdf4/demos/data/chart-live-moves/AxisRescaleShockV2.tsx)，Apache-2.0。用户已确认保留该版本的所有外观和动效，仅改文字数字及字体。
+
+## OptionSelectCard 要素单选展开
+
+![确认版](../../docs/gallery/clips/ui-optionselectcard.jpg)
+
+[播放用户确认的实例](../../docs/gallery/clips/ui-optionselectcard.mp4)
+
+有 3～5 个选项、原因或要素，列举后开始解释某一项时使用。先展示全部；讲第几项就选中第几项，下方显示这一项的具体内容。比如“英伟达股价上涨有五个原因：时间、地点、人物、环境、政治。第一点，时间”。
+
+保留用户看到的原版浅灰背景、黑白按钮、排列、材质和动画，只替换原有文字，统一粗体 MiSans。此卡不套用 FlowBg、橙色或全局标题字体；不加 logo、水印、额外小字，不换成带光标、勾选和大价格的新版。
+
+```tsx
+import {OptionSelectCard, OPTION_SELECT_CARD_DURATION} from '../../components/ui-kit/OptionSelectCard';
+
+// 1920×1080 / 30fps，默认 240 帧（8 秒）。
+<OptionSelectCard
+  title="英伟达股价上涨有五个原因"
+  options={['时间', '地点', '人物', '环境', '政治']}
+  selectedIndex={0}
+  detail="时间点很关键： 财报发布后， 市场上调了 未来的增长预期。"
+/>
+```
+
+| 参数 | 用法 |
+| --- | --- |
+| `title` | 原卡上方的标题 |
+| `options` | 3～5 个短标签；3 项一行、4 项为 3+1、5 项为 3+2 |
+| `selectedIndex` | 从 0 开始；讲第二项传 1，讲第五项传 4；下排项目同样收束到原来的展示位置 |
+| `detail` | 下方具体解释；用空格分成几个显现组，沿用原逐组加深动画，不增加其他说明层 |
+| `selectAt` | Sequence 内的选中触发帧，默认 72.16（约 2.4 秒）；按口播触发词设置，后续动作间隔保持原值 |
+| `fontSrc` | 同一 MiSans Heavy 字体文件的 URL，默认 `staticFile('fonts/misans/MiSans-Heavy.otf')` |
+
+复制 `library/fonts/misans/` 到项目 `public/fonts/misans/`。组件等待字体加载后再测量和渲染，避免字体未就绪时选项偏位。`OPTION_SELECT_CARD_MOTION_DURATION` 为 165 帧，默认 `OPTION_SELECT_CARD_DURATION` 为 240 帧；延后触发时，相应延长 Sequence，让说明显现完并保留阅读时间。需要讲另一项时，复用此卡，换 `selectedIndex` 和 `detail`。
+
+文案保持简短；先精简过长解释，不通过改布局、缩字或添加图层来容纳。预览中的行情表述仅是演示文案。完整使用规则见 [原卡的用户确认规范](../../presets/shotcraft/cards/interaction/chip-grid-single-select-blackout.md#用户确认规范)。
+
+上游来源：[video-shotcraft c05d484](https://github.com/vincentwei1021/video-shotcraft/blob/c05d484/demos/interaction/chip-grid-single-select-blackout/ChipGridSingleSelectBlackout.tsx) 和同提交的 `Motion.tsx`，Apache-2.0。

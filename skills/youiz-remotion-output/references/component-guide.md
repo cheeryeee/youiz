@@ -18,6 +18,7 @@
 | --- | --- | --- | --- | --- |
 | 1 | 引用真实材料、演示真实操作 | “你看这个公告”“点这里” | 真实录屏 / 截图全屏（放在 FlowBg 上，四周留边） | — |
 | 2 | 按顺序讲 2–5 步 | “第一步…然后…最后” | `CameraFlight` | `ChromeCard` 编号流程卡一排 |
+| 2a | 3～5 个选项、原因或要素，列举后开始解释某项 | “有五个原因…第一点，时间” | `OptionSelectCard`（讲哪项就选哪项，下方解释） | `SubtopicCards` |
 | 3 | 一个大类下几个小类，后面逐项展开 | “需要三样：剧、观众、广告…先看剧” | `SubtopicCards` | — |
 | 3a | 数据突然超出预期、某一天直接破顶 | “一月六号直接破顶了” | `AxisRescaleCard`（只改文字数字，MiSans 粗体） | — |
 | 4 | 比数值大小、排名 | “比四个平台加起来还多” | `RankBars` | — |
@@ -27,7 +28,8 @@
 | 8 | 进入新章节 | “先看…”“接下来…” | `ChapterTitle` 放大到中央停 1 秒再缩回左上 | — |
 | 9 | 叙述、观点、情绪，没有具体名词或数字 | “你可能以为…” | 主播出镜 | `AccentTitle` 一句话 |
 
-**GlassCard / SubtopicCards / CameraFlight 怎么分**：
+**OptionSelectCard / GlassCard / SubtopicCards / CameraFlight 怎么分**：
+- 3～5 个要素，选中当前所讲项并在其下显示解释 → OptionSelectCard；讲第几项就选中第几项。
 - 几项没有先后，这句说完就过 → GlassCard。
 - 几项没有先后，但后面每项都要展开讲 → SubtopicCards。
 - 几项有先后顺序 → CameraFlight。
@@ -58,3 +60,5 @@
 另列章节表（中文、英文、颜色、开始句号）。
 
 **原卡保留例外**：`AxisRescaleCard` 保留用户截图中的浅灰背景、白色卡片和原版动画，只改文字数字及粗体 MiSans；该卡不套用第 3 节的 FlowBg、全屏重排或沙色海报主题。
+
+**要素单选原卡例外**：`OptionSelectCard` 保留用户确认的浅灰背景、黑白选项及原动效；仅替换标题、3～5 个选项和下方内容，统一粗体 MiSans。索引与触发帧按口播设置，不套用 FlowBg、橙色或其他标题样式，不加水印和额外小字。

@@ -54,7 +54,7 @@
 | --- | --- | --- | --- |
 | 待改 | [autolayout-gap-dial](cards/interaction/autolayout-gap-dial.md) | 间距拨盘驱动布局——一排链接块带框选描边+缝隙间距标注，徽章数字逐格跳动、块被参数实时推开再弹簧回弹归位；"参数驱动布局 | 1 |
 | 待改 | [canvas-materialize-moves](cards/interaction/canvas-materialize-moves.md) | 内容"物化上画布"两式——panel-to-canvas 行倒卡（面板表格行沿弧线飞出、跨容器变形成画布卡片）与 dia | 2 |
-| 待改 | [chip-grid-single-select-blackout](cards/interaction/chip-grid-single-select-blackout.md) | 五个选项 chip 以 3+2 居中排布逐个淡入；选中帧先插一帧灰色按压块，紧接数帧内底色变墨黑、文字变白并做 1→1. | 1 |
+| 已改 | [chip-grid-single-select-blackout](cards/interaction/chip-grid-single-select-blackout.md) | 3～5 个要素：讲到哪项就选中哪项，下方解释；OptionSelectCard 保留原版灰底、黑白选项和粗体 MiSans | 1 |
 | 待改 | [collab-cursor-moves](cards/interaction/collab-cursor-moves.md) | 协作光标当演员——cast-ensemble 五光标群演氛围层（错峰飞入+正弦漂移+打字 cameo+聚拢围观） | 1 |
 | 待改 | [glass-pill-dictation-typing](cards/interaction/glass-pill-dictation-typing.md) | 一条定宽玻璃胶囊以约 1.25 倍略大弹出后缓落到位，内部自左淡到右浓铺一层强调色暖光；光标先行、随后匀速打出听写句，光 | 1 |
 | 待改 | [hashtag-to-pill-materialize](cards/interaction/hashtag-to-pill-materialize.md) | 话题词打字实体化——居中打出 "#word"（红实心光标恒亮），1 帧硬切变成宽大胶囊标签，hold 后缩小左移落到页面 | 1 |

@@ -10,3 +10,7 @@
 ## 用户确认的原版 axis-rescale-shock
 
 `components/ui-kit/AxisRescaleCard.tsx` 额外采用上游 `cc4cdf4` 的白色卡片原实现，保留原几何、配色与动画，只替换内容、加内容 props、统一粗体 MiSans，并等待字体加载。其预览收录于 `docs/gallery/clips/ui-axisrescalecard.mp4`；该原版来自 Apache-2.0 上游，不是本目录后续的沙色海报版本。详见 `cards/data/chart-live-moves.md` 的 C 式最终确认规范。
+
+## 用户确认的原版 chip-grid-single-select-blackout
+
+`components/ui-kit/OptionSelectCard.tsx` 采用上游 `c05d484` 的 `demos/interaction/chip-grid-single-select-blackout/ChipGridSingleSelectBlackout.tsx` 和 `_fixtures/Motion.tsx` 的布局与运动逻辑，按 Apache-2.0 使用。修改为可复用的标题、3～5 个选项、选中索引和下方解释，增加口播触发帧、粗体 MiSans 字体加载和末尾阅读停留；选中下排选项同样收束到原展示位置。预览位于 `docs/gallery/clips/ui-optionselectcard.mp4`，其原灰底、黑白选项和动画经用户确认保留，与本目录后续结账海报版本不同。

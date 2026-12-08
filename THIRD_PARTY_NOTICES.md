@@ -28,3 +28,5 @@
 
 - `components/ui-kit/AxisRescaleCard.tsx` 保留了 [video-shotcraft 提交 cc4cdf4 的 AxisRescaleShockV2](https://github.com/vincentwei1021/video-shotcraft/blob/cc4cdf4/demos/data/chart-live-moves/AxisRescaleShockV2.tsx) 和 Fixtures 配色/标题样式，按 Apache License 2.0 使用；许可全文见 `presets/shotcraft/LICENSE`。修改限于内容 props、文字数字、粗体 MiSans 和字体加载，原布局与动画不变。
 - `library/fonts/misans/MiSans-Heavy.otf` 为 MiSans 字体，权利归小米科技有限责任公司；此软件使用 MiSans 字体，原协议随附于 `library/fonts/misans/MiSans-License.txt`。
+
+- `components/ui-kit/OptionSelectCard.tsx` 改编自 [video-shotcraft c05d484 的 ChipGridSingleSelectBlackout](https://github.com/vincentwei1021/video-shotcraft/blob/c05d484/demos/interaction/chip-grid-single-select-blackout/ChipGridSingleSelectBlackout.tsx) 以及同提交的 `demos/_fixtures/Motion.tsx`，按 Apache License 2.0 使用；全文见 `presets/shotcraft/LICENSE`。保留原外观和动画，修改为可复用的内容、3～5 项、选中索引、口播触发帧、MiSans 字体加载和末尾阅读停留。
