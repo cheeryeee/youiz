@@ -1,4 +1,4 @@
-# 组件手册（12 个 ready 组件）
+# 组件手册（13 个 ready 组件）
 
 每个组件写清：观众看懂的变化、什么时候用、什么时候不用、最少的调用写法。源码都在 `components/ui-kit/`，演示视频在 `docs/gallery/clips/ui-*.mp4`。素材和图示见 `library/ui-kit/README.md`。
 
@@ -153,3 +153,17 @@
 ## 整片案例
 
 `CURSOR-SITE`（`components/projects/CURSOR-SITE/`）：指尖工坊介绍片，31.7 秒 60fps。看它怎么把多个场景、口播触发词、字幕和音效串起来；不要直接复制它的网站界面去做别的片子。
+
+## AxisRescaleCard 轴爆表重标 `UI-AxisRescaleCard`
+
+**变化**：历史数据走势 → 新值突然冲出白色卡片 → 停半拍 → 坐标轴重标并显示真值。
+**用**：口播表达超出预期的数据或某天突然破顶。**不用**：持续上下波动、多组类别数据比较。
+**改写边界**：只改原有文字数字，字体用粗体 MiSans。原灰底、白卡、阴影、圆角、位置、尺寸、线条、时间与动画均保留，不加解释小字或水印，不换其他模板。
+**特别规则**：用户明确确认了此卡原版的 #ececea 背景；对此卡不套用 FlowBg、统一橙色或其他标题字体。
+
+```tsx
+import {AxisRescaleCard} from '../../../components/ui-kit/AxisRescaleCard';
+<AxisRescaleCard title="英伟达 · 01/06 破顶" heading="英伟达" peakLabel="340" />
+```
+
+1920×1080、30fps、160 帧；默认数据为示意。调用与全部内容字段见 `library/ui-kit/README.md` 的 AxisRescaleCard 一节。复制 `library/fonts/misans/` 到项目 `public/fonts/misans/` 后，组件自动等待 MiSans 字体加载。

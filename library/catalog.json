@@ -1406,6 +1406,36 @@
           "addedAt": "2026-11-30T15:51:44.409242+00:00",
           "status": "reference",
           "external": false
+        },
+        {
+          "id": "UI-AxisRescaleCard",
+          "name": "超出预期的数据：原版白色卡片折线破顶与坐标轴重标",
+          "source": "components/ui-kit/AxisRescaleCard.tsx",
+          "poster": "docs/gallery/clips/ui-axisrescalecard.jpg",
+          "video": "docs/gallery/clips/ui-axisrescalecard.mp4",
+          "external": false,
+          "duration": 5.333333333333333,
+          "fps": 30,
+          "frames": 160,
+          "sc": "chart",
+          "layer": "content",
+          "useWhen": "口播表达数据突然超出预期、突破原有范围或某天直接破顶时使用；持续涨跌不稳定用 A 式，多组数据对比用 B 式。",
+          "basedOn": "presets/shotcraft/cards/data/chart-live-moves.md#c-式最终确认规范",
+          "upstream": "https://github.com/vincentwei1021/video-shotcraft/blob/cc4cdf4/demos/data/chart-live-moves/AxisRescaleShockV2.tsx",
+          "editPolicy": "只改原有文字、数字、日期和数据，字体统一粗体 MiSans；原背景、白卡、布局、线条、阴影及动画全部保留，不套用统一背景或其他新版模板。",
+          "tags": [
+            "数据",
+            "超出预期",
+            "破顶",
+            "突破",
+            "折线",
+            "坐标重标",
+            "MiSans",
+            "ui-kit",
+            "finance",
+            "general"
+          ],
+          "status": "ready"
         }
       ]
     },
@@ -1880,5 +1910,5 @@
     "general": "通用，两个方向均可使用"
   },
   "design": "skills/youiz-remotion-output/DESIGN.md",
-  "rule": "画面只能使用 status 为 ready 的组件，或在它们基础上改；reference 与 external 不能用于新片。背景只用浅色 FlowBg，不用黑底。设计规则见 skills/youiz-remotion-output/DESIGN.md，入口 skills/youiz-remotion-output/SKILL.md。"
+  "rule": "画面只能使用 status 为 ready 的组件，或在它们基础上改；reference 与 external 不能用于新片。背景只用浅色 FlowBg，不用黑底。设计规则见 skills/youiz-remotion-output/DESIGN.md，入口 skills/youiz-remotion-output/SKILL.md。 AxisRescaleCard 为用户确认的原卡例外：保留原浅灰底、白卡、琥珀色和粗体 MiSans，只改文字数字。"
 }

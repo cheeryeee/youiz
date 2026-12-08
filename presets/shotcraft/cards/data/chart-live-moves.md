@@ -11,13 +11,29 @@ name: chart-live-moves
 
 | 项 | 内容 |
 | --- | --- |
-| 状态 | 待改 |
-| 我的名字 | |
-| 什么时候用（口播说到什么） | |
-| 不要用的情况 | |
-| 背景 | 浅色 FlowBg（不用黑底） |
-| 主色 | 橙 #F07A1A |
-| 我的改动 | |
+| 状态 | 已改（C 式已确认并入库） |
+| 我的名字 | AxisRescaleCard / 超出预期的数据 |
+| 什么时候用（口播说到什么） | 口播提到某个数据突然超出预期、突破原有范围或在某个日期突然破顶时使用。例如：“今年英伟达一路下跌，在一月六号这一天直接破顶了。” |
+| 不要用的情况 | 持续上下波动用 A 式；多组不同数据并列比较用 B 式；普通平稳走势不用 C 式。 |
+| 背景 | 原预览浅灰色 #ececea，中央白色 #ffffff 圆角卡片；保留原尺寸、位置、边框和阴影。 |
+| 主色 | 保留原版：墨黑折线 #2f2f2f、琥珀色爆表段 #b45309，不改成统一橙色或米色主题。 |
+| 我的改动 | 只替换原卡中的文字、数字、日期和数据；中英文、数字统一使用粗体 MiSans。其余背景、卡片、间距、线条、圆角、阴影、尺寸、布局、时序和动画不动。 |
+
+### C 式最终确认规范
+
+- 以用户看过的 `axis-rescale-shock.mp4` 原预览为准：浅灰背景、白色圆角卡片、上方居中大标题。原实现来自 video-shotcraft 提交 `cc4cdf4`，不是后续的沙色全屏海报版本。
+- **只改文字和数字，字体用粗的 MiSans**。不重写画面、不换模板、不更改背景或强调色，不拉大卡片，不改线宽、动效、停顿或镜头。
+- 只能替换已有文字位置，不擅自增加 logo、水印、解释性小字或结论。原有卡头和日期位置可填对应内容，不添加额外一行。
+- 沿用原版历史线写入、爆表线冲出卡片、短暂停顿、坐标轴重标、刻度滑换、网格加密、端点标记与真值标签。全段 160 帧，1920×1080、30fps；尾部保持原来的静止。
+- 默认例子是“英伟达 · 01/06 破顶”，数据为演示动效的示意数值，不能当作真实股价引用。
+- 此卡按用户明确要求保留原背景与 MiSans，优先于统一 FlowBg、配色和字体规范；禁止套用其他版本的 LOOKS.sand / Stage。
+
+入库内容：
+
+- 源码：[AxisRescaleCard.tsx](../../../../components/ui-kit/AxisRescaleCard.tsx)
+- [确认版预览](../../../../docs/gallery/clips/ui-axisrescalecard.mp4) · [封面](../../../../docs/gallery/clips/ui-axisrescalecard.jpg)
+- [调用说明](../../../../library/ui-kit/README.md#axisrescalecard-超出预期的数据)
+- `library/catalog.json`：`T15` 分类 / `UI-AxisRescaleCard`，状态 `ready`。
 
 上游预览：
 - [oscilloscope-stream](https://github.com/vincentwei1021/video-shotcraft/releases/download/gallery-media/oscilloscope-stream.mp4)

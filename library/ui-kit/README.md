@@ -261,3 +261,34 @@ RecedeStack 的参数：`dim` 退后不透明度（默认 0.28）、`blur` 模�
 - `fly`：每段飞行帧数，默认 30；有旋转的段不要短于 28。
 - `children` 可以是任何 React 节点：`ChromeCard`、`GlassCard`、一段文字 `div`、`Img`。
 - 只负责相机；节点内容自己做入场，`animateFrom` 建议传 `null`，由相机运动承担。
+
+
+## AxisRescaleCard 超出预期的数据
+
+![确认版](../../docs/gallery/clips/ui-axisrescalecard.jpg)
+
+[播放确认版预览](../../docs/gallery/clips/ui-axisrescalecard.mp4)
+
+用于“数据突然超出预期、某一天直接破顶”。例如“今年英伟达一路下跌，在一月六号这一天直接破顶了”。该例子的数值是示意数据。
+
+这张卡固定使用用户截图对应的原始版本：浅灰背景、白色圆角卡片、墨黑折线、琥珀色破顶段。**只替换文字和数字，所有文字均用粗体 MiSans**。背景、卡片位置和尺寸、边框、圆角、阴影、线条、间距和动画不修改；不增加水印或解释性小字。此卡不套用 FlowBg 或沙色海报版本。
+
+使用前把 `library/fonts/misans/` 复制到项目 `public/fonts/misans/`。组件会等待内置的 MiSans Heavy 字体文件加载完成，不依赖系统字体。字体许可见同目录 `MiSans-License.txt`。
+
+```tsx
+import {AxisRescaleCard, AXIS_RESCALE_CARD_DURATION} from '../../components/ui-kit/AxisRescaleCard';
+
+// 在 1920×1080 / 30fps 的 Sequence 中调用，持续 160 帧。
+<AxisRescaleCard
+  title="英伟达 · 01/06 破顶"
+  heading="英伟达"
+  subheading="12/26 — 01/06"
+  data={[96, 90, 82, 74, 66, 58, 50, 42, 34, 28, 22, 340]}
+  labels={['12/26', '12/27', '12/28', '12/29', '12/30', '12/31', '01/01', '01/02', '01/03', '01/04', '01/05', '01/06']}
+  peakLabel="340"
+/>
+```
+
+只开放内容字段：`title`、`heading`、`subheading`、`data`、`labels`、`initialRange`、`finalRange`、`ticksBefore`、`ticksAfter`、`zeroLabel`、`peakLabel`；`fontSrc` 仅用于指定相同 MiSans 字体文件的位置。固定 12 个点和 12 个日期标签；每组刻度 4 个。修改量程时同步修改两组刻度，检查文字不重叠，不改原布局来容纳长文。
+
+上游来源：[video-shotcraft cc4cdf4](https://github.com/vincentwei1021/video-shotcraft/blob/cc4cdf4/demos/data/chart-live-moves/AxisRescaleShockV2.tsx)，Apache-2.0。用户已确认保留该版本的所有外观和动效，仅改文字数字及字体。

@@ -23,3 +23,8 @@
 ## 镜头预设
 
 - `presets/shotcraft/`：导入自 [video-shotcraft](https://github.com/vincentwei1021/video-shotcraft)（提交 c358f0c），按 Apache License 2.0 使用，许可证全文与改动说明见该目录的 `LICENSE` 和 `NOTICE.md`。
+
+## 原版轴爆表卡片与 MiSans
+
+- `components/ui-kit/AxisRescaleCard.tsx` 保留了 [video-shotcraft 提交 cc4cdf4 的 AxisRescaleShockV2](https://github.com/vincentwei1021/video-shotcraft/blob/cc4cdf4/demos/data/chart-live-moves/AxisRescaleShockV2.tsx) 和 Fixtures 配色/标题样式，按 Apache License 2.0 使用；许可全文见 `presets/shotcraft/LICENSE`。修改限于内容 props、文字数字、粗体 MiSans 和字体加载，原布局与动画不变。
+- `library/fonts/misans/MiSans-Heavy.otf` 为 MiSans 字体，权利归小米科技有限责任公司；此软件使用 MiSans 字体，原协议随附于 `library/fonts/misans/MiSans-License.txt`。
