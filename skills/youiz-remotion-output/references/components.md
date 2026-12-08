@@ -206,3 +206,10 @@ import {CircleIrisTransition} from '../../../components/ui-kit/CircleIrisTransit
 ```
 
 1920×1080、30fps、默认 300 帧；复制 `library/fonts/misans/` 到项目 `public/fonts/misans/`。`percent` 同时驱动圆环与中央数值。默认五行数据、三行详情、三张统计卡均可替换，但数量和原布局保留。参数见 `library/ui-kit/README.md`；用途及确认版见 `presets/shotcraft/cards/transition/circle-match-iris.md`。
+
+
+## 卡片声音（2026-12-08 用户确认）
+
+所有已有和后续卡片必须有声音。`CardSfx` 默认内置于卡片；逐张弹出配 pop，移动配 swipe，最终重合/汇聚落定另配 merge。使用前运行 `python scripts/prepare_card_sfx.py --output <工程>/public/sfx`；在线来源、唯一归属与导出验证见 `library/sfx/README.md`。不要重复添加外层 `<Sfx>`。动态图按实际 props 触发，密集克隆不漏配。
+
+本次补齐并恢复注册此前已确认的 `T05s`、`UI-AvatarBracketCarousel`、`UI-BezierSourceConvergeMerge`，以及 Claude 八种用法 `UI-ClonerDepthEcho`。直接 import 对应 `components/projects/<ID>/index.tsx`；调用方式与素材准备见各目录 README。声音试听见 `docs/gallery/approved-sound.html`。

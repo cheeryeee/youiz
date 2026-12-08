@@ -11,13 +11,13 @@ name: autolayout-gap-dial
 
 | 项 | 内容 |
 | --- | --- |
-| 状态 | 待改 |
-| 我的名字 | |
-| 什么时候用（口播说到什么） | |
-| 不要用的情况 | |
-| 背景 | 浅色 FlowBg（不用黑底） |
-| 主色 | 橙 #F07A1A |
-| 我的改动 | |
+| 状态 | 已改 |
+| 我的名字 | 三个至五个要点 |
+| 什么时候用（口播说到什么） | 提到 3、4、5 个要点，顶部作大标题，下方卡片列要点；例如如何使用 Codex：注册、登录、接码、充值、聊天 |
+| 不要用的情况 | 没有对应语义时不套用 |
+| 背景 | 保留原卡背景 |
+| 主色 | 保留原卡颜色 |
+| 我的改动 | 删掉标数字距离的内容；卡片展示要点，不额外解释。 每张弹出与最后汇聚落定都有声音。 |
 
 上游预览：
 - [autolayout-gap-dial](https://github.com/vincentwei1021/video-shotcraft/releases/download/gallery-media/autolayout-gap-dial.mp4)
@@ -80,3 +80,8 @@ name: autolayout-gap-dial
 demos/interaction/autolayout-gap-dial/
 （AutolayoutGapDial.tsx）
 原片出处：framer-ai 4.5–5.5s
+
+
+## 用户确认的声音规范（2026-12-08）
+
+每张卡片弹出必须有轻短音效，移动/回收配短掠过，最终重合/汇聚落定另有落点声。保留已确认画面。实例声音配置：`autolayout-gap-dial`，见 `library/sfx/card-cues.json`；不重复叠加内置和外部声音，密集错峰不漏配。试听：`docs/gallery/approved-sound.html`。原卡只有参考描述时不因补声变成 ready 源码。

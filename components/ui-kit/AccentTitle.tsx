@@ -1,3 +1,4 @@
+import {CardSfx} from './CardSfx';
 import React from "react";
 import { spring, useCurrentFrame, useVideoConfig } from "remotion";
 import { FONTS } from "./fonts";
@@ -73,6 +74,7 @@ export const AccentTitle: React.FC<AccentTitleProps> = ({
         transform: `translateY(${(1 - p) * 20}px)`,
       }}
     >
+      <CardSfx enabled={animate} cues={[{at: 0, action: 'pop'}]} />
       {parts}
     </div>
   );

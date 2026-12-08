@@ -1,3 +1,4 @@
+import {CardSfx} from './CardSfx';
 // Three to five elements -> select the element being discussed -> show its explanation below.
 // Based on video-shotcraft c05d484 ChipGridSingleSelectBlackout.tsx and Motion.tsx, Apache-2.0.
 // See presets/shotcraft/LICENSE and NOTICE.md. Opaque original #F1F1F3 background.
@@ -115,6 +116,7 @@ const OptionSelectContent: React.FC<Omit<OptionSelectCardProps, 'fontSrc'>> = ({
 
   return (
     <DesignStage bg={BG} raster="zoom">
+      <CardSfx cues={[...NAMES.map((_, i) => ({at: (0.05 + i * 0.028) * 164, action: 'pop' as const})), {at: selectAt, action: 'merge'}, {at: selectAt + 0.30 * 164, action: 'swipe'}]} />
       {/* 页面 + 440×240 定尺画布（居中） */}
       <div
         style={{

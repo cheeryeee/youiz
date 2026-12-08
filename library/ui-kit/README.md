@@ -379,3 +379,10 @@ import {CircleIrisTransition, CIRCLE_IRIS_TRANSITION_DURATION} from '../../compo
 圆心固定 `(308, 384.8)`，两页圆形、遮罩和圆环严格同心。只改原有文字、数据和口播触发时刻，不改变布局、配色、比例、圆角、间距或转场路径。默认钢铁数据全部为演示值；实际使用需同步替换人数、百分比、年份、下方统计和数据标识。完整规范见 [原卡的用户确认规范](../../presets/shotcraft/cards/transition/circle-match-iris.md#用户确认规范)。
 
 上游来源：[video-shotcraft c05d484](https://github.com/vincentwei1021/video-shotcraft/blob/c05d484/demos/transition/circle-match-iris/CircleMatchIris.tsx) 和同提交 `demos/_fixtures/Fixtures.tsx`，Apache-2.0。
+
+
+## 卡片声音（2026-12-08 用户确认）
+
+所有已有和后续卡片必须有声音。`CardSfx` 默认内置于卡片；逐张弹出配 pop，移动配 swipe，最终重合/汇聚落定另配 merge。使用前运行 `python scripts/prepare_card_sfx.py --output <工程>/public/sfx`；在线来源、唯一归属与导出验证见 `library/sfx/README.md`。不要重复添加外层 `<Sfx>`。动态图按实际 props 触发，密集克隆不漏配。
+
+本次补齐并恢复注册此前已确认的 `T05s`、`UI-AvatarBracketCarousel`、`UI-BezierSourceConvergeMerge`，以及 Claude 八种用法 `UI-ClonerDepthEcho`。直接 import 对应 `components/projects/<ID>/index.tsx`；调用方式与素材准备见各目录 README。声音试听见 `docs/gallery/approved-sound.html`。

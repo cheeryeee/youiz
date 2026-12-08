@@ -155,7 +155,13 @@
           "video": "docs/gallery/clips/ui-accenttitle.mp4",
           "duration": 5.0,
           "status": "ready",
-          "editPolicy": "只替换标题和重要名词 highlight，按画面设置大字号和对齐。中英文固定粗体 MiSans，白字配黄色名词；不添加英文小字、logo、水印或额外解释。旧 accent/font/placement/accentColor 仅兼容调用，不再控制装饰英文或字体。"
+          "editPolicy": "只替换标题和重要名词 highlight，按画面设置大字号和对齐。中英文固定粗体 MiSans，白字配黄色名词；不添加英文小字、logo、水印或额外解释。旧 accent/font/placement/accentColor 仅兼容调用，不再控制装饰英文或字体。",
+          "sound": {
+            "required": true,
+            "component": "components/ui-kit/CardSfx.tsx",
+            "ownership": "built-in; do not duplicate externally",
+            "profile": "misans-title"
+          }
         }
       ]
     },
@@ -358,6 +364,31 @@
           "addedAt": "2026-11-30T15:51:44.363649+00:00",
           "status": "reference",
           "external": false
+        },
+        {
+          "id": "T05s",
+          "name": "两句话反差：一方面要钱，另一方面要脸",
+          "source": "components/projects/T05s/index.tsx",
+          "config": "components/projects/T05s/config.json",
+          "poster": "docs/gallery/clips/t05s-contrast.jpg",
+          "video": "docs/gallery/clips/t05s-contrast.mp4",
+          "external": false,
+          "duration": 5.2,
+          "sc": "comparison",
+          "tags": [
+            "对照",
+            "反差",
+            "转折",
+            "general"
+          ],
+          "status": "ready",
+          "useWhen": "两句相反或互补的话、两个方面；例如我喜欢你/真的吗，或一方面需要钱/另一方面需要脸。",
+          "sound": {
+            "required": true,
+            "component": "components/ui-kit/CardSfx.tsx",
+            "ownership": "built-in; do not duplicate externally",
+            "profile": "contrastive-phrase"
+          }
         }
       ]
     },
@@ -390,7 +421,12 @@
           ],
           "video": "docs/gallery/clips/ui-glasscard.mp4",
           "duration": 8.0,
-          "status": "ready"
+          "status": "ready",
+          "sound": {
+            "required": true,
+            "component": "components/ui-kit/CardSfx.tsx",
+            "ownership": "built-in; do not duplicate externally"
+          }
         },
         {
           "id": "UI-SubtopicCards",
@@ -411,7 +447,12 @@
           ],
           "video": "docs/gallery/clips/ui-subtopiccards.mp4",
           "duration": 7.0,
-          "status": "ready"
+          "status": "ready",
+          "sound": {
+            "required": true,
+            "component": "components/ui-kit/CardSfx.tsx",
+            "ownership": "built-in; do not duplicate externally"
+          }
         },
         {
           "id": "UI-StitchPlate",
@@ -433,7 +474,12 @@
           ],
           "video": "docs/gallery/clips/ui-stitchplate.mp4",
           "duration": 6.0,
-          "status": "ready"
+          "status": "ready",
+          "sound": {
+            "required": true,
+            "component": "components/ui-kit/CardSfx.tsx",
+            "ownership": "built-in; do not duplicate externally"
+          }
         },
         {
           "id": "T02k",
@@ -586,7 +632,12 @@
           ],
           "video": "docs/gallery/clips/ui-chromecard.mp4",
           "duration": 10.0,
-          "status": "ready"
+          "status": "ready",
+          "sound": {
+            "required": true,
+            "component": "components/ui-kit/CardSfx.tsx",
+            "ownership": "built-in; do not duplicate externally"
+          }
         },
         {
           "id": "UI-RankBars",
@@ -607,7 +658,12 @@
           ],
           "video": "docs/gallery/clips/ui-rankbars.mp4",
           "duration": 7.0,
-          "status": "ready"
+          "status": "ready",
+          "sound": {
+            "required": true,
+            "component": "components/ui-kit/CardSfx.tsx",
+            "ownership": "built-in; do not duplicate externally"
+          }
         },
         {
           "id": "UI-CameraFlight",
@@ -629,7 +685,12 @@
             "镜头运动",
             "ui-kit",
             "general"
-          ]
+          ],
+          "sound": {
+            "required": true,
+            "component": "components/ui-kit/CardSfx.tsx",
+            "ownership": "built-in; do not duplicate externally"
+          }
         },
         {
           "id": "UI-OptionSelectCard",
@@ -658,7 +719,99 @@
             "ui-kit",
             "general"
           ],
-          "status": "ready"
+          "status": "ready",
+          "sound": {
+            "required": true,
+            "component": "components/ui-kit/CardSfx.tsx",
+            "ownership": "built-in; do not duplicate externally",
+            "profile": "chip-grid-single-select-blackout"
+          }
+        },
+        {
+          "id": "UI-AvatarBracketCarousel",
+          "name": "固定句槽 + 声音图标轮播",
+          "source": "components/projects/UI-AvatarBracketCarousel/index.tsx",
+          "config": "components/projects/UI-AvatarBracketCarousel/config.json",
+          "poster": "docs/gallery/clips/ui-avatarbracketcarousel.jpg",
+          "video": "docs/gallery/clips/ui-avatarbracketcarousel.mp4",
+          "duration": 5.2,
+          "status": "ready",
+          "external": false,
+          "sc": "list",
+          "useWhen": "提到某对象的具体方面，并用固定短句突出该方面；例如视频质感的第一要素，你的声音处理",
+          "basedOn": "video-shotcraft/avatar-bracket-carousel",
+          "tags": [
+            "固定句槽",
+            "声音",
+            "视频质感",
+            "ui-kit",
+            "general"
+          ],
+          "sound": {
+            "required": true,
+            "component": "components/ui-kit/CardSfx.tsx",
+            "ownership": "built-in; do not duplicate externally",
+            "profile": "avatar-bracket-carousel"
+          }
+        },
+        {
+          "id": "UI-BezierSourceConvergeMerge",
+          "name": "四要素汇聚为一个功能：聊天、生图、代码、视频 → DOT",
+          "source": "components/projects/UI-BezierSourceConvergeMerge/index.tsx",
+          "config": "components/projects/UI-BezierSourceConvergeMerge/config.json",
+          "poster": "docs/gallery/clips/ui-bezier-source-converge-merge.jpg",
+          "video": "docs/gallery/clips/ui-bezier-source-converge-merge.mp4",
+          "duration": 5.6,
+          "status": "ready",
+          "external": false,
+          "sc": "list",
+          "useWhen": "四个要素合并成一个功能，或四个项目属于同一个功能时；例如聊天、生图、代码、视频汇聚成 DOT。",
+          "basedOn": "video-shotcraft/bezier-source-converge-merge",
+          "tags": [
+            "四要素",
+            "汇聚",
+            "功能归属",
+            "合并",
+            "Shotcraft改编",
+            "general"
+          ],
+          "sound": {
+            "required": true,
+            "component": "components/ui-kit/CardSfx.tsx",
+            "ownership": "built-in; do not duplicate externally",
+            "profile": "bezier-source-converge-merge"
+          }
+        },
+        {
+          "id": "UI-ClonerDepthEcho",
+          "name": "Claude 八种用法：克隆排开再合拢",
+          "source": "components/projects/UI-ClonerDepthEcho/index.tsx",
+          "config": "components/projects/UI-ClonerDepthEcho/config.json",
+          "poster": "docs/gallery/clips/ui-clonerdepthecho.jpg",
+          "video": "docs/gallery/clips/ui-clonerdepthecho.mp4",
+          "external": false,
+          "status": "ready",
+          "duration": 4.6,
+          "fps": 30,
+          "frames": 138,
+          "sc": "list",
+          "layer": "content",
+          "useWhen": "一个对象有八个子集或多种用法时；例如 Claude 的代码、聊天、修 Bug、吃东西、做游戏、写作、总结、学习。",
+          "editPolicy": "保持用户确认原背景、配色、布局、动画和文案槽；只替换内容/相关图标，不加解释或水印；所有弹出和最后合体必须有声音。",
+          "basedOn": "presets/shotcraft/cards/ui-entrance/cloner-depth-echo.md",
+          "tags": [
+            "八个子集",
+            "多种用法",
+            "克隆",
+            "合拢",
+            "general"
+          ],
+          "sound": {
+            "required": true,
+            "component": "components/ui-kit/CardSfx.tsx",
+            "ownership": "built-in; do not duplicate externally",
+            "profile": "cloner-depth-echo"
+          }
         }
       ]
     },
@@ -974,7 +1127,12 @@
           ],
           "video": "docs/gallery/clips/ui-chaptertitle.mp4",
           "duration": 9.0,
-          "status": "ready"
+          "status": "ready",
+          "sound": {
+            "required": true,
+            "component": "components/ui-kit/CardSfx.tsx",
+            "ownership": "built-in; do not duplicate externally"
+          }
         },
         {
           "id": "REF4-T12-001",
@@ -1135,7 +1293,13 @@
             "ui-kit",
             "general"
           ],
-          "status": "ready"
+          "status": "ready",
+          "sound": {
+            "required": true,
+            "component": "components/ui-kit/CardSfx.tsx",
+            "ownership": "built-in; do not duplicate externally",
+            "profile": "circle-match-iris"
+          }
         }
       ]
     },
@@ -1495,7 +1659,13 @@
             "finance",
             "general"
           ],
-          "status": "ready"
+          "status": "ready",
+          "sound": {
+            "required": true,
+            "component": "components/ui-kit/CardSfx.tsx",
+            "ownership": "built-in; do not duplicate externally",
+            "profile": "axis-rescale-shock"
+          }
         }
       ]
     },
@@ -1929,7 +2099,12 @@
           ],
           "video": "docs/gallery/clips/ui-recedestack.mp4",
           "duration": 7.0,
-          "status": "ready"
+          "status": "ready",
+          "sound": {
+            "required": true,
+            "component": "components/ui-kit/CardSfx.tsx",
+            "ownership": "built-in; do not duplicate externally"
+          }
         }
       ]
     },
@@ -1970,5 +2145,5 @@
     "general": "通用，两个方向均可使用"
   },
   "design": "skills/youiz-remotion-output/DESIGN.md",
-  "rule": "画面只能使用 status 为 ready 的组件，或在它们基础上改；reference 与 external 不能用于新片。标题用大号粗体 MiSans，重要名词黄色、其余白色，不添加英文装饰小字；背景通常为 FlowBg 默认黑色加微弱渐变。用户确认的原卡保留自身背景、配色、布局和动画。设计规则见 skills/youiz-remotion-output/DESIGN.md，入口 skills/youiz-remotion-output/SKILL.md。 AxisRescaleCard 为用户确认的原卡例外：保留原浅灰底、白卡、琥珀色和粗体 MiSans，只改文字数字。 OptionSelectCard 为用户确认的原卡例外：3～5 个要素，讲到哪项就选中哪项并在下方解释；保留原灰底、黑白选项和粗体 MiSans。 CircleIrisTransition 为用户确认的转场原卡例外：保留浅灰列表页到深灰指标页的原布局、配色和同心圆动画，文字用粗体 MiSans。"
+  "rule": "画面只能使用 status 为 ready 的组件，或在它们基础上改；reference 与 external 不能用于新片。标题用大号粗体 MiSans，重要名词黄色、其余白色，不添加英文装饰小字；背景通常为 FlowBg 默认黑色加微弱渐变。用户确认的原卡保留自身背景、配色、布局和动画。设计规则见 skills/youiz-remotion-output/DESIGN.md，入口 skills/youiz-remotion-output/SKILL.md。 AxisRescaleCard 为用户确认的原卡例外：保留原浅灰底、白卡、琥珀色和粗体 MiSans，只改文字数字。 OptionSelectCard 为用户确认的原卡例外：3～5 个要素，讲到哪项就选中哪项并在下方解释；保留原灰底、黑白选项和粗体 MiSans。 CircleIrisTransition 为用户确认的转场原卡例外：保留浅灰列表页到深灰指标页的原布局、配色和同心圆动画，文字用粗体 MiSans。 所有卡片默认必须配声音：每张弹出有短音效，最终重合/汇聚落定另有落点声；密集错峰不按旧数量或间隔规则漏配。每个动作只保留一个声音来源，保留口播。详见 library/sfx/README.md。"
 }

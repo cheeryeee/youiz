@@ -11,13 +11,13 @@ name: carousel-3d
 
 | 项 | 内容 |
 | --- | --- |
-| 状态 | 待改 |
-| 我的名字 | |
-| 什么时候用（口播说到什么） | |
-| 不要用的情况 | |
-| 背景 | 浅色 FlowBg（不用黑底） |
-| 主色 | 橙 #F07A1A |
-| 我的改动 | |
+| 状态 | 已改 |
+| 我的名字 | 竖向卡片列举例子或要点 |
+| 什么时候用（口播说到什么） | 列举多个例子、要点，例如 GPT、Codex、DOT、Claude |
+| 不要用的情况 | 没有对应语义时不套用 |
+| 背景 | 保留原卡背景 |
+| 主色 | 保留原卡颜色 |
+| 我的改动 | 保留原来的竖向卡片及动画，只替换名词与相关图片，不增加说明小字。 每张弹出与最后汇聚落定都有声音。 |
 
 上游预览：
 - [carousel-3d](https://github.com/vincentwei1021/video-shotcraft/releases/download/gallery-media/carousel-3d.mp4)
@@ -86,3 +86,8 @@ name: carousel-3d
 ## 参考实现
 demos/ui-entrance/carousel-3d/
 （Carousel3D.tsx）
+
+
+## 用户确认的声音规范（2026-12-08）
+
+每张卡片弹出必须有轻短音效，移动/回收配短掠过，最终重合/汇聚落定另有落点声。保留已确认画面。实例声音配置：`carousel-3d`，见 `library/sfx/card-cues.json`；不重复叠加内置和外部声音，密集错峰不漏配。试听：`docs/gallery/approved-sound.html`。原卡只有参考描述时不因补声变成 ready 源码。

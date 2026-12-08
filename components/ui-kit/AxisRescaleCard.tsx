@@ -9,6 +9,7 @@
 // $25k/$50k/$75k/$100k → $100k/$200k/$300k/$400k、真月份 x 轴、端点弹真值
 // 标签 "$340k"；卡片震动 3→8px。收尾 f120 后真静止 40f。
 // 帧确定性：数据硬编码，全部 frame 派生，无 Math.random / Date.now。
+import {CardSfx} from './CardSfx';
 import React, {useEffect, useState} from 'react';
 import { useCurrentFrame, interpolate, Easing, staticFile, delayRender, continueRender, cancelRender } from 'remotion';
 const G = {
@@ -197,6 +198,7 @@ export const AxisRescaleCard: React.FC<AxisRescaleCardProps> = ({
 
   return (
     <div style={{ width: 1920, height: 1080, background: G.bg, position: 'relative', overflow: 'hidden' }}>
+      <CardSfx cues={[{at: 0, action: 'pop'}, {at: DRAW_END + 2, action: 'swipe'}, {at: BEAT, action: 'swipe'}, {at: VAL_END, action: 'merge'}]} />
       <div style={{ position: 'absolute', top: 100, width: '100%', textAlign: 'center' }}>
         <TitleBlock text={title} size={72} />
       </div>

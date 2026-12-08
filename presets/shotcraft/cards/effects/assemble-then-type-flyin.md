@@ -11,13 +11,13 @@ name: assemble-then-type-flyin
 
 | 项 | 内容 |
 | --- | --- |
-| 状态 | 待改 |
-| 我的名字 | |
-| 什么时候用（口播说到什么） | |
-| 不要用的情况 | |
-| 背景 | 浅色 FlowBg（不用黑底） |
-| 主色 | 橙 #F07A1A |
-| 我的改动 | |
+| 状态 | 已改 |
+| 我的名字 | 网站介绍 |
+| 什么时候用（口播说到什么） | 口播提到网站，用户提供链接时，参考原网站大致状态构建网站并套用原卡 |
+| 不要用的情况 | 没有对应语义时不套用 |
+| 背景 | 保留原卡背景 |
+| 主色 | 保留原卡颜色 |
+| 我的改动 | 只替换网站相关素材与文字，中文标题用粗体 MiSans，英文小字也用 MiSans。 每张弹出与最后汇聚落定都有声音。 |
 
 上游预览：
 - [assemble-then-type-flyin](https://github.com/vincentwei1021/video-shotcraft/releases/download/gallery-media/assemble-then-type-flyin.mp4)
@@ -83,3 +83,7 @@ name: assemble-then-type-flyin
 ## 参考实现
 demos/effects/assemble-then-type-flyin/
 （AssembleThenTypeFlyin.tsx）
+
+## 用户确认的声音规范（2026-12-08）
+
+网站各面板弹出逐个有轻短 pop，文字组装配掠过，最后落定另有短确认声。保持之前确认的画面与文案。声音表 `assemble-then-type-flyin` 见 `library/sfx/card-cues.json`，不得和已有声音重复，后续卡片统一有声。试听 `docs/gallery/approved-sound.html`。

@@ -1,3 +1,4 @@
+import {CardSfx} from './CardSfx';
 import React from "react";
 import { interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
 import { FONTS } from "./fonts";
@@ -151,6 +152,7 @@ export const SubtopicCards: React.FC<SubtopicCardsProps> = ({ title, items, widt
         transform: `translateY(${(1 - enter) * 40}px)`,
       }}
     >
+      <CardSfx cues={[{at: 0, action: 'pop'}, ...items.flatMap(item => item.litAt === undefined ? [] : [{at: item.litAt, action: 'merge' as const}])]} />
       <div
         style={{
           position: "absolute",

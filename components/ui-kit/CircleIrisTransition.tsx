@@ -1,3 +1,4 @@
+import {CardSfx} from './CardSfx';
 // List/data page -> same-center circular reveal -> circular statistic page.
 // Based on video-shotcraft c05d484 CircleMatchIris.tsx and Fixtures.tsx, Apache-2.0.
 // See presets/shotcraft/LICENSE and NOTICE.md. Includes both opaque original page backgrounds.
@@ -149,6 +150,7 @@ const CircleIrisContent: React.FC<Omit<CircleIrisTransitionProps, 'fontSrc'>> = 
 
   return (
     <div style={{ width: 1920, height: 1080, position: 'relative', overflow: 'hidden', background: G.bg }}>
+      <CardSfx cues={[{at: 0, action: 'pop'}, {at: transitionAt, action: 'swipe'}, {at: transitionAt + 70, action: 'merge'}]} />
       {/* ===== 景 A:列表面板 ===== */}
       <ListPage title={title} badge={badge} rows={rows} />
       {/* 白色补丁盖住 fixture 自带的圆角方块,再叠真正的圆形头像 */}

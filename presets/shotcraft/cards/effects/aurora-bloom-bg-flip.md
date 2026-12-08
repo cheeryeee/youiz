@@ -11,13 +11,13 @@ name: aurora-bloom-bg-flip
 
 | 项 | 内容 |
 | --- | --- |
-| 状态 | 待改 |
-| 我的名字 | |
-| 什么时候用（口播说到什么） | |
-| 不要用的情况 | |
-| 背景 | 浅色 FlowBg（不用黑底） |
-| 主色 | 橙 #F07A1A |
-| 我的改动 | |
+| 状态 | 已改 |
+| 我的名字 | 两句反差 / 两个方面 |
+| 什么时候用（口播说到什么） | 两句相反或两个方面，例如我喜欢你/真的吗，或一方面需要钱/另一方面需要脸 |
+| 不要用的情况 | 没有对应语义时不套用 |
+| 背景 | 保留原卡背景 |
+| 主色 | 保留原卡颜色 |
+| 我的改动 | 只替换两句文案，声音使用 contrastive-phrase；ready 源码为 components/projects/T05s。 每张弹出与最后汇聚落定都有声音。 |
 
 上游预览：
 - [aurora-bloom-bg-flip](https://github.com/vincentwei1021/video-shotcraft/releases/download/gallery-media/aurora-bloom-bg-flip.mp4)
@@ -74,3 +74,8 @@ name: aurora-bloom-bg-flip
 ## 参考实现
 demos/effects/aurora-bloom-bg-flip/
 （AuroraBloomBgFlip.tsx）
+
+
+## 用户确认的声音规范（2026-12-08）
+
+每张卡片弹出必须有轻短音效，移动/回收配短掠过，最终重合/汇聚落定另有落点声。保留已确认画面。实例声音配置：`contrastive-phrase`，见 `library/sfx/card-cues.json`；不重复叠加内置和外部声音，密集错峰不漏配。试听：`docs/gallery/approved-sound.html`。原卡只有参考描述时不因补声变成 ready 源码。

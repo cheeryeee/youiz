@@ -1,3 +1,4 @@
+import {CardSfx, CardSfxProvider} from './CardSfx';
 import React from "react";
 import { AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
 import { FONTS } from "./fonts";
@@ -24,6 +25,7 @@ export const RecedeStack: React.FC<RecedeStackProps> = ({ layers, dim = 0.28, bl
 
   return (
     <AbsoluteFill>
+      <CardSfx cues={layers.map(layer => ({at: layer.at, action: 'swipe'}))} />
       {layers.map((layer, i) => {
         if (frame < layer.at) return null;
         const enter = spring({ frame: frame - layer.at, fps, config: { damping: 18, stiffness: 150 } });
@@ -45,7 +47,7 @@ export const RecedeStack: React.FC<RecedeStackProps> = ({ layers, dim = 0.28, bl
             key={i}
             style={{ opacity, transform: `scale(${s})`, filter: back > 0 ? `blur(${back * blur}px)` : undefined }}
           >
-            {layer.node}
+            <CardSfxProvider enabled={false}>{layer.node}</CardSfxProvider>
           </AbsoluteFill>
         );
       })}
