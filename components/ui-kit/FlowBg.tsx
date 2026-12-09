@@ -1,7 +1,7 @@
 import React, { useLayoutEffect, useRef } from "react";
 import { AbsoluteFill, useCurrentFrame, useVideoConfig } from "remotion";
 
-// 默认偏蓝黑底，叠加非常微弱的橙色、红色渐变；只把模糊光层降采样，文字保持原分辨率。
+// 黑底叠加可见但柔和的橙红扩散渐变；只把模糊光层降采样，文字保持原分辨率。
 // 用户确认的唯一通用背景；旧背景实现已移除，原卡按自身规范保留背景。
 // 规范见 library/ui-kit/README.md 第 3.1 节。
 
@@ -39,7 +39,7 @@ const DiffuseGlow: React.FC<{ x: number; y: number; blur: number; opacity: numbe
     ctx.fillRect(0, 0, w, h / redAspect);
     ctx.restore();
   }, [w, h, blur]);
-  return <canvas ref={ref} width={w} height={h} style={{position: "absolute", left: "-20%", top: "-20%", width: "140%", height: "140%", opacity: opacity * 0.15, transform: `translate(${x - 68}%, ${y - 30}%)`}} />;
+  return <canvas ref={ref} width={w} height={h} style={{position: "absolute", left: "-20%", top: "-20%", width: "140%", height: "140%", opacity: opacity * 0.48, transform: `translate(${x - 68}%, ${y - 30}%)`}} />;
 };
 
 export const FlowBg: React.FC<{
@@ -48,18 +48,21 @@ export const FlowBg: React.FC<{
   blur?: number;
   opacity?: number;
   video?: React.ReactNode;
-}> = ({ blur = 90, opacity = 0.55, video }) => {
+}> = ({ blur = 90, opacity = 0.65, video }) => {
   const frame = useCurrentFrame();
-  const x = 68 + Math.sin(frame * 0.004) * 3;
-  const y = 30 + Math.cos(frame * 0.003) * 2;
+  const {fps} = useVideoConfig();
+  const seconds = frame / fps;
+  const strength = Math.max(0, Math.min(1, opacity));
+  const x = 68 + Math.sin(seconds * 0.5) * 9;
+  const y = 30 + Math.cos(seconds * 0.37) * 6;
   return (
     <AbsoluteFill style={{ backgroundColor: "#080B12", overflow: "hidden" }}>
       {video && <AbsoluteFill style={{ filter: `blur(${blur * 0.5}px)`, opacity: 0.08 }}>{video}</AbsoluteFill>}
       <AbsoluteFill style={{
-        opacity,
-        background: `radial-gradient(ellipse at ${x}% ${y}%, rgba(53,48,37,0.44) 0%, transparent 68%), radial-gradient(ellipse at 20% 85%, rgba(32,37,44,0.32) 0%, transparent 70%)`,
+        opacity: strength,
+        background: `radial-gradient(ellipse at ${x}% ${y}%, rgba(116,64,30,0.55) 0%, transparent 72%), radial-gradient(ellipse at ${100-x}% ${100-y}%, rgba(92,32,47,0.38) 0%, transparent 74%)`,
       }} />
-      <DiffuseGlow x={x} y={y} blur={blur} opacity={opacity} />
+      <DiffuseGlow x={x} y={y} blur={blur} opacity={strength} />
     </AbsoluteFill>
   );
 };

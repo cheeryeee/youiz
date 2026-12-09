@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>youiz · 横屏 B-roll 制作规范</title>
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#080b12;color:#f5f5f3;font:17px/1.75 system-ui,"Microsoft YaHei",sans-serif}main{max-width:1200px;margin:auto;padding:48px 24px 80px}a{color:#e9b94f}h1{font-size:clamp(27px,4vw,42px);line-height:1.3}h2{font-size:23px;margin-top:38px}p{color:#bfc3cc}video{display:block;width:100%;background:#080b12;border-radius:16px;border:1px solid #373b45}.date{font-size:14px;color:#e9b94f}ul{padding-left:24px}li{margin:10px 0}code{color:#f8c770}table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:13px 10px;border-bottom:1px solid #30343d}th{color:#e9b94f}.notice{border-left:3px solid #e9b94f;padding:8px 20px;background:#131720}nav{display:flex;flex-wrap:wrap;gap:24px}
+</style></head>
+<body><main data-release="production-standards-20261209">
+<nav><a href="index.html">组件库</a><a href="approved-sound.html">14 个已确认演示</a><a href="https://github.com/cheeryeee/youiz/blob/main/skills/youiz-remotion-output/references/production-standards.md">完整规范与代码用法</a></nav>
+<p class="date">用户修改固化 · 2026-12-09 · 1920×1080 / 30fps</p>
+<h1>横屏 B-roll 制作规范</h1>
+<p>此页演示真实库组件：FlowBg、TopTitle、MediaFrame、ChromeCard。示例图片取自库中已公开的网站展示封面；没有上传私人录音与素材。</p>
+<video controls playsinline preload="metadata" poster="clips/production-standards.jpg" src="clips/production-standards.mp4"></video>
+<p>10 秒 / 1080p。先弹出，1.5 秒开始绘制金边，7.5 秒恢复灰边；观察顶部较小的白字、黄色重点词、图框贴边与背景流动。仅含组件动效音，无口播与 BGM，不作为人声混音验证。</p>
+<h2>这次固化的修改</h2>
+<ul>
+<li><strong>背景：</strong>黑底 #080B12，橙红渐变大范围扩散、柔和且可见，持续缓慢流动，不再淡到看不见。</li>
+<li><strong>标题：</strong>顶部居中，小英文在上、中文在下，左右金色装饰；1080p 中文默认 62px，重点黄、其余白，长文缩小或最多两行。</li>
+<li><strong>图片：</strong>按源图真实比例计算外框，圆角直接贴原图边缘，完整展示，不额外撑出黑条。</li>
+<li><strong>动画：</strong>图片和新增普通卡片弹性弹出；原卡已有动画时保留原动作，避免重复入场。</li>
+<li><strong>选中态：</strong>当前所讲图片金色描边，描边有生长过程；未讲到和离开当前内容时为灰色。</li>
+<li><strong>卡片：</strong>调用对应已确认原卡，按内容选组件；横条文字居中或让容器适应文字，不能全片只套一种卡。</li>
+<li><strong>中文：</strong>UTF-8 源码与渲染检查，禁止可见的 Unicode 转义、替换符和乱码。</li>
+<li><strong>声音：</strong>沿用最新原声与暂定配乐规范：人声优先，保留原卡音效，按动作选声，避免重复叠加。</li>
+</ul>
+<h2>入库内容</h2>
+<table><thead><tr><th>内容</th><th>位置</th></tr></thead><tbody>
+<tr><td>顶部双语标题</td><td><code>components/ui-kit/TopTitle.tsx</code></td></tr>
+<tr><td>图片贴边与金边生长</td><td><code>components/ui-kit/MediaFrame.tsx</code></td></tr>
+<tr><td>流动渐变与横条居中</td><td><code>FlowBg.tsx / ChromeCard.tsx</code></td></tr>
+<tr><td>中文预检</td><td><code>scripts/check_video_text.py</code></td></tr>
+<tr><td>正式规范、Skill、设计与交付门禁</td><td><code>skills/youiz-remotion-output/</code></td></tr>
+<tr><td>可重渲染的 10 秒源码</td><td><code>examples/production-standards.tsx</code></td></tr>
+</tbody></table>
+<h2>原卡登记情况</h2>
+<p class="notice">14 个原演示均可在试听页查看。其中网站展示、五个步骤、名词配图卡、竖版例子列举、涨跌波动、不同数据，本次核对尚缺同名 ready 源码登记。规范已要求先定位并补齐源码，不能把已有视频预览当成已具备可复用组件。</p>
+<p>在线页面只用于查看样式；后续制作以目录中 ready 状态和实际源码为准。源文件检查通过也仍需逐帧检查标题、边界、中文和音画同步。</p>
+</main></body></html>

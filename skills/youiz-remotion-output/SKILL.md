@@ -26,7 +26,7 @@ metadata:
 - 底层必须照用：`FlowBg`、`fonts.ts` 的字体、`chrome.tsx` 的配色令牌、组件自带的阴影和圆角、`Subtitle`、`CardSfx`（已有 `Sfx` 避免重复）。不手写近似值。
 - 每个场景文件第一行注释写明用了哪个组件。
 
-**标题规则**：用 `AccentTitle` 的大号粗体 MiSans，重要名词标黄，其余白色；通用背景只用用户确认的 `FlowBg`：偏蓝黑底 `#080B12` 加极淡橙红渐变，低透明度、高模糊、大范围扩散。旧通用背景已移除，不再切换或恢复。只展示标题也可以，不添加英文装饰小字、logo 或解释。用户确认的原卡保留各自背景、布局和配色。
+**2026-12-09 最新画面规则**：横屏 B-roll 顶部用 `TopTitle`，英文小字在上、中文居中在下、左右金色装饰；中文约 62px（1080p），重要词黄、其余白，禁止沿用 148px 大字。真实图片用 `MediaFrame`，圆角贴原图边界、弹性入场、灰边与当前项金色生长描边。背景 `FlowBg` 使用可见但柔和的橙红扩散流动渐变。原卡保留自身布局、背景与声音。完整要求与示例见 [本期固化规范](references/production-standards.md)，其中要求覆盖旧的极淡背景、禁止英文和禁止弹跳规则。
 
 **仍然禁止**：自己写的临时卡片、把 `reference` 条目当成品、违反 [DESIGN.md](DESIGN.md) 第 3 节的写法。
 
@@ -73,7 +73,7 @@ AI 常见问题是只用熟悉的两三个组件，或者直接写大字页。�
 | 阶段 | 读 |
 | --- | --- |
 | 拿到稿子，做动作表 | 本文、[组件选择](references/component-guide.md) |
-| 写场景代码 | [组件手册](references/components.md)、[DESIGN.md](DESIGN.md) 第 2 节 |
+| 写场景代码（先读 [最新固化规范](references/production-standards.md)） | [组件手册](references/components.md)、[DESIGN.md](DESIGN.md) 第 2 节 |
 | 对齐口播、渲染 | [制作流程与音画同步](references/workflow-and-av-sync.md) |
 | 交付前 | [交付门禁](references/delivery-gate.md) |
 | 新做组件 | [新做组件流程](references/new-component-workflow.md)、[DESIGN.md](DESIGN.md) |
@@ -82,7 +82,7 @@ AI 常见问题是只用熟悉的两三个组件，或者直接写大字页。�
 ## 输出
 
 - 1920×1080 横屏或 1080×1920 竖屏，按用户要求；30fps；H.264 / AAC。
-- 不用 BGM；所有卡片默认配声音：按文字、卡片材质、数据、转场和合拢动作分别选声；pop/swipe/merge 只是动作分类，不限定音色。保留自带声音、不重复叠加，实际混音始终低于人声；后续可自行上网选用合适素材。先运行 `scripts/prepare_card_sfx.py --output <工程>/public/sfx`。密集动画不受旧音效总数/间隔限制。
+- 默认沿用库中暂定 BGM，人声优先；所有卡片默认配声音：按文字、卡片材质、数据、转场和合拢动作分别选声；pop/swipe/merge 只是动作分类，不限定音色。保留自带声音、不重复叠加，实际混音始终低于人声；后续可自行上网选用合适素材。先运行 `scripts/prepare_card_sfx.py --output <工程>/public/sfx`。密集动画不受旧音效总数/间隔限制。
 - 预览：`npx remotion studio src/index.ts --port=3123 --no-open`，在 Croli 内置浏览器打开给用户看。
 
 **用户确认的原卡例外**：`OptionSelectCard` 按其手册保留原浅灰底、黑白选项、布局和动画，只替换标题、3～5 个选项和下方解释，全部用粗体 MiSans；讲第几项选中第几项。对此卡不套用 FlowBg、橙色或其他标题字体，不加 logo、水印、额外小字。

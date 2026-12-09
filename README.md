@@ -31,7 +31,9 @@
 
 ## 画面预览
 
-标题默认大号粗体 MiSans，重要名词黄色、其余白色；通用背景统一为偏蓝黑底 `#080B12` 加极淡橙红渐变，低透明度、高模糊、大范围扩散，不添加英文装饰小字。旧通用背景已移除。原卡保留各自确认的背景、布局和动画，按口播触发词出场。每个都有源码和演示视频（`docs/gallery/clips/`）。
+[最新规范与 1080p 动态检查页](https://cheeryeee.github.io/youiz/gallery/production-standards.html) · [制作规范源码](skills/youiz-remotion-output/references/production-standards.md)
+
+顶部标题默认 TopTitle：英文小字在上、中文居中在下、两侧金色装饰，中文约 62px（1080p），重点黄色、其余白色。背景使用黑底可见但柔和的 FlowBg 流动橙红渐变。真实图片用 MediaFrame：等比贴边圆角、弹性入场、当前项金色生长描边，其余灰边。旧通用背景已移除。原卡保留各自确认的背景、布局和动画，按口播触发词出场。每个都有源码和演示视频（`docs/gallery/clips/`）。
 
 | 组件 | 观众看到的变化 | 口播在讲 |
 |------|---------------|---------|

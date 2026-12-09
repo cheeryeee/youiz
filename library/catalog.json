@@ -163,6 +163,23 @@
             "profile": "misans-title",
             "policy": "native-first; distinct text/card/data/transition timbres; quiet below narration; see library/sfx/README.md"
           }
+        },
+        {
+          "id": "UI-TopTitle",
+          "name": "顶部双语标题：小英文、紧凑中文与两侧装饰",
+          "source": "components/ui-kit/TopTitle.tsx",
+          "status": "ready",
+          "external": false,
+          "poster": "docs/gallery/clips/production-standards.jpg",
+          "video": "docs/gallery/clips/production-standards.mp4",
+          "duration": 10,
+          "tags": [
+            "横屏",
+            "B-roll",
+            "TopTitle",
+            "2026-12-09"
+          ],
+          "useWhen": "顶部双语标题，中文重要词黄色其余白色"
         }
       ]
     },
@@ -824,6 +841,23 @@
             "profile": "cloner-depth-echo",
             "policy": "native-first; distinct text/card/data/transition timbres; quiet below narration; see library/sfx/README.md"
           }
+        },
+        {
+          "id": "UI-MediaFrame",
+          "name": "真实图片框：等比贴边圆角、弹性入场、金色生长描边",
+          "source": "components/ui-kit/MediaFrame.tsx",
+          "status": "ready",
+          "external": false,
+          "poster": "docs/gallery/clips/production-standards.jpg",
+          "video": "docs/gallery/clips/production-standards.mp4",
+          "duration": 10,
+          "tags": [
+            "横屏",
+            "B-roll",
+            "MediaFrame",
+            "2026-12-09"
+          ],
+          "useWhen": "展示用户标号图片、界面或作品；当前所讲项变金边"
         }
       ]
     },
@@ -2051,7 +2085,7 @@
       "id": "BG",
       "name": "背景",
       "nameEn": "Background",
-      "description": "B-roll 后面的底层：偏蓝黑底极淡橙红渐变、标题放大、退后叠层。旧通用背景已移除；选择规则见 skills/youiz-remotion-output/references/component-guide.md 第 3 节",
+      "description": "B-roll 后面的底层：偏蓝黑底可见但柔和的橙红流动渐变、标题放大、退后叠层。旧通用背景已移除；选择规则见 skills/youiz-remotion-output/references/component-guide.md 第 3 节",
       "use": [
         "background",
         "context"
@@ -2059,13 +2093,13 @@
       "components": [
         {
           "id": "UI-FlowBg",
-          "name": "偏蓝黑底微弱橙红渐变：低透明度、高模糊、大范围扩散",
+          "name": "黑底柔和流动橙红渐变：可见、高模糊、大范围扩散",
           "source": "components/ui-kit/FlowBg.tsx",
-          "poster": "docs/gallery/clips/ui-flowbg.jpg",
+          "poster": "docs/gallery/clips/production-standards.jpg",
           "external": false,
           "sc": "background",
           "layer": "base",
-          "useWhen": "一般画面和标题的唯一通用背景：偏蓝黑底 #080B12 搭配非常微弱的橙色、红色渐变，低透明度、高模糊、大范围扩散。旧通用背景已移除；用户确认的原卡保留各自背景",
+          "useWhen": "横屏 B-roll 通用背景；opacity 默认 0.65，柔和但不能淡到看不见；原卡保留自身背景",
           "tags": [
             "背景",
             "流动",
@@ -2073,8 +2107,8 @@
             "ui-kit",
             "general"
           ],
-          "video": "docs/gallery/clips/ui-flowbg.mp4",
-          "duration": 6.0,
+          "video": "docs/gallery/clips/production-standards.mp4",
+          "duration": 10,
           "status": "ready"
         },
         {
