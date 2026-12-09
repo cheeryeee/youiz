@@ -1,0 +1,33 @@
+{
+  "release": "production-standards-20261209",
+  "sourceTypecheck": "passed",
+  "textPreflightFiles": 20,
+  "preflightRegressionCases": 6,
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "seconds": 10,
+    "codecs": [
+      "h264",
+      "aac"
+    ],
+    "decodeErrors": 0,
+    "sha256": "2d8d9a377cf92788bd72752c829b2659013e561246738c233c9a812c59746bb4"
+  },
+  "visualFrames": [
+    20,
+    50,
+    90,
+    260
+  ],
+  "voiceMixValidated": false,
+  "approvedDemoSourceGaps": [
+    "网站展示",
+    "五个步骤",
+    "名词配图卡",
+    "竖版例子列举",
+    "涨跌波动",
+    "不同数据"
+  ]
+}

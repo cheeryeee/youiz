@@ -18,6 +18,8 @@ export interface ChromeCardProps {
   active?: boolean; // 金色高亮
   accent?: "gold" | "blue" | "grey";
   layout?: "card" | "bar";
+  /** 新横条使用 center；默认 left 保持已确认原卡的旧布局。 */
+  align?: "left" | "center";
   ornament?: boolean; // 顶部 ◇ 装饰线，card 默认开
   brackets?: boolean; // 角标，默认开
   width: number;
@@ -34,6 +36,7 @@ export const ChromeCard: React.FC<ChromeCardProps> = ({
   active = false,
   accent = "grey",
   layout = "card",
+  align = "left",
   ornament,
   brackets = true,
   width,
@@ -91,7 +94,7 @@ export const ChromeCard: React.FC<ChromeCardProps> = ({
 
       {bar ? (
         // 横条：左侧中英双行
-        <div style={{ position: "absolute", left: pad, top: 0, bottom: 0, display: "flex", flexDirection: "column", justifyContent: "center", gap: h * 0.04 }}>
+        <div style={{ position: "absolute", left: pad, right: bar && number != null ? h * 0.55 : pad, top: 0, bottom: 0, display: "flex", flexDirection: "column", justifyContent: "center", textAlign: align, gap: h * 0.04 }}>
           <div style={{ fontStyle: "italic", fontWeight: 900, fontSize: h * 0.34, color: CHROME.white, lineHeight: 1 }}>{title}</div>
           {subtitle && <div style={{ fontFamily: FONTS.accent, fontWeight: 400, fontSize: h * 0.12, letterSpacing: h * 0.03, color: "rgba(255,255,255,0.45)" }}>{subtitle.toUpperCase()}</div>}
         </div>

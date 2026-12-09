@@ -1,4 +1,6 @@
-# 组件手册（13 个 ready 组件）
+# 组件手册
+
+2026-12-09 新增：顶部双语标题 `TopTitle`、真实图片框 `MediaFrame`。使用方式、真实宽高、金边触发帧、字号与布局见 [横屏 B-roll 制作规范](production-standards.md)。两者已登记为 ready；真实示例源码在 `examples/production-standards.tsx`，在线动态检查在 `docs/gallery/production-standards.html`。完整 ready 列表以 catalog.json 为准。
 
 每个组件写清：观众看懂的变化、什么时候用、什么时候不用、最少的调用写法。源码都在 `components/ui-kit/`，演示视频在 `docs/gallery/clips/ui-*.mp4`。素材和图示见 `library/ui-kit/README.md`。
 

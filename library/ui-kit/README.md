@@ -2,6 +2,8 @@
 
 跨视频通用的透明底 PNG 素材、背景做法和使用规范。素材随仓库提交，组件源码在 `components/ui-kit/`。
 
+最新画面要求见 [2026-12-09 横屏 B-roll 固化规范](../../skills/youiz-remotion-output/references/production-standards.md)，含 TopTitle、MediaFrame、弹性入场、图片贴边及中文检查；它覆盖旧的极淡背景、禁止英文和禁止弹跳规则。
+
 什么时候用哪个组件，见 `skills/youiz-remotion-output/references/component-guide.md`；每个组件的写法见 `references/components.md`；设计规则见 `skills/youiz-remotion-output/DESIGN.md`。
 
 在 Remotion 项目里使用时，把本目录复制到项目的 `public/ui-kit/`，把 `library/fonts/` 复制到 `public/fonts/`，再导入对应组件。字体分工见 `library/fonts/README.md`。
@@ -73,16 +75,16 @@ B-roll 画面后面的底层有三种做法。整期选一种当默认底，另�
 
 ### 3.1 流动渐变底（默认，推荐）
 
-2026-12-08 用户确认的唯一通用背景：略偏蓝的黑色 `#080B12`，搭配非常微弱的橙色、红色渐变。右上橙色 `#F07A1A` 层默认约 8% 不透明度，1080p 下等效 270px 高模糊；左下红色 `#D63842` 层约 5% 不透明度，等效 342px 高模糊，两者均大范围扩散、看不出光斑边界。两种光层共用宽高各 1/10 的画布处理并缓存，只在尺寸或 `blur` 变化时重绘，再放大回原尺寸，以位移保持漂移；处理像素量约减少到 1/100，文字和卡片保持原分辨率。保留 `blur`、`opacity` 和 `video` 模糊底，整片加速幅度以实测为准。渐变只提供一点层次，不出现强光斑、鲜艳色团或额外纹理。
+2026-12-09 修订：略偏蓝的黑色 `#080B12`，搭配可见但柔和的橙色、红色流动渐变。默认 `opacity={0.65}` 控制强度（0–1），高模糊、大范围扩散、无硬边，不能淡到看不见；最终以真实渲染检查，不把控制参数当作屏幕像素透明度。两种光层共用宽高各 1/10 的画布处理并缓存，只在尺寸或 `blur` 变化时重绘，再放大回原尺寸，以位移保持漂移；处理像素量约减少到 1/100，文字和卡片保持原分辨率。保留 `blur`、`opacity` 和 `video` 模糊底，整片加速幅度以实测为准。渐变应提供可见的柔和层次，不出现强光斑、鲜艳色团或额外纹理。
 
 ```tsx
 <FlowBg />          // components/ui-kit/FlowBg.tsx
 <FlowBg video={<OffthreadVideo src={staticFile("broll/x.mp4")} />} />
 ```
 
-B-roll 和新标题使用这一版偏蓝黑底橙红微弱渐变；用户确认的原卡保留各自背景，不强制换底。旧浅色彩色流动底和纯橙渐变已移除，不再提供切换。旧 `theme` 参数仅为源码兼容保留，传入旧值也使用当前背景，新调用无需传入。
+B-roll 和新标题使用这一版偏蓝黑底柔和流动橙红渐变；用户确认的原卡保留各自背景，不强制换底。旧浅色彩色流动底和纯橙渐变已移除，不再提供切换。旧 `theme` 参数仅为源码兼容保留，传入旧值也使用当前背景，新调用无需传入。
 
-独立标题用大号粗体 MiSans，重要名词黄色，其余白色；不添加英文小字、解释、logo 或水印。可只呈现标题，无需另外加卡片。
+顶部用 TopTitle：上英文小字、下中文，两侧装饰，中文约 62px（1080p），重点黄其余白。独立大字页仍可用 AccentTitle。引用图片用 MediaFrame，详见固化规范。
 
 ```tsx
 <AccentTitle title="Codex 全流程使用教学" highlight="Codex" size={148} />

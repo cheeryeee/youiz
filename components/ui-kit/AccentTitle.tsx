@@ -14,6 +14,8 @@ export interface AccentTitleProps {
   align?: "left" | "center";
   animate?: boolean;
   color?: string;
+  /** 顶部紧凑标题可用斜体，独立大字页仍默认正体。 */
+  italic?: boolean;
   /** @deprecated 仅兼容历史调用，不再渲染英文装饰。 */
   accent?: string;
   /** @deprecated 标题固定使用粗体 MiSans。 */
@@ -31,6 +33,7 @@ export const AccentTitle: React.FC<AccentTitleProps> = ({
   align = "center",
   animate = true,
   color = TITLE_COLORS.text,
+  italic = false,
 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -62,8 +65,8 @@ export const AccentTitle: React.FC<AccentTitleProps> = ({
       style={{
         fontFamily: FONTS.display,
         fontWeight: 900,
-        fontStyle: "normal",
-        fontSynthesis: "none",
+        fontStyle: italic ? "italic" : "normal",
+        fontSynthesis: italic ? "style" : "none",
         fontSize: size,
         lineHeight: 1.16,
         letterSpacing: -size * 0.012,
