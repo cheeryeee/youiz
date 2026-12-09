@@ -149,3 +149,13 @@
 - 离线混音默认完整保留有声音轨；只有显式 --add-to-native 才能在保留原立体声/口播的基础上补已确认缺失的点。--replace-audio 只可用于已核实为本工具生成的旧效果轨，禁止对原生音效或人声使用。
 - 音效优先从现成网站/开源库挑选，禁止临时自行合成后代替素材检索。本轮 16 种分别来自 Wyzowl SFX Kit、Kenney Interface Sounds 和 Mixkit；来源、原文件 SHA256、许可和适用动作见 library/sfx/card-sources.json。Wyzowl 上游本身为代码合成音效，明确标注，不冒充实录。
 - 后续制作音效可由执行者自行到音效网站或 GitHub 检索、挑选和下载，不必逐个等待用户提供链接或确认；不局限于本轮 16 种或这三个来源。先核对已有声音与实际动作，再选择合适音色，记录来源、许可、校验值、同步点和适用场景；遵守原声优先、分类选声、轻音量且低于实际口播的规则。
+
+
+
+## 主题开场 `UI-CollabTopicOpener`（2026-12-09 已确认）
+
+用于视频开头引出一个主题：前导句按当前库普通标题规范；破折号后的正式主题在原卡中框逐字打出，周围六便签替换相关文字。原 logo 去掉或换 youiz / 用户提供的标识；保留原冷白画布、布局、配色、工具条和五光标运动，全部使用粗体 MiSans，不加解释小字或水印。
+
+直接 import `components/projects/UI-CollabTopicOpener` 的 `CollabTopicOpener`；卡片216帧，完整确认例 `CollabTopicOpenerExample` 为396帧，均为横屏1920×1080 / 30fps。`topic`、`notes`、`brand`、`titleBreak` 和触发帧可改；声音内置且随触发帧同步，避免重复叠加。完整参数与示例见组件目录 README；预览为 `docs/gallery/clips/ui-collabtopicopener.mp4`。
+
+新片前导继续遵守当前 DESIGN 与 production-standards；确认版示例的前导背景只作该例复现，不回退全局新规范。

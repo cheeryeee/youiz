@@ -1,0 +1,93 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "videoCodec": "h264",
+  "containerDuration": 13.248,
+  "decodedFrames": 396,
+  "maxFrameIntervalError": 1.6583956430338276e-15,
+  "audioCodec": "aac",
+  "audioSampleRate": 48000,
+  "audioPeakDbfs": -32.9,
+  "audioRmsDbfs": -64.58,
+  "soundWindows": {
+    "opening": {
+      "peakDbfs": -32.93
+    },
+    "cursors": {
+      "peakDbfs": -39.46
+    },
+    "typing": {
+      "peakDbfs": -38.05
+    },
+    "gather": {
+      "peakDbfs": -39.35
+    }
+  },
+  "originalHasAudio": false,
+  "narration": false,
+  "bgm": false,
+  "visualReviewFrames": [
+    30,
+    120,
+    181,
+    236,
+    260,
+    310,
+    390
+  ],
+  "review": "Original geometry/color/motion preserved; original brand removed; two-line MiSans title; cursor badge does not overlap footer after title fit.",
+  "approval": "User approved this exact preview and requested library upload on 2026-12-09.",
+  "actualLibraryImport": {
+    "framesCompared": [
+      {
+        "frame": 30,
+        "maxChannelDifference": 0,
+        "changedPixels": 0
+      },
+      {
+        "frame": 120,
+        "maxChannelDifference": 0,
+        "changedPixels": 0
+      },
+      {
+        "frame": 181,
+        "maxChannelDifference": 1,
+        "changedPixels": 1
+      },
+      {
+        "frame": 236,
+        "maxChannelDifference": 1,
+        "changedPixels": 12
+      },
+      {
+        "frame": 260,
+        "maxChannelDifference": 1,
+        "changedPixels": 48
+      },
+      {
+        "frame": 310,
+        "maxChannelDifference": 1,
+        "changedPixels": 5
+      },
+      {
+        "frame": 390,
+        "maxChannelDifference": 1,
+        "changedPixels": 1
+      }
+    ],
+    "note": "At most 48 of 2073600 pixels differ by 1 channel level due to rasterization; no content or layout differences."
+  },
+  "libraryAudioRendered": true,
+  "customAudioRendered": true,
+  "customPropsCheck": {
+    "topic": "如何用好智能体",
+    "brand": null,
+    "typeAt": 60,
+    "typeDuration": 60,
+    "gatherAt": 122,
+    "visualInspectedFrame": 150,
+    "result": "Replacement title and six notes fit; top-left wordmark absent; original geometry and motion remain."
+  },
+  "previewSha256": "f9773069e6ed3074e997dff4eae46607dcfb431ab060cdece8ef56d2184309d6"
+}

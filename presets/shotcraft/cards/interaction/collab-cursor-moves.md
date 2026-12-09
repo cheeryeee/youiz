@@ -11,13 +11,17 @@ name: collab-cursor-moves
 
 | 项 | 内容 |
 | --- | --- |
-| 状态 | 待改 |
-| 我的名字 | |
-| 什么时候用（口播说到什么） | |
-| 不要用的情况 | |
-| 背景 | 浅色 FlowBg（不用黑底） |
-| 主色 | 橙 #F07A1A |
-| 我的改动 | |
+| 状态 | 已改 |
+| 我的名字 | 主题开场 · 中央打字与相关便签 |
+| 什么时候用（口播说到什么） | 视频开头讲一个主题；前导句按库内普通标题规范，破折号后的主题用中框打字，周围便签写相关内容 |
+| 不要用的情况 | 单纯展示网站、列举步骤或数据时不用；不把主题卡当整个口播的常驻背景 |
+| 背景 | 卡片保留原冷白点阵画布；前导句使用当前库普通标题背景 |
+| 主色 | 沿用原冷白、钴蓝与五色光标，不改成全局橙色 |
+| 我的改动 | 原logo去掉或换youiz/用户提供的logo；中框与六便签换相关文案；粗体MiSans；保留布局与动画；轻量光标、打字、汇聚与落定音效，不加解释小字或水印 |
+
+用户确认实例：`UI-CollabTopicOpener`，源码 [`components/projects/UI-CollabTopicOpener`](../../../../components/projects/UI-CollabTopicOpener)，已登记 ready。
+
+本例：前导“大家好，今天第一期视频，我来讲一个最容易被忽略的问题” → 中框逐字“如何完全发挥你的智能体百分百的实力”；六便签分别写目标、上下文、工具、验证、任务拆解、复盘。预览 `docs/gallery/clips/ui-collabtopicopener.mp4`。具体用法、替换边界和声音见项目 README。
 
 上游预览：
 - [cast-ensemble](https://github.com/vincentwei1021/video-shotcraft/releases/download/gallery-media/cast-ensemble.mp4)

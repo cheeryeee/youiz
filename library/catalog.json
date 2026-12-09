@@ -180,6 +180,40 @@
             "2026-12-09"
           ],
           "useWhen": "顶部双语标题，中文重要词黄色其余白色"
+        },
+        {
+          "id": "UI-CollabTopicOpener",
+          "name": "主题开场：中央打字与相关便签",
+          "source": "components/projects/UI-CollabTopicOpener/index.tsx",
+          "config": "components/projects/UI-CollabTopicOpener/config.json",
+          "poster": "docs/gallery/clips/ui-collabtopicopener.jpg",
+          "video": "docs/gallery/clips/ui-collabtopicopener.mp4",
+          "external": false,
+          "status": "ready",
+          "duration": 13.2,
+          "fps": 30,
+          "frames": 396,
+          "cardFrames": 216,
+          "sc": "opening",
+          "layer": "content",
+          "useWhen": "一期视频开头引出一个主题：前导句按当前库的普通标题规范，破折号后的主题在原卡中央框逐字打出，周围六张便签换成与主题有关的文字。",
+          "editPolicy": "保留原冷白画布、六便签位置、工具条、配色和光标动画；只换原有文字槽，字体用粗体MiSans。原logo去掉或换youiz/用户提供的logo，不加上游水印或额外解释小字。调换行和字号避免名牌压字；前导句与本卡分开。",
+          "basedOn": "presets/shotcraft/cards/interaction/collab-cursor-moves.md",
+          "tags": [
+            "主题开场",
+            "中央打字",
+            "周围便签",
+            "youiz",
+            "智能体",
+            "general"
+          ],
+          "sound": {
+            "required": true,
+            "component": "components/ui-kit/CardSfx.tsx",
+            "ownership": "built-in; do not duplicate externally",
+            "profile": "collab-cursor-moves",
+            "policy": "native-first; text typing, cursor arrival and gather use distinct quiet sounds; see library/sfx/README.md"
+          }
         }
       ]
     },

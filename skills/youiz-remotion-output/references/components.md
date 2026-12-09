@@ -215,3 +215,12 @@ import {CircleIrisTransition} from '../../../components/ui-kit/CircleIrisTransit
 所有已有和后续卡片必须有声音。`CardSfx` 默认内置于卡片；逐张弹出配 pop，移动配 swipe，最终重合/汇聚落定另配 merge。使用前运行 `python scripts/prepare_card_sfx.py --output <工程>/public/sfx`；在线来源、唯一归属与导出验证见 `library/sfx/README.md`。不要重复添加外层 `<Sfx>`。动态图按实际 props 触发，密集克隆不漏配。
 
 本次补齐并恢复注册此前已确认的 `T05s`、`UI-AvatarBracketCarousel`、`UI-BezierSourceConvergeMerge`，以及 Claude 八种用法 `UI-ClonerDepthEcho`。直接 import 对应 `components/projects/<ID>/index.tsx`；调用方式与素材准备见各目录 README。声音试听见 `docs/gallery/approved-sound.html`。
+
+
+## 主题开场 `UI-CollabTopicOpener`（2026-12-09 已确认）
+
+用于视频开头引出一个主题：前导句按当前库普通标题规范；破折号后的正式主题在原卡中框逐字打出，周围六便签替换相关文字。原 logo 去掉或换 youiz / 用户提供的标识；保留原冷白画布、布局、配色、工具条和五光标运动，全部使用粗体 MiSans，不加解释小字或水印。
+
+直接 import `components/projects/UI-CollabTopicOpener` 的 `CollabTopicOpener`；卡片216帧，完整确认例 `CollabTopicOpenerExample` 为396帧，均为横屏1920×1080 / 30fps。`topic`、`notes`、`brand`、`titleBreak` 和触发帧可改；声音内置且随触发帧同步，避免重复叠加。完整参数与示例见组件目录 README；预览为 `docs/gallery/clips/ui-collabtopicopener.mp4`。
+
+新片前导继续遵守当前 DESIGN 与 production-standards；确认版示例的前导背景只作该例复现，不回退全局新规范。
