@@ -56,6 +56,7 @@ AI 常见问题是只用熟悉的两三个组件，或者直接写大字页。�
 | 从列表／数据页过渡到另一指标页 | `CircleIrisTransition`，同心圆扩张换页 |
 | 进入新章节 | `ChapterTitle`，一章一色，常驻左上 |
 | 页面大标题 | `AccentTitle` |
+| 视频开头引出主题，破折号后的主题在中框打字 | `CollabTopicOpener`；前导按当前库标题规范，六便签换相关文字，可去logo或用youiz |
 | 连续几句讲同一个标题下的内容 | `BackdropTitle` 垫底 |
 | 这句是上一句的延续（然后、接着、比如） | `RecedeStack`，旧内容压暗退后 |
 | 字幕 / 背景 / 音效 | `Subtitle` / `FlowBg` / `Sfx`，每期都用 |

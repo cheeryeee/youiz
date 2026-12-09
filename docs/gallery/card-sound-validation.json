@@ -947,6 +947,36 @@
       "name": "Claude 八种用法",
       "preview": "clips/ui-clonerdepthecho.mp4",
       "replacedGeneratedEffectsOnly": true
+    },
+    {
+      "profile": "collab-cursor-moves",
+      "id": "UI-CollabTopicOpener",
+      "approvedAt": "2026-12-09",
+      "previewSha256": "f9773069e6ed3074e997dff4eae46607dcfb431ab060cdece8ef56d2184309d6",
+      "durationInFrames": 396,
+      "fps": 30,
+      "nativeAudioPresent": false,
+      "voicePresent": false,
+      "bgm": null,
+      "effectsBuiltIn": true,
+      "audioCodec": "aac",
+      "audioPeakDbfs": -32.9,
+      "audioRmsDbfs": -64.58,
+      "soundWindows": {
+        "opening": {
+          "peakDbfs": -32.93
+        },
+        "cursors": {
+          "peakDbfs": -39.46
+        },
+        "typing": {
+          "peakDbfs": -38.05
+        },
+        "gather": {
+          "peakDbfs": -39.35
+        }
+      },
+      "note": "Approved SFX-only preview. No narration or BGM; card local cue table starts at full-example frame180. Existing BGM previews unchanged."
     }
   ],
   "componentChecks": {

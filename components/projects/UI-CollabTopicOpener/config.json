@@ -1,0 +1,21 @@
+{
+  "id": "UI-CollabTopicOpener",
+  "category": "T01",
+  "sc": "opening",
+  "name": "主题开场：中央打字与相关便签",
+  "component": "CollabTopicOpenerExample",
+  "cardComponent": "CollabTopicOpener",
+  "duration": 13.2,
+  "fps": 30,
+  "durationInFrames": 396,
+  "cardDurationInFrames": 216,
+  "approvedAt": "2026-12-09",
+  "action": "前导句用本期标题规范；破折号后的主题在原卡中框逐字打出；周围六便签写相关内容；五光标汇聚",
+  "triggerWords": [
+    "今天来讲",
+    "本期主题",
+    "最容易被忽略的问题",
+    "开头引出主题"
+  ],
+  "soundProfile": "collab-cursor-moves"
+}
