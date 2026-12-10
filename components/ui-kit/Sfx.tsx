@@ -28,7 +28,6 @@ export const SFX_MAX_VOLUME = 0.3;
 
 // 组件动作 -> 默认音效。新写组件时也从这里挑
 export const SFX_CUES = {
-  chapterTitle: "whoosh-01", // 章节标题卡滑入
   glassCard: "pop-04", // 玻璃卡每张弹出
   subtopicEnter: "whoosh-02", // 小类进度卡出场
   subtopicLit: "ding-03", // 小类卡变黄

@@ -1,4 +1,4 @@
-﻿{
+{
   "version": "1.0.0",
   "project": "youiz",
   "description": "柚子 youiz 口播视频组件目录",
@@ -856,23 +856,7 @@
         "section"
       ],
       "components": [
-        {
-          "id": "UI-ChapterTitle",
-          "name": "章节标题卡：斜切发光底板 + 上中文下英文（青/红/蓝）",
-          "source": "components/ui-kit/ChapterTitle.tsx",
-          "poster": "library/ui-kit/chapter-title/example.png",
-          "external": false,
-          "sc": "chapter",
-          "layer": "overlay",
-          "useWhen": "进入新章节时挂在左上角并整章常驻；一章一色，风险/转折章用红",
-          "tags": [
-            "章节",
-            "标题",
-            "常驻",
-            "ui-kit",
-            "general"
-          ]
-        },
+        
         {
           "id": "REF4-T12-001",
           "label": "T12x",

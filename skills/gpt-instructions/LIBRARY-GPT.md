@@ -36,7 +36,6 @@
 | UI-StitchPlate | 一句要被读进去的金句、定义、结论；抛问题加水印 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-stitchplate.mp4 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-stitchplate.jpg |
 | UI-ChromeCard | 并列几项带图标、序号、英文名；金=正在讲 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-chromecard.mp4 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-chromecard.jpg |
 | UI-RankBars | 几个对象比数值大小、排名 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-rankbars.mp4 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-rankbars.jpg |
-| UI-ChapterTitle | 进入新章节，一章一色，常驻左上 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-chaptertitle.mp4 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-chaptertitle.jpg |
 | UI-CameraFlight | 按顺序讲 2–5 步，讲到哪步飞哪张 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-cameraflight.mp4 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-cameraflight.jpg |
 | UI-AccentTitle | 大号粗体 MiSans 标题，白字配黄色重要名词，无英文小字 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-accenttitle.mp4 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-accenttitle.jpg |
 | UI-BackdropTitle | 标题放大当背景，讲这个标题下的细节时用 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-backdroptitle.mp4 | https://cdn.jsdelivr.net/gh/cheeryeee/youiz@main/docs/gallery/clips/ui-backdroptitle.jpg |

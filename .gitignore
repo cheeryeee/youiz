@@ -39,3 +39,6 @@ library/member-packages/
 # Optional pinned reference implementations; restore with scripts/reference_sources.py.
 presets/shotcraft/demos/
 presets/shotcraft/lib/
+
+# Published final previews
+!docs/final/2026-12-10/youiz-dec10-complete.mp4

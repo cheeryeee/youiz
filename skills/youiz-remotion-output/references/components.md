@@ -22,16 +22,6 @@
 <FlowBg video={<OffthreadVideo src={...} />} /> // 要用视频当模糊底时
 ```
 
-## ChapterTitle 章节标题卡 `UI-ChapterTitle`
-
-**变化**：进入新章节 → 左上角挂出本章名字，整章常驻。
-**用**：口播换话题、“先看/再看/最后”、文案里的章节标记。一期最多 5 章，开场和结尾不挂。
-**不用**：一章里不换色；相邻章节不同色；风险、转折章用 `red`。
-
-```tsx
-<ChapterTitle title="为什么自己做" color="teal" width={520} />
-```
-
 ## GlassCard 玻璃类别卡 `UI-GlassCard`
 
 **变化**：一句话里列出的 3–5 个同类名词 → 一排卡片依次弹出。
@@ -120,7 +110,7 @@
 </AbsoluteFill>
 ```
 
-`highlight` 接收最重要的名词字符串（也支持字符串数组）；不提供时全白。中英文均用粗体 MiSans，字号 1080p 下建议 132–160。`align` 可为 `center` 或 `left`，`animate={false}` 可关闭入场。旧 `accent`、`font`、`placement`、`accentColor` 仅兼容历史调用，不再控制字体或渲染装饰英文。`ChapterTitle.subtitle` 也不再必填，仅在用户明确提供该行内容时使用。
+`highlight` 接收最重要的名词字符串（也支持字符串数组）；不提供时全白。中英文均用粗体 MiSans，字号 1080p 下建议 132–160。`align` 可为 `center` 或 `left`，`animate={false}` 可关闭入场。旧 `accent`、`font`、`placement`、`accentColor` 仅兼容历史调用，不再控制字体或渲染装饰英文。
 
 ## BackdropTitle 标题垫底 `UI-BackdropTitle`
 
@@ -152,10 +142,9 @@
 
 ## Sfx 音效 `Sfx`
 
-用 `cue` 取组件动作的默认音效（chapterTitle、glassCard、subtopicLit、recede、confirm 等，见 `SFX_CUES`），音量用默认值，上限 0.3。全期不超过 15 个。滴答类要给 `duration`。
+用 `cue` 取组件动作的默认音效（、glassCard、subtopicLit、recede、confirm 等，见 `SFX_CUES`），音量用默认值，上限 0.3。全期不超过 15 个。滴答类要给 `duration`。
 
 ```tsx
-<Sfx at={f(t.zhangjie)} cue="chapterTitle" />
 ```
 
 ---

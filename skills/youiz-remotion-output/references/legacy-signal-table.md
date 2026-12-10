@@ -14,7 +14,7 @@
 
 **本文下面出现的 REF4-* / T* 编号都只作“这类内容可以怎么表达”的参考。真正落地时，从上表 `ready` 的 12 个组件里选；选不到就报告缺口，不要拿 reference 顶替。**
 
-`ready` 组件（2026-12）：`ChapterTitle`、`GlassCard`、`SubtopicCards`、`StitchPlate`、`ChromeCard`、`RankBars`、`RecedeStack`、`BackdropTitle`、`AccentTitle`、`FlowBg`、`Subtitle`、`CameraFlight`。源码在 `components/ui-kit/`，用法见 [组件手册](components.md) 和 [DESIGN.md](../DESIGN.md)。
+`ready` 组件以当前 `library/catalog.json` 为准；源码在 `components/ui-kit/`，用法见 [组件手册](components.md) 和 [DESIGN.md](../DESIGN.md)。
 
 ## 1. 先分三层，再逐句选
 
@@ -74,18 +74,6 @@
 
 **库里没有合适组件时**（例如"内容 → 客户 → 案例 → 内容"这种循环）：在动作表里标"新组件"，写清动效，做完后登记进 catalog。不要硬套一个不贴切的组件。
 
-## 3. 常驻层规则
-
-### 章节标题卡（ui-kit ChapterTitle）
-
-- **什么时候出**：口播进入新章节时，常见信号：
-  - 文案里的【第 X 层】【章节名】标记；
-  - "先看……""再看……""最后……""当然……也有风险"；
-  - 明显换话题。
-- **放哪**：画面左上角，宽约 520px（1080p），在整章所有画面上常驻。主播画面上也保留。
-- **内容**：上行中文 2–8 字，取章节核心；下行英文意译，全大写。
-- **颜色**：一个章节一种颜色，相邻章节换色。风险、转折、负面章节用红色。
-- **一期最多 5 个章节**。开场 hook 和结尾 CTA 不挂章节卡。
 - **大章节切入**：可以把章节卡放大到画面中央停 1–1.5 秒，再缩回左上角。一期最多用 1–2 次。
 
 ### 圆形主播头像（REF4-T20-002）

@@ -83,7 +83,6 @@
 
 | 画面动作 | 组件 | 音效（`SFX_CUES` 键） | 触发时间 |
 |---|---|---|---|
-| 章节标题卡滑入 | ui-kit ChapterTitle | `whoosh-01`（`chapterTitle`） | 卡片开始滑入那一帧 |
 | 玻璃卡弹出 | ui-kit GlassCard | `pop-04`（`glassCard`） | 每张卡出现时各一次；密集错峰也逐张配声，不用最小间隔删减 |
 | 小类进度卡出场 | ui-kit SubtopicCards | `whoosh-02`（`subtopicEnter`） | 进度卡出现 |
 | 小类卡变黄 | ui-kit SubtopicCards | `ding-03`（`subtopicLit`） | 每张卡的 `litAt` |
@@ -133,7 +132,6 @@ import {CardSfx, ApprovedCardSfx} from './components/ui-kit/CardSfx';
 ```tsx
 import { Sfx } from "./ui-kit/Sfx";
 
-<Sfx cue="chapterTitle" at={cue("先看")} />
 <Sfx cue="stamp" at={cue("是方法") + 6} />                // 章落下比动画开始晚 6 帧
 <Sfx cue="numberRoll" at={cue("涨到")} duration={45} />    // 滴答循环 1.5 秒后停
 <Sfx id="ding-02" at={cue("成了")} volume={0.15} />        // 指定音效和音量

@@ -8,36 +8,7 @@
 
 在 Remotion 项目里使用时，把本目录复制到项目的 `public/ui-kit/`，把 `library/fonts/` 复制到 `public/fonts/`，再导入对应组件。字体分工见 `library/fonts/README.md`。
 
-## 1. 章节标题卡 `chapter-title/`
-
-![样例](chapter-title/example.png)
-
-| 文件 | 颜色 |
-|---|---|
-| `teal.png` | 青绿 |
-| `red.png` | 红 |
-| `blue.png` | 蓝 |
-| `example.png` | 成品样例（青绿底，"为什么自己做 / WHY DO IT YOURSELF"） |
-
-**底板**：横向圆角板，右端斜切，细亮描边加外发光，透明底。
-
-**文字规范**：
-
-- 标题用白色粗体 MiSans，大字号，建议 2–8 字。不自动添加英文意译或装饰小字。
-- 仅在用户明确提供第二行内容时传 `subtitle`，中英文同用 MiSans。
-- 文字在板内偏左、垂直居中。左边距约为板宽的 19%，文字不要伸进右端的斜切区。保留原底板和布局，不套用独立标题页背景。
-
-**用途**：一般当章节标题，替代 4.mp4 拆解里的左上角章节标签（`REF4-T12-001`）。其他需要醒目标签的地方也可以用。
-
-一期视频里，每个章节固定一种颜色，章节之间换色。例如第一章青绿、第二章蓝、风险或转折章用红。
-
-**组件**：`components/ui-kit/ChapterTitle.tsx`
-
-```tsx
-<ChapterTitle title="为什么自己做" color="teal" width={520} />
-```
-
-## 2. 玻璃类别卡 `glass-cards/`
+## 1. 玻璃类别卡 `glass-cards/`
 
 ![样例](glass-cards/ref.png)
 
@@ -69,7 +40,7 @@
 <GlassCard n={2} width={640} text="自己的账号" />
 ```
 
-## 3. 背景 `backgrounds/`
+## 2. 背景 `backgrounds/`
 
 B-roll 画面后面的底层有三种做法。整期选一种当默认底，另外两种按内容穿插。
 
@@ -124,7 +95,7 @@ B-roll 和新标题使用这一版偏蓝黑底柔和流动橙红渐变；用户�
 
 RecedeStack 的参数：`dim` 退后不透明度（默认 0.28）、`blur` 模糊 px（默认 6）、`scale` 缩放（默认 0.96）、`keep` 后面保留几层（默认 1，更早的淡出）。
 
-## 4. 小类进度卡 `subtopic-cards/`
+## 3. 小类进度卡 `subtopic-cards/`
 
 | 参考图 | 状态 |
 |---|---|
@@ -156,7 +127,7 @@ RecedeStack 的参数：`dim` 退后不透明度（默认 0.28）、`blur` 模�
 
 `mode="progress"`（默认）：讲过的卡保持黄色，黄卡越来越多，看得出讲到第几个。`mode="focus"`：只有正在讲的那张是黄的，和参考图 1/2/3 一样。
 
-## 5. 缝线底板 `stitch-plate/`
+## 4. 缝线底板 `stitch-plate/`
 
 ![参考](stitch-plate/ref.png)
 
@@ -196,7 +167,7 @@ RecedeStack 的参数：`dim` 退后不透明度（默认 0.28）、`blur` 模�
 
 **板上文字配色**（和全片一致）：主词白色；想强调的关键词金色 `#F5C542` 或红色 `#EF4444`；英文/副标题用浅灰 `rgba(255,255,255,0.6)`、HarmonyOS 细体、全大写、宽字距。水印默认极淡的白（`rgba(255,255,255,0.07)`），别抢正文。
 
-## 6. 深色科技卡 `chrome-cards/`
+## 5. 深色科技卡 `chrome-cards/`
 
 统一一套"外框语言"：角标、◇装饰线、大号序号水印、金=激活/灰=未激活。四组画面都由同一个 `ChromeCard` 组合出来，配色令牌在 `components/ui-kit/chrome.tsx`（金 `#F8C770`、深底 `#20242D`、灰条 `#2B2D35`）。全部 CSS 画，不贴图。
 
@@ -247,7 +218,7 @@ RecedeStack 的参数：`dim` 退后不透明度（默认 0.28）、`blur` 模�
 
 **配色/字体规律**：激活一律金 `#F8C770`，描边次级用蓝 `#5B8DEF`；大号序号和数值保留原组件的斜体等宽、半透明垫底；标题与用户提供的原有英文内容使用 MiSans，不自动添加英文副标题。`animateFrom` 给帧号即从该帧入场（卡上浮、条生长、数值滚动），传 `null` 不动。
 
-## 7. 镜头飞行 `CameraFlight`
+## 6. 镜头飞行 `CameraFlight`
 
 任意节点（卡片、文字、图片）散在 3D 空间里，口播讲到哪一步，相机就飞到哪个节点把它正对屏幕，最后拉远成总览。一个组件覆盖“分步讲流程”的所有画面。改编自 shotcraft 的 basic-3d-scene，规范见 `skills/youiz-remotion-output/DESIGN.md` 第 2.4 节。
 

@@ -104,7 +104,7 @@ const logoOpacity = interpolate(
 
 **选择规则：**
 - 每次制作必须先从本库选择并实际导入组件源码；不能用临时自写的 Card/Header 替代已有卡片，再宣称调用了组件库。FlowBg 只算背景，不算主要画面组件复用。
-- 动作表必须记录所用组件的仓库相对路径、实际 import 路径和适配项。优先检查 components/ui-kit/ 的 ChromeCard、GlassCard、SubtopicCards、ChapterTitle、AccentTitle、RecedeStack、StitchPlate，以及 components/projects/ 的既有实现。
+- 动作表必须记录所用组件的仓库相对路径、实际 import 路径和适配项。优先检查 components/ui-kit/ 的 ChromeCard、GlassCard、SubtopicCards、AccentTitle、RecedeStack、StitchPlate，以及 components/projects/ 的既有实现。
 - 竖屏适配优先通过参数、容器或明确的尺寸适配完成；确需新增行为时，说明现有组件为何不适用。经用户认可的新卡片应回收到库，登记说明和预览；未批准的临时样式不冒充正式组件。
 - 优先使用与内容匹配度最高的组件
 - 相邻段落不用同一组件
@@ -153,7 +153,7 @@ const SCENE_END = toFrame(12.0);
 [ ] 文字密度是否合理（不过密也不过疏）？
 [ ] 标题是否白字配黄色重要名词，背景黑色加微弱渐变？原卡是否保留自身配色与布局？
 [ ] 标题是否为大号粗体 MiSans，字幕得意黑，没有额外英文小字？有没有字掉到回退字体？
-[ ] 每个章节是否挂了章节标题卡（ui-kit ChapterTitle），相邻章节颜色不同？
+[ ] 章节转换是否由当前画面标题自然承接？不要添加左上角斜切标签。
 [ ] 同屏并列 3–5 项时是否用了 GlassCard 或列表组件？
 [ ] 大类下逐项展开的小类，是否用了 SubtopicCards，每讲到一项对应卡片变黄？
 [ ] 背景是否按指南使用当前偏蓝黑底可见但柔和的橙红流动渐变 / 标题放大 / 退后叠层，退后内容是否压暗到不抢前景？用户确认的原卡是否保留自身背景？
