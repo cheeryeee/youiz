@@ -1359,6 +1359,42 @@
       ],
       "components": [
         {
+          "id": "UI-ProcessLandscape",
+          "name": "过程发展 · 节点圆角配图",
+          "component": "ProcessLandscape",
+          "duration": 12,
+          "durationInFrames": 360,
+          "fps": 30,
+          "width": 1920,
+          "height": 1080,
+          "status": "ready",
+          "approved": "2026-12-11",
+          "basedOn": "presets/shotcraft/cards/opening/dataviz-landscape-open.md",
+          "useWhen": "口播展示历史过程、衰败过程、进程发展或事件演变时选用；按口播上网核实节点和时间。",
+          "editPolicy": "每个节点文字旁各配一张矩形圆角图片，图片与节点一起出现、随镜头透视缩放；保留原暗场、黄绿流线、支流汇入、景深、标签立杆和前飞运镜。标识用 youiz、文字用粗体 MiSans。",
+          "source": "components/projects/UI-ProcessLandscape/index.tsx",
+          "config": "components/projects/UI-ProcessLandscape/config.json",
+          "video": "docs/gallery/clips/ui-processlandscape.mp4",
+          "poster": "docs/gallery/clips/ui-processlandscape.jpg",
+          "external": false,
+          "frames": 360,
+          "sc": "process",
+          "layer": "content",
+          "tags": [
+            "历史过程",
+            "衰败过程",
+            "进程发展",
+            "时间线",
+            "节点配图",
+            "圆角矩形"
+          ],
+          "sound": {
+            "required": true,
+            "component": "components/ui-kit/CardSfx.tsx",
+            "ownership": "built-in; do not duplicate externally"
+          }
+        },
+        {
           "id": "T20t",
           "name": "旧物料一刀切走 → 成品浮起 → 计时圆盘画出",
           "source": "components/projects/T20t/index.tsx",

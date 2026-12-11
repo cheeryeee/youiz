@@ -12,13 +12,13 @@ name: dataviz-landscape-open
 
 | 项 | 内容 |
 | --- | --- |
-| 状态 | 待改 |
-| 我的名字 | |
-| 什么时候用（口播说到什么） | |
-| 不要用的情况 | |
-| 背景 | 浅色 FlowBg（不用黑底） |
-| 主色 | 橙 #F07A1A |
-| 我的改动 | |
+| 状态 | 已改 |
+| 我的名字 | ProcessLandscape / 过程发展 · 节点圆角配图 |
+| 什么时候用（口播说到什么） | 口播展示历史过程、衰败过程、进程发展或事件演变时选用；按口播上网核实节点和时间。 |
+| 不要用的情况 | 无可信事件或年份依据、节点过密无法阅读 |
+| 背景 | 保留原石墨暗场地景 |
+| 主色 | 保留原荧光黄绿主干 |
+| 我的改动 | 每个节点文字旁各配一张矩形圆角图片，图片与节点一起出现、随镜头透视缩放；保留原暗场、黄绿流线、支流汇入、景深、标签立杆和前飞运镜。标识用 youiz、文字用粗体 MiSans。 2026-12-11 用户确认；12秒示例。 |
 
 上游预览：
 - [dataviz-landscape-open](https://github.com/vincentwei1021/video-shotcraft/releases/download/gallery-media/dataviz-landscape-open.mp4)

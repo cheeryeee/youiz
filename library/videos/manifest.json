@@ -2,6 +2,11 @@
   "description": "External reference URLs and locally rendered gallery previews; composed previews may contain licensed sound, standalone samples are not redistributed.",
   "videos": [
     {
+      "id": "UI-ProcessLandscape",
+      "url": "docs/gallery/clips/ui-processlandscape.mp4",
+      "duration": 12
+    },
+    {
       "id": "UI-CraneRiseReveal",
       "url": "docs/gallery/clips/ui-cranerisereveal.mp4",
       "duration": 6.5

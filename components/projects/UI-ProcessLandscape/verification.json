@@ -1,0 +1,15 @@
+{
+  "duration": "12.053333",
+  "size": 8778926,
+  "decode": "passed",
+  "typecheck": "passed",
+  "nodeImages": 4,
+  "shape": "rounded rectangle",
+  "imagePosition": "beside each node text",
+  "reviewedFrames": [
+    50,
+    140,
+    230,
+    359
+  ]
+}
