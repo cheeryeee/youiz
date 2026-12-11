@@ -2,7 +2,7 @@
 
 成片分镜：1920×1080 / 30 fps / 6869 帧 / 228.97 秒（约 229 秒）。只使用已提供的真实素材，其他素材位已移除。旁白配低于人声的卡片音效，此次无 BGM；字幕无语句标点，型号小数点保留。
 
-成片：`../out/claude-tool-choice-2026-12-11-1080p-final.mp4`。[在线预览](https://cheeryeee.github.io/youiz/final/2026-12-11/)。素材对应见 [assets-to-replace.md](assets-to-replace.md)，归档索引见仓库 [library/materials](../../../library/materials/README.md)。
+成片：`../out/claude-tool-choice-2026-12-11-1080p-final.mp4`。[在线预览](https://cheeryeee.github.io/youiz/final/2026-12-11/)。素材对应见 [assets-to-replace.md](assets-to-replace.md)，归档索引见独立仓库 [youiz-materials](https://github.com/cheeryeee/youiz-materials)。
 
 | 时间（秒） | 内容 | 组件 | 素材状态 |
 |---|---|---|---|

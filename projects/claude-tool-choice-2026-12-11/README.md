@@ -14,7 +14,7 @@
 - 只使用用户提供的真实图片与视频，删除其余未提供素材位。
 - 旁白配低于人声的卡片音效；案例视频静音，此次无 BGM。
 
-素材索引在仓库 [library/materials](../../library/materials/README.md)：[视频](../../library/materials/catalog.json)、[图片](../../library/materials/image-catalog.json)、[原始口播](../../library/materials/audio-catalog.json)。各条记录固定 ID、标签、SHA256 和使用项目；完整视频与原始口播从索引中的 Release 地址下载。
+素材索引在独立仓库 [youiz-materials](https://github.com/cheeryeee/youiz-materials)：[视频](https://github.com/cheeryeee/youiz-materials/blob/main/catalog.json)、[图片](https://github.com/cheeryeee/youiz-materials/blob/main/image-catalog.json)、[原始口播](https://github.com/cheeryeee/youiz-materials/blob/main/audio-catalog.json)。各条记录保留固定 ID、标签、SHA256 和使用项目；完整视频与原始口播从索引中的新仓库 Release 地址下载。
 
 本地复现：安装 `package.json` 依赖，将仓库 `library/fonts/` 复制至 `public/fonts/`；在仓库根运行 `python scripts/prepare_card_sfx.py --output projects/claude-tool-choice-2026-12-11/public/sfx`。按素材 ID 将两张图片和两条视频放入 `public/materials/`，将原始口播放到 `public/narration.mp3`。
 

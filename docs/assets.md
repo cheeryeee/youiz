@@ -10,9 +10,9 @@
 
 ## 下载额外素材
 
-个人制作素材另见 [library/materials](../library/materials/README.md)：已按 ID、标签与使用场景建索引，包含 QQ2005 对照原图和代码视频案例。
+个人制作素材统一存放在独立仓库 [youiz-materials](https://github.com/cheeryeee/youiz-materials)：按 ID、标签与使用场景检索，包含 QQ2005 对照原图、代码视频案例和原始口播。原视频与口播从该仓库的 [素材 Release](https://github.com/cheeryeee/youiz-materials/releases/tag/materials-2026-12-11) 下载。
 
-组件预览和制作素材通过 GitHub Release 下载：
+组件预览素材通过本仓库的 GitHub Release 下载：
 
 ```bash
 python3 scripts/assets.py status    # 查看当前状态

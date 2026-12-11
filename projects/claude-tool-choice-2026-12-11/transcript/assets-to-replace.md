@@ -13,4 +13,4 @@
 “修改六轮”和同图复用依用户明确说明。视频案例静音展示，口播与卡片音效独立混音。
 网页、游戏、其他动画案例和中间修改过程的独立占位已移除，口播原声保留。
 
-素材检索：仓库 `library/materials/README.md`、`catalog.json` 与 `image-catalog.json`。
+素材检索：独立仓库 [youiz-materials](https://github.com/cheeryeee/youiz-materials) 的 `README.md`、`catalog.json`、`image-catalog.json` 与 `audio-catalog.json`。素材编号及使用场景保持不变。
