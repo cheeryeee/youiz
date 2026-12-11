@@ -100,7 +100,8 @@ export const CameraFlight: React.FC<CameraFlightProps> = ({
   }
   cam.s *= 1 + hopVal;
   const over = overviewAt != null ? ramp(frame, overviewAt, fly) : 0;
-  const titleIn = overviewAt != null ? ramp(frame, overviewAt + fly - 8, 20) : 0;
+  // Wait for the overview camera to settle before using the separate bottom title band.
+  const titleIn = overviewAt != null ? ramp(frame, overviewAt + fly, 20) : 0;
 
   return (
     <AbsoluteFill style={{ perspective: cameraPerspective, overflow: "hidden" }}>
@@ -125,7 +126,7 @@ export const CameraFlight: React.FC<CameraFlightProps> = ({
         })}
       </div>
       {overviewTitle && (
-        <div style={{ position: "absolute", left: 0, right: 0, bottom: 110, textAlign: "center", fontFamily: FONTS.heading, fontSize: 96, color: "#E9B94F", opacity: titleIn, transform: `translateY(${(1 - titleIn) * 30}px)` }}>
+        <div style={{ position: "absolute", left: 0, right: 0, bottom: 0, textAlign: "center", fontFamily: FONTS.heading, fontSize: 64, lineHeight: 1, color: "#E9B94F", opacity: titleIn, transform: `translateY(${(1 - titleIn) * -12}px)` }}>
           {overviewTitle}
         </div>
       )}

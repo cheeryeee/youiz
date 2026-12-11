@@ -1,22 +1,21 @@
 # 普通人需要用最强的 AI 吗
 
-1920×1080，30 fps，6869 帧，约 3 分 49 秒。
+成片版：1920×1080，30 fps，6869 帧，228.97 秒（约 3 分 49 秒）。
 
-当前状态：返修代码与素材已准备，按用户要求暂停重新生成整片。`out/` 中现有 MP4、关键帧和 Downloads 旧草稿尚未包含本次改动。
+最终视频：`out/claude-tool-choice-2026-12-11-1080p-final.mp4`。字幕：`transcript/subtitles.srt`。
 
-本次改动：
+[在线预览](https://cheeryeee.github.io/youiz/final/2026-12-11/)。入口是 `src/Video.tsx`；分镜见 [transcript/storyboard.md](transcript/storyboard.md)，素材使用表见 [transcript/assets-to-replace.md](transcript/assets-to-replace.md)。
 
-- CameraFlight 总览标题为黄橙色。
-- 91 条字幕去语句标点，保留 `Opus 5.5` 型号小数点，原时间不变。
+本版内容：
+
+- CameraFlight 总览标题为黄橙色，移入独立区域，避免遮住卡片文字。
+- 91 条字幕无语句标点，保留 `Opus 5.5` 型号小数点，原时间不变。
 - 第一轮 / 六轮最终 QQ2005 截图替换占位；GPT 对照按用户要求复用最终图。
-- 案例区只展示两条用户提供的视频，删除其余未提供素材位。
-- 卡片音效按实际口播校准，开启 `CARD_SFX_MIX`；案例视频静音。
-- 本次暂不处理背景音乐。
+- 只使用用户提供的真实图片与视频，删除其余未提供素材位。
+- 旁白配低于人声的卡片音效；案例视频静音，此次无 BGM。
 
-入口是 `src/Video.tsx`；分镜见 `transcript/storyboard.md`，素材表见 `transcript/assets-to-replace.md`。
+素材索引在仓库 [library/materials](../../library/materials/README.md)：[视频](../../library/materials/catalog.json)、[图片](../../library/materials/image-catalog.json)、[原始口播](../../library/materials/audio-catalog.json)。各条记录固定 ID、标签、SHA256 和使用项目；完整视频与原始口播从索引中的 Release 地址下载。
 
-素材归档在仓库 [library/materials](../../library/materials/README.md)。稳定 ID、标签、SHA256 与使用场景都在索引中。公开源代码不包含原始口播或本机绝对路径。
+本地复现：安装 `package.json` 依赖，将仓库 `library/fonts/` 复制至 `public/fonts/`；在仓库根运行 `python scripts/prepare_card_sfx.py --output projects/claude-tool-choice-2026-12-11/public/sfx`。按素材 ID 将两张图片和两条视频放入 `public/materials/`，将原始口播放到 `public/narration.mp3`。
 
-首次准备：安装 `package.json` 依赖，将仓库 `library/fonts/` 复制至 `public/fonts/`；在仓库根运行 `python scripts/prepare_card_sfx.py --output projects/claude-tool-choice-2026-12-11/public/sfx`；将两张归档图片与两条 Release 视频按 ID 复制到本项目 `public/materials/`，并提供 `public/narration.mp3`。
-
-`npm run studio` 在 http://localhost:3131 预览。只有恢复生成后才执行 `npm run render`。纯音频校准报告见 `transcript/audio-verification.json`，覆盖开场 8.8 秒及六卡叠加预算，不代表整条新成片已验收。
+`npm run studio` 打开本地预览。整片重新导出可执行 `node render.mjs --output out/claude-tool-choice-2026-12-11-1080p-v2.mp4`，再执行 `python scripts/normalize_audio.py --replace` 校准最终音轨。音频检查见 [transcript/audio-delivery-report.json](transcript/audio-delivery-report.json)，最终画面与文件检查见 [transcript/final-delivery-verification.json](transcript/final-delivery-verification.json)；旧草稿不作为本版交付文件。

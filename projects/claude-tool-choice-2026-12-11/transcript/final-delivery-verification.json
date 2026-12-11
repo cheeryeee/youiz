@@ -1,0 +1,419 @@
+{
+    "artifact":  "claude-tool-choice-1080p.mp4",
+    "video":  {
+                  "video":  "claude-tool-choice-2026-12-11-1080p-final.mp4",
+                  "sha256":  "ad0123cbd9087f5fb4124841895c5e6b541c518852a0547f2d6d6b1a66a1718e",
+                  "bytes":  40051880,
+                  "width":  1920,
+                  "height":  1080,
+                  "fps":  "30/1",
+                  "frames":  6869,
+                  "videoDurationSeconds":  228.966667,
+                  "containerDurationSeconds":  228.966667,
+                  "videoCodec":  "h264",
+                  "audioCodec":  "aac",
+                  "audioDurationSeconds":  228.966667,
+                  "audioStartSeconds":  0.0,
+                  "fullVideoDecode":  "passed",
+                  "visualSamples":  [
+                                        {
+                                            "scene":  1,
+                                            "moment":  "start",
+                                            "frame":  1,
+                                            "seconds":  0.03333333333333333,
+                                            "image":  "frame-01.jpg"
+                                        },
+                                        {
+                                            "scene":  1,
+                                            "moment":  "middle",
+                                            "frame":  78,
+                                            "seconds":  2.6,
+                                            "image":  "frame-02.jpg"
+                                        },
+                                        {
+                                            "scene":  1,
+                                            "moment":  "end",
+                                            "frame":  155,
+                                            "seconds":  5.166666666666667,
+                                            "image":  "frame-03.jpg"
+                                        },
+                                        {
+                                            "scene":  2,
+                                            "moment":  "start",
+                                            "frame":  157,
+                                            "seconds":  5.233333333333333,
+                                            "image":  "frame-04.jpg"
+                                        },
+                                        {
+                                            "scene":  2,
+                                            "moment":  "middle",
+                                            "frame":  288,
+                                            "seconds":  9.6,
+                                            "image":  "frame-05.jpg"
+                                        },
+                                        {
+                                            "scene":  2,
+                                            "moment":  "end",
+                                            "frame":  419,
+                                            "seconds":  13.966666666666667,
+                                            "image":  "frame-06.jpg"
+                                        },
+                                        {
+                                            "scene":  3,
+                                            "moment":  "start",
+                                            "frame":  421,
+                                            "seconds":  14.033333333333333,
+                                            "image":  "frame-07.jpg"
+                                        },
+                                        {
+                                            "scene":  3,
+                                            "moment":  "middle",
+                                            "frame":  600,
+                                            "seconds":  20.0,
+                                            "image":  "frame-08.jpg"
+                                        },
+                                        {
+                                            "scene":  3,
+                                            "moment":  "end",
+                                            "frame":  779,
+                                            "seconds":  25.966666666666665,
+                                            "image":  "frame-09.jpg"
+                                        },
+                                        {
+                                            "scene":  4,
+                                            "moment":  "start",
+                                            "frame":  781,
+                                            "seconds":  26.033333333333335,
+                                            "image":  "frame-10.jpg"
+                                        },
+                                        {
+                                            "scene":  4,
+                                            "moment":  "middle",
+                                            "frame":  987,
+                                            "seconds":  32.9,
+                                            "image":  "frame-11.jpg"
+                                        },
+                                        {
+                                            "scene":  4,
+                                            "moment":  "end",
+                                            "frame":  1193,
+                                            "seconds":  39.766666666666666,
+                                            "image":  "frame-12.jpg"
+                                        },
+                                        {
+                                            "scene":  5,
+                                            "moment":  "start",
+                                            "frame":  1195,
+                                            "seconds":  39.833333333333336,
+                                            "image":  "frame-13.jpg"
+                                        },
+                                        {
+                                            "scene":  5,
+                                            "moment":  "middle",
+                                            "frame":  1423,
+                                            "seconds":  47.43333333333333,
+                                            "image":  "frame-14.jpg"
+                                        },
+                                        {
+                                            "scene":  5,
+                                            "moment":  "end",
+                                            "frame":  1652,
+                                            "seconds":  55.06666666666667,
+                                            "image":  "frame-15.jpg"
+                                        },
+                                        {
+                                            "scene":  6,
+                                            "moment":  "start",
+                                            "frame":  1654,
+                                            "seconds":  55.13333333333333,
+                                            "image":  "frame-16.jpg"
+                                        },
+                                        {
+                                            "scene":  6,
+                                            "moment":  "middle",
+                                            "frame":  1834,
+                                            "seconds":  61.13333333333333,
+                                            "image":  "frame-17.jpg"
+                                        },
+                                        {
+                                            "scene":  6,
+                                            "moment":  "end",
+                                            "frame":  2015,
+                                            "seconds":  67.16666666666667,
+                                            "image":  "frame-18.jpg"
+                                        },
+                                        {
+                                            "scene":  7,
+                                            "moment":  "start",
+                                            "frame":  2017,
+                                            "seconds":  67.23333333333333,
+                                            "image":  "frame-19.jpg"
+                                        },
+                                        {
+                                            "scene":  7,
+                                            "moment":  "middle",
+                                            "frame":  2208,
+                                            "seconds":  73.6,
+                                            "image":  "frame-20.jpg"
+                                        },
+                                        {
+                                            "scene":  7,
+                                            "moment":  "end",
+                                            "frame":  2399,
+                                            "seconds":  79.96666666666667,
+                                            "image":  "frame-21.jpg"
+                                        },
+                                        {
+                                            "scene":  8,
+                                            "moment":  "start",
+                                            "frame":  2401,
+                                            "seconds":  80.03333333333333,
+                                            "image":  "frame-22.jpg"
+                                        },
+                                        {
+                                            "scene":  8,
+                                            "moment":  "middle",
+                                            "frame":  2647,
+                                            "seconds":  88.23333333333333,
+                                            "image":  "frame-23.jpg"
+                                        },
+                                        {
+                                            "scene":  8,
+                                            "moment":  "end",
+                                            "frame":  2894,
+                                            "seconds":  96.46666666666667,
+                                            "image":  "frame-24.jpg"
+                                        },
+                                        {
+                                            "scene":  9,
+                                            "moment":  "start",
+                                            "frame":  2896,
+                                            "seconds":  96.53333333333333,
+                                            "image":  "frame-25.jpg"
+                                        },
+                                        {
+                                            "scene":  9,
+                                            "moment":  "middle",
+                                            "frame":  3073,
+                                            "seconds":  102.43333333333334,
+                                            "image":  "frame-26.jpg"
+                                        },
+                                        {
+                                            "scene":  9,
+                                            "moment":  "end",
+                                            "frame":  3251,
+                                            "seconds":  108.36666666666666,
+                                            "image":  "frame-27.jpg"
+                                        },
+                                        {
+                                            "scene":  10,
+                                            "moment":  "start",
+                                            "frame":  3253,
+                                            "seconds":  108.43333333333334,
+                                            "image":  "frame-28.jpg"
+                                        },
+                                        {
+                                            "scene":  10,
+                                            "moment":  "middle",
+                                            "frame":  3624,
+                                            "seconds":  120.8,
+                                            "image":  "frame-29.jpg"
+                                        },
+                                        {
+                                            "scene":  10,
+                                            "moment":  "end",
+                                            "frame":  3995,
+                                            "seconds":  133.16666666666666,
+                                            "image":  "frame-30.jpg"
+                                        },
+                                        {
+                                            "scene":  11,
+                                            "moment":  "start",
+                                            "frame":  3997,
+                                            "seconds":  133.23333333333332,
+                                            "image":  "frame-31.jpg"
+                                        },
+                                        {
+                                            "scene":  11,
+                                            "moment":  "middle",
+                                            "frame":  4123,
+                                            "seconds":  137.43333333333334,
+                                            "image":  "frame-32.jpg"
+                                        },
+                                        {
+                                            "scene":  11,
+                                            "moment":  "end",
+                                            "frame":  4250,
+                                            "seconds":  141.66666666666666,
+                                            "image":  "frame-33.jpg"
+                                        },
+                                        {
+                                            "scene":  12,
+                                            "moment":  "start",
+                                            "frame":  4252,
+                                            "seconds":  141.73333333333332,
+                                            "image":  "frame-34.jpg"
+                                        },
+                                        {
+                                            "scene":  12,
+                                            "moment":  "middle",
+                                            "frame":  4485,
+                                            "seconds":  149.5,
+                                            "image":  "frame-35.jpg"
+                                        },
+                                        {
+                                            "scene":  12,
+                                            "moment":  "end",
+                                            "frame":  4718,
+                                            "seconds":  157.26666666666668,
+                                            "image":  "frame-36.jpg"
+                                        },
+                                        {
+                                            "scene":  13,
+                                            "moment":  "start",
+                                            "frame":  4720,
+                                            "seconds":  157.33333333333334,
+                                            "image":  "frame-37.jpg"
+                                        },
+                                        {
+                                            "scene":  13,
+                                            "moment":  "middle",
+                                            "frame":  4974,
+                                            "seconds":  165.8,
+                                            "image":  "frame-38.jpg"
+                                        },
+                                        {
+                                            "scene":  13,
+                                            "moment":  "end",
+                                            "frame":  5228,
+                                            "seconds":  174.26666666666668,
+                                            "image":  "frame-39.jpg"
+                                        },
+                                        {
+                                            "scene":  14,
+                                            "moment":  "start",
+                                            "frame":  5230,
+                                            "seconds":  174.33333333333334,
+                                            "image":  "frame-40.jpg"
+                                        },
+                                        {
+                                            "scene":  14,
+                                            "moment":  "middle",
+                                            "frame":  5515,
+                                            "seconds":  183.83333333333334,
+                                            "image":  "frame-41.jpg"
+                                        },
+                                        {
+                                            "scene":  14,
+                                            "moment":  "end",
+                                            "frame":  5801,
+                                            "seconds":  193.36666666666667,
+                                            "image":  "frame-42.jpg"
+                                        },
+                                        {
+                                            "scene":  15,
+                                            "moment":  "start",
+                                            "frame":  5803,
+                                            "seconds":  193.43333333333334,
+                                            "image":  "frame-43.jpg"
+                                        },
+                                        {
+                                            "scene":  15,
+                                            "moment":  "middle",
+                                            "frame":  6252,
+                                            "seconds":  208.4,
+                                            "image":  "frame-44.jpg"
+                                        },
+                                        {
+                                            "scene":  15,
+                                            "moment":  "end",
+                                            "frame":  6701,
+                                            "seconds":  223.36666666666667,
+                                            "image":  "frame-45.jpg"
+                                        },
+                                        {
+                                            "scene":  16,
+                                            "moment":  "start",
+                                            "frame":  6703,
+                                            "seconds":  223.43333333333334,
+                                            "image":  "frame-46.jpg"
+                                        },
+                                        {
+                                            "scene":  16,
+                                            "moment":  "middle",
+                                            "frame":  6785,
+                                            "seconds":  226.16666666666666,
+                                            "image":  "frame-47.jpg"
+                                        },
+                                        {
+                                            "scene":  16,
+                                            "moment":  "end",
+                                            "frame":  6868,
+                                            "seconds":  228.93333333333334,
+                                            "image":  "frame-48.jpg"
+                                        }
+                                    ],
+                  "contactSheets":  [
+                                        "contact-1.jpg",
+                                        "contact-2.jpg",
+                                        "contact-3.jpg",
+                                        "contact-4.jpg"
+                                    ],
+                  "overviewEndingChecks":  [
+                                               {
+                                                   "frame":  1652,
+                                                   "titleBandMeanAbsoluteError":  0.4507,
+                                                   "passed":  true
+                                               },
+                                               {
+                                                   "frame":  4718,
+                                                   "titleBandMeanAbsoluteError":  0.3392,
+                                                   "passed":  true
+                                               },
+                                               {
+                                                   "frame":  6701,
+                                                   "titleBandMeanAbsoluteError":  0.3678,
+                                                   "passed":  true
+                                               }
+                                           ]
+              },
+    "audio":  {
+                  "integratedLufs":  -16.31,
+                  "truePeakDbtp":  -1.9,
+                  "clippedSamples":  0,
+                  "audioPacketsUnchanged":  true,
+                  "audioPacketSha256":  "ad6a61e13d0c8da77c63de2b110f6bbbcdfa29f820f2e01f478232246076c545",
+                  "sourceReport":  "audio-delivery-report.json"
+              },
+    "overviewCorrections":  [
+                                {
+                                    "startFrame":  1602,
+                                    "endFrame":  1652,
+                                    "frames":  51,
+                                    "file":  "out/overview-patches/1602-1652.mp4"
+                                },
+                                {
+                                    "startFrame":  4686,
+                                    "endFrame":  4718,
+                                    "frames":  33,
+                                    "file":  "out/overview-patches/4686-4718.mp4"
+                                },
+                                {
+                                    "startFrame":  6651,
+                                    "endFrame":  6701,
+                                    "frames":  51,
+                                    "file":  "out/overview-patches/6651-6701.mp4"
+                                }
+                            ],
+    "visualReview":  {
+                         "sceneSamples":  48,
+                         "overviewBoundarySamples":  18,
+                         "blockingIssues":  0
+                     },
+    "captions":  {
+                     "count":  91,
+                     "sentencePunctuationRemoved":  true,
+                     "modelDecimalPreserved":  "Opus 5.5"
+                 },
+    "preview":  "https://cheeryeee.github.io/youiz/final/2026-12-11/"
+}

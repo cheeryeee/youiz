@@ -1,0 +1,199 @@
+{
+  "file": "out/claude-tool-choice-2026-12-11-1080p-audio-master.mp4",
+  "rawFile": "out/claude-tool-choice-2026-12-11-1080p-v2.mp4",
+  "scope": "Audio normalization before overview picture corrections; final delivery copies these verified AAC packets unchanged.",
+  "integratedLufs": -16.31,
+  "truePeakDbtp": -1.9,
+  "loudnessRangeLu": 2.7,
+  "samplePeakDbfs": -1.931858442779859,
+  "clippedSamples": 0,
+  "rmsDbfs": -19.2262166712123,
+  "audio": {
+    "codec_name": "aac",
+    "sample_rate": "48000",
+    "channels": 2,
+    "duration": "228.966667",
+    "start_time": "0.000000"
+  },
+  "video": {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "avg_frame_rate": "30/1",
+    "duration": "228.966667",
+    "nb_frames": "6869",
+    "start_time": "0.000000"
+  },
+  "audioMinusVideoDurationSeconds": 0.0,
+  "speechTimingChecksAgainstRaw": [
+    {
+      "startSeconds": 1,
+      "lagSamples": 0,
+      "lagMilliseconds": 0.0
+    },
+    {
+      "startSeconds": 30,
+      "lagSamples": 0,
+      "lagMilliseconds": 0.0
+    },
+    {
+      "startSeconds": 100,
+      "lagSamples": 0,
+      "lagMilliseconds": 0.0
+    },
+    {
+      "startSeconds": 175,
+      "lagSamples": 0,
+      "lagMilliseconds": 0.0
+    },
+    {
+      "startSeconds": 220,
+      "lagSamples": 0,
+      "lagMilliseconds": 0.0
+    }
+  ],
+  "filteredMixedBusCorrelation": 0.9999806866898038,
+  "filteredMixedBusErrorRmsDb": -60.33316009195778,
+  "videoPacketSha256": {
+    "raw": "a60a5bc0bc7220d23e6d77249647ae29019b0fbbdb03f9d553d05923a9c3d834",
+    "final": "a60a5bc0bc7220d23e6d77249647ae29019b0fbbdb03f9d553d05923a9c3d834"
+  },
+  "normalization": "One mixed audio bus; target -16 LUFS and -2 dBTP with AAC margin; video copied without encoding.",
+  "audioFilter": "loudnorm=I=-16:TP=-2:LRA=11:measured_I=-26.66:measured_TP=-6.10:measured_LRA=3.80:measured_thresh=-36.83:offset=0.89:linear=false,atrim=duration=228.966667000",
+  "reproduce": "python scripts/normalize_audio.py --replace",
+  "inputMeasurement": {
+    "input_i": "-26.66",
+    "input_tp": "-6.10",
+    "input_lra": "3.80",
+    "input_thresh": "-36.83",
+    "output_i": "-16.89",
+    "output_tp": "-2.00",
+    "output_lra": "2.70",
+    "output_thresh": "-27.03",
+    "normalization_type": "dynamic",
+    "target_offset": "0.89"
+  },
+  "sourceMixEvidence": {
+    "narrationGain": 0.7,
+    "narrationLagMilliseconds": 42.666666666666664,
+    "events": [
+      {
+        "name": "opener",
+        "startSeconds": 5.2,
+        "endSeconds": 10.9,
+        "voiceRmsDb": -26.696501838794923,
+        "sfxRmsDb": -49.7838306061915,
+        "sfxBelowVoiceDb": 23.087328767396578,
+        "actualResidualRmsDb": -46.57546172704768,
+        "estimatedSfxRmsDb": -46.65990760717613,
+        "estimatedSfxBelowVoiceDb": 19.963405768381207,
+        "unexplainedRmsDb": -47.56096312172255
+      },
+      {
+        "name": "options-first",
+        "startSeconds": 70.0,
+        "endSeconds": 70.3,
+        "voiceRmsDb": -30.207820679266504,
+        "sfxRmsDb": -55.27808713075058,
+        "sfxBelowVoiceDb": 25.070266451484073,
+        "actualResidualRmsDb": -52.28822564892337,
+        "estimatedSfxRmsDb": -52.611601725193076,
+        "estimatedSfxBelowVoiceDb": 22.40378104592657,
+        "unexplainedRmsDb": -51.147216292769585
+      },
+      {
+        "name": "flight-1",
+        "startSeconds": 42.79,
+        "endSeconds": 43.1,
+        "voiceRmsDb": -27.26445323878327,
+        "sfxRmsDb": -46.19448248316075,
+        "sfxBelowVoiceDb": 18.93002924437748,
+        "actualResidualRmsDb": -43.0721996548808,
+        "estimatedSfxRmsDb": -43.10968917960656,
+        "estimatedSfxBelowVoiceDb": 15.845235940823294,
+        "unexplainedRmsDb": -53.184703326047995
+      },
+      {
+        "name": "flight-landing",
+        "startSeconds": 53.62,
+        "endSeconds": 54.0,
+        "voiceRmsDb": -32.22177888882555,
+        "sfxRmsDb": -50.800681061872844,
+        "sfxBelowVoiceDb": 18.578902173047297,
+        "actualResidualRmsDb": -47.709512999894,
+        "estimatedSfxRmsDb": -47.81947807974339,
+        "estimatedSfxBelowVoiceDb": 15.597699190917844,
+        "unexplainedRmsDb": -44.56024221649138
+      },
+      {
+        "name": "options-second",
+        "startSeconds": 160.2,
+        "endSeconds": 160.6,
+        "voiceRmsDb": -28.61017967576903,
+        "sfxRmsDb": -56.52747449683358,
+        "sfxBelowVoiceDb": 27.917294821064548,
+        "actualResidualRmsDb": -53.62266021841735,
+        "estimatedSfxRmsDb": -54.06850578056119,
+        "estimatedSfxBelowVoiceDb": 25.45832610479216,
+        "unexplainedRmsDb": -52.490370822777535
+      },
+      {
+        "name": "video-case-1-entry",
+        "startSeconds": 174.3,
+        "endSeconds": 174.6,
+        "voiceRmsDb": -22.688101304103636,
+        "sfxRmsDb": -51.098571953453025,
+        "sfxBelowVoiceDb": 28.41047064934939,
+        "actualResidualRmsDb": -47.669696908154606,
+        "estimatedSfxRmsDb": -47.77864574195643,
+        "estimatedSfxBelowVoiceDb": 25.090544437852795,
+        "unexplainedRmsDb": -55.784826400474934
+      },
+      {
+        "name": "video-case-2-entry",
+        "startSeconds": 183.7,
+        "endSeconds": 184.0,
+        "voiceRmsDb": -31.070401840443704,
+        "sfxRmsDb": -53.75522618459354,
+        "sfxBelowVoiceDb": 22.684824344149835,
+        "actualResidualRmsDb": -50.57010963790291,
+        "estimatedSfxRmsDb": -50.785157856008176,
+        "estimatedSfxBelowVoiceDb": 19.714756015564472,
+        "unexplainedRmsDb": -59.33717001158523
+      },
+      {
+        "name": "final-landing",
+        "startSeconds": 221.92,
+        "endSeconds": 222.3,
+        "voiceRmsDb": -23.10258869718087,
+        "sfxRmsDb": -50.800681061872844,
+        "sfxBelowVoiceDb": 27.698092364691973,
+        "actualResidualRmsDb": -47.58568832840823,
+        "estimatedSfxRmsDb": -47.69252405549959,
+        "estimatedSfxBelowVoiceDb": 24.58993535831872,
+        "unexplainedRmsDb": -44.483214966879345
+      }
+    ],
+    "caseVideosMuted": true
+  },
+  "passes": {
+    "videoPacketsIdentical": true,
+    "videoFrameCountIdentical": true,
+    "truePeakAtMostMinus1_5": true,
+    "targetLoudnessWithinHalfLu": true,
+    "noClipping": true,
+    "nonSilent": true,
+    "noAddedTimingOffset": true,
+    "oneMixedBusPreservesBalance": true,
+    "audioEndsWithPicture": true,
+    "standaloneAudioPacketsIdentical": true
+  },
+  "passed": true,
+  "stage": "Audio normalization before the final CameraFlight picture fixes",
+  "normalizedAudioTrack": "out/claude-tool-choice-2026-12-11-normalized.m4a",
+  "audioPacketSha256": {
+    "normalizedVideoAudio": "ad6a61e13d0c8da77c63de2b110f6bbbcdfa29f820f2e01f478232246076c545",
+    "standaloneAudio": "ad6a61e13d0c8da77c63de2b110f6bbbcdfa29f820f2e01f478232246076c545"
+  },
+  "pictureHashScope": "Video packet hash equality applies to raw v2 versus this normalization stage. Later picture-only fixes intentionally change the video hash."
+}
