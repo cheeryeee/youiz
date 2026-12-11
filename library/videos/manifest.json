@@ -2,6 +2,11 @@
   "description": "External reference URLs and locally rendered gallery previews; composed previews may contain licensed sound, standalone samples are not redistributed.",
   "videos": [
     {
+      "id": "UI-CraneRiseReveal",
+      "url": "docs/gallery/clips/ui-cranerisereveal.mp4",
+      "duration": 6.5
+    },
+    {
       "id": "T01j",
       "url": "https://www.fred-fu.com/visual-library-app/objects/cffb0217e57ec6dc4a595ca2ac263d470460084685a8334de9edf0cbe553df1c.mp4",
       "duration": 10.433

@@ -1,0 +1,32 @@
+{
+  "source": "https://hq.sinajs.cn/list=sz002432,sh601398,sh600537",
+  "rows": [
+    {
+      "code": "sz002432",
+      "name": "九安医疗",
+      "price": "55.010",
+      "date": "2026-12-11",
+      "time": "11:30:00",
+      "sector_leading_price": 55.01,
+      "matches_snapshot": true
+    },
+    {
+      "code": "sh601398",
+      "name": "工商银行",
+      "price": "9.010",
+      "date": "2026-12-11",
+      "time": "11:30:00",
+      "sector_leading_price": 9.01,
+      "matches_snapshot": true
+    },
+    {
+      "code": "sh600537",
+      "name": "*ST亿晶",
+      "price": "0.890",
+      "date": "2026-12-11",
+      "time": "11:30:00",
+      "sector_leading_price": 0.89,
+      "matches_snapshot": true
+    }
+  ]
+}

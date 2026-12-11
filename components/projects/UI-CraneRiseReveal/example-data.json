@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-11",
+  "timeLabel": "午间",
+  "sourceLabel": "新浪财经 · 新浪行业分类",
+  "levelLabel": "公司家数",
+  "kpiValue": 15,
+  "kpiLabel": "上涨行业",
+  "kpiDetail": "48 个行业 · 15 涨 / 33 跌",
+  "totalTurnoverYi": 2270.22728771,
+  "rows": [
+    {
+      "code": "new_ylqx",
+      "name": "医疗器械",
+      "level": 31,
+      "stockCount": 31,
+      "changePct": 1.7586063873911,
+      "turnoverYi": 46.44256981
+    },
+    {
+      "code": "new_jdhy",
+      "name": "家电行业",
+      "level": 37,
+      "stockCount": 37,
+      "changePct": 1.7400225297715,
+      "turnoverYi": 163.35283363
+    },
+    {
+      "code": "new_nlmy",
+      "name": "农林牧渔",
+      "level": 64,
+      "stockCount": 64,
+      "changePct": 1.0949578625766,
+      "turnoverYi": 157.81415637
+    },
+    {
+      "code": "new_dlhy",
+      "name": "电力行业",
+      "level": 62,
+      "stockCount": 62,
+      "changePct": 0.54120921601979,
+      "turnoverYi": 140.12180622
+    },
+    {
+      "code": "new_sphy",
+      "name": "食品行业",
+      "level": 58,
+      "stockCount": 58,
+      "changePct": 0.36534914125043,
+      "turnoverYi": 99.64437347
+    },
+    {
+      "code": "new_swzz",
+      "name": "生物制药",
+      "level": 155,
+      "stockCount": 155,
+      "changePct": -0.31436792187788,
+      "turnoverYi": 144.57578074
+    },
+    {
+      "code": "new_ljhy",
+      "name": "酿酒行业",
+      "level": 33,
+      "stockCount": 33,
+      "changePct": -0.39039063719971,
+      "turnoverYi": 147.24892256
+    },
+    {
+      "code": "new_jrhy",
+      "name": "金融行业",
+      "level": 51,
+      "stockCount": 51,
+      "changePct": -0.44777884794106,
+      "turnoverYi": 213.34750081
+    },
+    {
+      "code": "new_qczz",
+      "name": "汽车制造",
+      "level": 103,
+      "stockCount": 103,
+      "changePct": -1.0068443233309,
+      "turnoverYi": 184.23736223
+    },
+    {
+      "code": "new_hghy",
+      "name": "化工行业",
+      "level": 150,
+      "stockCount": 150,
+      "changePct": -1.9130033179791,
+      "turnoverYi": 178.42085232
+    },
+    {
+      "code": "new_ysjs",
+      "name": "有色金属",
+      "level": 72,
+      "stockCount": 72,
+      "changePct": -3.2107671498326,
+      "turnoverYi": 219.24199316
+    },
+    {
+      "code": "new_dzqj",
+      "name": "电子器件",
+      "level": 152,
+      "stockCount": 152,
+      "changePct": -3.8937520882058,
+      "turnoverYi": 575.77913639
+    }
+  ]
+}

@@ -163,6 +163,41 @@
       ],
       "components": [
         {
+          "id": "UI-CraneRiseReveal",
+          "name": "数据变化 · 拉升揭示全局",
+          "component": "CraneRiseReveal",
+          "duration": 6.5,
+          "fps": 30,
+          "durationInFrames": 195,
+          "width": 1920,
+          "height": 1080,
+          "status": "ready",
+          "approved": "2026-12-11",
+          "basedOn": "presets/shotcraft/cards/opening/crane-rise-reveal.md",
+          "useWhen": "口播提到数据变化时即可选用，不限股票；按口播对象上网核实数据、统计口径、日期、单位和来源。",
+          "editPolicy": "保留瓷白舞台、钴蓝追踪行、原窗口布局、特写拉升至全局、逐行洗光和运动模糊；logo 为 youiz；数字可见计数、条形同步增长，最终落在真实数据；不加“仅供参考”等解释性文字。",
+          "source": "components/projects/UI-CraneRiseReveal/index.tsx",
+          "config": "components/projects/UI-CraneRiseReveal/config.json",
+          "poster": "docs/gallery/clips/ui-cranerisereveal.jpg",
+          "video": "docs/gallery/clips/ui-cranerisereveal.mp4",
+          "external": false,
+          "frames": 195,
+          "sc": "data",
+          "layer": "content",
+          "tags": [
+            "数据变化",
+            "计数",
+            "条形增长",
+            "真实数据",
+            "全局揭示"
+          ],
+          "sound": {
+            "required": true,
+            "component": "components/ui-kit/CardSfx.tsx",
+            "ownership": "built-in; do not duplicate externally"
+          }
+        },
+        {
           "id": "T03g",
           "name": "文件放进机器跑起来：下载 → 装上 → 运行中",
           "source": "components/projects/T03g/index.tsx",
