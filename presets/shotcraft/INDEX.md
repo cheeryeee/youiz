@@ -76,7 +76,7 @@
 | 已改 | [fracture](cards/opening/fracture.md) | 5×5 瓦片从 3D 碎片态按中心波纹逐圈聚合成整面海报，停一拍亮字，随后全部碎片背离中心加速旋转飞出画面 | 1 |
 | 已改 | [icon-field-colorize](cards/opening/icon-field-colorize.md) | 灰阶小图标点阵错峰浮现铺满全屏，停一拍后多道品牌色横带波纹极快向下扫翻全场——"功能全景先摆满，品牌一瞬间点亮"的开场/ | 1 |
 | 已改 | [letterspace-materialize](cards/opening/letterspace-materialize.md) | 大字距字标全字符并行连续描画结晶——所有字母同帧起笔、笔画像手写一样连续生长、同帧齐收成词；氛围底景上的品牌字标显影 | 1 |
-| 待改 | [magician-card-flourish](cards/opening/magician-card-flourish.md) | 午夜蓝暗场上蓝色星芒闪现 0.3s（X 形针状光束旋转 90°+中心辉光放射小光芒），卡片从闪光点弹射而出——极速自旋弧 | 1 |
+| 已改 | [magician-card-flourish](cards/opening/magician-card-flourish.md) | 午夜蓝暗场上蓝色星芒闪现 0.3s（X 形针状光束旋转 90°+中心辉光放射小光芒），卡片从闪光点弹射而出——极速自旋弧 | 1 |
 | 待改 | [orbit-ring-title-open](cards/opening/orbit-ring-title-open.md) | 石墨暗场上八张 16:9 暗色内容卡按 45° 均布在 720×380 椭圆上匀速公转（卡身永不倾斜，纵深只由 sin  | 1 |
 | 待改 | [spotlight-hero-card](cards/opening/spotlight-hero-card.md) | 关灯的剧场里一束钨丝聚光（带体积光柱）扫过页面锁定一张卡，斜侧推进后卡片弹起悬浮、香槟色光束沿轮廓两圈、连同 3D 注记 | 1 |
 | 待改 | [stroke-segment-build](cards/opening/stroke-segment-build.md) | 断笔成字——标题拆成十几段互不相连的笔画乱序逐段点亮，前 70% 不可读，末段落位瞬间语义"啪"地成立 | 1 |

@@ -7,18 +7,17 @@ name: magician-card-flourish
 标签: ui-entrance、effects
 ---
 
-<!-- youiz 改写区：改完把 状态 改成 已改 / 不用 -->
-## 我的版本
+## 我的版本（2026-12-11 已确认）
 
 | 项 | 内容 |
 | --- | --- |
-| 状态 | 待改 |
-| 我的名字 | |
-| 什么时候用（口播说到什么） | |
-| 不要用的情况 | |
-| 背景 | 浅色 FlowBg（不用黑底） |
-| 主色 | 橙 #F07A1A |
-| 我的改动 | |
+| 状态 | 已改 |
+| 我的名字 | 重点图文卡 · 魔术甩牌揭晓 |
+| 什么时候用 | 口播提出重点内容时，用图文卡片揭晓对象或主题，例如“本期我们学——这个”“重点是这个”。图片结合口播在网上寻找，文字按本次口播提炼。 |
+| 背景与配色 | 用户主片背景以橙色为主。实际放进视频时，卡面、星芒、流光、背光与相邻场景协调调色；具体颜色由主题、配图、对比度及场景决定，不固定为示例蓝色，也不强制每次用纯橙色。 |
+| 我的改动 | 保留星芒、弧线旋转飞入、居中定格；卡片向右倾斜约10°，定格后两次流光，镜头缓慢轻推约1.8%。 |
+| 组件 | UI-MagicianCardFlourish / MagicianCardFlourish |
+| 预览 | docs/gallery/clips/ui-magiciancardflourish.mp4 |
 
 上游预览：
 - [magician-card-flourish](https://github.com/vincentwei1021/video-shotcraft/releases/download/gallery-media/magician-card-flourish.mp4)
