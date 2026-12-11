@@ -7,18 +7,18 @@ name: letterspace-materialize
 标签: typography、outro
 ---
 
-<!-- youiz 改写区：改完把 状态 改成 已改 / 不用 -->
-## 我的版本
+## 我的版本（2026-12-11 已确认）
 
 | 项 | 内容 |
 | --- | --- |
-| 状态 | 待改 |
-| 我的名字 | |
-| 什么时候用（口播说到什么） | |
-| 不要用的情况 | |
-| 背景 | 浅色 FlowBg（不用黑底） |
-| 主色 | 橙 #F07A1A |
-| 我的改动 | |
+| 状态 | 已改 |
+| 我的名字 | 隔壁的大柚 · 水面倒影片尾 |
+| 什么时候用 | 固定片尾：整条视频口播结束后，在结尾末端播放一次。 |
+| 不要用的情况 | 开头、自我介绍后、第一句停顿处、中途转场 |
+| 背景 | 暮色紫色山景湖面 |
+| 我的改动 | 英文 GE BI DE DA YOU、中文隔壁的大柚居中两行同步轮廓描画；保留暮色湖景、水面镜像、轻微动态波纹、模糊与向下渐隐。5秒，不用于开场、自我介绍后或中途转场。 |
+| 组件 | UI-LetterspaceWaterOutro / LetterspaceMaterialize |
+| 预览 | docs/gallery/clips/ui-letterspacewateroutro.mp4 |
 
 上游预览：
 - [letterspace-materialize](https://github.com/vincentwei1021/video-shotcraft/releases/download/gallery-media/letterspace-materialize.mp4)

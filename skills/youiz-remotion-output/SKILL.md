@@ -58,6 +58,7 @@ AI 常见问题是只用熟悉的两三个组件，或者直接写大字页。�
 | 中段进入一个大点、展开子内容或转场 | `FractureSection`：图片默认压暗、标题居中动态入场、碎片消散时文字同步渐隐；标题按主题替换 |
 | 进入新章节 | 优先查看 `FractureSection` 等适合当前场景的 ready 组件；不要添加左上角斜切章节标签 |
 | 页面大标题 | `AccentTitle` |
+| 整条视频口播结束后的固定片尾 | `LetterspaceMaterialize`（UI-LetterspaceWaterOutro）：隔壁的大柚中英双行同步描画、水面动态倒影，5秒，仅在末端播放一次，不用于开场或中途转场 |
 | 工具合集开场、中段分类引入、平台生态、结尾收束 | `IconFieldCard`：图标阵列波纹点亮、两行居中标题；不加youiz等logo，图标按内容替换 |
 | 视频开头引出主题，破折号后的主题在中框打字 | `CollabTopicOpener`；前导按当前库标题规范，六便签换相关文字，可去logo或用youiz |
 | 连续几句讲同一个标题下的内容 | `BackdropTitle` 垫底 |

@@ -928,7 +928,6 @@
             "ownership": "built-in; do not duplicate externally"
           }
         },
-        
         {
           "id": "REF4-T12-001",
           "label": "T12x",
@@ -1395,6 +1394,40 @@
         "handoff"
       ],
       "components": [
+        {
+          "id": "UI-LetterspaceWaterOutro",
+          "name": "隔壁的大柚 · 水面倒影片尾",
+          "component": "LetterspaceMaterialize",
+          "duration": 5,
+          "durationInFrames": 150,
+          "fps": 30,
+          "width": 1920,
+          "height": 1080,
+          "status": "ready",
+          "approved": "2026-12-11",
+          "basedOn": "presets/shotcraft/cards/opening/letterspace-materialize.md",
+          "useWhen": "固定片尾：整条视频口播结束后，在结尾末端播放一次。",
+          "editPolicy": "英文 GE BI DE DA YOU、中文隔壁的大柚居中两行同步轮廓描画；保留暮色湖景、水面镜像、轻微动态波纹、模糊与向下渐隐。5秒，不用于开场、自我介绍后或中途转场。",
+          "source": "components/projects/UI-LetterspaceWaterOutro/index.tsx",
+          "config": "components/projects/UI-LetterspaceWaterOutro/config.json",
+          "video": "docs/gallery/clips/ui-letterspacewateroutro.mp4",
+          "poster": "docs/gallery/clips/ui-letterspacewateroutro.jpg",
+          "external": false,
+          "frames": 150,
+          "sc": "outro",
+          "layer": "content",
+          "tags": [
+            "固定片尾",
+            "口播结束",
+            "隔壁的大柚",
+            "水面倒影",
+            "同步描画"
+          ],
+          "sound": {
+            "required": false,
+            "ownership": "no designed sound; arrange ending music in final edit"
+          }
+        },
         {
           "id": "UI-IconFieldColorize",
           "name": "图标阵列点亮 · 合集主题引入",
