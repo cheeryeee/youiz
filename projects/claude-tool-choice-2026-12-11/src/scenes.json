@@ -1,0 +1,268 @@
+[
+  {
+    "id": 1,
+    "start": 0.0,
+    "end": 5.2,
+    "kind": "hook",
+    "title": "刚开始用 AI\n有必要用最强的吗？",
+    "english": "THE FIRST AI DECISION",
+    "main": "刚开始用 AI\n有必要用最强的吗？",
+    "highlight": "AI"
+  },
+  {
+    "id": 2,
+    "start": 5.2,
+    "end": 14.0,
+    "kind": "opener",
+    "title": "一个普通人要不要一开始就用最前沿的模型",
+    "english": "CHOOSING YOUR MODEL",
+    "topic": "普通人\n要不要用最强的 AI",
+    "typeAt": 24,
+    "notes": [
+      "先看真实任务",
+      "别急着追新模型",
+      "先做一个案例",
+      "看清自己的位置",
+      "遇到瓶颈再升级",
+      "能力和审美更重要"
+    ]
+  },
+  {
+    "id": 3,
+    "start": 14.0,
+    "end": 26.0,
+    "kind": "recede",
+    "title": "先确认自己的位置",
+    "english": "KNOW YOUR STARTING POINT",
+    "items": [
+      {
+        "text": "别急着追最新模型",
+        "at": 0.0
+      },
+      {
+        "text": "先看自己要做什么",
+        "at": 3.1
+      },
+      {
+        "text": "再判断是否需要升级",
+        "at": 7.0
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "start": 26.0,
+    "end": 39.8,
+    "kind": "contrast",
+    "title": "最强模型 ≠ 最好作品",
+    "english": "MODEL IS NOT THE WORK",
+    "first": "最强模型",
+    "second": "不等于最好作品",
+    "switchAt": 6.7
+  },
+  {
+    "id": 5,
+    "start": 39.8,
+    "end": 55.1,
+    "kind": "flight",
+    "title": "模型托住下限，能力决定上限",
+    "english": "SKILL SETS THE CEILING",
+    "items": [
+      {
+        "text": "你的审美",
+        "at": 0.0
+      },
+      {
+        "text": "你的能力",
+        "at": 3.0
+      },
+      {
+        "text": "模型托住下限",
+        "at": 7.0
+      },
+      {
+        "text": "能力决定上限",
+        "at": 11.0
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "start": 55.1,
+    "end": 67.2,
+    "kind": "asset",
+    "title": "千禧年代代码动画",
+    "english": "REAL CASE / SIX ROUNDS",
+    "main": "千禧年代代码动画"
+  },
+  {
+    "id": 7,
+    "start": 67.2,
+    "end": 80.0,
+    "kind": "options",
+    "title": "第一版为什么不能直接用",
+    "english": "THE FIRST DRAFT",
+    "options": [
+      "ICON / 图标",
+      "BACKGROUND / 背景",
+      "TYPE + SHADOW / 字体阴影"
+    ],
+    "selected": 0,
+    "detail": "素材需要先提供给模型",
+    "selectAt": 85
+  },
+  {
+    "id": 8,
+    "start": 80.0,
+    "end": 96.5,
+    "kind": "recede",
+    "title": "还原千禧年代，需要反复调",
+    "english": "POLISH THE DETAILS",
+    "items": [
+      {
+        "text": "找背景素材",
+        "at": 0.0
+      },
+      {
+        "text": "PIXEL FONT",
+        "at": 5.0
+      },
+      {
+        "text": "调文字阴影",
+        "at": 9.0
+      },
+      {
+        "text": "SIX ROUNDS",
+        "at": 13.0
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "start": 96.5,
+    "end": 108.4,
+    "kind": "asset",
+    "title": "另一套模型也能做到",
+    "english": "ITERATION CHANGES THE RESULT",
+    "main": "GPT 多轮优化后"
+  },
+  {
+    "id": 10,
+    "start": 108.4,
+    "end": 133.2,
+    "kind": "contrast",
+    "title": "好模型更快到位，普通模型需要一直调",
+    "english": "SPEED VS ITERATION",
+    "first": "好模型：更快到位",
+    "second": "普通模型：需要一直调",
+    "switchAt": 10.2
+  },
+  {
+    "id": 11,
+    "start": 133.2,
+    "end": 141.7,
+    "kind": "stitch",
+    "title": "真正要提升的是自己",
+    "english": "BUILD YOUR OWN CAPABILITY",
+    "main": "提升能力和审美",
+    "emphasis": "能力和审美",
+    "small": "工具会变，判断力会留下"
+  },
+  {
+    "id": 12,
+    "start": 141.7,
+    "end": 157.3,
+    "kind": "flight",
+    "title": "Claude 的使用门槛",
+    "english": "THE COST OF ACCESS",
+    "items": [
+      {
+        "text": "海外家宽",
+        "at": 0.0
+      },
+      {
+        "text": "IP 与风控",
+        "at": 4.2
+      },
+      {
+        "text": "账号与付费",
+        "at": 8.5
+      },
+      {
+        "text": "先算清成本",
+        "at": 12.0
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "start": 157.3,
+    "end": 174.3,
+    "kind": "options",
+    "title": "低成本平替：MiniMax M4",
+    "english": "A LOWER-COST OPTION",
+    "options": [
+      "买 Claude 成品号",
+      "开原生 Pro",
+      "先试 MiniMax M4"
+    ],
+    "selected": 2,
+    "detail": "先用低成本工具做真实任务",
+    "selectAt": 88
+  },
+  {
+    "id": 14,
+    "start": 174.3,
+    "end": 193.4,
+    "kind": "subtopics",
+    "title": "MiniMax M4 已做过的案例",
+    "english": "REAL WORK EXAMPLES",
+    "group": "已做案例",
+    "items": [
+      {
+        "text": "vibe 知识大赏",
+        "at": 0
+      },
+      {
+        "text": "代码科普视频",
+        "at": 9.4
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "start": 193.4,
+    "end": 223.4,
+    "kind": "flight",
+    "title": "判断要不要升级模型",
+    "english": "A SIMPLE TEST",
+    "items": [
+      {
+        "text": "先做真实案例",
+        "at": 0.0
+      },
+      {
+        "text": "用低成本模型",
+        "at": 7.0
+      },
+      {
+        "text": "遇到明确瓶颈",
+        "at": 15.0
+      },
+      {
+        "text": "再考虑升级",
+        "at": 23.0
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "start": 223.4,
+    "end": 228.94,
+    "kind": "outro",
+    "title": "先做，再升级",
+    "english": "START WITH THE REAL TASK",
+    "main": "先做真实任务\n再决定要不要升级",
+    "highlight": "升级"
+  }
+]

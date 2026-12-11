@@ -1,0 +1,4 @@
+# Original media is stored in GitHub Releases, not in Git history.
+local-cache/
+# These records contain local machine paths and must remain private.
+provenance.local.json

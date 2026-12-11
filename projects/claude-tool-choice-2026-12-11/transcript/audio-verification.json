@@ -1,0 +1,19 @@
+{
+  "scope": "Audio-only QA of current 8.8 s opener, not a video render",
+  "sampleStartSeconds": 5.2,
+  "sampleDurationSeconds": 8.8,
+  "narrationOnlyPeakDb": -4.823981759641191,
+  "effectsPeakDb": -24.9988346481181,
+  "mixedPeakDb": -4.823981759641191,
+  "clippedSamples": 0,
+  "cueLevelBelowNarrationDbRange": [
+    13.461280356782382,
+    18.811960800285135
+  ],
+  "boostDbRange": [
+    10.750637207636974,
+    13.092081901887653
+  ],
+  "worstSixStackPeakBoundDb": -20,
+  "oldEffectsPeakDb": -36.350034474677344
+}

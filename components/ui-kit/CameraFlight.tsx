@@ -125,7 +125,7 @@ export const CameraFlight: React.FC<CameraFlightProps> = ({
         })}
       </div>
       {overviewTitle && (
-        <div style={{ position: "absolute", left: 0, right: 0, bottom: 110, textAlign: "center", fontFamily: FONTS.heading, fontSize: 96, color: "#1d1d22", opacity: titleIn, transform: `translateY(${(1 - titleIn) * 30}px)` }}>
+        <div style={{ position: "absolute", left: 0, right: 0, bottom: 110, textAlign: "center", fontFamily: FONTS.heading, fontSize: 96, color: "#E9B94F", opacity: titleIn, transform: `translateY(${(1 - titleIn) * 30}px)` }}>
           {overviewTitle}
         </div>
       )}

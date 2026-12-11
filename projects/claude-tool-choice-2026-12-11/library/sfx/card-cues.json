@@ -1,0 +1,741 @@
+{
+  "fps": 30,
+  "cards": {
+    "assemble-then-type-flyin": {
+      "durationInFrames": 240,
+      "cues": [
+        {
+          "at": 10,
+          "action": "pop",
+          "sound": "card-touch",
+          "volume": 0.035
+        },
+        {
+          "at": 15,
+          "action": "pop",
+          "sound": "card-touch",
+          "volume": 0.035
+        },
+        {
+          "at": 19,
+          "action": "pop",
+          "sound": "card-touch",
+          "volume": 0.035
+        },
+        {
+          "at": 23,
+          "action": "pop",
+          "sound": "card-touch",
+          "volume": 0.035
+        },
+        {
+          "at": 27,
+          "action": "pop",
+          "sound": "card-touch",
+          "volume": 0.035
+        },
+        {
+          "at": 31,
+          "action": "pop",
+          "sound": "card-touch",
+          "volume": 0.035
+        },
+        {
+          "at": 35,
+          "action": "pop",
+          "sound": "card-touch",
+          "volume": 0.035
+        },
+        {
+          "at": 39,
+          "action": "pop",
+          "sound": "card-touch",
+          "volume": 0.035
+        },
+        {
+          "at": 44,
+          "action": "pop",
+          "sound": "card-touch",
+          "volume": 0.035
+        }
+      ],
+      "nativeAudio": true
+    },
+    "contrastive-phrase": {
+      "durationInFrames": 156,
+      "cues": [
+        {
+          "at": 0,
+          "action": "pop",
+          "sound": "text-tap",
+          "volume": 0.035
+        },
+        {
+          "at": 89,
+          "action": "swipe",
+          "sound": "text-air",
+          "volume": 0.035
+        },
+        {
+          "at": 109,
+          "action": "pop",
+          "sound": "text-tap",
+          "volume": 0.035
+        }
+      ]
+    },
+    "autolayout-gap-dial": {
+      "durationInFrames": 180,
+      "cues": [
+        {
+          "at": 27,
+          "action": "pop",
+          "sound": "soft-card",
+          "volume": 0.045
+        },
+        {
+          "at": 29,
+          "action": "pop",
+          "sound": "soft-card",
+          "volume": 0.045
+        },
+        {
+          "at": 31,
+          "action": "pop",
+          "sound": "soft-card",
+          "volume": 0.045
+        },
+        {
+          "at": 33,
+          "action": "pop",
+          "sound": "soft-card",
+          "volume": 0.045
+        },
+        {
+          "at": 35,
+          "action": "pop",
+          "sound": "soft-card",
+          "volume": 0.045
+        },
+        {
+          "at": 48,
+          "action": "merge",
+          "sound": "card-touch",
+          "volume": 0.045
+        },
+        {
+          "at": 69,
+          "action": "merge",
+          "sound": "card-touch",
+          "volume": 0.045
+        },
+        {
+          "at": 90,
+          "action": "merge",
+          "sound": "card-touch",
+          "volume": 0.045
+        },
+        {
+          "at": 111,
+          "action": "merge",
+          "sound": "card-touch",
+          "volume": 0.045
+        },
+        {
+          "at": 132,
+          "action": "merge",
+          "sound": "card-touch",
+          "volume": 0.045
+        }
+      ]
+    },
+    "avatar-bracket-carousel": {
+      "durationInFrames": 156,
+      "cues": [
+        {
+          "at": 3,
+          "action": "pop",
+          "sound": "text-air",
+          "volume": 0.035
+        },
+        {
+          "at": 8,
+          "action": "pop",
+          "sound": "text-air",
+          "volume": 0.035
+        },
+        {
+          "at": 13,
+          "action": "pop",
+          "sound": "text-air",
+          "volume": 0.035
+        },
+        {
+          "at": 17,
+          "action": "pop",
+          "sound": "text-air",
+          "volume": 0.035
+        },
+        {
+          "at": 37,
+          "action": "swipe",
+          "sound": "text-air",
+          "volume": 0.035
+        },
+        {
+          "at": 71,
+          "action": "swipe",
+          "sound": "text-air",
+          "volume": 0.035
+        },
+        {
+          "at": 105,
+          "action": "swipe",
+          "sound": "text-air",
+          "volume": 0.035
+        }
+      ]
+    },
+    "bezier-source-converge-merge": {
+      "durationInFrames": 168,
+      "cues": [
+        {
+          "at": 4,
+          "action": "pop",
+          "sound": "soft-card",
+          "volume": 0.045
+        },
+        {
+          "at": 11,
+          "action": "pop",
+          "sound": "soft-card",
+          "volume": 0.045
+        },
+        {
+          "at": 17,
+          "action": "pop",
+          "sound": "soft-card",
+          "volume": 0.045
+        },
+        {
+          "at": 24,
+          "action": "pop",
+          "sound": "soft-card",
+          "volume": 0.045
+        },
+        {
+          "at": 27,
+          "action": "pop",
+          "sound": "soft-card",
+          "volume": 0.045
+        },
+        {
+          "at": 57,
+          "action": "swipe",
+          "sound": "card-slide",
+          "volume": 0.045
+        },
+        {
+          "at": 124,
+          "action": "merge",
+          "sound": "soft-land",
+          "volume": 0.045
+        }
+      ]
+    },
+    "card-stack": {
+      "durationInFrames": 150,
+      "cues": [
+        {
+          "at": 2,
+          "action": "pop",
+          "sound": "card-touch",
+          "volume": 0.025
+        },
+        {
+          "at": 21,
+          "action": "pop",
+          "sound": "card-touch",
+          "volume": 0.025
+        },
+        {
+          "at": 33,
+          "action": "pop",
+          "sound": "card-touch",
+          "volume": 0.025
+        },
+        {
+          "at": 38,
+          "action": "pop",
+          "sound": "card-touch",
+          "volume": 0.012
+        },
+        {
+          "at": 40,
+          "action": "pop",
+          "sound": "card-touch",
+          "volume": 0.012
+        },
+        {
+          "at": 41,
+          "action": "pop",
+          "sound": "card-touch",
+          "volume": 0.012
+        },
+        {
+          "at": 42,
+          "action": "pop",
+          "sound": "card-touch",
+          "volume": 0.012
+        },
+        {
+          "at": 42,
+          "action": "pop",
+          "sound": "card-touch",
+          "volume": 0.012
+        },
+        {
+          "at": 42,
+          "action": "pop",
+          "sound": "card-touch",
+          "volume": 0.012
+        },
+        {
+          "at": 68,
+          "action": "swipe",
+          "sound": "card-slide",
+          "volume": 0.025
+        },
+        {
+          "at": 120,
+          "action": "merge",
+          "sound": "soft-land",
+          "volume": 0.025
+        }
+      ]
+    },
+    "carousel-3d": {
+      "durationInFrames": 168,
+      "cues": [
+        {
+          "at": 0,
+          "action": "pop",
+          "sound": "card-touch",
+          "volume": 0.045
+        },
+        {
+          "at": 16,
+          "action": "swipe",
+          "sound": "card-slide",
+          "volume": 0.045
+        },
+        {
+          "at": 58,
+          "action": "swipe",
+          "sound": "card-slide",
+          "volume": 0.045
+        },
+        {
+          "at": 100,
+          "action": "swipe",
+          "sound": "card-slide",
+          "volume": 0.045
+        },
+        {
+          "at": 142,
+          "action": "swipe",
+          "sound": "card-slide",
+          "volume": 0.045
+        }
+      ]
+    },
+    "chart-live-moves-a": {
+      "durationInFrames": 165,
+      "cues": [
+        {
+          "at": 0,
+          "action": "pop",
+          "sound": "text-tap",
+          "volume": 0.035
+        },
+        {
+          "at": 46,
+          "action": "swipe",
+          "sound": "data-tick",
+          "volume": 0.045
+        },
+        {
+          "at": 70,
+          "action": "pop",
+          "sound": "data-tick",
+          "volume": 0.035
+        },
+        {
+          "at": 118,
+          "action": "merge",
+          "sound": "data-land",
+          "volume": 0.045
+        }
+      ]
+    },
+    "chart-live-moves-b": {
+      "durationInFrames": 180,
+      "cues": [
+        {
+          "at": 0,
+          "action": "pop",
+          "sound": "text-tap",
+          "volume": 0.045
+        },
+        {
+          "at": 28,
+          "action": "swipe",
+          "sound": "ui-tick",
+          "volume": 0.045
+        },
+        {
+          "at": 76,
+          "action": "swipe",
+          "sound": "ui-tick",
+          "volume": 0.045
+        },
+        {
+          "at": 112,
+          "action": "merge",
+          "sound": "data-land",
+          "volume": 0.045
+        }
+      ]
+    },
+    "axis-rescale-shock": {
+      "durationInFrames": 160,
+      "cues": [
+        {
+          "at": 0,
+          "action": "pop",
+          "sound": "text-air",
+          "volume": 0.035
+        },
+        {
+          "at": 48,
+          "action": "swipe",
+          "sound": "sweep",
+          "volume": 0.045
+        },
+        {
+          "at": 78,
+          "action": "swipe",
+          "sound": "sweep",
+          "volume": 0.045
+        },
+        {
+          "at": 108,
+          "action": "merge",
+          "sound": "data-land",
+          "volume": 0.045
+        }
+      ]
+    },
+    "chip-grid-single-select-blackout": {
+      "durationInFrames": 240,
+      "cues": [
+        {
+          "at": 8,
+          "action": "pop",
+          "sound": "soft-card",
+          "volume": 0.045
+        },
+        {
+          "at": 13,
+          "action": "pop",
+          "sound": "soft-card",
+          "volume": 0.045
+        },
+        {
+          "at": 17,
+          "action": "pop",
+          "sound": "soft-card",
+          "volume": 0.045
+        },
+        {
+          "at": 22,
+          "action": "pop",
+          "sound": "soft-card",
+          "volume": 0.045
+        },
+        {
+          "at": 27,
+          "action": "pop",
+          "sound": "soft-card",
+          "volume": 0.045
+        },
+        {
+          "at": 72,
+          "action": "merge",
+          "sound": "ui-tick",
+          "volume": 0.045
+        },
+        {
+          "at": 121,
+          "action": "swipe",
+          "sound": "text-air",
+          "volume": 0.035
+        }
+      ]
+    },
+    "circle-match-iris": {
+      "durationInFrames": 300,
+      "cues": [
+        {
+          "at": 0,
+          "action": "pop",
+          "sound": "text-air",
+          "volume": 0.035
+        },
+        {
+          "at": 105,
+          "action": "swipe",
+          "sound": "sweep",
+          "volume": 0.045
+        },
+        {
+          "at": 175,
+          "action": "merge",
+          "sound": "data-land",
+          "volume": 0.045
+        }
+      ]
+    },
+    "misans-title": {
+      "durationInFrames": 150,
+      "cues": [
+        {
+          "at": 0,
+          "action": "pop",
+          "sound": "text-air",
+          "volume": 0.035
+        }
+      ]
+    },
+    "cloner-depth-echo": {
+      "durationInFrames": 138,
+      "cues": [
+        {
+          "at": 0,
+          "action": "pop",
+          "sound": "card-touch",
+          "volume": 0.025
+        },
+        {
+          "at": 24,
+          "action": "pop",
+          "sound": "soft-card",
+          "volume": 0.025
+        },
+        {
+          "at": 26,
+          "action": "pop",
+          "sound": "soft-card",
+          "volume": 0.025
+        },
+        {
+          "at": 28,
+          "action": "pop",
+          "sound": "soft-card",
+          "volume": 0.025
+        },
+        {
+          "at": 31,
+          "action": "pop",
+          "sound": "soft-card",
+          "volume": 0.025
+        },
+        {
+          "at": 33,
+          "action": "pop",
+          "sound": "soft-card",
+          "volume": 0.025
+        },
+        {
+          "at": 35,
+          "action": "pop",
+          "sound": "soft-card",
+          "volume": 0.025
+        },
+        {
+          "at": 37,
+          "action": "pop",
+          "sound": "soft-card",
+          "volume": 0.025
+        },
+        {
+          "at": 76,
+          "action": "swipe",
+          "sound": "gather",
+          "volume": 0.025
+        },
+        {
+          "at": 86,
+          "action": "merge",
+          "sound": "soft-land",
+          "volume": 0.025
+        }
+      ]
+    },
+    "collab-cursor-moves": {
+      "durationInFrames": 216,
+      "cues": [
+        {
+          "at": 0,
+          "action": "swipe",
+          "sound": "text-air",
+          "volume": 0.025
+        },
+        {
+          "at": 2,
+          "action": "pop",
+          "sound": "soft-card",
+          "volume": 0.025
+        },
+        {
+          "at": 7,
+          "action": "pop",
+          "sound": "soft-card",
+          "volume": 0.025
+        },
+        {
+          "at": 11,
+          "action": "pop",
+          "sound": "soft-card",
+          "volume": 0.025
+        },
+        {
+          "at": 16,
+          "action": "pop",
+          "sound": "soft-card",
+          "volume": 0.025
+        },
+        {
+          "at": 22,
+          "action": "pop",
+          "sound": "soft-card",
+          "volume": 0.025
+        },
+        {
+          "at": 48,
+          "action": "pop",
+          "sound": "text-tap",
+          "volume": 0.018
+        },
+        {
+          "at": 52,
+          "action": "pop",
+          "sound": "text-tap",
+          "volume": 0.018
+        },
+        {
+          "at": 55,
+          "action": "pop",
+          "sound": "text-tap",
+          "volume": 0.018
+        },
+        {
+          "at": 59,
+          "action": "pop",
+          "sound": "text-tap",
+          "volume": 0.018
+        },
+        {
+          "at": 62,
+          "action": "pop",
+          "sound": "text-tap",
+          "volume": 0.018
+        },
+        {
+          "at": 66,
+          "action": "pop",
+          "sound": "text-tap",
+          "volume": 0.018
+        },
+        {
+          "at": 70,
+          "action": "pop",
+          "sound": "text-tap",
+          "volume": 0.018
+        },
+        {
+          "at": 74,
+          "action": "pop",
+          "sound": "text-tap",
+          "volume": 0.018
+        },
+        {
+          "at": 77,
+          "action": "pop",
+          "sound": "text-tap",
+          "volume": 0.018
+        },
+        {
+          "at": 80,
+          "action": "pop",
+          "sound": "text-tap",
+          "volume": 0.018
+        },
+        {
+          "at": 83,
+          "action": "pop",
+          "sound": "text-tap",
+          "volume": 0.018
+        },
+        {
+          "at": 87,
+          "action": "pop",
+          "sound": "text-tap",
+          "volume": 0.018
+        },
+        {
+          "at": 90,
+          "action": "pop",
+          "sound": "text-tap",
+          "volume": 0.018
+        },
+        {
+          "at": 94,
+          "action": "pop",
+          "sound": "text-tap",
+          "volume": 0.018
+        },
+        {
+          "at": 98,
+          "action": "pop",
+          "sound": "text-tap",
+          "volume": 0.018
+        },
+        {
+          "at": 101,
+          "action": "pop",
+          "sound": "text-tap",
+          "volume": 0.018
+        },
+        {
+          "at": 104,
+          "action": "pop",
+          "sound": "text-tap",
+          "volume": 0.018
+        },
+        {
+          "at": 98,
+          "action": "swipe",
+          "sound": "card-slide",
+          "volume": 0.025
+        },
+        {
+          "at": 126,
+          "action": "merge",
+          "sound": "soft-land",
+          "volume": 0.025
+        }
+      ]
+    }
+  }
+}

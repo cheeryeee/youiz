@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "collection": "youiz-personal-image-materials",
+  "description": "个人作品图片原素材，独立于视频素材索引，按素材编号和中文标签检索。",
+  "updatedAt": "2026-12-11",
+  "materials": [
+    {
+      "id": "MAT-20261211-qq2005-first",
+      "title": "QQ2005 千禧年代界面 第一轮效果",
+      "aliases": [
+        "千禧年第一版",
+        "千禧年代第一轮",
+        "QQ2005第一版"
+      ],
+      "tags": [
+        "个人作品",
+        "千禧年代",
+        "QQ2005",
+        "Windows XP",
+        "代码界面",
+        "第一轮效果",
+        "用户附件"
+      ],
+      "kind": "image",
+      "status": "archived",
+      "archivedOn": "2026-12-11",
+      "source": {
+        "kind": "user-attachment",
+        "description": "用户在本次对话提供的第一轮效果原图，完整保留附件。",
+        "conversationContext": {
+          "relatedSessions": [
+            41,
+            34
+          ],
+          "linkage": "#41 的首条消息指向 #34；该关联用于寻找最终版，首图以本次用户附件为准。"
+        }
+      },
+      "usedIn": [
+        {
+          "projectId": "claude-tool-choice-2026-12-11",
+          "sceneId": "scene6",
+          "purpose": "第一轮与修改六轮后的界面对比"
+        }
+      ],
+      "relations": [
+        {
+          "type": "before",
+          "materialId": "MAT-20261207-qq2005-final"
+        }
+      ],
+      "notes": "保留真实第一版，不用最终版代替。",
+      "media": {
+        "path": "images/MAT-20261211-qq2005-first.png",
+        "filename": "MAT-20261211-qq2005-first.png",
+        "bytes": 1419090,
+        "sha256": "2b195c4b79900577f17bd1c78bce0a9fdbc7f2947696b83d607702ae6149e130",
+        "width": 1448,
+        "height": 1086,
+        "format": "png"
+      }
+    },
+    {
+      "id": "MAT-20261207-qq2005-final",
+      "title": "QQ2005 千禧年代界面 修改后的最终效果",
+      "aliases": [
+        "千禧年最终版",
+        "千禧年代六轮效果",
+        "QQ2005最终版",
+        "GPT对照效果"
+      ],
+      "tags": [
+        "个人作品",
+        "千禧年代",
+        "QQ2005",
+        "Windows XP",
+        "代码界面",
+        "最终效果",
+        "像素字体",
+        "真实图标",
+        "同图复用"
+      ],
+      "kind": "image",
+      "status": "archived",
+      "createdOn": "2026-12-07",
+      "archivedOn": "2026-12-11",
+      "source": {
+        "kind": "existing-project-screenshot",
+        "description": "找到原项目保存的 shot.png，完整保留原截图，已视觉核实。",
+        "conversationContext": {
+          "entrySession": 41,
+          "linkedSession": 34,
+          "linkage": "#41 的首条消息指向 #34；#34 的 qq2005-video/prepare.py 指向原 QQ2005 工程资产，原工程同时保存 qq2005.html 与 shot.png。"
+        },
+        "evidence": [
+          "截图与第一轮具有相同尺寸、聊天内容和拼图布局。",
+          "最终截图使用真实 QQ 头像和游戏图标，像素字体与桌面文字阴影与原 HTML 一致。"
+        ],
+        "revisionCount": {
+          "value": 6,
+          "basis": "user-statement",
+          "description": "六轮修改次数来自用户本次陈述，未从文件历史独立核验。"
+        }
+      },
+      "usedIn": [
+        {
+          "projectId": "claude-tool-choice-2026-12-11",
+          "sceneId": "scene6",
+          "purpose": "修改六轮后的界面效果"
+        },
+        {
+          "projectId": "claude-tool-choice-2026-12-11",
+          "sceneId": "scene9",
+          "purpose": "GPT对照效果，按用户要求与六轮效果使用同一原图"
+        }
+      ],
+      "relations": [
+        {
+          "type": "after",
+          "materialId": "MAT-20261211-qq2005-first"
+        }
+      ],
+      "notes": "scene6 与 scene9 复用此同一文件，不标为另一份独立 GPT 生成结果。",
+      "media": {
+        "path": "images/MAT-20261207-qq2005-final.png",
+        "filename": "MAT-20261207-qq2005-final.png",
+        "bytes": 873579,
+        "sha256": "74282665b9877f79581ff8298a961b3fe9b03fc08b884a0e25b3c9bf36f05c5b",
+        "width": 1448,
+        "height": 1086,
+        "format": "png"
+      }
+    }
+  ]
+}

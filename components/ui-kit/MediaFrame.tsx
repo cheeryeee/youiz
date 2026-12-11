@@ -1,6 +1,6 @@
 // 真实图片外框：保持原比例、弹性入场、灰边与金色生长描边。
 import React from 'react';
-import {Img, interpolate, spring, useCurrentFrame, useVideoConfig} from 'remotion';
+import {Img, OffthreadVideo, interpolate, spring, useCurrentFrame, useVideoConfig} from 'remotion';
 import {CHROME} from './chrome';
 import {CardSfx} from './CardSfx';
 
@@ -17,7 +17,9 @@ export const MediaFrame: React.FC<{
   maxWidth: number; maxHeight: number;
   active?: boolean; activeFrom?: number; animateFrom?: number;
   radius?: number; sound?: boolean;
-}> = ({src, sourceWidth, sourceHeight, maxWidth, maxHeight, active = false, activeFrom = 0, animateFrom = 0, radius = 20, sound = true}) => {
+  /** Source video is always muted beneath the narration. Trim uses composition frames. */
+  video?: boolean; trimBefore?: number;
+}> = ({src, sourceWidth, sourceHeight, maxWidth, maxHeight, active = false, activeFrom = 0, animateFrom = 0, radius = 20, sound = true, video = false, trimBefore = 0}) => {
   const frame = useCurrentFrame();
   const {fps, width: videoWidth} = useVideoConfig();
   const {width, height} = fitMedia(sourceWidth, sourceHeight, maxWidth, maxHeight);
@@ -27,7 +29,9 @@ export const MediaFrame: React.FC<{
   const r = Math.min(radius, width/2, height/2);
   return <div style={{position: 'relative', width, height, opacity: frame < animateFrom ? 0 : Math.min(1, p), transform: `translateY(${(1-p)*18}px) scale(${0.85+p*0.15})`}}>
     <CardSfx enabled={sound} cues={[{at: animateFrom, action: 'pop', sound: 'card-touch'}]}/>
-    <Img src={src} style={{width, height, borderRadius: r, display: 'block'}}/>
+    {video
+      ? <OffthreadVideo src={src} trimBefore={trimBefore} muted style={{width, height, borderRadius: r, display: 'block'}}/>
+      : <Img src={src} style={{width, height, borderRadius: r, display: 'block'}}/>}
     <svg width={width} height={height} style={{position: 'absolute', inset: 0, pointerEvents: 'none'}}>
       <rect x={stroke/2} y={stroke/2} width={width-stroke} height={height-stroke} rx={Math.max(0,r-stroke/2)} fill="none" stroke={CHROME.greyLine} strokeWidth={stroke}/>
       {active && <rect x={stroke/2} y={stroke/2} width={width-stroke} height={height-stroke} rx={Math.max(0,r-stroke/2)} fill="none" stroke={CHROME.gold} strokeWidth={stroke} pathLength={1} strokeDasharray="1" strokeDashoffset={1-draw}/>}

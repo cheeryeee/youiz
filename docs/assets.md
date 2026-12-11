@@ -10,6 +10,8 @@
 
 ## 下载额外素材
 
+个人制作素材另见 [library/materials](../library/materials/README.md)：已按 ID、标签与使用场景建索引，包含 QQ2005 对照原图和代码视频案例。
+
 组件预览和制作素材通过 GitHub Release 下载：
 
 ```bash
