@@ -1,0 +1,30 @@
+{
+  "file": "youiz-fracture-section-title.mp4",
+  "video": {
+    "codec": "h264",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "frames": 210
+  },
+  "audio": {
+    "codec": "aac"
+  },
+  "containerDurationSeconds": 7.061333,
+  "fullDecodePassed": true,
+  "typescriptPassed": true,
+  "inspectedFrames": [
+    150,
+    176,
+    209
+  ],
+  "visualChecks": {
+    "imageDimmed": true,
+    "titleCentered": true,
+    "titleFadesDuringScatter": true,
+    "titleAbsentAtEnd": true
+  },
+  "status": "approved-ready",
+  "packageTypecheckPassed": true,
+  "packagedFrame150MatchesApproved": true
+}

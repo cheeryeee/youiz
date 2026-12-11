@@ -25,6 +25,7 @@
 | 3a | 数据突然超出预期、某一天直接破顶 | “一月六号直接破顶了” | `AxisRescaleCard`（只改文字数字，MiSans 粗体） | — |
 | 3b | 提到数据变化、涨跌或多项指标更新 | “这是中国股票各个板块的情况” | `CraneRiseReveal`（youiz、真实数据、数字计数和条形增长） | 不限股票，按口播查数 |
 | 3c | 历史过程、衰败过程、进程发展或事件演变 | “这是一段关于曹操的时间线” | `ProcessLandscape`（每个节点旁一张圆角矩形图） | 按口播核实时间、事件、图源 |
+| 3d | 中段展开一个大点、进入子内容或转场 | “下面讲小白需要的AI工具” | `FractureSection`（压暗图片、居中动态标题、飞散时渐隐） | 替换主题标题和图片，保持原比例 |
 | 4 | 比数值大小、排名 | “比四个平台加起来还多” | `RankBars` | — |
 | 5 | 并列 3–5 个同类名词，说完就过 | “字幕、素材、动画、封面” | `GlassCard` 一排 | `ChromeCard` 特征行（带图标或英文名时） |
 | 6 | 一句要被读进去的结论、定义、金句 | “先完成一次具体的交付” | `StitchPlate` | `AccentTitle` 加 `BackdropTitle` |
@@ -113,3 +114,20 @@
 复制组件 assets/images 到当前项目 public/images；复制 library/fonts/misans 和 library/fonts/smiley-sans 到 public/fonts 对应子目录；用 scripts/prepare_card_sfx.py 准备 public/sfx。依赖 react、remotion（示例4.0.419）。原版授权文件、图片许可及史料来源随组件保留。默认示例研究与原文见组件 research/，图像裁切仅用于构图。
 
 预览：`docs/gallery/clips/ui-processlandscape.mp4`。四个节点为纳张济遗孀、张绣反叛、纳杜氏、纳尹氏；前三段男女关系加一次反叛后续，不能说成四次外遇；尹氏年份未载。首、中、末关键帧和完整解码已检查。
+
+
+## 碎片章节过渡 `UI-FractureSection`（2026-12-11 已确认）
+
+视频中段进入一个大点、准备展开其下小内容时使用，也可作转场；标题根据视频主题或当前口播内容替换。
+
+默认压暗图片，中央粗体 MiSans 标题分行上浮、去模糊并淡入；碎片散开时文字同步渐隐。保留原暗场、25块碎片聚合/飞散与运动模糊，图片保持原比例。
+
+导入 `components/projects/UI-FractureSection` 的 `FractureSection`。1920×1080 / 30fps，210帧 / 7秒。默认标题“三分钟搞懂\n小白需要的AI工具”；传 `title` 替换，用换行控制两行居中。`imageSrc` 接受 staticFile() 返回值或图片 URL，`imageAspect` 必须传原图宽/高，默认396/345；`imageDim` 默认0.58。宽图在380×230设计框内完整显示，不拉伸。标题优先两行短句，需留足阅读时间；长标题先改写或重新断行并检查关键帧。
+
+第86/93帧两行依次入场，第163–190帧随碎片消散渐隐，最后清空。保持默认动画节奏；外层 Sequence 控制口播触发点。`sound` 默认true，内置 sweep、soft-land、text-air，外部不要重复叠加。无口播演示只验证音轨完整，实际成片需校准音效低于人声。
+
+复制 assets/images 到项目 public/images，library/fonts/misans 与 library/fonts/smiley-sans 到 public/fonts 对应目录，执行 scripts/prepare_card_sfx.py 准备 public/sfx。依赖 react、remotion、@remotion/motion-blur（演示4.0.419）。保留 LICENSE-shotcraft 与 NOTICE-shotcraft.md。示例图片来自用户上传，来源及校验值见 image-source.json；后续按内容替换素材。
+
+用法：`<FractureSection title={'三分钟搞懂\n小白需要的AI工具'} imageSrc={staticFile('images/user-original.png')} imageAspect={396/345} />`。
+
+已确认预览：`docs/gallery/clips/ui-fracturesection.mp4`。已检查标题保持、飞散中的渐隐和结束清空，并通过完整解码。

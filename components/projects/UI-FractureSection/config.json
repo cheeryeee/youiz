@@ -1,0 +1,15 @@
+{
+  "id": "UI-FractureSection",
+  "name": "碎片章节过渡 · 压暗图片居中标题",
+  "component": "FractureSection",
+  "duration": 7,
+  "durationInFrames": 210,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "ready",
+  "approved": "2026-12-11",
+  "basedOn": "presets/shotcraft/cards/opening/fracture.md",
+  "useWhen": "视频中段进入一个大点、准备展开其下小内容时使用，也可作转场；标题根据视频主题或当前口播内容替换。",
+  "editPolicy": "默认压暗图片，中央粗体 MiSans 标题分行上浮、去模糊并淡入；碎片散开时文字同步渐隐。保留原暗场、25块碎片聚合/飞散与运动模糊，图片保持原比例。"
+}
