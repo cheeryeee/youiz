@@ -1,0 +1,15 @@
+{
+  "id": "UI-IconFieldColorize",
+  "name": "图标阵列点亮 · 合集主题引入",
+  "component": "IconFieldCard",
+  "duration": 7,
+  "durationInFrames": 210,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "ready",
+  "approved": "2026-12-11",
+  "basedOn": "presets/shotcraft/cards/opening/icon-field-colorize.md",
+  "useWhen": "工具合集开场、中段分类引入、平台生态/集成规模展示，以及结尾将多个工具或功能收束为一个主题时使用。",
+  "editPolicy": "不加 youiz 等作者品牌标识或水印；保留暖黑键帽图标阵列、灰阶铺满、四色横带波纹点亮、中央暗幕和两行标题入场。文字用粗体MiSans，前导白色、主题暖金色，按口播替换。"
+}
