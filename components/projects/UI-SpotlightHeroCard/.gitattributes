@@ -1,0 +1,3 @@
+assets/images/tools/*.svg -text -diff
+assets/sfx/*.wav binary
+sfx-actions.json -text

@@ -78,7 +78,7 @@
 | 已改 | [letterspace-materialize](cards/opening/letterspace-materialize.md) | 大字距字标全字符并行连续描画结晶——所有字母同帧起笔、笔画像手写一样连续生长、同帧齐收成词；氛围底景上的品牌字标显影 | 1 |
 | 已改 | [magician-card-flourish](cards/opening/magician-card-flourish.md) | 午夜蓝暗场上蓝色星芒闪现 0.3s（X 形针状光束旋转 90°+中心辉光放射小光芒），卡片从闪光点弹射而出——极速自旋弧 | 1 |
 | 已改 | [orbit-ring-title-open](cards/opening/orbit-ring-title-open.md) | 石墨暗场上八张 16:9 暗色内容卡按 45° 均布在 720×380 椭圆上匀速公转（卡身永不倾斜，纵深只由 sin  | 1 |
-| 待改 | [spotlight-hero-card](cards/opening/spotlight-hero-card.md) | 关灯的剧场里一束钨丝聚光（带体积光柱）扫过页面锁定一张卡，斜侧推进后卡片弹起悬浮、香槟色光束沿轮廓两圈、连同 3D 注记 | 1 |
+| 已改 | [spotlight-hero-card](cards/opening/spotlight-hero-card.md) | 纯白候选页突出一个对象：侧向推进、主卡悬浮、金色两圈扫描后贴回，配七动作同步音效 | 1 |
 | 待改 | [stroke-segment-build](cards/opening/stroke-segment-build.md) | 断笔成字——标题拆成十几段互不相连的笔画乱序逐段点亮，前 70% 不可读，末段落位瞬间语义"啪"地成立 | 1 |
 | 待改 | [text-as-mask](cards/opening/text-as-mask.md) | 文字视频遮罩——瓷白舞台上切出超粗大标题字，字内部透出缓慢平移的暗色实时产品面板，结尾吸一口气后字形指数冲入放大 46  | 1 |
 

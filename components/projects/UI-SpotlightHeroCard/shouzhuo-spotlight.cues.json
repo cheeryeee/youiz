@@ -1,0 +1,107 @@
+{
+  "duration_sec": 7.6,
+  "sample_rate": 48000,
+  "peak_dbfs_before_limiter": -20.857,
+  "mix_gain_db": 0.0,
+  "engine_summary": {
+    "total_cues": 7,
+    "counts": {
+      "click": 2,
+      "type": 0,
+      "select": 1,
+      "whoosh": 4
+    },
+    "ratios": {
+      "click": 0.2857,
+      "type": 0.0,
+      "select": 0.1429,
+      "whoosh": 0.5714
+    },
+    "max_consecutive_select_primary": 1
+  },
+  "warnings": [],
+  "cues": [
+    {
+      "action": "select",
+      "at_sec": 2.7333333333333334,
+      "label": "f82 聚光锁定 Claude；唯一高频确认",
+      "model_peak_sec": 2.733333,
+      "engine": "select",
+      "variant": "select",
+      "status": "rendered",
+      "start_sec": 2.602833,
+      "duration_sec": 0.175604,
+      "gain_db": -20.5
+    },
+    {
+      "action": "whoosh",
+      "at_sec": 2.933333333333333,
+      "label": "f88–106 相机斜侧推进",
+      "model_peak_sec": 3.096181,
+      "engine": "whoosh",
+      "variant": "mid",
+      "status": "rendered",
+      "start_sec": 2.933333,
+      "duration_sec": 0.685,
+      "gain_db": -20.0
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 3.466666666666667,
+      "label": "f104 卡片脱离页面、升起",
+      "engine": "click",
+      "variant": "soft",
+      "status": "rendered",
+      "start_sec": 3.466667,
+      "duration_sec": 0.069187,
+      "gain_db": -23.0
+    },
+    {
+      "action": "whoosh",
+      "at_sec": 3.8666666666666667,
+      "label": "f116–130 第一圈轮廓流光",
+      "model_peak_sec": 3.932093,
+      "engine": "whoosh",
+      "variant": "short",
+      "status": "rendered",
+      "start_sec": 3.866667,
+      "duration_sec": 0.531667,
+      "gain_db": -27.0
+    },
+    {
+      "action": "whoosh",
+      "at_sec": 4.533333333333333,
+      "label": "f136–156 第二圈流光，比第一圈更轻",
+      "model_peak_sec": 4.734868,
+      "engine": "whoosh",
+      "variant": "short",
+      "status": "rendered",
+      "start_sec": 4.533333,
+      "duration_sec": 0.731667,
+      "gain_db": -31.0
+    },
+    {
+      "action": "whoosh",
+      "at_sec": 5.733333333333333,
+      "label": "f172–190 卡片缓缓回落；相机保持锁定",
+      "model_peak_sec": 5.93756,
+      "engine": "whoosh",
+      "variant": "mid",
+      "status": "rendered",
+      "start_sec": 5.733333,
+      "duration_sec": 0.685,
+      "gain_db": -27.0
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 6.333333333333333,
+      "label": "f190 接触页面并落定",
+      "engine": "click",
+      "variant": "soft",
+      "status": "rendered",
+      "start_sec": 6.333333,
+      "duration_sec": 0.069187,
+      "gain_db": -20.5
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "repository": "https://github.com/Shouzhuo03/Shouzhuo-SFX-skill",
+  "commit": "ef093457066554da4afbbdcc1d3f03b925de54ac",
+  "license": "MIT",
+  "method": "Shouzhuo SFX procedural synthesis; not a field recording",
+  "scriptHashes": {
+    "scripts/synth/mouse_click_sfx_synth.py": "4bb138edb245dd5d1f93ff41f13aceb9b6917364bd4600ad8ef869b8e09970e5",
+    "scripts/synth/select_sfx_synth.py": "c2d508a7c88e525e62b7f8d486f11b43ae67155c6dd7f9e945984288534a4290",
+    "scripts/synth/typing_sfx_synth.py": "0995457ef291c71e94101bec2beec55e37e888f1794c1e2936d1a06bd9c79de3",
+    "scripts/synth/whoosh_sfx_synth.py": "c67129e1bc051b949581bcbbe29139e905454ce17925e8c7db470461896ea5d7",
+    "scripts/render_sfx.py": "ff758e5e53c33768aa40f11083fbb27800395219f8f8dc950f66bf0a215d3cbe",
+    "SKILL.md": "d071c94c358f98bd852377f5e2d508ddc3f12887af1271f88abb04c855911a52",
+    "LICENSE": "41f769b5582449a34f716d16f9d7bdf341dfce49d590e6a9e15ddcee6f34e35e"
+  },
+  "actionsSha256": "5e18784bbcbd0cc5bb3750b82e648028d2b8f56e88d7a54760ad763e2bd6d009",
+  "wavSha256": "992cb9e478b42a83ebd458301a964c5d9572f91308649a361728ef5aa306a607",
+  "cueSheet": "public/sfx/shouzhuo-spotlight.cues.json",
+  "nativeAudioPresent": false,
+  "replacedAudio": "Only assistant-generated four-effect track from the previous preview",
+  "narrationPresent": false
+}

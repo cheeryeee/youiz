@@ -1395,6 +1395,48 @@
       ],
       "components": [
         {
+          "id": "UI-SpotlightHeroCard",
+          "name": "聚光主角卡 · 纯白悬浮重点",
+          "component": "SpotlightHeroCard",
+          "duration": 7.6,
+          "durationInFrames": 228,
+          "actionDurationInFrames": 180,
+          "fps": 30,
+          "width": 1920,
+          "height": 1080,
+          "status": "ready",
+          "approved": "2026-12-12",
+          "basedOn": "presets/shotcraft/cards/opening/spotlight-hero-card.md",
+          "useWhen": "从多个工具、产品、候选、功能、案例或人物中引出一个重点对象；口播说到“这么多AI工具，我们先看Claude”“重点看这一个”等句子时，从总览进入单个对象的介绍。",
+          "editPolicy": "保留总览、焦点锁定、斜侧推进、主卡抬升悬浮、两圈轮廓流光及贴回原位；相机推进后锁定，图文和注记按口播替换，所需真实素材在线查找。默认九卡，中心第五张为主角；不添加作者logo。",
+          "colorPolicy": "用户确认纯白背景为正式默认：舞台与页面均为#ffffff，关闭全屏暖色光、染色、体积光和颗粒，以邻卡透明度区分焦点；保留卡片材质、阴影和金色轮廓流光。该卡不自动套用FlowBg或橙色全屏背景。",
+          "background": "#ffffff",
+          "sound": {
+            "requiredInProduction": true,
+            "builtIn": true,
+            "source": "skills/shouzhuo-sfx/SKILL.md",
+            "ownership": "Approved preview and component include one Shouzhuo effects track. Seven main-action cues; no duplicate CardSfx. Narration mix not evaluated."
+          },
+          "source": "components/projects/UI-SpotlightHeroCard/index.tsx",
+          "config": "components/projects/UI-SpotlightHeroCard/config.json",
+          "video": "docs/gallery/clips/ui-spotlightherocard.mp4",
+          "poster": "docs/gallery/clips/ui-spotlightherocard.jpg",
+          "external": false,
+          "frames": 228,
+          "sc": "focus",
+          "layer": "content",
+          "tags": [
+            "单一主角",
+            "工具介绍",
+            "重点对象",
+            "总览到细节",
+            "纯白背景",
+            "悬浮",
+            "双流光",
+            "真实素材"
+          ]
+        },
+        {
           "id": "UI-OrbitRingTitleOpen",
           "name": "环形因素总览 · 主题环绕卡",
           "component": "OrbitRingTitleOpen",

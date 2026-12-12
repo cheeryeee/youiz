@@ -1,0 +1,102 @@
+{
+  "duration_sec": 7.6,
+  "seed": 16082,
+  "profile": {
+    "whoosh": {
+      "tone": 43,
+      "weight": 34,
+      "short_punch": 24,
+      "mid_depth": 35,
+      "mid_stereo": 42
+    },
+    "click": {
+      "crisp": 34,
+      "hardness": 28,
+      "soft_muffle": 62
+    },
+    "select": {
+      "tone": 48,
+      "body": 42,
+      "select_snap": 40,
+      "select_tight": 65
+    }
+  },
+  "actions": [
+    {
+      "action": "select",
+      "peak_at_sec": 2.7333333333333334,
+      "gain_db": -20.5,
+      "label": "f82 聚光锁定 Claude；唯一高频确认"
+    },
+    {
+      "action": "whoosh",
+      "at_sec": 2.933333333333333,
+      "duration_sec": 0.6,
+      "easing": "cubic-bezier(0.35,0,0.2,1)",
+      "pan_from": -0.08,
+      "pan_to": 0.08,
+      "gain_db": -20,
+      "label": "f88–106 相机斜侧推进"
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 3.466666666666667,
+      "pan": 0.25,
+      "gain_db": -23,
+      "label": "f104 卡片脱离页面、升起"
+    },
+    {
+      "action": "whoosh",
+      "variant": "short",
+      "at_sec": 3.8666666666666667,
+      "duration_sec": 0.4666666666666667,
+      "easing": "linear",
+      "pan_from": -0.15,
+      "pan_to": 0.15,
+      "profile": {
+        "tone": 58,
+        "weight": 22,
+        "short_punch": 10
+      },
+      "gain_db": -27,
+      "label": "f116–130 第一圈轮廓流光"
+    },
+    {
+      "action": "whoosh",
+      "variant": "short",
+      "at_sec": 4.533333333333333,
+      "duration_sec": 0.6666666666666666,
+      "easing": "cubic-bezier(0.4,0,0.2,1)",
+      "pan_from": -0.12,
+      "pan_to": 0.12,
+      "profile": {
+        "tone": 58,
+        "weight": 18,
+        "short_punch": 8
+      },
+      "gain_db": -31,
+      "label": "f136–156 第二圈流光，比第一圈更轻"
+    },
+    {
+      "action": "whoosh",
+      "at_sec": 5.733333333333333,
+      "duration_sec": 0.6,
+      "easing": "cubic-bezier(0.4,0,0.3,1.05)",
+      "pan_from": 0.08,
+      "pan_to": 0,
+      "gain_db": -27,
+      "label": "f172–190 卡片缓缓回落；相机保持锁定"
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 6.333333333333333,
+      "pan": 0.2,
+      "profile": {
+        "hardness": 32,
+        "soft_muffle": 50
+      },
+      "gain_db": -20.5,
+      "label": "f190 接触页面并落定"
+    }
+  ]
+}

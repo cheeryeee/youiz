@@ -36,3 +36,8 @@
 ## Shouzhuo SFX Skill
 
 `skills/shouzhuo-sfx/` 原样收录 [Shouzhuo03/Shouzhuo-SFX-skill](https://github.com/Shouzhuo03/Shouzhuo-SFX-skill) 的 `shouzhuo-sfx/`，固定提交 `ef093457066554da4afbbdcc1d3f03b925de54ac`。MIT许可与版权完整保存在 [LICENSE](skills/shouzhuo-sfx/LICENSE)，逐文件来源与SHA256见 [UPSTREAM.json](skills/shouzhuo-sfx/UPSTREAM.json)。四引擎为零第三方Python依赖的程序合成，非录音素材；未收录上游下载演示WAV。本库集成规范单独记录，不修改上游Skill文件。
+
+
+## 单一主角聚焦卡
+
+`components/projects/UI-SpotlightHeroCard/` 改编自 video-shotcraft 的 spotlight-hero-card，适用 Apache-2.0；固定来源和修改说明见该目录的 `NOTICE-shotcraft.md`，许可证全文见 `LICENSE-shotcraft`。第三方工具品牌图标的来源与校验记录见该目录的 `image-sources.json`，代码许可不授予品牌素材权利。预览中的同步音效由 MIT 许可的 [Shouzhuo SFX](skills/shouzhuo-sfx/SKILL.md) 程序合成。

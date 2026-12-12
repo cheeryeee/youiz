@@ -1,0 +1,21 @@
+{
+  "url": "https://claude.com/product/overview",
+  "checkedAt": "2026-12-12T03:15:25.030993+00:00",
+  "matches": [
+    {
+      "query": "reasoning, coding, and writing",
+      "found": true,
+      "excerpt": "to Claude’s latest models for reasoning, coding, and writing. Scheduled tasks — Set up work Claude runs again on a schedule you choose. Voice — Talk to Claude instead of typing. Finished, editable work — Get editable, polished files, ready for your review. Artifacts — Shareable, on-brand designs, sl"
+    },
+    {
+      "query": "What kind of files can Claude read",
+      "found": true,
+      "excerpt": "you want to use is available. What kind of files can Claude read, create, edit, and analyze? Claude can understand the following file types: Documents and text: Word documents (.docx, .doc), PDF files (.pdf), Plain text (.txt), Markdown (.md), HTML (.html), JSON (.json), CSV (.csv), TSV (.tsv) Spreadshe"
+    },
+    {
+      "query": "Claude can understand the following file types",
+      "found": true,
+      "excerpt": "d, create, edit, and analyze? Claude can understand the following file types: Documents and text: Word documents (.docx, .doc), PDF files (.pdf), Plain text (.txt), Markdown (.md), HTML (.html), JSON (.json), CSV (.csv), TSV (.tsv) Spreadsheets: Excel files (.xlsx, .xls, .xlsm) Presentations: PowerPoint files (.ppt"
+    }
+  ]
+}

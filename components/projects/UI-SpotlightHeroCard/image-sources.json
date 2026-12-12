@@ -1,0 +1,83 @@
+[
+  {
+    "id": "canva",
+    "pageUrl": "https://www.canva.com/",
+    "imageUrl": "https://raw.githubusercontent.com/devicons/devicon/master/icons/canva/canva-original.svg",
+    "image": "canva.svg",
+    "sha256": "56cd98419761b907cc959d3dae1c5dc74bbb47ec66071ae2ea4aeede0df3d916",
+    "bytes": 3558,
+    "retrievedAt": "2026-12-12T03:15:23.980274+00:00"
+  },
+  {
+    "id": "chatgpt",
+    "pageUrl": "https://chatgpt.com/",
+    "imageUrl": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/openai.svg",
+    "image": "chatgpt.svg",
+    "sha256": "a595df6b423920c67a7f8f73c063e4bfb72d415948097b6cac063a2366bb5186",
+    "bytes": 1687,
+    "retrievedAt": "2026-12-12T03:14:10.206830+00:00"
+  },
+  {
+    "id": "claude",
+    "pageUrl": "https://claude.com/product/overview",
+    "imageUrl": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/claude-color.svg",
+    "image": "claude.svg",
+    "sha256": "a3101f3047a119aa11825ad9369510f0c472428c8c52d420e31bc62db44a8364",
+    "bytes": 1696,
+    "retrievedAt": "2026-12-12T03:14:10.283243+00:00"
+  },
+  {
+    "id": "cursor",
+    "pageUrl": "https://cursor.com/",
+    "imageUrl": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/cursor.svg",
+    "image": "cursor.svg",
+    "sha256": "0cb51bddf264ae108926fd554c063ef40fc1aac3c5c921ddb39ad184e4e5d0ef",
+    "bytes": 547,
+    "retrievedAt": "2026-12-12T03:14:10.867917+00:00"
+  },
+  {
+    "id": "deepseek",
+    "pageUrl": "https://www.deepseek.com/",
+    "imageUrl": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/deepseek-color.svg",
+    "image": "deepseek.svg",
+    "sha256": "deba5f98a5c1796e20fcac3149bcd7eb8a32f0bdd04d048819400b1f28bd1439",
+    "bytes": 2164,
+    "retrievedAt": "2026-12-12T03:14:10.257208+00:00"
+  },
+  {
+    "id": "gemini",
+    "pageUrl": "https://gemini.google.com/",
+    "imageUrl": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/gemini-color.svg",
+    "image": "gemini.svg",
+    "sha256": "8ab0a9bafec11f7e69bcb9fc4ffd8f1bc927d1ddcbbb6ff36dee5ae8b5a9d602",
+    "bytes": 2836,
+    "retrievedAt": "2026-12-12T03:14:10.262952+00:00"
+  },
+  {
+    "id": "midjourney",
+    "pageUrl": "https://www.midjourney.com/",
+    "imageUrl": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/midjourney.svg",
+    "image": "midjourney.svg",
+    "sha256": "e09640ccbf6f643b4624e540f198cd704a6bf3d75dc43b0938628caf4e98c30b",
+    "bytes": 4012,
+    "retrievedAt": "2026-12-12T03:14:10.251980+00:00"
+  },
+  {
+    "id": "notebooklm",
+    "pageUrl": "https://notebooklm.google/",
+    "imageUrl": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/notebooklm.svg",
+    "image": "notebooklm.svg",
+    "sha256": "971c294f2ea030da8d322d30cb9ced3440939e4108457c789b710857a55debca",
+    "bytes": 662,
+    "retrievedAt": "2026-12-12T03:14:10.238054+00:00"
+  },
+  {
+    "id": "perplexity",
+    "pageUrl": "https://www.perplexity.ai/",
+    "imageUrl": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/perplexity-color.svg",
+    "image": "perplexity.svg",
+    "sha256": "8353f3ab20822f1a933224b0ea32cc39f0c32d5740f4af8c254b0f418e0a3a70",
+    "bytes": 603,
+    "retrievedAt": "2026-12-12T03:14:10.791820+00:00"
+  }
+]

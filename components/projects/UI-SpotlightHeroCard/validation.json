@@ -1,0 +1,63 @@
+{
+  "checkedAt": "2026-12-12T03:49:10.090Z",
+  "theme": "white",
+  "file": "docs/gallery/clips/ui-spotlightherocard.mp4",
+  "sha256": "5cf56783c8472e84286dddba70d435938605142f58acc121094afad0bc9f28af",
+  "bytes": 2597029,
+  "video": {
+    "codec": "h264",
+    "width": 1920,
+    "height": 1080,
+    "fps": "30/1",
+    "frames": 228,
+    "durationSeconds": 7.6
+  },
+  "audio": {
+    "codec": "aac",
+    "channels": 2,
+    "sampleRate": 48000,
+    "unchangedAacPackets": true,
+    "sha256": "f8ddc0449bdfa47130053c945b75a3c3a0566319a02e821e15441edc147691c5"
+  },
+  "backgroundSamples": [
+    {
+      "frame": 16,
+      "region": {
+        "x": 32,
+        "y": 500,
+        "width": 16,
+        "height": 16
+      },
+      "minRgb": 255,
+      "maxRgb": 255
+    },
+    {
+      "frame": 82,
+      "region": {
+        "x": 32,
+        "y": 500,
+        "width": 16,
+        "height": 16
+      },
+      "minRgb": 255,
+      "maxRgb": 255
+    }
+  ],
+  "checks": {
+    "typecheck": true,
+    "completeDecode": true,
+    "solidStage": true,
+    "unchangedSfx": true,
+    "libraryDefaultPixelIdentity": "5/5 exact RGB match with original native stills",
+    "noIntroPixelIdentity": "2/2 exact RGB match at 48-frame offset",
+    "libraryTypecheck": true,
+    "packagedAssetsPrepared": true,
+    "catalogConfigAndPaths": true,
+    "textEncoding": true
+  },
+  "libraryStatus": "User approved pure white; registered ready",
+  "id": "UI-SpotlightHeroCard",
+  "approved": "2026-12-12",
+  "assetSha256": "9/9 verified at packaging",
+  "narrationMix": "Not evaluated; no narration supplied"
+}

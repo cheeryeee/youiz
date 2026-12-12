@@ -349,3 +349,12 @@ import {CircleIrisTransition} from '../../../components/ui-kit/CircleIrisTransit
 导入 `components/projects/UI-OrbitRingTitleOpen` 的 `OrbitRingTitleOpen`。默认1920×1080、30fps、240帧，纳斯达克示例资料截至2026-12-09；之后制作重新核实数据，不把六个观察维度写成已证实导致某日涨跌的原因。用外层 `Sequence from={triggerFrame}` 对齐实际口播，主题、图文、数量、配色及内部时间参数见[组件说明](../../../components/projects/UI-OrbitRingTitleOpen/README.md)。
 
 预览：`docs/gallery/clips/ui-orbitringtitleopen.mp4`，封面同名jpg。批准的是已展示的视觉版本；实际成片按全局声音规范处理，本预览不作为人声混音验收。
+
+
+## 单一主角聚焦卡 `UI-SpotlightHeroCard`（2026-12-12 已确认）
+
+从多个工具、产品、候选项、功能、案例或人物中突出一个对象，例如“这么多 AI 工具，我们先看 Claude”。图片、品牌图标按当前口播在线查找并保存来源，文字随内容替换，不添加作者 logo。
+
+默认纯白 #ffffff，外层舞台和页面平面均为纯白；无全屏暖光、颗粒、体积光柱或染色，焦点由邻卡透明度引导。保留主卡材质、阴影、侧向推进、弹起悬浮、金色两圈轮廓扫描及贴回收尾，不套用通用 FlowBg 或橙色背景。
+
+默认 1920×1080、30fps、228 帧（前导48帧＋动作180帧，7.6秒）。`showIntro={false}` 为180帧；用外层 `Sequence from={triggerFrame}` 对齐实际口播。默认开启 Shouzhuo 七动作同步音效，不重复叠加 CardSfx；无口播示例未验证对白混音。参数、素材路径及复用方式见[组件说明](../../../components/projects/UI-SpotlightHeroCard/README.md)。
