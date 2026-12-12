@@ -1,0 +1,21 @@
+{
+  "skill": "skills/shouzhuo-sfx/SKILL.md",
+  "engine": "Shouzhuo SFX procedural whoosh",
+  "durationFrames": 228,
+  "fps": 30,
+  "visualMotion": "S = 0.965*(46/0.965) ** t**1.8; t=clamp((frame-55)/24)",
+  "velocitySampling": "25 samples at integer frames 55..79; analytical dS/dt; endpoint 79 zero because transform locks; peak sample f78",
+  "sourceSha256": {
+    "scripts\\render_sfx.py": "ff758e5e53c33768aa40f11083fbb27800395219f8f8dc950f66bf0a215d3cbe",
+    "scripts\\synth\\mouse_click_sfx_synth.py": "4bb138edb245dd5d1f93ff41f13aceb9b6917364bd4600ad8ef869b8e09970e5",
+    "scripts\\synth\\select_sfx_synth.py": "c2d508a7c88e525e62b7f8d486f11b43ae67155c6dd7f9e945984288534a4290",
+    "scripts\\synth\\typing_sfx_synth.py": "0995457ef291c71e94101bec2beec55e37e888f1794c1e2936d1a06bd9c79de3",
+    "scripts\\synth\\whoosh_sfx_synth.py": "c67129e1bc051b949581bcbbe29139e905454ce17925e8c7db470461896ea5d7"
+  },
+  "ownership": "New single transition only; destination seven-action SFX remains in original MP4; no title entry cue",
+  "files": {
+    "transition-actions.json": "cf5c1740c511e862eb6464b9d0c86c351a8d5ffa73dacb4bdde8cfbea236dff2",
+    "transition.cues.json": "1b9ac5e56109de4198f36cf5f4e8a9009ffc6a68c0c39ac491b21599ec9f3bf1",
+    "transition.wav": "c6ceba56a35200b4d164cb1befa0bd86e5160a66ad5c014ec690fddb79359ef2"
+  }
+}

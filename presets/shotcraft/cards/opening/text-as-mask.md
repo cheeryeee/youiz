@@ -7,18 +7,17 @@ name: text-as-mask
 标签: typography
 ---
 
-<!-- youiz 改写区：改完把 状态 改成 已改 / 不用 -->
 ## 我的版本
 
 | 项 | 内容 |
 | --- | --- |
-| 状态 | 待改 |
-| 我的名字 | |
-| 什么时候用（口播说到什么） | |
-| 不要用的情况 | |
-| 背景 | 浅色 FlowBg（不用黑底） |
-| 主色 | 橙 #F07A1A |
-| 我的改动 | |
+| 状态 | 已改 |
+| 我的名字 | 主题字穿入 · UI-TextMaskTransition |
+| 什么时候用 | 切换大主题、进入小节或步骤、句末换镜、口播接实操、观点接案例、切换时间或对象、开场入题或进入总结。 |
+| 背景 | 外层共享 FlowBg 0.65，下一幕保持自身背景 |
+| 我的改动 | 根据口播和停顿选择短主题字。笔画内先透出下一幕，第55至79帧放大至全屏；下一幕连续播放，不加作者logo。只新增一次同步穿入声。 |
+
+[已确认演示](../../../../docs/gallery/clips/ui-textmasktransition.mp4) · [调用说明](../../../../components/projects/UI-TextMaskTransition/README.md)
 
 上游预览：
 - [text-as-mask](https://github.com/vincentwei1021/video-shotcraft/releases/download/gallery-media/text-as-mask.mp4)

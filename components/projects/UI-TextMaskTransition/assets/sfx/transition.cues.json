@@ -1,0 +1,37 @@
+{
+  "duration_sec": 7.6,
+  "sample_rate": 48000,
+  "peak_dbfs_before_limiter": -23.906,
+  "mix_gain_db": 0.0,
+  "engine_summary": {
+    "total_cues": 1,
+    "counts": {
+      "click": 0,
+      "type": 0,
+      "select": 0,
+      "whoosh": 1
+    },
+    "ratios": {
+      "click": 0.0,
+      "type": 0.0,
+      "select": 0.0,
+      "whoosh": 1.0
+    },
+    "max_consecutive_select_primary": 0
+  },
+  "warnings": [],
+  "cues": [
+    {
+      "action": "whoosh",
+      "at_sec": 1.8333333333333333,
+      "label": "f55-79 topic text zoom; exponential scale velocity peaks f78; single new transition cue only",
+      "model_peak_sec": 2.599972,
+      "engine": "whoosh",
+      "variant": "mid",
+      "status": "rendered",
+      "start_sec": 1.833333,
+      "duration_sec": 0.885,
+      "gain_db": -23.0
+    }
+  ]
+}

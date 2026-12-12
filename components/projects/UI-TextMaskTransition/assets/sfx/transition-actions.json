@@ -1,0 +1,52 @@
+{
+  "duration_sec": 7.6,
+  "seed": 18078,
+  "profile": {
+    "whoosh": {
+      "tone": 39,
+      "weight": 28,
+      "mid_depth": 31,
+      "mid_stereo": 24,
+      "short_punch": 10
+    }
+  },
+  "actions": [
+    {
+      "action": "whoosh",
+      "variant": "mid",
+      "at_sec": 1.8333333333333333,
+      "duration_sec": 0.8,
+      "velocity_curve": [
+        0.0,
+        0.0022996,
+        0.00413173,
+        0.0059923,
+        0.00802615,
+        0.01035164,
+        0.01309406,
+        0.01640178,
+        0.02046041,
+        0.02550905,
+        0.03186135,
+        0.03993391,
+        0.05028529,
+        0.06367062,
+        0.08111828,
+        0.10403868,
+        0.13437945,
+        0.17484828,
+        0.22923507,
+        0.30288035,
+        0.40336097,
+        0.54150014,
+        0.73286483,
+        1.0,
+        0.0
+      ],
+      "gain_db": -23,
+      "pan_from": 0,
+      "pan_to": 0,
+      "label": "f55-79 topic text zoom; exponential scale velocity peaks f78; single new transition cue only"
+    }
+  ]
+}

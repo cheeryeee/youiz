@@ -528,3 +528,9 @@ import {CircleIrisTransition, CIRCLE_IRIS_TRANSITION_DURATION} from '../../compo
 单次默认1920×1080、30fps、180帧（6秒）。12–72帧跨字点亮，86/93/99帧补关键段，105–113帧完整揭晓，114帧后副题出现，末尾保留阅读停留；外层 `Sequence from={triggerFrame}` 对齐口播。轻推1.8%于150帧停止。三种示例合并18秒仅供选型，实际使用按口播选其中一种。
 
 导入 `components/projects/UI-StrokeSegmentBuild` 的 `StrokeSegmentBuild`，使用前执行目录内 `prepare-assets.py --public-dir <工程>/public`。内置Shouzhuo同步音效：每段7次轻点击与1次揭晓确认，不重复叠加CardSfx；`withSfx={false}` 可交由统一混音。无口播预览未校准对白混音，改动作时序后重新配声。可复用props、字形和许可见[组件说明](../../components/projects/UI-StrokeSegmentBuild/README.md)。预览：`docs/gallery/clips/ui-strokesegmentbuild.mp4`。
+
+## 主题字穿入 · 文字视频遮罩 `UI-TextMaskTransition`（2026-12-12 已确认）
+
+切换大主题、进入小节或步骤、句末换镜、口播接实操、观点接案例、切换时间或对象、开场入题或进入总结。按口播的语义和停顿选位置，整条视频都能用，不必每个停顿都加。主题字取自前一句关键词或下一节主题，如“AI工具”“实操”“第一步”。涉及真实图片、视频或数据时，结合口播在线查找并核实来源。
+
+外层用库内 FlowBg（0.65），字里直接播放下一幕；55–79 帧加速放大到全屏，下一幕从第 0 帧连续播放，不能重启。示例接第 16 张纯白 Claude 聚光卡，共 7.6 秒。保留原声，穿入只加一次 Shouzhuo 转场声，无作者 logo。调用及换字见 components/projects/UI-TextMaskTransition/README.md。

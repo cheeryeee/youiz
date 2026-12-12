@@ -1,0 +1,25 @@
+{
+  "id": "UI-TextMaskTransition",
+  "name": "主题字穿入 · 文字视频遮罩",
+  "component": "TextMaskTransition",
+  "duration": 7.6,
+  "durationInFrames": 228,
+  "demoDurationInFrames": 228,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "ready",
+  "approved": "2026-12-12",
+  "basedOn": "presets/shotcraft/cards/opening/text-as-mask.md",
+  "useWhen": "切换大主题、进入小节或步骤、句末换镜、口播接实操、观点接案例、切换时间或对象、开场入题或进入总结。",
+  "background": {
+    "component": "../../ui-kit/FlowBg",
+    "opacity": 0.65
+  },
+  "editPolicy": "根据口播和停顿选择短主题字。笔画内先透出下一幕，第55至79帧放大至全屏；下一幕连续播放，不加作者logo。",
+  "sound": {
+    "builtIn": true,
+    "source": "skills/shouzhuo-sfx/SKILL.md",
+    "ownership": "只新增一次穿入声，下一幕保留原声，避免重复配音。"
+  }
+}

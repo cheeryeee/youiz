@@ -1,0 +1,27 @@
+{
+  "output": "docs/gallery/clips/ui-textmasktransition.mp4",
+  "sha256": "0d9cbca89e2034155bccc26ff2e8ae0140fb17bd2ae9a2a09a7f9ab403b4cb06",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "frames": 228,
+  "durationSec": 7.6,
+  "fullDecode": "passed",
+  "typecheck": "passed",
+  "audio": {
+    "channels": 2,
+    "peakDbfs": -19.744680404663086,
+    "zeroLagCorrelationToOriginalPlusNewTransition": 0.9999776063264987,
+    "originalDestinationTrack": "preserved in mix from global frame 0",
+    "newCues": 1,
+    "warnings": []
+  },
+  "destinationFrameMeanRgbErrors": {
+    "79": 0.27309831976890564,
+    "90": 0.40156829357147217,
+    "122": 0.761834979057312,
+    "150": 0.7725540399551392,
+    "227": 0.788101077079773
+  },
+  "libraryStatus": "approved"
+}

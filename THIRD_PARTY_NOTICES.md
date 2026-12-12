@@ -45,3 +45,7 @@
 ## 断笔成字揭晓卡
 
 `components/projects/UI-StrokeSegmentBuild/` 改编自 video-shotcraft 的 stroke-segment-build 动作，Apache-2.0许可全文和改动说明随组件保留。拉丁字母和数字几何为新绘制；“行动”字形中心线来自固定版本的 [chanind/hanzi-writer-data](https://github.com/chanind/hanzi-writer-data)，原始数据及Arphic Public License完整保存在该目录`sources/`。组件代码许可不替代字形或MiSans字体的各自许可。动作音效由MIT许可的Shouzhuo SFX程序合成，源版本、时间表及SHA256随组件保留。
+
+## UI-TextMaskTransition
+
+Motion adapted from video-shotcraft text-as-mask, pinned by presets/shotcraft/reference-sources.json at 9d412d27146fea348d7c94b85bad686a082e8022 (Apache-2.0). New Chinese title artwork, FlowBg overlay, continuous destination and Shouzhuo SFX (MIT). See LICENSE-shotcraft and LICENSE-shouzhuo. Font: library/fonts/misans/MiSans-License.txt. Destination: UI-SpotlightHeroCard.
