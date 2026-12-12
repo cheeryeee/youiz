@@ -32,3 +32,7 @@
 - `components/ui-kit/OptionSelectCard.tsx` 改编自 [video-shotcraft c05d484 的 ChipGridSingleSelectBlackout](https://github.com/vincentwei1021/video-shotcraft/blob/c05d484/demos/interaction/chip-grid-single-select-blackout/ChipGridSingleSelectBlackout.tsx) 以及同提交的 `demos/_fixtures/Motion.tsx`，按 Apache License 2.0 使用；全文见 `presets/shotcraft/LICENSE`。保留原外观和动画，修改为可复用的内容、3～5 项、选中索引、口播触发帧、MiSans 字体加载和末尾阅读停留。
 
 - `components/ui-kit/CircleIrisTransition.tsx` 改编自 [video-shotcraft c05d484 的 CircleMatchIris](https://github.com/vincentwei1021/video-shotcraft/blob/c05d484/demos/transition/circle-match-iris/CircleMatchIris.tsx) 及同提交 `demos/_fixtures/Fixtures.tsx`，按 Apache License 2.0 使用；全文见 `presets/shotcraft/LICENSE`。保留原两页布局、配色和动画，修改为可替换文字、数据、口播触发帧、MiSans 加载和阅读停留。
+
+## Shouzhuo SFX Skill
+
+`skills/shouzhuo-sfx/` 原样收录 [Shouzhuo03/Shouzhuo-SFX-skill](https://github.com/Shouzhuo03/Shouzhuo-SFX-skill) 的 `shouzhuo-sfx/`，固定提交 `ef093457066554da4afbbdcc1d3f03b925de54ac`。MIT许可与版权完整保存在 [LICENSE](skills/shouzhuo-sfx/LICENSE)，逐文件来源与SHA256见 [UPSTREAM.json](skills/shouzhuo-sfx/UPSTREAM.json)。四引擎为零第三方Python依赖的程序合成，非录音素材；未收录上游下载演示WAV。本库集成规范单独记录，不修改上游Skill文件。

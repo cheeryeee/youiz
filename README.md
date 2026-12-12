@@ -63,7 +63,7 @@ python3 scripts/catalog.py                 # 列出可用组件
 
 在线看组件效果：打开 `docs/gallery/clips/` 里的演示视频，或个人站的组件页。
 
-字体和音效：把 `library/fonts/` 复制到 Remotion 项目的 `public/fonts/`，`library/ui-kit/` 复制到 `public/ui-kit/`；音效按 `library/sfx/README.md` 在本地生成。
+字体和音效：把 `library/fonts/` 复制到 Remotion 项目的 `public/fonts/`，`library/ui-kit/` 复制到 `public/ui-kit/`；新增动作音效默认读取 [Shouzhuo SFX](skills/shouzhuo-sfx/SKILL.md)，按动画时间轴程序合成；下载素材兼容路线见 `library/sfx/README.md`。
 
 ## 使用 Skill
 
@@ -122,3 +122,7 @@ youiz/
 柚子 youiz 原创代码、Skill、模板与文档采用 [MIT License](LICENSE)，允许商用、修改和再分发。
 
 第三方代码、字体、音效、图片、录屏、视频及品牌素材按各自原许可使用。具体范围见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+
+## 默认动作音效 / Default motion SFX
+
+新增固定时间轴动作音效默认先读 [Shouzhuo SFX Skill](skills/shouzhuo-sfx/SKILL.md)，MIT、零第三方Python依赖，程序合成而非录音素材。原声优先，主动作配声、装饰留白，select仅点睛且≤30%。CardSfx与新轨同一动作不重复；替换助手生成旧效果轨不授权删除其他原生声音。[集成用法](library/sfx/shouzhuo-workflow.md)。

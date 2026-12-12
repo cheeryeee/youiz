@@ -1,0 +1,3 @@
+
+# Preserve vendored Shouzhuo SFX bytes for UPSTREAM.json SHA256 verification.
+skills/shouzhuo-sfx/** -text

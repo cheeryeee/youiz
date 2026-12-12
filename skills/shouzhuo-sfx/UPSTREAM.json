@@ -1,0 +1,77 @@
+{
+  "repository": "https://github.com/Shouzhuo03/Shouzhuo-SFX-skill",
+  "commit": "ef093457066554da4afbbdcc1d3f03b925de54ac",
+  "license": "MIT",
+  "files": [
+    {
+      "path": "examples/ui-actions.json",
+      "upstream_path": "shouzhuo-sfx/examples/ui-actions.json",
+      "sha256": "9ddf964d2c3817e06381a03befd489c8d91e2e9df5785d62022121268d9de267",
+      "upstream_blob_sha256": "9ddf964d2c3817e06381a03befd489c8d91e2e9df5785d62022121268d9de267",
+      "note": "Identical content; installed LICENSE may preserve CRLF line endings."
+    },
+    {
+      "path": "LICENSE",
+      "upstream_path": "LICENSE",
+      "sha256": "41f769b5582449a34f716d16f9d7bdf341dfce49d590e6a9e15ddcee6f34e35e",
+      "upstream_blob_sha256": "15e41d96250771f27ea7e77b41dcd4987e778ed241c9744ea0b11252bba86cc3",
+      "note": "Identical content; installed LICENSE may preserve CRLF line endings."
+    },
+    {
+      "path": "references/actions.md",
+      "upstream_path": "shouzhuo-sfx/references/actions.md",
+      "sha256": "8cf30a84cb24f4521d547bde973c0c600c26c154e6a6e49760fde6768a64041d",
+      "upstream_blob_sha256": "8cf30a84cb24f4521d547bde973c0c600c26c154e6a6e49760fde6768a64041d",
+      "note": "Identical content; installed LICENSE may preserve CRLF line endings."
+    },
+    {
+      "path": "references/motion-extraction.md",
+      "upstream_path": "shouzhuo-sfx/references/motion-extraction.md",
+      "sha256": "8f9d667531069a3faead1880d9da8d6f67d50b54ece44e12575a666bf6d8527b",
+      "upstream_blob_sha256": "8f9d667531069a3faead1880d9da8d6f67d50b54ece44e12575a666bf6d8527b",
+      "note": "Identical content; installed LICENSE may preserve CRLF line endings."
+    },
+    {
+      "path": "scripts/render_sfx.py",
+      "upstream_path": "shouzhuo-sfx/scripts/render_sfx.py",
+      "sha256": "ff758e5e53c33768aa40f11083fbb27800395219f8f8dc950f66bf0a215d3cbe",
+      "upstream_blob_sha256": "ff758e5e53c33768aa40f11083fbb27800395219f8f8dc950f66bf0a215d3cbe",
+      "note": "Identical content; installed LICENSE may preserve CRLF line endings."
+    },
+    {
+      "path": "scripts/synth/mouse_click_sfx_synth.py",
+      "upstream_path": "shouzhuo-sfx/scripts/synth/mouse_click_sfx_synth.py",
+      "sha256": "4bb138edb245dd5d1f93ff41f13aceb9b6917364bd4600ad8ef869b8e09970e5",
+      "upstream_blob_sha256": "4bb138edb245dd5d1f93ff41f13aceb9b6917364bd4600ad8ef869b8e09970e5",
+      "note": "Identical content; installed LICENSE may preserve CRLF line endings."
+    },
+    {
+      "path": "scripts/synth/select_sfx_synth.py",
+      "upstream_path": "shouzhuo-sfx/scripts/synth/select_sfx_synth.py",
+      "sha256": "c2d508a7c88e525e62b7f8d486f11b43ae67155c6dd7f9e945984288534a4290",
+      "upstream_blob_sha256": "c2d508a7c88e525e62b7f8d486f11b43ae67155c6dd7f9e945984288534a4290",
+      "note": "Identical content; installed LICENSE may preserve CRLF line endings."
+    },
+    {
+      "path": "scripts/synth/typing_sfx_synth.py",
+      "upstream_path": "shouzhuo-sfx/scripts/synth/typing_sfx_synth.py",
+      "sha256": "0995457ef291c71e94101bec2beec55e37e888f1794c1e2936d1a06bd9c79de3",
+      "upstream_blob_sha256": "0995457ef291c71e94101bec2beec55e37e888f1794c1e2936d1a06bd9c79de3",
+      "note": "Identical content; installed LICENSE may preserve CRLF line endings."
+    },
+    {
+      "path": "scripts/synth/whoosh_sfx_synth.py",
+      "upstream_path": "shouzhuo-sfx/scripts/synth/whoosh_sfx_synth.py",
+      "sha256": "c67129e1bc051b949581bcbbe29139e905454ce17925e8c7db470461896ea5d7",
+      "upstream_blob_sha256": "c67129e1bc051b949581bcbbe29139e905454ce17925e8c7db470461896ea5d7",
+      "note": "Identical content; installed LICENSE may preserve CRLF line endings."
+    },
+    {
+      "path": "SKILL.md",
+      "upstream_path": "shouzhuo-sfx/SKILL.md",
+      "sha256": "d071c94c358f98bd852377f5e2d508ddc3f12887af1271f88abb04c855911a52",
+      "upstream_blob_sha256": "d071c94c358f98bd852377f5e2d508ddc3f12887af1271f88abb04c855911a52",
+      "note": "Identical content; installed LICENSE may preserve CRLF line endings."
+    }
+  ]
+}

@@ -41,3 +41,7 @@ Have Codex or another coding Agent read `skills/youiz-remotion-output/SKILL.md`.
 ## License
 
 youiz original code, Skills, templates, and documentation are under [MIT License](LICENSE).
+
+## 默认动作音效 / Default motion SFX
+
+新增固定时间轴动作音效默认先读 [Shouzhuo SFX Skill](skills/shouzhuo-sfx/SKILL.md)，MIT、零第三方Python依赖，程序合成而非录音素材。原声优先，主动作配声、装饰留白，select仅点睛且≤30%。CardSfx与新轨同一动作不重复；替换助手生成旧效果轨不授权删除其他原生声音。[集成用法](library/sfx/shouzhuo-workflow.md)。

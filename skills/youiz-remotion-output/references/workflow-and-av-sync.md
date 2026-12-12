@@ -144,7 +144,7 @@ const SCENE_END = toFrame(12.0);
 [ ] 触发词时间点是否与录音实际时间一致？
 [ ] 文字出现后是否给了 ≥0.5s 的阅读时间？
 [ ] 录屏操作是否跟口播节奏一致？
-[ ] 音效是否在动画发生的 0.3s 内触发？
+[ ] 音头或波峰是否对齐真实动画帧（目标1帧内）？
 [ ] 段落衔接处是否有 0.2-0.5s 的呼吸空间？
 
 === 画面质量检查 ===
@@ -160,7 +160,7 @@ const SCENE_END = toFrame(12.0);
 
 === 音频检查 ===
 [ ] 口播和音效是否分轨？
-[ ] 音效总数是否控制在合理范围（整期不超过 15 个）？
+[ ] 是否只给关键动作配声、装饰留白、密集节流；select占比≤30%且避免连续3个？
 [ ] 音效是否都比人声小（用 ui-kit Sfx 默认音量，没有超过 0.3）？只听声音时有没有哪个音效抢了注意力？
 [ ] 口播是否先处理到 -16 LUFS 左右，再按它放音效？
 [ ] 沿用当前暂定 BGM，音量低于人声、新增音效低于 BGM，保留原声且无重复叠加？
@@ -203,5 +203,15 @@ npx remotion render
 在已有 Remotion 项目根目录可用 `node /path/to/youiz/scripts/render-video.mjs --entry src/index.tsx --composition ID --output out/video.mp4`。保持原 composition、音轨和 props；默认两路并行、H.264 CRF 17、yuv420p，输出帧率和分辨率跟随 composition。`--props-file` 接收原始 JSON props，`--browser` 指定现有 Chrome，`--timing-file` 保存本次实际耗时。
 
 默认保留整个 public 目录以兼容任意组件；明确知道所需素材时，可重复传 `--asset` 只暂存这些相对 public 路径，减少打包拷贝。例如仅有标题与 FlowBg 的场景需要 `--asset fonts/misans/MiSans-Heavy.otf --asset fonts/smiley-sans/SmileySans-Oblique.ttf.woff2`。含图片、章节底板、音效或视频时必须一并列入，或使用默认完整 public；不能用缺素材换速度。参考实测与限制见 `docs/render-performance.md`，不宣称所有视频都能加速 100 倍。
-- 音效：`library/sfx/`（24 个，已统一响度；文件不随仓库提交，没有时先按 `library/sfx/README.md` 第 6 节在本地生成），复制到项目 `public/sfx/`，用 `components/ui-kit/Sfx.tsx`。哪些画面配什么、音量和频率见 `library/sfx/README.md`
+- 新增动作音效默认读 `skills/shouzhuo-sfx/SKILL.md`，按真实动作生成WAV及cues.json；下载素材与Sfx/CardSfx兼容路线见 `library/sfx/README.md`，同一动作不重复。
 - 固定视觉元素：`library/ui-kit/`（章节标题卡、玻璃类别卡、背景做法、小类进度卡），组件在 `components/ui-kit/`，规范见 `library/ui-kit/README.md`。章节标题优先用章节标题卡；同屏并列多个类别时优先用玻璃类别卡
+
+## 默认音效入口（2026-12-12）
+
+新增动作音效先读 [Shouzhuo SFX Skill](../../../skills/shouzhuo-sfx/SKILL.md)，合片见 [集成用法](../../../library/sfx/shouzhuo-workflow.md)。MIT、零第三方Python依赖的程序合成，不是录音素材。
+
+- 先审听并标记原音轨。原声优先；CardSfx与整条SFX WAV同一动作只能有一个来源。
+- 只给叙事主动作配声；粒子、循环悬浮、呼吸缩放、纯装饰光线留白；密集卡片节流或成组，不硬套全部动作必响。
+- click/whoosh/type承担约70%–85%主动作，select仅焦点锁定或状态确认点睛，非纯UI演示占比≤30%，避免连续3个select；不用旧别名expand给普通卡片弹出配声。
+- 从源码换算全片帧、缓动和速度峰值，导出WAV及cues.json，检查warnings、引擎比例、同步和实际峰值。带口播按真实人声校准；无口播示例不宣称完成对白混音验证。
+- 合片脚本混入输入视频第一条音轨，不会去重。仅用户明确授权且核实为助手生成的旧效果轨可替换；不能因此删其他原生音效、人声或音乐。混合轨不能可靠分离时从工程分轨导出。
