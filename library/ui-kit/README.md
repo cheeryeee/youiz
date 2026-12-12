@@ -503,3 +503,18 @@ import {CircleIrisTransition, CIRCLE_IRIS_TRANSITION_DURATION} from '../../compo
 本次批准预览为无设计音效的视觉版本；实际成片按库现有声音规范选择并校准音效，不重复叠加原声，不将本预览当作已通过人声混音检查。预览与实际配色版本分别核验。
 
 预览：`docs/gallery/clips/ui-magiciancardflourish.mp4`，封面同名jpg。
+
+
+## 环形因素总览 `UI-OrbitRingTitleOpen`（2026-12-12 已确认）
+
+因素总览、关联内容、工具合集、课程内容、平台生态或案例集合；口播说到“有几个因素影响”“这些内容相互关联”等总览句时触发，中央主题、周围展示对应素材。经济政治等内容同样适用。
+
+保留卡身正向、椭圆公转、近大远小及远处压暗失焦、环展开、中心标题逐字解糊和强调色横扫。图文及卡数随口播替换；默认六卡8秒，不把总览当作逐项讲解或涨跌归因。
+
+主片背景以橙色为主，卡面、标题强调和舞台与主题及相邻场景协调调色；本次暖橙为已确认示例，具体颜色按场景决定，不强制锁定。
+
+所有此前已收录及以后制作的卡片，图片、截图、图表和视频均按当前口播在线寻找真实对应素材，用户提供的明确原素材可沿用。近期新闻与数据记录原URL、发布日期、统计期和校验值；按口播提炼文字，不增加“仅供参考”等解释贴片。
+
+导入 `components/projects/UI-OrbitRingTitleOpen` 的 `OrbitRingTitleOpen`。默认1920×1080、30fps、240帧，纳斯达克示例资料截至2026-12-09；之后制作重新核实数据，不把六个观察维度写成已证实导致某日涨跌的原因。用外层 `Sequence from={triggerFrame}` 对齐实际口播，主题、图文、数量、配色及内部时间参数见[组件说明](../../components/projects/UI-OrbitRingTitleOpen/README.md)。
+
+预览：`docs/gallery/clips/ui-orbitringtitleopen.mp4`，封面同名jpg。批准的是已展示的视觉版本；实际成片按全局声音规范处理，本预览不作为人声混音验收。

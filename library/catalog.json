@@ -1395,6 +1395,38 @@
       ],
       "components": [
         {
+          "id": "UI-OrbitRingTitleOpen",
+          "name": "环形因素总览 · 主题环绕卡",
+          "component": "OrbitRingTitleOpen",
+          "duration": 8,
+          "durationInFrames": 240,
+          "fps": 30,
+          "width": 1920,
+          "height": 1080,
+          "status": "ready",
+          "approved": "2026-12-12",
+          "basedOn": "presets/shotcraft/cards/opening/orbit-ring-title-open.md",
+          "useWhen": "因素总览、关联内容、工具合集、课程内容、平台生态或案例集合；口播说到“有几个因素影响”“这些内容相互关联”等总览句时触发，中央主题、周围展示对应素材。经济政治等内容同样适用。",
+          "editPolicy": "保留卡身正向、椭圆公转、近大远小及远处压暗失焦、环展开、中心标题逐字解糊和强调色横扫。图文及卡数随口播替换；默认六卡8秒，不把总览当作逐项讲解或涨跌归因。",
+          "colorPolicy": "主片背景以橙色为主，卡面、标题强调和舞台与主题及相邻场景协调调色；本次暖橙为已确认示例，具体颜色按场景决定，不强制锁定。",
+          "source": "components/projects/UI-OrbitRingTitleOpen/index.tsx",
+          "config": "components/projects/UI-OrbitRingTitleOpen/config.json",
+          "video": "docs/gallery/clips/ui-orbitringtitleopen.mp4",
+          "poster": "docs/gallery/clips/ui-orbitringtitleopen.jpg",
+          "external": false,
+          "frames": 240,
+          "sc": "overview",
+          "tags": [
+            "因素总览",
+            "环形公转",
+            "关联内容",
+            "经济",
+            "政治",
+            "真实素材",
+            "general"
+          ]
+        },
+        {
           "id": "UI-MagicianCardFlourish",
           "name": "重点图文卡 · 魔术甩牌揭晓",
           "component": "MagicianCardFlourish",

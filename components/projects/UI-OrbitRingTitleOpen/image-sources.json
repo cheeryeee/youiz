@@ -1,0 +1,56 @@
+[
+  {
+    "id": "fed",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "imageUrl": "https://www.federalreserve.gov/images/social-media/social-default-image-opengraph.jpg",
+    "image": "fed.jpg",
+    "sha256": "a4a79ead4dff5b95b66e1469906858aa214d8f1a4ebc66d27e6cb8aac8d7e27d",
+    "bytes": 218055
+  },
+  {
+    "id": "pce",
+    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
+    "imageUrl": "https://www.bea.gov/system/files/pi1026chart3.png",
+    "image": "pce.png",
+    "sha256": "9e9969d1e387cff5992ddfa4d3098ec20550db2df4d9d44c2ad77f13d6030c2f",
+    "bytes": 34678
+  },
+  {
+    "id": "nvidia",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
+    "imageUrl": "https://iprsoftwaremedia.com/219/files/20224/628c2a47b3aed32797213f6c_voyager-exterior-sign-2/voyager-exterior-sign-2_mid.jpg?v=1829ac3c-85ac-4929-8c67-5994c15c70c9",
+    "image": "nvidia.jpg",
+    "sha256": "955ca491c217199d67a9cdd151e5ea3330ab3d5a66b684260d018ca513eb278b",
+    "bytes": 227732
+  },
+  {
+    "id": "gdp",
+    "url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
+    "imageUrl": "https://www.bea.gov/system/files/gdp3q26-2nd-chart-hp.png",
+    "image": "gdp.png",
+    "sha256": "3f99c7264e1b87f397042ea6266e9439a0531034e2a6260472e7ab94a3db8e46",
+    "bytes": 15545
+  },
+  {
+    "id": "trade",
+    "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+    "imageUrl": "https://www.bea.gov/system/files/trad1026-chart-01.png",
+    "image": "trade.png",
+    "sha256": "ab011587575a372abef4d93caeed75e8305ff7182cf02bd3c4fe6af52627d71e",
+    "bytes": 28038
+  },
+  {
+    "id": "china",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
+    "imageUrl": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
+    "image": "china.png",
+    "sha256": "21bd008cd85044e8485587b2c3c0630b3c064b82bf0a1790be5185b28ea764d4",
+    "bytes": 9665,
+    "width": 960,
+    "height": 344,
+    "type": "official-page-screenshot-crop",
+    "capture": "Chrome headless browser screenshot after Reject Optional; original Outlook section cropped from china-report-full.png; no content edited",
+    "excerpt": "NVIDIA is not assuming any Data Center compute revenue from China in its outlook.",
+    "published": "2026-11-17"
+  }
+]
