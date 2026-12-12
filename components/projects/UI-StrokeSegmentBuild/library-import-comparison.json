@@ -1,0 +1,97 @@
+{
+  "status": "passed",
+  "reference": "approved FlowBg encoded preview",
+  "limitMeanRgbError": 1.5,
+  "frames": [
+    {
+      "variant": "tool",
+      "frame": 24,
+      "meanAbsoluteRgbError": 0.9717857831790123
+    },
+    {
+      "variant": "tool",
+      "frame": 60,
+      "meanAbsoluteRgbError": 1.037343910751029
+    },
+    {
+      "variant": "tool",
+      "frame": 98,
+      "meanAbsoluteRgbError": 1.0901882394547324
+    },
+    {
+      "variant": "tool",
+      "frame": 108,
+      "meanAbsoluteRgbError": 1.1293896283436213
+    },
+    {
+      "variant": "tool",
+      "frame": 140,
+      "meanAbsoluteRgbError": 1.2333955439814817
+    },
+    {
+      "variant": "tool",
+      "frame": 179,
+      "meanAbsoluteRgbError": 1.2356319122942387
+    },
+    {
+      "variant": "concept",
+      "frame": 24,
+      "meanAbsoluteRgbError": 0.9368015367798354
+    },
+    {
+      "variant": "concept",
+      "frame": 60,
+      "meanAbsoluteRgbError": 0.9822038966049383
+    },
+    {
+      "variant": "concept",
+      "frame": 98,
+      "meanAbsoluteRgbError": 1.006808449074074
+    },
+    {
+      "variant": "concept",
+      "frame": 108,
+      "meanAbsoluteRgbError": 1.0257450810185185
+    },
+    {
+      "variant": "concept",
+      "frame": 140,
+      "meanAbsoluteRgbError": 1.0882019997427983
+    },
+    {
+      "variant": "concept",
+      "frame": 179,
+      "meanAbsoluteRgbError": 1.084076646090535
+    },
+    {
+      "variant": "number",
+      "frame": 24,
+      "meanAbsoluteRgbError": 0.9517603845164609
+    },
+    {
+      "variant": "number",
+      "frame": 60,
+      "meanAbsoluteRgbError": 0.9840332433127572
+    },
+    {
+      "variant": "number",
+      "frame": 98,
+      "meanAbsoluteRgbError": 1.0161257394547325
+    },
+    {
+      "variant": "number",
+      "frame": 108,
+      "meanAbsoluteRgbError": 1.0338818158436214
+    },
+    {
+      "variant": "number",
+      "frame": 140,
+      "meanAbsoluteRgbError": 1.1178219843106996
+    },
+    {
+      "variant": "number",
+      "frame": 179,
+      "meanAbsoluteRgbError": 1.1130285493827161
+    }
+  ]
+}

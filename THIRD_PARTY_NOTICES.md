@@ -41,3 +41,7 @@
 ## 单一主角聚焦卡
 
 `components/projects/UI-SpotlightHeroCard/` 改编自 video-shotcraft 的 spotlight-hero-card，适用 Apache-2.0；固定来源和修改说明见该目录的 `NOTICE-shotcraft.md`，许可证全文见 `LICENSE-shotcraft`。第三方工具品牌图标的来源与校验记录见该目录的 `image-sources.json`，代码许可不授予品牌素材权利。预览中的同步音效由 MIT 许可的 [Shouzhuo SFX](skills/shouzhuo-sfx/SKILL.md) 程序合成。
+
+## 断笔成字揭晓卡
+
+`components/projects/UI-StrokeSegmentBuild/` 改编自 video-shotcraft 的 stroke-segment-build 动作，Apache-2.0许可全文和改动说明随组件保留。拉丁字母和数字几何为新绘制；“行动”字形中心线来自固定版本的 [chanind/hanzi-writer-data](https://github.com/chanind/hanzi-writer-data)，原始数据及Arphic Public License完整保存在该目录`sources/`。组件代码许可不替代字形或MiSans字体的各自许可。动作音效由MIT许可的Shouzhuo SFX程序合成，源版本、时间表及SHA256随组件保留。

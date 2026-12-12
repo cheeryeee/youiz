@@ -1,0 +1,49 @@
+{
+  "status": "passed",
+  "checkedAt": "2026-12-12T07:47:23.534375+00:00",
+  "approved": "2026-12-12",
+  "component": "UI-StrokeSegmentBuild",
+  "typecheck": "actual library import passed",
+  "prepareAssets": "28 hashes checked and three WAV tracks plus two font families copied",
+  "preview": "approved files copied without re-encoding",
+  "previewReport": "preview-verification.json",
+  "actualImport": {
+    "frames": 18,
+    "reference": "approved FlowBg video frames",
+    "maxMeanAbsoluteRgbError": 1.2356319122942387,
+    "limit": 1.5,
+    "report": "library-import-comparison.json",
+    "visualReview": "Viewed 9-frame contact sheet: early fragments, key closure and full answer readable; no cropping, labels, divider or logo.",
+    "contact": "library-import-contact.jpg"
+  },
+  "sources": [
+    {
+      "path": "StrokeSegmentBuild.tsx",
+      "sha256": "2dbf14e03f1b6d9ffdbda5bca12ad65ff12c231d438b2c32e725e77ea64f2d2a"
+    },
+    {
+      "path": "index.tsx",
+      "sha256": "cc373df793912562f3ddbf0075268122457992cc59e3d8d780b8c83e044ccce9"
+    },
+    {
+      "path": "geometry.ts",
+      "sha256": "12e9ea26aa3ccfd595fcd3a821717a584da9ba3118c775e666b0e7043c4400ef"
+    },
+    {
+      "path": "fonts.ts",
+      "sha256": "b763f0322007921beaf49c201a49d65fb93e6353b6882a1f87fcdd5b55a263fa"
+    },
+    {
+      "path": "config.json",
+      "sha256": "64599de9a5e506b9d33c11bd3d2c5edd791ea468157db5bd1c8adc126220f2f9"
+    },
+    {
+      "path": "prepare-assets.py",
+      "sha256": "a1d67abdecddcc5734a53f06e503c13b53c0c24ece0b2b0d049a6acf8b80984e"
+    }
+  ],
+  "limits": [
+    "No narration in approved examples; dialogue level was not evaluated.",
+    "Custom artwork or retiming requires renewed visual and SFX synchronization checks."
+  ]
+}

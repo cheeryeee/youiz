@@ -1,0 +1,4 @@
+# Preserve approved source and audio evidence byte-for-byte.
+* -text whitespace=cr-at-eol
+# Keep intentional whitespace in unmodified upstream source documents.
+sources/** -text whitespace=cr-at-eol,-blank-at-eol

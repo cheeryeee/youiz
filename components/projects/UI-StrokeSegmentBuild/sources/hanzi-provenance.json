@@ -1,0 +1,23 @@
+{
+  "project": "chanind/hanzi-writer-data",
+  "commit": "68d10a4b21150cae5e1ebbd223eed289cf32d90c",
+  "origin": "skishore/makemeahanzi; Arphic Technology fonts",
+  "license": "Arphic Public License",
+  "assets": [
+    {
+      "file": "hanzi-xing.json",
+      "url": "https://raw.githubusercontent.com/chanind/hanzi-writer-data/68d10a4b21150cae5e1ebbd223eed289cf32d90c/data/%E8%A1%8C.json",
+      "sha256": "85961bf6902e4e34fa1ddb5c55033904b34fb6439f93ee5efdafbe0def014422"
+    },
+    {
+      "file": "hanzi-dong.json",
+      "url": "https://raw.githubusercontent.com/chanind/hanzi-writer-data/68d10a4b21150cae5e1ebbd223eed289cf32d90c/data/%E5%8A%A8.json",
+      "sha256": "7d71cb3a5c9cf6f7bbdcef57379268087939ddfd9aa1a1e4b25cf9d2687e3fce"
+    },
+    {
+      "file": "hanzi-ARPHICPL.TXT",
+      "url": "https://raw.githubusercontent.com/chanind/hanzi-writer-data/68d10a4b21150cae5e1ebbd223eed289cf32d90c/ARPHICPL.TXT",
+      "sha256": "5590533436c70f10f2f524ee61456238c290175c6662fbe1c700b5f038a6d328"
+    }
+  ]
+}

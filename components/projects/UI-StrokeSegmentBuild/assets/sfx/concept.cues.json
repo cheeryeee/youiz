@@ -1,0 +1,114 @@
+{
+  "duration_sec": 6.0,
+  "sample_rate": 48000,
+  "peak_dbfs_before_limiter": -23.313,
+  "mix_gain_db": 0.0,
+  "engine_summary": {
+    "total_cues": 8,
+    "counts": {
+      "click": 7,
+      "type": 0,
+      "select": 1,
+      "whoosh": 0
+    },
+    "ratios": {
+      "click": 0.875,
+      "type": 0.0,
+      "select": 0.125,
+      "whoosh": 0.0
+    },
+    "max_consecutive_select_primary": 1
+  },
+  "warnings": [],
+  "cues": [
+    {
+      "action": "soft_click",
+      "at_sec": 0.43333333333333335,
+      "label": "f13 selected fragment group ignites; remaining decorative segments are silent",
+      "engine": "click",
+      "variant": "soft",
+      "status": "rendered",
+      "start_sec": 0.433333,
+      "duration_sec": 0.069187,
+      "gain_db": -23.0
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 1.0333333333333334,
+      "label": "f31 selected fragment group ignites; remaining decorative segments are silent",
+      "engine": "click",
+      "variant": "soft",
+      "status": "rendered",
+      "start_sec": 1.033333,
+      "duration_sec": 0.069187,
+      "gain_db": -24.0
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 1.6666666666666667,
+      "label": "f50 selected fragment group ignites; remaining decorative segments are silent",
+      "engine": "click",
+      "variant": "soft",
+      "status": "rendered",
+      "start_sec": 1.666667,
+      "duration_sec": 0.069187,
+      "gain_db": -25.0
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 2.433333333333333,
+      "label": "f73 selected fragment group ignites; remaining decorative segments are silent",
+      "engine": "click",
+      "variant": "soft",
+      "status": "rendered",
+      "start_sec": 2.433333,
+      "duration_sec": 0.069187,
+      "gain_db": -26.0
+    },
+    {
+      "action": "click",
+      "at_sec": 2.9,
+      "label": "f87 key fragment ignites",
+      "engine": "click",
+      "variant": "click",
+      "status": "rendered",
+      "start_sec": 2.9,
+      "duration_sec": 0.197208,
+      "gain_db": -23.0
+    },
+    {
+      "action": "click",
+      "at_sec": 3.1333333333333333,
+      "label": "f94 key fragment ignites",
+      "engine": "click",
+      "variant": "click",
+      "status": "rendered",
+      "start_sec": 3.133333,
+      "duration_sec": 0.195687,
+      "gain_db": -23.0
+    },
+    {
+      "action": "click",
+      "at_sec": 3.3333333333333335,
+      "label": "f100 key fragment ignites",
+      "engine": "click",
+      "variant": "click",
+      "status": "rendered",
+      "start_sec": 3.333333,
+      "duration_sec": 0.193062,
+      "gain_db": -23.0
+    },
+    {
+      "action": "select",
+      "at_sec": 3.5,
+      "label": "f105 full title recognition; single confirmation accent",
+      "model_peak_sec": 3.5,
+      "engine": "select",
+      "variant": "select",
+      "status": "rendered",
+      "start_sec": 3.371899,
+      "duration_sec": 0.172687,
+      "gain_db": -22.0
+    }
+  ]
+}

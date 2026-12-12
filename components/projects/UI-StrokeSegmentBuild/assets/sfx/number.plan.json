@@ -1,0 +1,74 @@
+{
+  "duration_sec": 6,
+  "seed": 17105,
+  "profile": {
+    "click": {
+      "crisp": 28,
+      "hardness": 25,
+      "soft_muffle": 58
+    },
+    "select": {
+      "tone": 44,
+      "body": 46,
+      "select_snap": 35,
+      "select_tight": 65
+    }
+  },
+  "actions": [
+    {
+      "action": "soft_click",
+      "at_sec": 0.43333333333333335,
+      "pan": -0.13,
+      "gain_db": -23,
+      "label": "f13 selected fragment group ignites; remaining decorative segments are silent"
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 1.0333333333333334,
+      "pan": 0.13,
+      "gain_db": -24,
+      "label": "f31 selected fragment group ignites; remaining decorative segments are silent"
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 1.6666666666666667,
+      "pan": -0.13,
+      "gain_db": -25,
+      "label": "f50 selected fragment group ignites; remaining decorative segments are silent"
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 2.433333333333333,
+      "pan": 0.13,
+      "gain_db": -26,
+      "label": "f73 selected fragment group ignites; remaining decorative segments are silent"
+    },
+    {
+      "action": "click",
+      "at_sec": 2.9,
+      "pan": 0,
+      "gain_db": -23,
+      "label": "f87 key fragment ignites"
+    },
+    {
+      "action": "click",
+      "at_sec": 3.1333333333333333,
+      "pan": 0,
+      "gain_db": -23,
+      "label": "f94 key fragment ignites"
+    },
+    {
+      "action": "click",
+      "at_sec": 3.3333333333333335,
+      "pan": 0,
+      "gain_db": -23,
+      "label": "f100 key fragment ignites"
+    },
+    {
+      "action": "select",
+      "peak_at_sec": 3.5,
+      "gain_db": -22,
+      "label": "f105 full title recognition; single confirmation accent"
+    }
+  ]
+}

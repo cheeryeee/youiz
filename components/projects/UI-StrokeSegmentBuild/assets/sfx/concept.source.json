@@ -1,0 +1,12 @@
+{
+  "repository": "https://github.com/Shouzhuo03/Shouzhuo-SFX-skill",
+  "commit": "ef093457066554da4afbbdcc1d3f03b925de54ac",
+  "license": "MIT",
+  "method": "Shouzhuo SFX procedural synthesis",
+  "planSha256": "13c72e9a12e2847a29f0b3ec3526d03bff1ff2774c63219b5a23a09e39393fb3",
+  "wavSha256": "9f180d0ed6e3989689bd049a5897ef9207304b5e424da20e7ec304f24a661710",
+  "geometrySha256": "12e9ea26aa3ccfd595fcd3a821717a584da9ba3118c775e666b0e7043c4400ef",
+  "nativeAudioPresent": false,
+  "narrationPresent": false,
+  "originalReferenceAudioNotUsed": true
+}

@@ -12,13 +12,13 @@ name: stroke-segment-build
 
 | 项 | 内容 |
 | --- | --- |
-| 状态 | 待改 |
-| 我的名字 | |
-| 什么时候用（口播说到什么） | |
-| 不要用的情况 | |
-| 背景 | 浅色 FlowBg（不用黑底） |
-| 主色 | 橙 #F07A1A |
-| 我的改动 | |
+| 状态 | 已改 · 2026-12-12 用户确认并授权上传 |
+| 我的名字 | 断笔成字 · UI-StrokeSegmentBuild |
+| 什么时候用（口播说到什么） | 铺垫后揭晓工具名、核心概念、步骤数量；“今天要用的工具是——”“真正拉开差距的是——”“其实只要——” |
+| 不要用的情况 | 连续长段落、普通逐字字幕；答案在揭晓前已被完整展示；生造词或不可识别的错误字形 |
+| 背景 | 直接复用库内 FlowBg，黑底柔和橙红扩散流动，opacity=0.65 |
+| 主色 | 暖橙色答案，随内容协调；无作者logo |
+| 我的改动 | 平面笔画几何，不加霓虹倒影；3种真实字形示例；每次6秒；内置8个Shouzhuo动作音效；源码在 components/projects/UI-StrokeSegmentBuild，演示为docs/gallery/clips/ui-strokesegmentbuild.mp4 |
 
 上游预览：
 - [stroke-segment-build](https://github.com/vincentwei1021/video-shotcraft/releases/download/gallery-media/stroke-segment-build.mp4)

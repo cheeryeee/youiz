@@ -1,3 +1,8 @@
 
 # Preserve vendored Shouzhuo SFX bytes for UPSTREAM.json SHA256 verification.
 skills/shouzhuo-sfx/** -text whitespace=cr-at-eol
+
+# Preserve approved geometry and licensed upstream assets for SHA256 checks.
+components/projects/UI-StrokeSegmentBuild/geometry.ts -text whitespace=cr-at-eol
+components/projects/UI-StrokeSegmentBuild/assets/sfx/** -text whitespace=cr-at-eol
+components/projects/UI-StrokeSegmentBuild/sources/** -text whitespace=cr-at-eol

@@ -2,6 +2,28 @@
   "description": "External reference URLs and locally rendered gallery previews; composed previews may contain licensed sound, standalone samples are not redistributed.",
   "videos": [
     {
+      "id": "UI-StrokeSegmentBuild",
+      "url": "docs/gallery/clips/ui-strokesegmentbuild.mp4",
+      "duration": 18,
+      "variants": [
+        {
+          "name": "工具名",
+          "url": "docs/gallery/clips/ui-strokesegmentbuild-tool.mp4",
+          "duration": 6
+        },
+        {
+          "name": "核心概念",
+          "url": "docs/gallery/clips/ui-strokesegmentbuild-concept.mp4",
+          "duration": 6
+        },
+        {
+          "name": "步骤数量",
+          "url": "docs/gallery/clips/ui-strokesegmentbuild-number.mp4",
+          "duration": 6
+        }
+      ]
+    },
+    {
       "id": "UI-SpotlightHeroCard",
       "url": "docs/gallery/clips/ui-spotlightherocard.mp4",
       "duration": 7.6

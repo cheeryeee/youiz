@@ -1,0 +1,435 @@
+{
+  "checkedAt": "2026-12-12T07:31:50.850Z",
+  "status": "passed",
+  "examples": {
+    "tool": {
+      "file": "out/library-bg/youiz-stroke-tool.mp4",
+      "sha256": "6ff39ea5e62b028bf212e35a030b30ff69faa28c5b04f5769828edce73666b0c",
+      "bytes": 969194,
+      "video": {
+        "codec": "h264",
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "decodedFrames": 180,
+        "durationSec": 6,
+        "startSec": 0
+      },
+      "audio": {
+        "codec": "aac",
+        "sampleRate": 48000,
+        "channels": 2,
+        "durationSec": 6,
+        "startSec": 0,
+        "peak": 0.06846310198307037,
+        "peakDbfs": -23.29086854754726,
+        "rmsDbfs": -50.97109163139007,
+        "sourceCorrelation": {
+          "lagSamples": 0,
+          "left": 0.9999585075544591,
+          "right": 0.9999385345090961
+        },
+        "sourceLevels": {
+          "peak": 0.06829833984375,
+          "peakDbfs": -23.311797055347732,
+          "rmsDbfs": -50.96312434334002
+        }
+      },
+      "containerDurationSec": 6,
+      "fullDecode": "passed",
+      "cues": [
+        {
+          "action": "soft_click",
+          "engine": "click",
+          "label": "f13 selected fragment group ignites; remaining decorative segments are silent",
+          "startSec": 0.433333,
+          "durationSec": 0.069187,
+          "peak": 0.016906173899769783,
+          "peakDbfs": -35.43909336221505,
+          "rmsDbfs": -57.52574420397973
+        },
+        {
+          "action": "soft_click",
+          "engine": "click",
+          "label": "f33 selected fragment group ignites; remaining decorative segments are silent",
+          "startSec": 1.1,
+          "durationSec": 0.069187,
+          "peak": 0.0161434356123209,
+          "peakDbfs": -35.84008068262306,
+          "rmsDbfs": -58.49840476683622
+        },
+        {
+          "action": "soft_click",
+          "engine": "click",
+          "label": "f53 selected fragment group ignites; remaining decorative segments are silent",
+          "startSec": 1.766667,
+          "durationSec": 0.069187,
+          "peak": 0.013701424933969975,
+          "peakDbfs": -37.26468528639053,
+          "rmsDbfs": -59.38045336767733
+        },
+        {
+          "action": "soft_click",
+          "engine": "click",
+          "label": "f73 selected fragment group ignites; remaining decorative segments are silent",
+          "startSec": 2.433333,
+          "durationSec": 0.069187,
+          "peak": 0.012423142790794373,
+          "peakDbfs": -38.11537045993547,
+          "rmsDbfs": -60.91252763768811
+        },
+        {
+          "action": "click",
+          "engine": "click",
+          "label": "f87 key fragment ignites",
+          "startSec": 2.9,
+          "durationSec": 0.197208,
+          "peak": 0.039941124618053436,
+          "peakDbfs": -27.971594218180304,
+          "rmsDbfs": -49.9963761113101
+        },
+        {
+          "action": "click",
+          "engine": "click",
+          "label": "f94 key fragment ignites",
+          "startSec": 3.133333,
+          "durationSec": 0.195687,
+          "peak": 0.03993111103773117,
+          "peakDbfs": -27.973772117754613,
+          "rmsDbfs": -50.08470327228099
+        },
+        {
+          "action": "click",
+          "engine": "click",
+          "label": "f100 key fragment ignites",
+          "startSec": 3.333333,
+          "durationSec": 0.193062,
+          "peak": 0.06846310198307037,
+          "peakDbfs": -23.29086854754726,
+          "rmsDbfs": -36.45339028274777
+        },
+        {
+          "action": "select",
+          "engine": "select",
+          "label": "f105 full title recognition; single confirmation accent",
+          "startSec": 3.371899,
+          "durationSec": 0.172687,
+          "modelPeakSec": 3.5,
+          "peak": 0.06846310198307037,
+          "peakDbfs": -23.29086854754726,
+          "rmsDbfs": -36.06577879479393
+        }
+      ],
+      "provenance": {
+        "commit": "ef093457066554da4afbbdcc1d3f03b925de54ac",
+        "planSha256": "ac5b7cb0744c31a20ef3061b18a3a7e6f69e01d0d994c9099b8677d003558604",
+        "wavSha256": "7fb794f9f8a6701ff461bb703f3f49d2e3349b332a7b1baa3fd85e7e03a0e492",
+        "geometrySha256": "12e9ea26aa3ccfd595fcd3a821717a584da9ba3118c775e666b0e7043c4400ef"
+      }
+    },
+    "concept": {
+      "file": "out/library-bg/youiz-stroke-concept.mp4",
+      "sha256": "bcd45a735ed494e6182d9350fe8893c3f5f718e49d33e5572b189ef3a2415f38",
+      "bytes": 901711,
+      "video": {
+        "codec": "h264",
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "decodedFrames": 180,
+        "durationSec": 6,
+        "startSec": 0
+      },
+      "audio": {
+        "codec": "aac",
+        "sampleRate": 48000,
+        "channels": 2,
+        "durationSec": 6,
+        "startSec": 0,
+        "peak": 0.06846310198307037,
+        "peakDbfs": -23.29086854754726,
+        "rmsDbfs": -50.97110625668341,
+        "sourceCorrelation": {
+          "lagSamples": 0,
+          "left": 0.9999585431814993,
+          "right": 0.9999385348928181
+        },
+        "sourceLevels": {
+          "peak": 0.06829833984375,
+          "peakDbfs": -23.311797055347732,
+          "rmsDbfs": -50.96312434334002
+        }
+      },
+      "containerDurationSec": 6,
+      "fullDecode": "passed",
+      "cues": [
+        {
+          "action": "soft_click",
+          "engine": "click",
+          "label": "f13 selected fragment group ignites; remaining decorative segments are silent",
+          "startSec": 0.433333,
+          "durationSec": 0.069187,
+          "peak": 0.016906173899769783,
+          "peakDbfs": -35.43909336221505,
+          "rmsDbfs": -57.52574420397973
+        },
+        {
+          "action": "soft_click",
+          "engine": "click",
+          "label": "f31 selected fragment group ignites; remaining decorative segments are silent",
+          "startSec": 1.033333,
+          "durationSec": 0.069187,
+          "peak": 0.016144495457410812,
+          "peakDbfs": -35.83951045732942,
+          "rmsDbfs": -58.499069978773825
+        },
+        {
+          "action": "soft_click",
+          "engine": "click",
+          "label": "f50 selected fragment group ignites; remaining decorative segments are silent",
+          "startSec": 1.666667,
+          "durationSec": 0.069187,
+          "peak": 0.013702730648219585,
+          "peakDbfs": -37.2638575805453,
+          "rmsDbfs": -59.379669537726336
+        },
+        {
+          "action": "soft_click",
+          "engine": "click",
+          "label": "f73 selected fragment group ignites; remaining decorative segments are silent",
+          "startSec": 2.433333,
+          "durationSec": 0.069187,
+          "peak": 0.012424848042428493,
+          "peakDbfs": -38.114178280847696,
+          "rmsDbfs": -60.912568796872165
+        },
+        {
+          "action": "click",
+          "engine": "click",
+          "label": "f87 key fragment ignites",
+          "startSec": 2.9,
+          "durationSec": 0.197208,
+          "peak": 0.039941124618053436,
+          "peakDbfs": -27.971594218180304,
+          "rmsDbfs": -49.99634958887803
+        },
+        {
+          "action": "click",
+          "engine": "click",
+          "label": "f94 key fragment ignites",
+          "startSec": 3.133333,
+          "durationSec": 0.195687,
+          "peak": 0.03993111103773117,
+          "peakDbfs": -27.973772117754613,
+          "rmsDbfs": -50.08464495690995
+        },
+        {
+          "action": "click",
+          "engine": "click",
+          "label": "f100 key fragment ignites",
+          "startSec": 3.333333,
+          "durationSec": 0.193062,
+          "peak": 0.06846310198307037,
+          "peakDbfs": -23.29086854754726,
+          "rmsDbfs": -36.4534128881421
+        },
+        {
+          "action": "select",
+          "engine": "select",
+          "label": "f105 full title recognition; single confirmation accent",
+          "startSec": 3.371899,
+          "durationSec": 0.172687,
+          "modelPeakSec": 3.5,
+          "peak": 0.06846310198307037,
+          "peakDbfs": -23.29086854754726,
+          "rmsDbfs": -36.06580167046212
+        }
+      ],
+      "provenance": {
+        "commit": "ef093457066554da4afbbdcc1d3f03b925de54ac",
+        "planSha256": "13c72e9a12e2847a29f0b3ec3526d03bff1ff2774c63219b5a23a09e39393fb3",
+        "wavSha256": "9f180d0ed6e3989689bd049a5897ef9207304b5e424da20e7ec304f24a661710",
+        "geometrySha256": "12e9ea26aa3ccfd595fcd3a821717a584da9ba3118c775e666b0e7043c4400ef"
+      }
+    },
+    "number": {
+      "file": "out/library-bg/youiz-stroke-number.mp4",
+      "sha256": "bc6dee0157abcf11120aaaf3ac5fe349b7336046c65011040c5e414d96524a05",
+      "bytes": 898803,
+      "video": {
+        "codec": "h264",
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "decodedFrames": 180,
+        "durationSec": 6,
+        "startSec": 0
+      },
+      "audio": {
+        "codec": "aac",
+        "sampleRate": 48000,
+        "channels": 2,
+        "durationSec": 6,
+        "startSec": 0,
+        "peak": 0.06846310198307037,
+        "peakDbfs": -23.29086854754726,
+        "rmsDbfs": -50.97110625668341,
+        "sourceCorrelation": {
+          "lagSamples": 0,
+          "left": 0.9999585431814993,
+          "right": 0.9999385348928181
+        },
+        "sourceLevels": {
+          "peak": 0.06829833984375,
+          "peakDbfs": -23.311797055347732,
+          "rmsDbfs": -50.96312434334002
+        }
+      },
+      "containerDurationSec": 6,
+      "fullDecode": "passed",
+      "cues": [
+        {
+          "action": "soft_click",
+          "engine": "click",
+          "label": "f13 selected fragment group ignites; remaining decorative segments are silent",
+          "startSec": 0.433333,
+          "durationSec": 0.069187,
+          "peak": 0.016906173899769783,
+          "peakDbfs": -35.43909336221505,
+          "rmsDbfs": -57.52574420397973
+        },
+        {
+          "action": "soft_click",
+          "engine": "click",
+          "label": "f31 selected fragment group ignites; remaining decorative segments are silent",
+          "startSec": 1.033333,
+          "durationSec": 0.069187,
+          "peak": 0.016144495457410812,
+          "peakDbfs": -35.83951045732942,
+          "rmsDbfs": -58.499069978773825
+        },
+        {
+          "action": "soft_click",
+          "engine": "click",
+          "label": "f50 selected fragment group ignites; remaining decorative segments are silent",
+          "startSec": 1.666667,
+          "durationSec": 0.069187,
+          "peak": 0.013702730648219585,
+          "peakDbfs": -37.2638575805453,
+          "rmsDbfs": -59.379669537726336
+        },
+        {
+          "action": "soft_click",
+          "engine": "click",
+          "label": "f73 selected fragment group ignites; remaining decorative segments are silent",
+          "startSec": 2.433333,
+          "durationSec": 0.069187,
+          "peak": 0.012424848042428493,
+          "peakDbfs": -38.114178280847696,
+          "rmsDbfs": -60.912568796872165
+        },
+        {
+          "action": "click",
+          "engine": "click",
+          "label": "f87 key fragment ignites",
+          "startSec": 2.9,
+          "durationSec": 0.197208,
+          "peak": 0.039941124618053436,
+          "peakDbfs": -27.971594218180304,
+          "rmsDbfs": -49.99634958887803
+        },
+        {
+          "action": "click",
+          "engine": "click",
+          "label": "f94 key fragment ignites",
+          "startSec": 3.133333,
+          "durationSec": 0.195687,
+          "peak": 0.03993111103773117,
+          "peakDbfs": -27.973772117754613,
+          "rmsDbfs": -50.08464495690995
+        },
+        {
+          "action": "click",
+          "engine": "click",
+          "label": "f100 key fragment ignites",
+          "startSec": 3.333333,
+          "durationSec": 0.193062,
+          "peak": 0.06846310198307037,
+          "peakDbfs": -23.29086854754726,
+          "rmsDbfs": -36.4534128881421
+        },
+        {
+          "action": "select",
+          "engine": "select",
+          "label": "f105 full title recognition; single confirmation accent",
+          "startSec": 3.371899,
+          "durationSec": 0.172687,
+          "modelPeakSec": 3.5,
+          "peak": 0.06846310198307037,
+          "peakDbfs": -23.29086854754726,
+          "rmsDbfs": -36.06580167046212
+        }
+      ],
+      "provenance": {
+        "commit": "ef093457066554da4afbbdcc1d3f03b925de54ac",
+        "planSha256": "13c72e9a12e2847a29f0b3ec3526d03bff1ff2774c63219b5a23a09e39393fb3",
+        "wavSha256": "9f180d0ed6e3989689bd049a5897ef9207304b5e424da20e7ec304f24a661710",
+        "geometrySha256": "12e9ea26aa3ccfd595fcd3a821717a584da9ba3118c775e666b0e7043c4400ef"
+      }
+    }
+  },
+  "combined": {
+    "file": "out/library-bg/youiz-stroke-three-examples.mp4",
+    "sha256": "48ec4864969710d0773413be51af2487a9aa409051004248f730df87e546452a",
+    "bytes": 2759781,
+    "video": {
+      "codec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "decodedFrames": 540,
+      "durationSec": 18,
+      "startSec": 0
+    },
+    "audio": {
+      "codec": "aac",
+      "sampleRate": 48000,
+      "channels": 2,
+      "durationSec": 18,
+      "startSec": 0,
+      "peak": 0.06846310198307037,
+      "peakDbfs": -23.29086854754726,
+      "rmsDbfs": -50.972197221045676,
+      "sourceCorrelations": [
+        {
+          "id": "tool",
+          "startSec": 0,
+          "lagSamples": 0,
+          "left": 0.9999585075544591,
+          "right": 0.9999385345090961
+        },
+        {
+          "id": "concept",
+          "startSec": 6,
+          "lagSamples": 0,
+          "left": 0.9999243881470031,
+          "right": 0.9998963478874328
+        },
+        {
+          "id": "number",
+          "startSec": 12,
+          "lagSamples": 0,
+          "left": 0.9999436083710932,
+          "right": 0.9999739773653827
+        }
+      ]
+    },
+    "containerDurationSec": 18,
+    "fullDecode": "passed"
+  },
+  "limits": [
+    "Objective output and synchronization checks; visual review and listening are recorded separately.",
+    "Examples contain no narration; dialogue mixing was not evaluated."
+  ],
+  "failures": []
+}

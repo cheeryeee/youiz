@@ -1,0 +1,115 @@
+[
+  {
+    "path": "assets/sfx/concept.cues.json",
+    "sha256": "73682bfe9e31a7f3698e51ce28f7e5647908764ff69eb2a28e8148bbfc55e009"
+  },
+  {
+    "path": "assets/sfx/concept.plan.json",
+    "sha256": "13c72e9a12e2847a29f0b3ec3526d03bff1ff2774c63219b5a23a09e39393fb3"
+  },
+  {
+    "path": "assets/sfx/concept.source.json",
+    "sha256": "500bb1000b4f69456897769c2acb4414d4219dc82c24b9412c1c061c3a8eed74"
+  },
+  {
+    "path": "assets/sfx/concept.wav",
+    "sha256": "9f180d0ed6e3989689bd049a5897ef9207304b5e424da20e7ec304f24a661710"
+  },
+  {
+    "path": "assets/sfx/number.cues.json",
+    "sha256": "73682bfe9e31a7f3698e51ce28f7e5647908764ff69eb2a28e8148bbfc55e009"
+  },
+  {
+    "path": "assets/sfx/number.plan.json",
+    "sha256": "13c72e9a12e2847a29f0b3ec3526d03bff1ff2774c63219b5a23a09e39393fb3"
+  },
+  {
+    "path": "assets/sfx/number.source.json",
+    "sha256": "500bb1000b4f69456897769c2acb4414d4219dc82c24b9412c1c061c3a8eed74"
+  },
+  {
+    "path": "assets/sfx/number.wav",
+    "sha256": "9f180d0ed6e3989689bd049a5897ef9207304b5e424da20e7ec304f24a661710"
+  },
+  {
+    "path": "assets/sfx/tool.cues.json",
+    "sha256": "fc145ec7774045d6b1b1b0e99e35457192e9fcb021f2822be9508e393005aa7a"
+  },
+  {
+    "path": "assets/sfx/tool.plan.json",
+    "sha256": "ac5b7cb0744c31a20ef3061b18a3a7e6f69e01d0d994c9099b8677d003558604"
+  },
+  {
+    "path": "assets/sfx/tool.source.json",
+    "sha256": "bebaec17f1e2e3affa4a3e6c39f9da4617be6adb9eb10200a743211fbf8f6747"
+  },
+  {
+    "path": "assets/sfx/tool.wav",
+    "sha256": "7fb794f9f8a6701ff461bb703f3f49d2e3349b332a7b1baa3fd85e7e03a0e492"
+  },
+  {
+    "path": "fonts.ts",
+    "sha256": "b763f0322007921beaf49c201a49d65fb93e6353b6882a1f87fcdd5b55a263fa"
+  },
+  {
+    "path": "geometry.ts",
+    "sha256": "12e9ea26aa3ccfd595fcd3a821717a584da9ba3118c775e666b0e7043c4400ef"
+  },
+  {
+    "path": "LICENSE-shotcraft",
+    "sha256": "02da8ccd8ddb6946940ccc99494c04992a8cf4b9835bcc32f70ae985ef160f59"
+  },
+  {
+    "path": "LICENSE-shouzhuo",
+    "sha256": "41f769b5582449a34f716d16f9d7bdf341dfce49d590e6a9e15ddcee6f34e35e"
+  },
+  {
+    "path": "NOTICE-shotcraft.md",
+    "sha256": "6ff8cff137048f2b93953d7675d612716f07225a1edb1ab00e6a79cb54f5c651"
+  },
+  {
+    "path": "sources/hanzi-ARPHICPL.TXT",
+    "sha256": "5590533436c70f10f2f524ee61456238c290175c6662fbe1c700b5f038a6d328"
+  },
+  {
+    "path": "sources/hanzi-data-readme.md",
+    "sha256": "e682a6485ca67834f6c5e360c56c4918d91b2f74aafaba5903f047eb1c0753f5"
+  },
+  {
+    "path": "sources/hanzi-dong.json",
+    "sha256": "7d71cb3a5c9cf6f7bbdcef57379268087939ddfd9aa1a1e4b25cf9d2687e3fce"
+  },
+  {
+    "path": "sources/hanzi-package.json",
+    "sha256": "7bb3ebcd7157fff2d29bfdcdb51077228464900e6c094e46741e00765a988a7d"
+  },
+  {
+    "path": "sources/hanzi-provenance.json",
+    "sha256": "b65ae0cfb87f7466131972bee9fdf84847be39152f9cd7a602b51546d3f941f0"
+  },
+  {
+    "path": "sources/hanzi-xing.json",
+    "sha256": "85961bf6902e4e34fa1ddb5c55033904b34fb6439f93ee5efdafbe0def014422"
+  },
+  {
+    "path": "sources/library-background.json",
+    "sha256": "ff79c5c866314c3a350c1db5bcde951cc06b63bfe19eac7b5183f70f64bd1409"
+  },
+  {
+    "sharedPath": "library/fonts/misans/MiSans-Heavy.otf",
+    "sha256": "6be4fe9fd5fcfbf766e90b0936b44b731893a3836376a77d964673f398b7131c"
+  },
+  {
+    "sharedPath": "library/fonts/misans/MiSans-License.txt",
+    "sha256": "15089e340c0433e6f08274d6aa10f1fdd53992fd95e6069d8625508161bca4ff",
+    "normalizeLF": true
+  },
+  {
+    "sharedPath": "library/fonts/smiley-sans/SmileySans-Oblique.ttf",
+    "sha256": "b447d7e781f08bc95c4c9f23ba71ed2b8ebb639aa7184485c71c4ca5afcd25c4"
+  },
+  {
+    "sharedPath": "library/fonts/smiley-sans/SmileySans-Oblique.ttf.woff2",
+    "sha256": "731f22973349404b15a88a99ef3b5dd4104c0965c23b7e485c1f11e84fea99e2"
+  }
+]

@@ -103,3 +103,13 @@
 本卡已确认纯白 #ffffff，外层舞台与页面平面都为纯白；不使用全屏暖光、颗粒、体积光柱、染色或通用 FlowBg。保留主卡材质、阴影、金色两圈扫描及原动作，邻卡通过透明度退后。这条覆盖本卡此前浅色 FlowBg／橙色背景的草案。
 
 默认228帧／7.6秒，前导48帧、动作180帧；`showIntro={false}` 用180帧，对齐实际口播触发。Shouzhuo 七动作同步音轨已内置，不重复叠加 CardSfx；无口播预览不代表通过对白混音检查。API与时间轴见[组件说明](../../../components/projects/UI-SpotlightHeroCard/README.md)，确认视频为 `docs/gallery/clips/ui-spotlightherocard.mp4`。
+
+## 断笔揭晓卡 `UI-StrokeSegmentBuild`（2026-12-12 已确认）
+
+口播先铺垫、再揭晓工具名、核心概念或步骤数量时使用，例如“今天要用的工具是——Claude”“真正拉开差距的是——行动”“其实只要——3步”。保留零散笔画跨字乱序点亮、短暂停顿、关键笔画最后补齐及完整答案升亮；不要把它做成逐字打字或普通描边。答案需是观众可识别的短词或数字，不在揭晓前显示完整暗字、答案编号或提前泄露答案的副题。
+
+默认直接叠在库内原版 `FlowBg opacity={0.65}` 上：黑底、柔和橙红扩散缓慢流动；答案暖橙色，不加演示分类标签、横线、额外面板或作者logo。文字按当次口播替换，数字是事实数据时在线核对来源；示例“03步”只是演示流程。默认工具名CLAUDE，另有“行动”“03步”两种示例；替换答案要生成对应真实字形的分段路径，不能只改提示文字，中文保持正确笔画和许可来源。
+
+单次默认1920×1080、30fps、180帧（6秒）。12–72帧跨字点亮，86/93/99帧补关键段，105–113帧完整揭晓，114帧后副题出现，末尾保留阅读停留；外层 `Sequence from={triggerFrame}` 对齐口播。轻推1.8%于150帧停止。三种示例合并18秒仅供选型，实际使用按口播选其中一种。
+
+导入 `components/projects/UI-StrokeSegmentBuild` 的 `StrokeSegmentBuild`，使用前执行目录内 `prepare-assets.py --public-dir <工程>/public`。内置Shouzhuo同步音效：每段7次轻点击与1次揭晓确认，不重复叠加CardSfx；`withSfx={false}` 可交由统一混音。无口播预览未校准对白混音，改动作时序后重新配声。可复用props、字形和许可见[组件说明](../../../components/projects/UI-StrokeSegmentBuild/README.md)。预览：`docs/gallery/clips/ui-strokesegmentbuild.mp4`。

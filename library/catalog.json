@@ -1395,6 +1395,60 @@
       ],
       "components": [
         {
+          "id": "UI-StrokeSegmentBuild",
+          "name": "断笔成字 · 重点揭晓",
+          "component": "StrokeSegmentBuild",
+          "duration": 18,
+          "durationInFrames": 540,
+          "demoDurationInFrames": 540,
+          "fps": 30,
+          "width": 1920,
+          "height": 1080,
+          "status": "ready",
+          "approved": "2026-12-12",
+          "basedOn": "presets/shotcraft/cards/opening/stroke-segment-build.md",
+          "defaultVariant": "tool",
+          "variants": [
+            "tool",
+            "concept",
+            "number"
+          ],
+          "useWhen": "工具或产品名称揭晓，如今天要用的工具是CLAUDE；口播重点或核心概念揭晓，如真正拉开差距的是行动；步骤或数量揭晓，如拆开其实只要03步",
+          "background": {
+            "component": "../../ui-kit/FlowBg",
+            "opacity": 0.65,
+            "offsetFrames": {
+              "tool": 0,
+              "concept": 180,
+              "number": 360
+            }
+          },
+          "editPolicy": "保留固定几何笔画分批点亮、105帧认出全文、114帧副题、轻微推进。无演示分类标签、横线和作者logo。自定义内容需提供真实字形分段路径；图片及真实数据按口播在线核实。",
+          "sound": {
+            "builtIn": true,
+            "source": "skills/shouzhuo-sfx/SKILL.md",
+            "ownership": "每段一条Shouzhuo同步效果音，不重复叠加CardSfx。无口播，不代表已校准对白。",
+            "requiredInProduction": true
+          },
+          "source": "components/projects/UI-StrokeSegmentBuild/index.tsx",
+          "config": "components/projects/UI-StrokeSegmentBuild/config.json",
+          "video": "docs/gallery/clips/ui-strokesegmentbuild.mp4",
+          "poster": "docs/gallery/clips/ui-strokesegmentbuild.jpg",
+          "external": false,
+          "componentDuration": 6,
+          "componentDurationInFrames": 180,
+          "demoDuration": 18,
+          "tags": [
+            "断笔成字",
+            "笔画点亮",
+            "工具名揭晓",
+            "概念揭晓",
+            "数量揭晓",
+            "橙红背景",
+            "Shouzhuo音效"
+          ]
+        },
+        {
           "id": "UI-SpotlightHeroCard",
           "name": "聚光主角卡 · 纯白悬浮重点",
           "component": "SpotlightHeroCard",
