@@ -25,7 +25,7 @@
 <AccentTitle title="Codex 全流程使用教学" highlight="Codex" size={148} />
 ```
 
-配合 `<FlowBg />` 的默认黑色微弱渐变使用。旧 `accent`、`font`、`placement` 和 `accentColor` 仅兼容历史调用，不再渲染装饰英文或切换标题字体。章节卡的 `subtitle` 也不再必填，仅在用户明确提供该行内容时使用。
+配合 `<FlowBg />` 的默认黑色微弱渐变使用。旧 `accent`、`font`、`placement` 和 `accentColor` 仅兼容历史调用，不再渲染装饰英文或切换标题字体。
 
 复制到项目 `public/fonts/misans/`，组件等待内置字体加载，避免依赖机器上是否安装 MiSans。字体许可保留于 `misans/MiSans-License.txt`。
 

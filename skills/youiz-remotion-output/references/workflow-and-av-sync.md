@@ -98,8 +98,8 @@ const logoOpacity = interpolate(
 ### 第二步：选择组件
 
 1. **先读 [组件选择](component-guide.md) 和 [组件手册](components.md)**，再读 `library/catalog.json` 了解可用组件。
-2. 按指南给每句找"内容信号"，按优先级选画面层组件；同时排好常驻层（章节标题卡、圆形头像、字幕）、背景和强调动作。
-3. 在逐句动作表中为每句标注内容信号和建议组件（1-3 个候选），说明选择理由；另列章节标题卡表（中文、英文、颜色）。
+2. 按指南给每句找"内容信号"，按优先级选画面层组件；同时排好常驻层（圆形头像、字幕）、背景和强调动作。
+3. 在逐句动作表中为每句标注内容信号和建议组件（1-3 个候选），说明选择理由。
 4. 按指南第 5 节自检全片配比，再展示逐句动作表给用户确认。
 
 **选择规则：**
@@ -202,9 +202,9 @@ npx remotion render
 
 在已有 Remotion 项目根目录可用 `node /path/to/youiz/scripts/render-video.mjs --entry src/index.tsx --composition ID --output out/video.mp4`。保持原 composition、音轨和 props；默认两路并行、H.264 CRF 17、yuv420p，输出帧率和分辨率跟随 composition。`--props-file` 接收原始 JSON props，`--browser` 指定现有 Chrome，`--timing-file` 保存本次实际耗时。
 
-默认保留整个 public 目录以兼容任意组件；明确知道所需素材时，可重复传 `--asset` 只暂存这些相对 public 路径，减少打包拷贝。例如仅有标题与 FlowBg 的场景需要 `--asset fonts/misans/MiSans-Heavy.otf --asset fonts/smiley-sans/SmileySans-Oblique.ttf.woff2`。含图片、章节底板、音效或视频时必须一并列入，或使用默认完整 public；不能用缺素材换速度。参考实测与限制见 `docs/render-performance.md`，不宣称所有视频都能加速 100 倍。
+默认保留整个 public 目录以兼容任意组件；明确知道所需素材时，可重复传 `--asset` 只暂存这些相对 public 路径，减少打包拷贝。例如仅有标题与 FlowBg 的场景需要 `--asset fonts/misans/MiSans-Heavy.otf --asset fonts/smiley-sans/SmileySans-Oblique.ttf.woff2`。含图片、音效或视频时必须一并列入，或使用默认完整 public；不能用缺素材换速度。参考实测与限制见 `docs/render-performance.md`，不宣称所有视频都能加速 100 倍。
 - 新增动作音效默认读 `skills/shouzhuo-sfx/SKILL.md`，按真实动作生成WAV及cues.json；下载素材与Sfx/CardSfx兼容路线见 `library/sfx/README.md`，同一动作不重复。
-- 固定视觉元素：`library/ui-kit/`（章节标题卡、玻璃类别卡、背景做法、小类进度卡），组件在 `components/ui-kit/`，规范见 `library/ui-kit/README.md`。章节标题优先用章节标题卡；同屏并列多个类别时优先用玻璃类别卡
+- 固定视觉元素：`library/ui-kit/`（玻璃类别卡、背景做法、小类进度卡），组件在 `components/ui-kit/`，规范见 `library/ui-kit/README.md`。章节切换由主画面承接；同屏并列多个类别时优先用玻璃类别卡。
 
 ## 默认音效入口（2026-12-12）
 

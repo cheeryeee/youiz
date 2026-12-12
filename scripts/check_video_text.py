@@ -6,6 +6,14 @@ import sys
 
 ATTR = re.compile(r'''\b(?:title|text|subtitle|english|label|description|highlight)\s*=\s*(["'])(.*?)\1''', re.S)
 TAG_START = re.compile(r"<[A-Za-z][\w.:-]*(?=[\s/>])")
+# Old project copies can still bundle the retired badge after its removal from the catalog.
+RETIRED_BADGE = re.compile(
+    r"""<\s*(?:\w+\.)?ChapterTitle\b|\bUI-ChapterTitle\b"""
+    r"""|(?:^|[/\\'"\x60])ChapterTitle(?=[.'"\x60/\\])"""
+    r"""|ui-kit[/\\]chapter-title[/\\]"""
+    r"""|\b(?:import|export)\s*\{[^}]*\bChapterTitle\b[^}]*\}"""
+)
+SOURCE_EXTENSIONS = {".tsx", ".jsx", ".ts", ".js", ".mjs", ".cjs"}
 
 
 def jsx_attributes(text):
@@ -46,6 +54,12 @@ def check(path):
     except UnicodeDecodeError as error:
         return [f"{path}: invalid UTF-8: {error}"]
     errors = []
+    if path.suffix.lower() in SOURCE_EXTENSIONS:
+        if path.stem == "ChapterTitle":
+            errors.append(f"{path}: retired corner badge component")
+        for match in RETIRED_BADGE.finditer(text):
+            line = text.count("\n", 0, match.start()) + 1
+            errors.append(f"{path}:{line}: retired corner badge; remove the component and plate references")
     for match in re.finditer("\ufffd", text):
         errors.append(f"{path}:{text.count(chr(10), 0, match.start()) + 1}: replacement character")
     for positions in jsx_attributes(text):
@@ -65,11 +79,14 @@ def main():
         path = Path(value)
         if not path.exists():
             parser.error(f"missing path: {path}")
-        files.update(p for p in path.rglob("*") if p.suffix in {".tsx", ".jsx"} and "node_modules" not in p.parts) if path.is_dir() else files.add(path)
+        if path.is_dir():
+            files.update(p for p in path.rglob("*") if p.suffix.lower() in SOURCE_EXTENSIONS and "node_modules" not in p.parts)
+        else:
+            files.add(path)
     if not files:
         parser.error("no source files found")
     errors = [error for path in sorted(files) for error in check(path)]
-    print("\n".join(errors) if errors else f"Checked {len(files)} files: no invalid UTF-8, replacement characters or visible JSX Unicode escapes.")
+    print("\n".join(errors) if errors else f"Checked {len(files)} files: source text and retired badge checks passed.")
     return bool(errors)
 
 

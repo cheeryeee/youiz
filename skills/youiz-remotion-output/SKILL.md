@@ -7,7 +7,7 @@ metadata:
 
 # youiz 口播视频
 
-组件事实源只有一处：[`library/catalog.json`](../../library/catalog.json)。视觉规则只有一处：[`DESIGN.md`](DESIGN.md)。其他目录里的旧说明、旧组件不作为依据。
+取用组件前先核对 `origin/main` 最新的 [`library/catalog.json`](../../library/catalog.json) 和 [`DESIGN.md`](DESIGN.md)。旧工作树、项目副本或缓存中的组件若已从主分支移除，即使本地仍可导入也禁止使用。
 
 ## 先守住组件库
 
