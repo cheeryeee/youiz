@@ -56,3 +56,8 @@ UI-RingWordmark: new implementation inspired by video-shotcraft logo-shrink-word
 ## UI-NeonTripleMarquee
 
 Motion inspired by video-shotcraft neon-triple-marquee, Apache-2.0. New Chinese examples use shared FlowBg and MiSans Heavy (license in assets/). Shouzhuo SFX is MIT. Original reference silent audio is excluded. Sources and SHA256 in source.json.
+
+
+## Approved Shotcraft cards 23–25
+
+UI-StripAwayOutro, UI-UiToSymbolMorph, UI-FlashFocus: video-shotcraft motion references, Apache-2.0; Shouzhuo generated SFX, MIT. Fonts remain under library/fonts licenses. Tool SVG source URLs and SHA256 are in each package sources.json; the Claude/Cursor marks remain their owners trademarks. UI layouts and conceptual flow symbol were authored for these examples.

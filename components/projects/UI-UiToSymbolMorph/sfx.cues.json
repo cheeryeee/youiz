@@ -1,0 +1,186 @@
+{
+  "duration_sec": 18.0,
+  "sample_rate": 48000,
+  "peak_dbfs_before_limiter": -9.849,
+  "mix_gain_db": 0.0,
+  "engine_summary": {
+    "total_cues": 14,
+    "counts": {
+      "click": 7,
+      "type": 0,
+      "select": 3,
+      "whoosh": 4
+    },
+    "ratios": {
+      "click": 0.5,
+      "type": 0.0,
+      "select": 0.2143,
+      "whoosh": 0.2857
+    },
+    "max_consecutive_select_primary": 1
+  },
+  "warnings": [],
+  "cues": [
+    {
+      "action": "soft_click",
+      "at_sec": 0.1,
+      "label": "Object appears",
+      "engine": "click",
+      "variant": "soft",
+      "status": "rendered",
+      "start_sec": 0.1,
+      "duration_sec": 0.069187,
+      "gain_db": -11.0
+    },
+    {
+      "action": "whoosh",
+      "at_sec": 1.1333333333333333,
+      "label": "Flip to thinnest frame",
+      "model_peak_sec": 1.533333,
+      "engine": "whoosh",
+      "variant": "short",
+      "status": "rendered",
+      "start_sec": 1.133333,
+      "duration_sec": 0.465,
+      "gain_db": -9.0
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 2.066666666666667,
+      "label": "Logo unfolds",
+      "engine": "click",
+      "variant": "soft",
+      "status": "rendered",
+      "start_sec": 2.066667,
+      "duration_sec": 0.069187,
+      "gain_db": -8.0
+    },
+    {
+      "action": "select",
+      "at_sec": 3.7333333333333334,
+      "label": "Tool identity revealed",
+      "model_peak_sec": 3.733333,
+      "engine": "select",
+      "variant": "select",
+      "status": "rendered",
+      "start_sec": 3.60004,
+      "duration_sec": 0.179,
+      "gain_db": -14.0
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 6.1,
+      "label": "Object appears",
+      "engine": "click",
+      "variant": "soft",
+      "status": "rendered",
+      "start_sec": 6.1,
+      "duration_sec": 0.069187,
+      "gain_db": -11.0
+    },
+    {
+      "action": "whoosh",
+      "at_sec": 7.133333333333333,
+      "label": "Flip to thinnest frame",
+      "model_peak_sec": 7.533333,
+      "engine": "whoosh",
+      "variant": "short",
+      "status": "rendered",
+      "start_sec": 7.133333,
+      "duration_sec": 0.465,
+      "gain_db": -9.0
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 8.066666666666666,
+      "label": "Logo unfolds",
+      "engine": "click",
+      "variant": "soft",
+      "status": "rendered",
+      "start_sec": 8.066667,
+      "duration_sec": 0.069187,
+      "gain_db": -8.0
+    },
+    {
+      "action": "select",
+      "at_sec": 9.733333333333334,
+      "label": "Tool identity revealed",
+      "model_peak_sec": 9.733333,
+      "engine": "select",
+      "variant": "select",
+      "status": "rendered",
+      "start_sec": 9.598435,
+      "duration_sec": 0.180938,
+      "gain_db": -14.0
+    },
+    {
+      "action": "click",
+      "at_sec": 12.8,
+      "label": "Send",
+      "engine": "click",
+      "variant": "click",
+      "status": "rendered",
+      "start_sec": 12.8,
+      "duration_sec": 0.197917,
+      "gain_db": -9.0
+    },
+    {
+      "action": "whoosh",
+      "at_sec": 12.9,
+      "label": "Prompt flies away",
+      "model_peak_sec": 13.266667,
+      "engine": "whoosh",
+      "variant": "short",
+      "status": "rendered",
+      "start_sec": 12.9,
+      "duration_sec": 0.431667,
+      "gain_db": -11.0
+    },
+    {
+      "action": "whoosh",
+      "at_sec": 13.166666666666666,
+      "label": "Input transforms to process block",
+      "model_peak_sec": 13.296753,
+      "engine": "whoosh",
+      "variant": "mid",
+      "status": "rendered",
+      "start_sec": 13.166667,
+      "duration_sec": 1.085,
+      "gain_db": -15.0
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 14.666666666666666,
+      "label": "Second block lands",
+      "engine": "click",
+      "variant": "soft",
+      "status": "rendered",
+      "start_sec": 14.666667,
+      "duration_sec": 0.069187,
+      "gain_db": -8.0
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 15.233333333333334,
+      "label": "Third block lands",
+      "engine": "click",
+      "variant": "soft",
+      "status": "rendered",
+      "start_sec": 15.233333,
+      "duration_sec": 0.069187,
+      "gain_db": -9.0
+    },
+    {
+      "action": "select",
+      "at_sec": 16.866666666666667,
+      "label": "Workflow assembled",
+      "model_peak_sec": 16.866667,
+      "engine": "select",
+      "variant": "select",
+      "status": "rendered",
+      "start_sec": 16.732807,
+      "duration_sec": 0.179688,
+      "gain_db": -14.0
+    }
+  ]
+}

@@ -1433,6 +1433,159 @@
       ],
       "components": [
         {
+          "id": "UI-FlashFocus",
+          "name": "三次闪切定格 · 重点高光",
+          "component": "FlashFocus",
+          "duration": 18,
+          "durationInFrames": 540,
+          "demoDuration": 18,
+          "demoDurationInFrames": 540,
+          "fps": 30,
+          "width": 1920,
+          "height": 1080,
+          "status": "ready",
+          "approved": "2026-12-13",
+          "basedOn": "presets/shotcraft/cards/rhythm/beat-cut-moves.md",
+          "variants": [
+            "tool",
+            "prompt",
+            "result"
+          ],
+          "useWhen": "工具推荐、提示词重点、首版成果、核心结论、核实后的重要数字、作品展示、比较后的最终选择、产品发布高光、名词或一句重点加重。",
+          "triggerPhrases": [
+            "这次推荐的是Claude",
+            "提示词里先讲清楚任务背景",
+            "先把第一版做出来",
+            "真正要记住的就是这个"
+          ],
+          "avoidWhen": "整段平缓叙述或频繁重复强调；三张无关图片连续闪切；没有音效；未经核实的数字。单条正式视频通常只用一处高光。",
+          "selectionRule": "要给一个已经明确的对象加重、把观众注意力钉在重点上时选它；普通关键词强调优先轻量文字卡，常规换章用转场卡。",
+          "keepMotion": "同一画面全景→卡片→重点，30/52/70f三次硬切并同步快门；白闪4f衰减、回落6f；闪前对焦预备，末次切后保持到180f（超过70f），不把硬切改成交叉淡化。",
+          "editPolicy": "标题、重点、副标题、页脚、配图按口播替换；重点默认2–4汉字或短工具名。三个裁切必须来自同一对象，长字或配图需回验全景、卡片与特写，不出现半行残字。",
+          "background": "FlowBg #080B12 orange/red diffusion opacity=0.65; no author logo",
+          "sound": {
+            "builtIn": true,
+            "source": "skills/shouzhuo-sfx/SKILL.md",
+            "ownership": "内置每段6秒立体声WAV；统一外部混音时withSfx=false；不重复叠加；改变动作时点需重配音效；无口播演示未校准对白混音"
+          },
+          "source": "components/projects/UI-FlashFocus/index.tsx",
+          "config": "components/projects/UI-FlashFocus/config.json",
+          "video": "docs/gallery/clips/ui-flashfocus.mp4",
+          "poster": "docs/gallery/clips/ui-flashfocus.jpg",
+          "external": false,
+          "componentDuration": 6,
+          "componentDurationInFrames": 180,
+          "tags": [
+            "重点",
+            "高光",
+            "快门",
+            "硬切",
+            "成果"
+          ]
+        },
+        {
+          "id": "UI-UiToSymbolMorph",
+          "name": "界面变标志 · 工具与概念揭晓",
+          "component": "UiToSymbolMorph",
+          "duration": 18,
+          "durationInFrames": 540,
+          "demoDuration": 18,
+          "demoDurationInFrames": 540,
+          "fps": 30,
+          "width": 1920,
+          "height": 1080,
+          "status": "ready",
+          "approved": "2026-12-13",
+          "basedOn": "presets/shotcraft/cards/outro/ui-to-brand-morph.md",
+          "variants": [
+            "claude",
+            "cursor",
+            "workflow"
+          ],
+          "useWhen": "先讲能力再揭晓工具、从代码问题进入实操、案例结束揭晓背后的产品、切换工具章节、把具体操作归纳成概念、栏目或项目名称出现。",
+          "triggerPhrases": [
+            "能帮你理清思路的就是它",
+            "接下来打开Cursor演示",
+            "这些操作串起来，就是工作流",
+            "这个方法背后的工具就是"
+          ],
+          "avoidWhen": "画面元素与揭晓对象没有语义关系；变形中再叠复杂解释；把自制概念图形冒充官方品牌标志。",
+          "selectionRule": "要表达刚才的界面属于哪个工具或概念时选它；只报名字可用RingWordmark；保留操作完结因果用界面逐层退场。",
+          "keepMotion": "A式34–46f翻薄，46f最薄帧换实体、弹簧撑开，72f起让位、78f起名字逐字对焦。B式24f发送，27f文字飞离、35f输入框几何收缩，66/83f图元错峰落位，116f让位、122f名称出现。",
+          "editPolicy": "名称、副标题、提示语、起始chat/code界面和目标图标按口播替换。默认workflow是自制概念图形；新品牌使用查证过的真实logo。名称保持简短，长名须检查逐字收尾及居中；不要直接扭曲品牌标志。",
+          "background": "FlowBg #080B12 orange/red diffusion opacity=0.65; no author logo",
+          "sound": {
+            "builtIn": true,
+            "source": "skills/shouzhuo-sfx/SKILL.md",
+            "ownership": "内置每段6秒立体声WAV；统一外部混音时withSfx=false；不重复叠加；改变动作时点需重配音效；无口播演示未校准对白混音"
+          },
+          "source": "components/projects/UI-UiToSymbolMorph/index.tsx",
+          "config": "components/projects/UI-UiToSymbolMorph/config.json",
+          "video": "docs/gallery/clips/ui-uitosymbolmorph.mp4",
+          "poster": "docs/gallery/clips/ui-uitosymbolmorph.jpg",
+          "external": false,
+          "componentDuration": 6,
+          "componentDurationInFrames": 180,
+          "tags": [
+            "揭晓",
+            "工具",
+            "概念",
+            "实操",
+            "变形"
+          ]
+        },
+        {
+          "id": "UI-StripAwayOutro",
+          "name": "界面逐层退场 · 操作完成收束",
+          "component": "StripAwayOutro",
+          "duration": 18,
+          "durationInFrames": 540,
+          "demoDuration": 18,
+          "demoDurationInFrames": 540,
+          "fps": 30,
+          "width": 1920,
+          "height": 1080,
+          "status": "ready",
+          "approved": "2026-12-13",
+          "basedOn": "presets/shotcraft/cards/outro/ui-strip-away-outro.md",
+          "variants": [
+            "website",
+            "proposal",
+            "video"
+          ],
+          "useWhen": "网站发布、方案发送、成片导出等终结性操作；教程完成大步骤后回到口播、章节收束、产品演示最后交付、操作过程转最终结果。",
+          "triggerPhrases": [
+            "最后点一下发布",
+            "方案整理好，直接发出去",
+            "现在导出最终成片",
+            "操作完成，我们来看结果"
+          ],
+          "avoidWhen": "普通保存、随手确认或每次点击；操作尚未完成；同一片尾重复多次收场。它不自动替代既定的水面倒影片尾。",
+          "selectionRule": "画面要从复杂界面收回一个最终结果时选它；多项内容聚合总览用合影卡，工具名揭晓用界面变标志。",
+          "keepMotion": "点击42f；外围到中心46f起错峰蒸发；按钮最后保留、66–88f迁到屏心并放大；99–111f按钮淡出；112f起结果标题出现，留足停读。",
+          "editPolicy": "按钮、项目名、画布内容、侧栏项目、设置标签和结果标题随口播替换。按钮须是发布、发送或导出等终结性动作。默认示意编辑器不可冒充对应产品真实截图。",
+          "background": "FlowBg #080B12 orange/red diffusion opacity=0.65; no author logo",
+          "sound": {
+            "builtIn": true,
+            "source": "skills/shouzhuo-sfx/SKILL.md",
+            "ownership": "内置每段6秒立体声WAV；统一外部混音时withSfx=false；不重复叠加；改变动作时点需重配音效；无口播演示未校准对白混音"
+          },
+          "source": "components/projects/UI-StripAwayOutro/index.tsx",
+          "config": "components/projects/UI-StripAwayOutro/config.json",
+          "video": "docs/gallery/clips/ui-stripawayoutro.mp4",
+          "poster": "docs/gallery/clips/ui-stripawayoutro.jpg",
+          "external": false,
+          "componentDuration": 6,
+          "componentDurationInFrames": 180,
+          "tags": [
+            "收束",
+            "完成",
+            "发布",
+            "导出",
+            "回到口播"
+          ]
+        },
+        {
           "id": "UI-NeonTripleMarquee",
           "name": "三行霓虹跑马灯 · 关键词转场",
           "component": "NeonTripleMarquee",

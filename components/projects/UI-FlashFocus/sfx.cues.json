@@ -1,0 +1,160 @@
+{
+  "duration_sec": 18.0,
+  "sample_rate": 48000,
+  "peak_dbfs_before_limiter": -11.27,
+  "mix_gain_db": 0.0,
+  "engine_summary": {
+    "total_cues": 12,
+    "counts": {
+      "click": 9,
+      "type": 0,
+      "select": 3,
+      "whoosh": 0
+    },
+    "ratios": {
+      "click": 0.75,
+      "type": 0.0,
+      "select": 0.25,
+      "whoosh": 0.0
+    },
+    "max_consecutive_select_primary": 1
+  },
+  "warnings": [],
+  "cues": [
+    {
+      "action": "double_click",
+      "at_sec": 1.0,
+      "label": "Shutter and hard cut frame 30",
+      "engine": "click",
+      "variant": "double",
+      "status": "rendered",
+      "start_sec": 1.0,
+      "duration_sec": 0.314854,
+      "gain_db": -7.0
+    },
+    {
+      "action": "double_click",
+      "at_sec": 1.7333333333333334,
+      "label": "Shutter and hard cut frame 52",
+      "engine": "click",
+      "variant": "double",
+      "status": "rendered",
+      "start_sec": 1.733333,
+      "duration_sec": 0.315188,
+      "gain_db": -7.0
+    },
+    {
+      "action": "double_click",
+      "at_sec": 2.3333333333333335,
+      "label": "Shutter and hard cut frame 70",
+      "engine": "click",
+      "variant": "double",
+      "status": "rendered",
+      "start_sec": 2.333333,
+      "duration_sec": 0.307979,
+      "gain_db": -7.0
+    },
+    {
+      "action": "select",
+      "at_sec": 2.8,
+      "label": "Final focus locked",
+      "model_peak_sec": 2.8,
+      "engine": "select",
+      "variant": "select",
+      "status": "rendered",
+      "start_sec": 2.666707,
+      "duration_sec": 0.179,
+      "gain_db": -17.0
+    },
+    {
+      "action": "double_click",
+      "at_sec": 7.0,
+      "label": "Shutter and hard cut frame 30",
+      "engine": "click",
+      "variant": "double",
+      "status": "rendered",
+      "start_sec": 7.0,
+      "duration_sec": 0.313688,
+      "gain_db": -7.0
+    },
+    {
+      "action": "double_click",
+      "at_sec": 7.733333333333333,
+      "label": "Shutter and hard cut frame 52",
+      "engine": "click",
+      "variant": "double",
+      "status": "rendered",
+      "start_sec": 7.733333,
+      "duration_sec": 0.311979,
+      "gain_db": -7.0
+    },
+    {
+      "action": "double_click",
+      "at_sec": 8.333333333333334,
+      "label": "Shutter and hard cut frame 70",
+      "engine": "click",
+      "variant": "double",
+      "status": "rendered",
+      "start_sec": 8.333333,
+      "duration_sec": 0.3155,
+      "gain_db": -7.0
+    },
+    {
+      "action": "select",
+      "at_sec": 8.8,
+      "label": "Final focus locked",
+      "model_peak_sec": 8.8,
+      "engine": "select",
+      "variant": "select",
+      "status": "rendered",
+      "start_sec": 8.665102,
+      "duration_sec": 0.180938,
+      "gain_db": -17.0
+    },
+    {
+      "action": "double_click",
+      "at_sec": 13.0,
+      "label": "Shutter and hard cut frame 30",
+      "engine": "click",
+      "variant": "double",
+      "status": "rendered",
+      "start_sec": 13.0,
+      "duration_sec": 0.316771,
+      "gain_db": -7.0
+    },
+    {
+      "action": "double_click",
+      "at_sec": 13.733333333333334,
+      "label": "Shutter and hard cut frame 52",
+      "engine": "click",
+      "variant": "double",
+      "status": "rendered",
+      "start_sec": 13.733333,
+      "duration_sec": 0.3115,
+      "gain_db": -7.0
+    },
+    {
+      "action": "double_click",
+      "at_sec": 14.333333333333334,
+      "label": "Shutter and hard cut frame 70",
+      "engine": "click",
+      "variant": "double",
+      "status": "rendered",
+      "start_sec": 14.333333,
+      "duration_sec": 0.313146,
+      "gain_db": -7.0
+    },
+    {
+      "action": "select",
+      "at_sec": 14.8,
+      "label": "Final focus locked",
+      "model_peak_sec": 14.8,
+      "engine": "select",
+      "variant": "select",
+      "status": "rendered",
+      "start_sec": 14.665062,
+      "duration_sec": 0.180979,
+      "gain_db": -17.0
+    }
+  ]
+}

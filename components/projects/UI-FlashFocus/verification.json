@@ -1,0 +1,60 @@
+{
+  "name": "Beat",
+  "file": "out\\Beat.mp4",
+  "sha256": "ccdd97390a601395166624bfa09da97bc47cd2afad1370a3a187cec8a1fa06fe",
+  "frames": 540,
+  "duration": 18,
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "audio_channels": 2,
+  "audio_peak_dbfs": -11.3,
+  "decode": "passed",
+  "warnings": [],
+  "inspected_frames": [
+    0,
+    44,
+    76,
+    145,
+    180,
+    224,
+    256,
+    325,
+    360,
+    404,
+    436,
+    505
+  ],
+  "status": "approved",
+  "approved": "2026-12-13",
+  "assets": {
+    "claude.svg": "a3101f3047a119aa11825ad9369510f0c472428c8c52d420e31bc62db44a8364",
+    "cursor.svg": "0cb51bddf264ae108926fd554c063ef40fc1aac3c5c921ddb39ad184e4e5d0ef",
+    "HarmonyOS_Sans_Medium.ttf": "6b805f68b17b075c62d3071700ec8765aff2552ee1c410bbb19cb5e1a8fa8353",
+    "MiSans-Heavy.otf": "a8252200c8d04b61aad6284fb398de2d3fb789b93d0984393ba254cf6582a997",
+    "MiSans-License.txt": "15efcfccb69a4305b52561d97fcad2038ab623cf78b0acda92953153a05d42e9",
+    "prompt.wav": "d0958854914e0ee45f06bfacd65d42bea2dbfb3795921bd25250622594657cbc",
+    "result.wav": "bec77bab11eb48cbaa3a9fcd2b36f665e4379c9bd555ee12d2f951055359ec79",
+    "tool.wav": "4707fd23e6e6eeb2916d3c73833505c8e2c6727060fb28dc22db12906cf1804f"
+  },
+  "libraryRenderMeanErrors": {
+    "0": 1.104927019032922,
+    "44": 1.0930870627572016,
+    "76": 1.1092555619855966,
+    "145": 1.1374528999485596,
+    "180": 1.1146739969135802,
+    "224": 1.1188224987139919,
+    "256": 1.1325496720679011,
+    "325": 1.1771145190329217,
+    "360": 1.063901266718107,
+    "404": 1.065636574074074,
+    "436": 1.0238585069444444,
+    "505": 1.0622053433641976
+  },
+  "typescript": "passed",
+  "sourceText": "passed",
+  "galleryVideoSha256": "ccdd97390a601395166624bfa09da97bc47cd2afad1370a3a187cec8a1fa06fe",
+  "builtInAudioMatchesApproved": true
+}

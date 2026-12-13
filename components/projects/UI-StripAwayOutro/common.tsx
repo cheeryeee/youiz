@@ -1,0 +1,16 @@
+import React from 'react';
+import {AbsoluteFill,Img,Sequence,staticFile,delayRender,continueRender,cancelRender} from 'remotion';
+import {FlowBg} from '../../ui-kit/FlowBg';
+const gate=delayRender('approved-card-fonts',{timeoutInMilliseconds:120000});
+Promise.all([['Heavy','MiSans-Heavy.otf'],['Body','HarmonyOS_Sans_Medium.ttf']].map(async([n,f])=>{const font=await new FontFace(n,'url('+staticFile('strip-away/'+f)+')').load();document.fonts.add(font)})).then(()=>continueRender(gate)).catch(cancelRender);
+export const C={accent:'#f39c56',paper:'#faf7f1',muted:'#bcb3a9',ink:'#17191e'};
+export const cl=(v:number)=>Math.max(0,Math.min(1,v));
+export const out=(v:number)=>1-(1-cl(v))**3;
+export const p=(f:number,s:number,d:number)=>cl((f-s)/d);
+export const io=(v:number)=>{const t=cl(v);return t<.5?4*t*t*t:1-(-2*t+2)**3/2};
+export const lerp=(a:number,b:number,t:number)=>a+(b-a)*t;
+export const Stage:React.FC<{children:React.ReactNode;backgroundOffsetFrames?:number}>=({children,backgroundOffsetFrames=0})=><AbsoluteFill style={{background:'#080B12',overflow:'hidden',fontFamily:'Body',color:C.paper}}><Sequence from={-backgroundOffsetFrames}><FlowBg opacity={.65}/></Sequence>{children}</AbsoluteFill>;
+export const Caption:React.FC<{en:string,title:string}>=({en,title})=><div style={{position:'absolute',left:110,top:76}}><div style={{fontSize:19,color:C.accent,letterSpacing:5,marginBottom:13}}>{en}</div><div style={{fontSize:42,fontFamily:'Heavy'}}>{title}</div></div>;
+export const Logo:React.FC<{name:string,size?:number}>=({name,size=240})=><div style={{width:size,height:size,background:'#faf7f1',borderRadius:size*.22,display:'flex',alignItems:'center',justifyContent:'center',boxShadow:'0 20px 80px #0003'}}><Img src={(/^https?:|^data:/.test(name)?name:staticFile(name.includes('/')||name.endsWith('.svg')?name:'strip-away/'+name+'.svg'))} style={{width:size*.7,height:size*.7}}/></div>;
+export const Cursor:React.FC<{x:number,y:number,opacity?:number,scale?:number}>=({x,y,opacity=1,scale=1})=><svg width={38} height={48} viewBox="0 0 14 18" style={{position:'absolute',left:x,top:y,opacity,transform:'scale('+scale+')',transformOrigin:'1px 1px',filter:'drop-shadow(0 4px 6px #0008)',zIndex:40}}><path d="M1 1L1 15L4.6 11.6L7.2 17L9.4 16L6.9 10.7L12 10.7Z" fill="#faf7f1" stroke="#282828" strokeWidth="1"/></svg>;
+export const Brackets:React.FC<{x:number,y:number,w:number,h:number,color?:string,opacity?:number}>=({x,y,w,h,color=C.accent,opacity=1})=><svg width={1920} height={1080} style={{position:'absolute',inset:0,opacity}}><path d={`M${x} ${y+32}V${y}H${x+32}M${x+w-32} ${y}H${x+w}V${y+32}M${x+w} ${y+h-32}V${y+h}H${x+w-32}M${x+32} ${y+h}H${x}V${y+h-32}`} fill="none" stroke={color} strokeWidth={3}/></svg>;

@@ -1,0 +1,60 @@
+{
+  "name": "Strip",
+  "file": "out\\Strip.mp4",
+  "sha256": "8f8a5fbf2cb77970127407607e39933d9e295c0be61f0abe8bbfc72befa0f29f",
+  "frames": 540,
+  "duration": 18,
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "audio_channels": 2,
+  "audio_peak_dbfs": -8.8,
+  "decode": "passed",
+  "warnings": [],
+  "inspected_frames": [
+    0,
+    44,
+    76,
+    145,
+    180,
+    224,
+    256,
+    325,
+    360,
+    404,
+    436,
+    505
+  ],
+  "status": "approved",
+  "approved": "2026-12-13",
+  "assets": {
+    "claude.svg": "a3101f3047a119aa11825ad9369510f0c472428c8c52d420e31bc62db44a8364",
+    "cursor.svg": "0cb51bddf264ae108926fd554c063ef40fc1aac3c5c921ddb39ad184e4e5d0ef",
+    "HarmonyOS_Sans_Medium.ttf": "6b805f68b17b075c62d3071700ec8765aff2552ee1c410bbb19cb5e1a8fa8353",
+    "MiSans-Heavy.otf": "a8252200c8d04b61aad6284fb398de2d3fb789b93d0984393ba254cf6582a997",
+    "MiSans-License.txt": "15efcfccb69a4305b52561d97fcad2038ab623cf78b0acda92953153a05d42e9",
+    "proposal.wav": "0d874dba34b4c9ddb356bc7001d840a8e4a1bb716dfaaf86c0b6992038bf92fb",
+    "video.wav": "6d87b54cf26d939df58883f43f849435a82521dff9063f47969b3b51cad9fe0e",
+    "website.wav": "6f581703ecefc59c1891944e6e348966dfdfdd853e56858c4fd8bc076bb41338"
+  },
+  "libraryRenderMeanErrors": {
+    "0": 1.2378043016975309,
+    "44": 1.2300244341563786,
+    "76": 0.9018637474279836,
+    "145": 0.9735709233539095,
+    "180": 1.2569238683127573,
+    "224": 1.253053465792181,
+    "256": 0.9165277777777778,
+    "325": 1.0028483474794239,
+    "360": 1.2406614904835391,
+    "404": 1.2379888438786009,
+    "436": 0.9222275270061728,
+    "505": 1.024225340792181
+  },
+  "typescript": "passed",
+  "sourceText": "passed",
+  "galleryVideoSha256": "8f8a5fbf2cb77970127407607e39933d9e295c0be61f0abe8bbfc72befa0f29f",
+  "builtInAudioMatchesApproved": true
+}

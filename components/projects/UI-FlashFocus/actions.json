@@ -1,0 +1,132 @@
+{
+  "duration_sec": 18,
+  "seed": 123,
+  "actions": [
+    {
+      "action": "double_click",
+      "at_sec": 1,
+      "gain_db": -7,
+      "profile": {
+        "crisp": 65,
+        "hardness": 65,
+        "dbl_speed": 82,
+        "dbl_accent": 50
+      },
+      "label": "Shutter and hard cut frame 30"
+    },
+    {
+      "action": "double_click",
+      "at_sec": 1.7333333333333334,
+      "gain_db": -7,
+      "profile": {
+        "crisp": 65,
+        "hardness": 65,
+        "dbl_speed": 82,
+        "dbl_accent": 50
+      },
+      "label": "Shutter and hard cut frame 52"
+    },
+    {
+      "action": "double_click",
+      "at_sec": 2.3333333333333335,
+      "gain_db": -7,
+      "profile": {
+        "crisp": 65,
+        "hardness": 65,
+        "dbl_speed": 82,
+        "dbl_accent": 50
+      },
+      "label": "Shutter and hard cut frame 70"
+    },
+    {
+      "action": "select",
+      "peak_at_sec": 2.8,
+      "gain_db": -17,
+      "label": "Final focus locked"
+    },
+    {
+      "action": "double_click",
+      "at_sec": 7,
+      "gain_db": -7,
+      "profile": {
+        "crisp": 65,
+        "hardness": 65,
+        "dbl_speed": 82,
+        "dbl_accent": 50
+      },
+      "label": "Shutter and hard cut frame 30"
+    },
+    {
+      "action": "double_click",
+      "at_sec": 7.733333333333333,
+      "gain_db": -7,
+      "profile": {
+        "crisp": 65,
+        "hardness": 65,
+        "dbl_speed": 82,
+        "dbl_accent": 50
+      },
+      "label": "Shutter and hard cut frame 52"
+    },
+    {
+      "action": "double_click",
+      "at_sec": 8.333333333333334,
+      "gain_db": -7,
+      "profile": {
+        "crisp": 65,
+        "hardness": 65,
+        "dbl_speed": 82,
+        "dbl_accent": 50
+      },
+      "label": "Shutter and hard cut frame 70"
+    },
+    {
+      "action": "select",
+      "peak_at_sec": 8.8,
+      "gain_db": -17,
+      "label": "Final focus locked"
+    },
+    {
+      "action": "double_click",
+      "at_sec": 13,
+      "gain_db": -7,
+      "profile": {
+        "crisp": 65,
+        "hardness": 65,
+        "dbl_speed": 82,
+        "dbl_accent": 50
+      },
+      "label": "Shutter and hard cut frame 30"
+    },
+    {
+      "action": "double_click",
+      "at_sec": 13.733333333333334,
+      "gain_db": -7,
+      "profile": {
+        "crisp": 65,
+        "hardness": 65,
+        "dbl_speed": 82,
+        "dbl_accent": 50
+      },
+      "label": "Shutter and hard cut frame 52"
+    },
+    {
+      "action": "double_click",
+      "at_sec": 14.333333333333334,
+      "gain_db": -7,
+      "profile": {
+        "crisp": 65,
+        "hardness": 65,
+        "dbl_speed": 82,
+        "dbl_accent": 50
+      },
+      "label": "Shutter and hard cut frame 70"
+    },
+    {
+      "action": "select",
+      "peak_at_sec": 14.8,
+      "gain_db": -17,
+      "label": "Final focus locked"
+    }
+  ]
+}

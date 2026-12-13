@@ -90,14 +90,14 @@
 | 已改 | [logo-shrink-wordmark-lockup](cards/outro/logo-shrink-wordmark-lockup.md) | 光环收缩揭晓工具、公司、项目或栏目；按主题配色，内置同步音效 | 1 |
 | 已改 | [neon-triple-marquee](cards/outro/neon-triple-marquee.md) | 三行霓虹短词转场：话题、实操、时间跳转与总结，含同步音效 | 1 |
 | 待改 | [outro-group-photo-launch](cards/outro/outro-group-photo-launch.md) | 全片元素从四面八方飞来围住字标合影，crane 落机位+舞台光+金尘做成发布会收场 | 1 |
-| 待改 | [ui-strip-away-outro](cards/outro/ui-strip-away-outro.md) | 减法式收尾——点击 Publish 后整个编辑器 UI 从外围到中心层层错峰蒸发，黑场上只剩那颗按钮滑到屏心放大，按钮再 | 1 |
-| 待改 | [ui-to-brand-morph](cards/outro/ui-to-brand-morph.md) | UI 变品牌两式——icon-flip-bloom 图标 Y 轴翻扁成竖线、从竖线撑开成品牌标志（琥珀斜切随后划入）+  | 2 |
+| 已改 | [ui-strip-away-outro](cards/outro/ui-strip-away-outro.md) | 界面逐层退场 · 操作完成收束：网站发布、方案发送、成片导出等终结性操作；教程完成大步骤后回到口播、章节收束、产品演示最后交付、操作过程转最终结果。 | 1 |
+| 已改 | [ui-to-brand-morph](cards/outro/ui-to-brand-morph.md) | 界面变标志 · 工具与概念揭晓：先讲能力再揭晓工具、从代码问题进入实操、案例结束揭晓背后的产品、切换工具章节、把具体操作归纳成概念、栏目或项目名称出现。 | 2 |
 
 ## 节奏 `rhythm`（8）
 
 | 状态 | 卡 | 一句话 | 预览 |
 | --- | --- | --- | --- |
-| 待改 | [beat-cut-moves](cards/rhythm/beat-cut-moves.md) | 硬切当节拍乐器——连闪定格：三次白闪各硬切同一画面的一个裁切（全景→卡片→特写），快门余韵沉降后停在特写收束 | 1 |
+| 已改 | [beat-cut-moves](cards/rhythm/beat-cut-moves.md) | 三次闪切定格 · 重点高光：工具推荐、提示词重点、首版成果、核心结论、核实后的重要数字、作品展示、比较后的最终选择、产品发布高光、名词或一句重点加重。 | 1 |
 | 待改 | [beat-step-list-theme-cycle](cards/rhythm/beat-step-list-theme-cycle.md) | 三通道节拍器——深色场形容词列表逐拍上移一行，视口中央固定胶囊"接住"下一个词并换色，整场底色同拍跟换；行、色、场三通道 | 1 |
 | 待改 | [panel-grid-moves](cards/rhythm/panel-grid-moves.md) | 分格节奏——comic-panel-split 漫画斜格劈出同一主体的三个机位，咔咔咔三格定格后末格斜边吃屏成海报 | 1 |
 | 待改 | [quad-split-parallel-scenes](cards/rhythm/quad-split-parallel-scenes.md) | 画面硬切 2×2 四宫格，四个象限并行跑各自的微场景（打字、急推、逐词、交互链），关键节拍错开 3–6 帧制造信息轰炸 | 1 |

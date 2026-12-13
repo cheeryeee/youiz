@@ -1,0 +1,37 @@
+{
+  "id": "UI-UiToSymbolMorph",
+  "name": "界面变标志 · 工具与概念揭晓",
+  "component": "UiToSymbolMorph",
+  "duration": 6,
+  "durationInFrames": 180,
+  "demoDuration": 18,
+  "demoDurationInFrames": 540,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "ready",
+  "approved": "2026-12-13",
+  "basedOn": "presets/shotcraft/cards/outro/ui-to-brand-morph.md",
+  "variants": [
+    "claude",
+    "cursor",
+    "workflow"
+  ],
+  "useWhen": "先讲能力再揭晓工具、从代码问题进入实操、案例结束揭晓背后的产品、切换工具章节、把具体操作归纳成概念、栏目或项目名称出现。",
+  "triggerPhrases": [
+    "能帮你理清思路的就是它",
+    "接下来打开Cursor演示",
+    "这些操作串起来，就是工作流",
+    "这个方法背后的工具就是"
+  ],
+  "avoidWhen": "画面元素与揭晓对象没有语义关系；变形中再叠复杂解释；把自制概念图形冒充官方品牌标志。",
+  "selectionRule": "要表达刚才的界面属于哪个工具或概念时选它；只报名字可用RingWordmark；保留操作完结因果用界面逐层退场。",
+  "keepMotion": "A式34–46f翻薄，46f最薄帧换实体、弹簧撑开，72f起让位、78f起名字逐字对焦。B式24f发送，27f文字飞离、35f输入框几何收缩，66/83f图元错峰落位，116f让位、122f名称出现。",
+  "editPolicy": "名称、副标题、提示语、起始chat/code界面和目标图标按口播替换。默认workflow是自制概念图形；新品牌使用查证过的真实logo。名称保持简短，长名须检查逐字收尾及居中；不要直接扭曲品牌标志。",
+  "background": "FlowBg #080B12 orange/red diffusion opacity=0.65; no author logo",
+  "sound": {
+    "builtIn": true,
+    "source": "skills/shouzhuo-sfx/SKILL.md",
+    "ownership": "内置每段6秒立体声WAV；统一外部混音时withSfx=false；不重复叠加；改变动作时点需重配音效；无口播演示未校准对白混音"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "name": "Morph",
+  "file": "out\\Morph.mp4",
+  "sha256": "e7502cdb7b559d52d11296e731bd027a02aa667bacdfe873838660633567a76e",
+  "frames": 540,
+  "duration": 18,
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "audio_channels": 2,
+  "audio_peak_dbfs": -9.7,
+  "decode": "passed",
+  "warnings": [],
+  "inspected_frames": [
+    0,
+    44,
+    76,
+    145,
+    180,
+    224,
+    256,
+    325,
+    360,
+    404,
+    436,
+    505
+  ],
+  "status": "approved",
+  "approved": "2026-12-13",
+  "assets": {
+    "claude.svg": "a3101f3047a119aa11825ad9369510f0c472428c8c52d420e31bc62db44a8364",
+    "claude.wav": "48200ceb1f795e6c928f8b2cbef6a65f2eb44e0c2790998dd1e99b6a77b7b8f3",
+    "cursor.svg": "0cb51bddf264ae108926fd554c063ef40fc1aac3c5c921ddb39ad184e4e5d0ef",
+    "cursor.wav": "28deb329cf91bd82c99e69a0cd09655bbae824a77d0284b6ba7e45e636d48e74",
+    "HarmonyOS_Sans_Medium.ttf": "6b805f68b17b075c62d3071700ec8765aff2552ee1c410bbb19cb5e1a8fa8353",
+    "MiSans-Heavy.otf": "a8252200c8d04b61aad6284fb398de2d3fb789b93d0984393ba254cf6582a997",
+    "MiSans-License.txt": "15efcfccb69a4305b52561d97fcad2038ab623cf78b0acda92953153a05d42e9",
+    "workflow.wav": "13cbc1f11cbe6ac0b4e080266cc8943f898e24a12924205ff181c1df88623f94"
+  },
+  "libraryRenderMeanErrors": {
+    "0": 1.063777488425926,
+    "44": 0.978564654063786,
+    "76": 1.0163837448559672,
+    "145": 1.0098580568415638,
+    "180": 1.0480664866255145,
+    "224": 0.9846498842592593,
+    "256": 0.9899606159979424,
+    "325": 0.9710992155349795,
+    "360": 1.017810731738683,
+    "404": 0.9747842721193416,
+    "436": 0.99661233281893,
+    "505": 1.003877154063786
+  },
+  "typescript": "passed",
+  "sourceText": "passed",
+  "galleryVideoSha256": "e7502cdb7b559d52d11296e731bd027a02aa667bacdfe873838660633567a76e",
+  "builtInAudioMatchesApproved": true
+}

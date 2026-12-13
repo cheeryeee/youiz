@@ -1,0 +1,37 @@
+{
+  "id": "UI-FlashFocus",
+  "name": "三次闪切定格 · 重点高光",
+  "component": "FlashFocus",
+  "duration": 6,
+  "durationInFrames": 180,
+  "demoDuration": 18,
+  "demoDurationInFrames": 540,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "ready",
+  "approved": "2026-12-13",
+  "basedOn": "presets/shotcraft/cards/rhythm/beat-cut-moves.md",
+  "variants": [
+    "tool",
+    "prompt",
+    "result"
+  ],
+  "useWhen": "工具推荐、提示词重点、首版成果、核心结论、核实后的重要数字、作品展示、比较后的最终选择、产品发布高光、名词或一句重点加重。",
+  "triggerPhrases": [
+    "这次推荐的是Claude",
+    "提示词里先讲清楚任务背景",
+    "先把第一版做出来",
+    "真正要记住的就是这个"
+  ],
+  "avoidWhen": "整段平缓叙述或频繁重复强调；三张无关图片连续闪切；没有音效；未经核实的数字。单条正式视频通常只用一处高光。",
+  "selectionRule": "要给一个已经明确的对象加重、把观众注意力钉在重点上时选它；普通关键词强调优先轻量文字卡，常规换章用转场卡。",
+  "keepMotion": "同一画面全景→卡片→重点，30/52/70f三次硬切并同步快门；白闪4f衰减、回落6f；闪前对焦预备，末次切后保持到180f（超过70f），不把硬切改成交叉淡化。",
+  "editPolicy": "标题、重点、副标题、页脚、配图按口播替换；重点默认2–4汉字或短工具名。三个裁切必须来自同一对象，长字或配图需回验全景、卡片与特写，不出现半行残字。",
+  "background": "FlowBg #080B12 orange/red diffusion opacity=0.65; no author logo",
+  "sound": {
+    "builtIn": true,
+    "source": "skills/shouzhuo-sfx/SKILL.md",
+    "ownership": "内置每段6秒立体声WAV；统一外部混音时withSfx=false；不重复叠加；改变动作时点需重配音效；无口播演示未校准对白混音"
+  }
+}
