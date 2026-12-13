@@ -51,3 +51,8 @@
 Motion adapted from video-shotcraft text-as-mask, pinned by presets/shotcraft/reference-sources.json at 9d412d27146fea348d7c94b85bad686a082e8022 (Apache-2.0). New Chinese title artwork, FlowBg overlay, continuous destination and Shouzhuo SFX (MIT). See LICENSE-shotcraft and LICENSE-shouzhuo. Font: library/fonts/misans/MiSans-License.txt. Destination: UI-SpotlightHeroCard.
 
 UI-RingWordmark: new implementation inspired by video-shotcraft logo-shrink-wordmark-lockup (Apache-2.0); synthesized Shouzhuo SFX (MIT). Brand marks from Lobe Icons and Devicon; chart from Lucide. See components/projects/UI-RingWordmark for sources and licenses.
+
+
+## UI-NeonTripleMarquee
+
+Motion inspired by video-shotcraft neon-triple-marquee, Apache-2.0. New Chinese examples use shared FlowBg and MiSans Heavy (license in assets/). Shouzhuo SFX is MIT. Original reference silent audio is excluded. Sources and SHA256 in source.json.

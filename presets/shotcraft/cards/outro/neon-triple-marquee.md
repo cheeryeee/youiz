@@ -7,18 +7,16 @@ name: neon-triple-marquee
 标签: typography
 ---
 
-<!-- youiz 改写区：改完把 状态 改成 已改 / 不用 -->
 ## 我的版本
 
 | 项 | 内容 |
 | --- | --- |
-| 状态 | 待改 |
-| 我的名字 | |
-| 什么时候用（口播说到什么） | |
-| 不要用的情况 | |
-| 背景 | 浅色 FlowBg（不用黑底） |
-| 主色 | 橙 #F07A1A |
-| 我的改动 | |
+| 状态 | 已改 |
+| 我的名字 | 三行霓虹跑马灯 · UI-NeonTripleMarquee |
+| 什么时候用 | 话题切换、进入实操、时间跳转、进入总结；也可用于三个问题预告、并列观点、章节提纲、阶段推进或情绪递进。 |
+| 我的改动 | 按口播选择三组短词，保留三行反向滚动与交替点亮。库内 FlowBg 0.65，无作者 logo。单次 5 秒，音效使用 Shouzhuo，不重复叠加。 |
+
+[确认视频](../../../../docs/gallery/clips/ui-neontriplemarquee.mp4) · [调用说明](../../../../components/projects/UI-NeonTripleMarquee/README.md)
 
 上游预览：
 - [neon-triple-marquee](https://github.com/vincentwei1021/video-shotcraft/releases/download/gallery-media/neon-triple-marquee.mp4)

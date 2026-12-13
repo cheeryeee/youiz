@@ -1,0 +1,161 @@
+{
+  "duration_sec": 20.0,
+  "sample_rate": 48000,
+  "peak_dbfs_before_limiter": -23.895,
+  "mix_gain_db": 0.0,
+  "engine_summary": {
+    "total_cues": 12,
+    "counts": {
+      "click": 8,
+      "type": 0,
+      "select": 0,
+      "whoosh": 4
+    },
+    "ratios": {
+      "click": 0.6667,
+      "type": 0.0,
+      "select": 0.0,
+      "whoosh": 0.3333
+    },
+    "max_consecutive_select_primary": 0
+  },
+  "warnings": [],
+  "cues": [
+    {
+      "action": "swipe",
+      "at_sec": 0.0,
+      "label": "Row entrance",
+      "model_peak_sec": 0.088196,
+      "engine": "whoosh",
+      "variant": "short",
+      "status": "rendered",
+      "start_sec": 0.0,
+      "duration_sec": 0.365,
+      "gain_db": -23.0
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 1.6666666666666667,
+      "label": "Middle row lights",
+      "engine": "click",
+      "variant": "soft",
+      "status": "rendered",
+      "start_sec": 1.666667,
+      "duration_sec": 0.069187,
+      "gain_db": -17.0
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 3.3333333333333335,
+      "label": "Bottom row lights",
+      "engine": "click",
+      "variant": "soft",
+      "status": "rendered",
+      "start_sec": 3.333333,
+      "duration_sec": 0.069187,
+      "gain_db": -17.0
+    },
+    {
+      "action": "swipe",
+      "at_sec": 5.0,
+      "label": "Row entrance",
+      "model_peak_sec": 5.088196,
+      "engine": "whoosh",
+      "variant": "short",
+      "status": "rendered",
+      "start_sec": 5.0,
+      "duration_sec": 0.365,
+      "gain_db": -23.0
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 6.666666666666667,
+      "label": "Middle row lights",
+      "engine": "click",
+      "variant": "soft",
+      "status": "rendered",
+      "start_sec": 6.666667,
+      "duration_sec": 0.069187,
+      "gain_db": -17.0
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 8.333333333333334,
+      "label": "Bottom row lights",
+      "engine": "click",
+      "variant": "soft",
+      "status": "rendered",
+      "start_sec": 8.333333,
+      "duration_sec": 0.069187,
+      "gain_db": -17.0
+    },
+    {
+      "action": "swipe",
+      "at_sec": 10.0,
+      "label": "Row entrance",
+      "model_peak_sec": 10.088196,
+      "engine": "whoosh",
+      "variant": "short",
+      "status": "rendered",
+      "start_sec": 10.0,
+      "duration_sec": 0.365,
+      "gain_db": -23.0
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 11.666666666666666,
+      "label": "Middle row lights",
+      "engine": "click",
+      "variant": "soft",
+      "status": "rendered",
+      "start_sec": 11.666667,
+      "duration_sec": 0.069187,
+      "gain_db": -17.0
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 13.333333333333334,
+      "label": "Bottom row lights",
+      "engine": "click",
+      "variant": "soft",
+      "status": "rendered",
+      "start_sec": 13.333333,
+      "duration_sec": 0.069187,
+      "gain_db": -17.0
+    },
+    {
+      "action": "swipe",
+      "at_sec": 15.0,
+      "label": "Row entrance",
+      "model_peak_sec": 15.088196,
+      "engine": "whoosh",
+      "variant": "short",
+      "status": "rendered",
+      "start_sec": 15.0,
+      "duration_sec": 0.365,
+      "gain_db": -23.0
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 16.666666666666668,
+      "label": "Middle row lights",
+      "engine": "click",
+      "variant": "soft",
+      "status": "rendered",
+      "start_sec": 16.666667,
+      "duration_sec": 0.069187,
+      "gain_db": -17.0
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 18.333333333333332,
+      "label": "Bottom row lights",
+      "engine": "click",
+      "variant": "soft",
+      "status": "rendered",
+      "start_sec": 18.333333,
+      "duration_sec": 0.069187,
+      "gain_db": -17.0
+    }
+  ]
+}

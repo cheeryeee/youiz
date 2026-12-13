@@ -378,3 +378,8 @@ import {CircleIrisTransition} from '../../../components/ui-kit/CircleIrisTransit
 ## 光环收缩 · 图标与名称揭晓 `UI-RingWordmark`（2026-12-13 已确认）
 
 工具介绍、公司或品牌切换、开源项目推荐、系列栏目片头。也可用于人物介绍、产品发布、平台推荐和专题切换。光环收缩为图标，向左让位，名称逐字出现，最后带出一句用途或问题。按口播在线查找并核实图标、图片与信息，光色随主题调整，不加作者 logo。默认库内 FlowBg（0.65）。按口播选一段，4.9 秒；四段连播仅为演示。内置 Shouzhuo 同步音效，不重复叠加。调用见 components/projects/UI-RingWordmark/README.md。
+
+
+## 三行霓虹跑马灯 `UI-NeonTripleMarquee`（2026-12-13 已确认）
+
+话题切换、进入实操、时间跳转、进入总结；也可用于三个问题预告、并列观点、章节提纲、阶段推进或情绪递进。按口播选择三组短词，保留三行反向滚动与交替点亮。库内 FlowBg 0.65，无作者 logo。单次 5 秒，音效使用 Shouzhuo，不重复叠加。四段演示：工具／方法／变现；打开／跟做／完成；过去／现在／未来；重点／记住／行动。调用见 components/projects/UI-NeonTripleMarquee/README.md。

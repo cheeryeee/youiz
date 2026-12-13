@@ -1433,6 +1433,48 @@
       ],
       "components": [
         {
+          "id": "UI-NeonTripleMarquee",
+          "name": "三行霓虹跑马灯 · 关键词转场",
+          "component": "NeonTripleMarquee",
+          "duration": 20,
+          "durationInFrames": 600,
+          "demoDurationInFrames": 600,
+          "fps": 30,
+          "width": 1920,
+          "height": 1080,
+          "status": "ready",
+          "approved": "2026-12-13",
+          "basedOn": "presets/shotcraft/cards/outro/neon-triple-marquee.md",
+          "variants": [
+            "topic",
+            "practice",
+            "time",
+            "summary"
+          ],
+          "useWhen": "话题切换、进入实操、时间跳转、进入总结；也可用于三个问题预告、并列观点、章节提纲、阶段推进或情绪递进。",
+          "editPolicy": "按口播选择三组短词，保留三行反向滚动与交替点亮。库内 FlowBg 0.65，无作者 logo。单次 5 秒，音效使用 Shouzhuo，不重复叠加。",
+          "sound": {
+            "builtIn": true,
+            "source": "skills/shouzhuo-sfx/SKILL.md",
+            "ownership": "每段一次轻扫和两次点亮，原参考音轨为静音，未沿用"
+          },
+          "source": "components/projects/UI-NeonTripleMarquee/index.tsx",
+          "config": "components/projects/UI-NeonTripleMarquee/config.json",
+          "video": "docs/gallery/clips/ui-neontriplemarquee.mp4",
+          "poster": "docs/gallery/clips/ui-neontriplemarquee.jpg",
+          "external": false,
+          "componentDuration": 5,
+          "componentDurationInFrames": 150,
+          "demoDuration": 20,
+          "tags": [
+            "转场",
+            "霓虹",
+            "关键词",
+            "实操",
+            "总结"
+          ]
+        },
+        {
           "id": "UI-RingWordmark",
           "name": "光环收缩 · 图标与名称揭晓",
           "component": "RingWordmark",

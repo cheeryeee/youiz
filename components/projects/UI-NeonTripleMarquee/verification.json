@@ -1,0 +1,19 @@
+{
+  "duration": 20,
+  "frames": 600,
+  "peakDbfs": -23.879480361938477,
+  "typecheck": "passed",
+  "fullDecode": "passed",
+  "sha256": "b178dd4c9a19283811ad416ea1071f8b31e27360e153673282b1ad24008ff42d",
+  "sound": "Original audio track is silent; Shouzhuo cues aligned to entrance and row highlights",
+  "status": "approved",
+  "approved": "2026-12-13",
+  "libraryRenderMeanErrors": {
+    "24": 1.3202695794753085,
+    "74": 1.3632349537037036,
+    "124": 1.4465022183641976,
+    "224": 1.3591931905864199,
+    "374": 1.3834411972736627,
+    "524": 1.3526011123971193
+  }
+}

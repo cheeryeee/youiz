@@ -1,0 +1,1 @@
+Motion inspired by video-shotcraft neon-triple-marquee, Apache-2.0. New Chinese examples use shared FlowBg and MiSans Heavy (license in assets/). Shouzhuo SFX is MIT. Original reference silent audio is excluded. Sources and SHA256 in source.json.

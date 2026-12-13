@@ -1,0 +1,14 @@
+{
+  "original": "https://github.com/vincentwei1021/video-shotcraft/releases/download/gallery-media/neon-triple-marquee.mp4",
+  "sourceCard": "presets/shotcraft/cards/outro/neon-triple-marquee.md",
+  "motion": "New implementation inspired by Shotcraft; Apache-2.0",
+  "sound": "Shouzhuo SFX, MIT; original silent audio not included",
+  "assets": {
+    "MiSans-Heavy.otf": "e75a914c4ea738993c39e338eaffcaf2ad324645b88da85c2dc58b70cf4ec292",
+    "MiSans-License.txt": "15efcfccb69a4305b52561d97fcad2038ab623cf78b0acda92953153a05d42e9",
+    "practice.wav": "a3bc8c219696ca8efa41d00ea7712c7cd3b5586316b7974d2cce74040c9c1ff3",
+    "summary.wav": "cc83fa7f3a4c26dc24d06acc54a330dae969ae26c0dbcd38c2e4eb0bc0554ed1",
+    "time.wav": "52c4d1c860cc60ffce23eb3faa3691d65d65cb0338c80ace738c8ab2c147cf2b",
+    "topic.wav": "9b86d10d75302925210291833a055d3ffa7351a94cdf64e1a2f9ded4f06fce66"
+  }
+}
