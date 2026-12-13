@@ -87,7 +87,7 @@
 | 状态 | 卡 | 一句话 | 预览 |
 | --- | --- | --- | --- |
 | 待改 | [grain-dissolve](cards/outro/grain-dissolve.md) | 整行字爆裂成沸腾颗粒噪点并浮现斜纹选区框，噪点云急速凝聚成更大号发光短字标，位移衰减归零定格 | 1 |
-| 待改 | [logo-shrink-wordmark-lockup](cards/outro/logo-shrink-wordmark-lockup.md) | 霓虹切口大环快速收束成中央实心小白 O、过冲刹车时换成 video-shotcraft 标志，图标左移让位，字标字母逐个 | 1 |
+| 已改 | [logo-shrink-wordmark-lockup](cards/outro/logo-shrink-wordmark-lockup.md) | 光环收缩揭晓工具、公司、项目或栏目；按主题配色，内置同步音效 | 1 |
 | 待改 | [neon-triple-marquee](cards/outro/neon-triple-marquee.md) | 三行对向霓虹跑马灯 recap——三连词空心霓虹灯管巨字上中下排满一面斜拍的砖墙，奇偶行反向匀速无限横滚，三行按 1/3 | 1 |
 | 待改 | [outro-group-photo-launch](cards/outro/outro-group-photo-launch.md) | 全片元素从四面八方飞来围住字标合影，crane 落机位+舞台光+金尘做成发布会收场 | 1 |
 | 待改 | [ui-strip-away-outro](cards/outro/ui-strip-away-outro.md) | 减法式收尾——点击 Publish 后整个编辑器 UI 从外围到中心层层错峰蒸发，黑场上只剩那颗按钮滑到屏心放大，按钮再 | 1 |

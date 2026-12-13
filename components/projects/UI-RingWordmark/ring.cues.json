@@ -1,0 +1,213 @@
+{
+  "duration_sec": 19.6,
+  "sample_rate": 48000,
+  "peak_dbfs_before_limiter": -18.74,
+  "mix_gain_db": 0.0,
+  "engine_summary": {
+    "total_cues": 16,
+    "counts": {
+      "click": 4,
+      "type": 0,
+      "select": 4,
+      "whoosh": 8
+    },
+    "ratios": {
+      "click": 0.25,
+      "type": 0.0,
+      "select": 0.25,
+      "whoosh": 0.5
+    },
+    "max_consecutive_select_primary": 1
+  },
+  "warnings": [],
+  "cues": [
+    {
+      "action": "whoosh",
+      "at_sec": 0.1,
+      "label": "Ring contracts",
+      "model_peak_sec": 0.699666,
+      "engine": "whoosh",
+      "variant": "long",
+      "status": "rendered",
+      "start_sec": 0.1,
+      "duration_sec": 1.32,
+      "gain_db": -18.0
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 1.3,
+      "label": "Logo settles",
+      "engine": "click",
+      "variant": "soft",
+      "status": "rendered",
+      "start_sec": 1.3,
+      "duration_sec": 0.069187,
+      "gain_db": -12.0
+    },
+    {
+      "action": "swipe",
+      "at_sec": 1.7,
+      "label": "Mark slides left",
+      "model_peak_sec": 2.016333,
+      "engine": "whoosh",
+      "variant": "short",
+      "status": "rendered",
+      "start_sec": 1.7,
+      "duration_sec": 0.698333,
+      "gain_db": -23.0
+    },
+    {
+      "action": "select",
+      "at_sec": 3.066666666666667,
+      "label": "Wordmark locked",
+      "model_peak_sec": 3.066667,
+      "engine": "select",
+      "variant": "select",
+      "status": "rendered",
+      "start_sec": 2.931728,
+      "duration_sec": 0.180979,
+      "gain_db": -21.0
+    },
+    {
+      "action": "whoosh",
+      "at_sec": 5.0,
+      "label": "Ring contracts",
+      "model_peak_sec": 5.599666,
+      "engine": "whoosh",
+      "variant": "long",
+      "status": "rendered",
+      "start_sec": 5.0,
+      "duration_sec": 1.32,
+      "gain_db": -18.0
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 6.2,
+      "label": "Logo settles",
+      "engine": "click",
+      "variant": "soft",
+      "status": "rendered",
+      "start_sec": 6.2,
+      "duration_sec": 0.069187,
+      "gain_db": -12.0
+    },
+    {
+      "action": "swipe",
+      "at_sec": 6.6,
+      "label": "Mark slides left",
+      "model_peak_sec": 6.916333,
+      "engine": "whoosh",
+      "variant": "short",
+      "status": "rendered",
+      "start_sec": 6.6,
+      "duration_sec": 0.698333,
+      "gain_db": -23.0
+    },
+    {
+      "action": "select",
+      "at_sec": 7.966666666666667,
+      "label": "Wordmark locked",
+      "model_peak_sec": 7.966667,
+      "engine": "select",
+      "variant": "select",
+      "status": "rendered",
+      "start_sec": 7.829725,
+      "duration_sec": 0.183417,
+      "gain_db": -21.0
+    },
+    {
+      "action": "whoosh",
+      "at_sec": 9.9,
+      "label": "Ring contracts",
+      "model_peak_sec": 10.499666,
+      "engine": "whoosh",
+      "variant": "long",
+      "status": "rendered",
+      "start_sec": 9.9,
+      "duration_sec": 1.32,
+      "gain_db": -18.0
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 11.1,
+      "label": "Logo settles",
+      "engine": "click",
+      "variant": "soft",
+      "status": "rendered",
+      "start_sec": 11.1,
+      "duration_sec": 0.069187,
+      "gain_db": -12.0
+    },
+    {
+      "action": "swipe",
+      "at_sec": 11.5,
+      "label": "Mark slides left",
+      "model_peak_sec": 11.816333,
+      "engine": "whoosh",
+      "variant": "short",
+      "status": "rendered",
+      "start_sec": 11.5,
+      "duration_sec": 0.698333,
+      "gain_db": -23.0
+    },
+    {
+      "action": "select",
+      "at_sec": 12.866666666666667,
+      "label": "Wordmark locked",
+      "model_peak_sec": 12.866667,
+      "engine": "select",
+      "variant": "select",
+      "status": "rendered",
+      "start_sec": 12.730086,
+      "duration_sec": 0.182979,
+      "gain_db": -21.0
+    },
+    {
+      "action": "whoosh",
+      "at_sec": 14.8,
+      "label": "Ring contracts",
+      "model_peak_sec": 15.399666,
+      "engine": "whoosh",
+      "variant": "long",
+      "status": "rendered",
+      "start_sec": 14.8,
+      "duration_sec": 1.32,
+      "gain_db": -18.0
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 16.0,
+      "label": "Logo settles",
+      "engine": "click",
+      "variant": "soft",
+      "status": "rendered",
+      "start_sec": 16.0,
+      "duration_sec": 0.069187,
+      "gain_db": -12.0
+    },
+    {
+      "action": "swipe",
+      "at_sec": 16.4,
+      "label": "Mark slides left",
+      "model_peak_sec": 16.716333,
+      "engine": "whoosh",
+      "variant": "short",
+      "status": "rendered",
+      "start_sec": 16.4,
+      "duration_sec": 0.698333,
+      "gain_db": -23.0
+    },
+    {
+      "action": "select",
+      "at_sec": 17.766666666666666,
+      "label": "Wordmark locked",
+      "model_peak_sec": 17.766667,
+      "engine": "select",
+      "variant": "select",
+      "status": "rendered",
+      "start_sec": 17.631861,
+      "duration_sec": 0.180833,
+      "gain_db": -21.0
+    }
+  ]
+}

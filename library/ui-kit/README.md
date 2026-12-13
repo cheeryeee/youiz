@@ -534,3 +534,7 @@ import {CircleIrisTransition, CIRCLE_IRIS_TRANSITION_DURATION} from '../../compo
 切换大主题、进入小节或步骤、句末换镜、口播接实操、观点接案例、切换时间或对象、开场入题或进入总结。按口播的语义和停顿选位置，整条视频都能用，不必每个停顿都加。主题字取自前一句关键词或下一节主题，如“AI工具”“实操”“第一步”。涉及真实图片、视频或数据时，结合口播在线查找并核实来源。
 
 外层用库内 FlowBg（0.65），字里直接播放下一幕；55–79 帧加速放大到全屏，下一幕从第 0 帧连续播放，不能重启。示例接第 16 张纯白 Claude 聚光卡，共 7.6 秒。保留原声，穿入只加一次 Shouzhuo 转场声，无作者 logo。调用及换字见 components/projects/UI-TextMaskTransition/README.md。
+
+## 光环收缩 · 图标与名称揭晓 `UI-RingWordmark`（2026-12-13 已确认）
+
+工具介绍、公司或品牌切换、开源项目推荐、系列栏目片头。也可用于人物介绍、产品发布、平台推荐和专题切换。光环收缩为图标，向左让位，名称逐字出现，最后带出一句用途或问题。按口播在线查找并核实图标、图片与信息，光色随主题调整，不加作者 logo。默认库内 FlowBg（0.65）。按口播选一段，4.9 秒；四段连播仅为演示。内置 Shouzhuo 同步音效，不重复叠加。调用见 components/projects/UI-RingWordmark/README.md。

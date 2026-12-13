@@ -6,18 +6,17 @@ name: logo-shrink-wordmark-lockup
 能量: 中（收束段有冲击力，整体是沉稳的落定节奏）
 ---
 
-<!-- youiz 改写区：改完把 状态 改成 已改 / 不用 -->
 ## 我的版本
 
 | 项 | 内容 |
 | --- | --- |
-| 状态 | 待改 |
-| 我的名字 | |
-| 什么时候用（口播说到什么） | |
-| 不要用的情况 | |
-| 背景 | 浅色 FlowBg（不用黑底） |
-| 主色 | 橙 #F07A1A |
-| 我的改动 | |
+| 状态 | 已改 |
+| 我的名字 | 光环收缩 · UI-RingWordmark |
+| 什么时候用 | 工具介绍、公司或品牌切换、开源项目推荐、系列栏目片头。也可用于人物介绍、产品发布、平台推荐和专题切换。 |
+| 背景 | 库内 FlowBg 0.65 |
+| 我的改动 | 光环收缩为图标，向左让位，名称逐字出现，最后带出一句用途或问题。按口播在线查找并核实图标、图片与信息，光色随主题调整，不加作者 logo。每段 4.9 秒，含同步音效。 |
+
+[四段演示](../../../../docs/gallery/clips/ui-ringwordmark.mp4) · [调用说明](../../../../components/projects/UI-RingWordmark/README.md)
 
 上游预览：
 - [logo-shrink-wordmark-lockup](https://github.com/vincentwei1021/video-shotcraft/releases/download/gallery-media/logo-shrink-wordmark-lockup.mp4)

@@ -1,0 +1,22 @@
+[
+  [
+    "claude",
+    "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/claude-color.svg",
+    "a3101f3047a119aa11825ad9369510f0c472428c8c52d420e31bc62db44a8364"
+  ],
+  [
+    "openai",
+    "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/openai.svg",
+    "a595df6b423920c67a7f8f73c063e4bfb72d415948097b6cac063a2366bb5186"
+  ],
+  [
+    "blender",
+    "https://raw.githubusercontent.com/devicons/devicon/master/icons/blender/blender-original.svg",
+    "5bc649b99a194452082c84c5c71ebfb4f3fb15adda65ad703872ca8de0d3ee7a"
+  ],
+  [
+    "chart",
+    "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/chart-no-axes-combined.svg",
+    "2f8a708c357488cfde7428d9b055b9bb4a99c08dc71e9296da03ecc19291c4ab"
+  ]
+]

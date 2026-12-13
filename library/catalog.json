@@ -1433,6 +1433,53 @@
       ],
       "components": [
         {
+          "id": "UI-RingWordmark",
+          "name": "光环收缩 · 图标与名称揭晓",
+          "component": "RingWordmark",
+          "duration": 19.6,
+          "durationInFrames": 588,
+          "demoDurationInFrames": 588,
+          "fps": 30,
+          "width": 1920,
+          "height": 1080,
+          "status": "ready",
+          "approved": "2026-12-13",
+          "basedOn": "presets/shotcraft/cards/outro/logo-shrink-wordmark-lockup.md",
+          "defaultVariant": "claude",
+          "variants": [
+            "claude",
+            "openai",
+            "blender",
+            "chart"
+          ],
+          "useWhen": "工具介绍、公司或品牌切换、开源项目推荐、系列栏目片头。也可用于人物介绍、产品发布、平台推荐和专题切换。",
+          "background": {
+            "component": "../../ui-kit/FlowBg",
+            "opacity": 0.65
+          },
+          "editPolicy": "光环收缩为图标，向左让位，名称逐字出现，最后带出一句用途或问题。按口播在线查找并核实图标、图片与信息，光色随主题调整，不加作者 logo。",
+          "sound": {
+            "builtIn": true,
+            "source": "skills/shouzhuo-sfx/SKILL.md",
+            "ownership": "每段四个同步动作，勿重复叠加。"
+          },
+          "source": "components/projects/UI-RingWordmark/index.tsx",
+          "config": "components/projects/UI-RingWordmark/config.json",
+          "video": "docs/gallery/clips/ui-ringwordmark.mp4",
+          "poster": "docs/gallery/clips/ui-ringwordmark.jpg",
+          "external": false,
+          "componentDuration": 4.9,
+          "componentDurationInFrames": 147,
+          "demoDuration": 19.6,
+          "tags": [
+            "品牌",
+            "工具介绍",
+            "栏目片头",
+            "光环收缩",
+            "项目推荐"
+          ]
+        },
+        {
           "id": "UI-StrokeSegmentBuild",
           "name": "断笔成字 · 重点揭晓",
           "component": "StrokeSegmentBuild",
