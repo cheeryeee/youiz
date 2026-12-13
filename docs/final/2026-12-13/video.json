@@ -1,5 +1,5 @@
 {
-  "title": "WorkBuddy ????",
+  "title": "WorkBuddy 完整教程",
   "date": "2026-12-13",
   "url": "https://github.com/cheeryeee/youiz/releases/download/workbuddy-tutorial-2026-12-13/WorkBuddy-tutorial-complete-1080p.mp4",
   "sha256": "14a3b73cf2744ff1b6222cb013fcb20fd1b9f634922fa53d86cca54999c5f103",
@@ -26,7 +26,7 @@
     "cueCount": 221,
     "srt": "workbuddy-tutorial.zh-CN.srt",
     "vtt": "workbuddy-tutorial.zh-CN.vtt",
-    "srtSha256": "58e229b556a0b35b703be651345a427e2a634e74668031e143b1b857ffd24662"
+    "srtSha256": "93e104cb5bd1cba878610335650d415d3953c3a68d55753699c09f36cbcdf99c"
   },
   "checks": {
     "fullAudioVideoDecode": true,
@@ -39,5 +39,5 @@
     "fixedOutroFrames": 150
   },
   "reference": "https://x.com/leaf_sanren/status/2127711989682295062",
-  "note": "??????????????? ???AI??????????????????????"
+  "note": "内容复盘使用演示数据及组件图解 不表示AI实际执行复盘或定时任务与微信回传已经验证成功"
 }
