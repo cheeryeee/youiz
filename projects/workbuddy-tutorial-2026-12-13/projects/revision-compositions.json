@@ -1,0 +1,289 @@
+[
+  {
+    "id": "R-opening-card",
+    "frames": 247,
+    "props": {
+      "id": "opening-card"
+    }
+  },
+  {
+    "id": "R-opening-tool",
+    "frames": 146,
+    "props": {
+      "id": "opening-tool"
+    }
+  },
+  {
+    "id": "R-opening-demo",
+    "frames": 221,
+    "props": {
+      "id": "opening-demo"
+    }
+  },
+  {
+    "id": "R-prepare-task",
+    "frames": 279,
+    "props": {
+      "id": "prepare-task"
+    }
+  },
+  {
+    "id": "R-prepare-computer",
+    "frames": 136,
+    "props": {
+      "id": "prepare-computer"
+    }
+  },
+  {
+    "id": "R-browser-task",
+    "frames": 320,
+    "props": {
+      "id": "browser-task"
+    }
+  },
+  {
+    "id": "R-browser-scope",
+    "frames": 189,
+    "props": {
+      "id": "browser-scope"
+    }
+  },
+  {
+    "id": "R-browser-result",
+    "frames": 96,
+    "props": {
+      "id": "browser-result"
+    }
+  },
+  {
+    "id": "R-browser-method",
+    "frames": 255,
+    "props": {
+      "id": "browser-method"
+    }
+  },
+  {
+    "id": "R-browser-links",
+    "frames": 197,
+    "props": {
+      "id": "browser-links"
+    }
+  },
+  {
+    "id": "R-browser-reuse",
+    "frames": 353,
+    "props": {
+      "id": "browser-reuse"
+    }
+  },
+  {
+    "id": "R-desktop-about",
+    "frames": 115,
+    "props": {
+      "id": "desktop-about"
+    }
+  },
+  {
+    "id": "R-desktop-billing",
+    "frames": 87,
+    "props": {
+      "id": "desktop-billing"
+    }
+  },
+  {
+    "id": "R-audio-types",
+    "frames": 95,
+    "props": {
+      "id": "audio-types"
+    }
+  },
+  {
+    "id": "R-audio-missing",
+    "frames": 89,
+    "props": {
+      "id": "audio-missing"
+    }
+  },
+  {
+    "id": "R-audio-person",
+    "frames": 63,
+    "props": {
+      "id": "audio-person"
+    }
+  },
+  {
+    "id": "R-audio-model",
+    "frames": 59,
+    "props": {
+      "id": "audio-model"
+    }
+  },
+  {
+    "id": "R-audio-point",
+    "frames": 204,
+    "props": {
+      "id": "audio-point"
+    }
+  },
+  {
+    "id": "R-audio-example",
+    "frames": 122,
+    "props": {
+      "id": "audio-example"
+    }
+  },
+  {
+    "id": "R-audio-action",
+    "frames": 97,
+    "props": {
+      "id": "audio-action"
+    }
+  },
+  {
+    "id": "R-audio-cost",
+    "frames": 83,
+    "props": {
+      "id": "audio-cost"
+    }
+  },
+  {
+    "id": "R-audio-summary",
+    "frames": 120,
+    "props": {
+      "id": "audio-summary"
+    }
+  },
+  {
+    "id": "R-functions-menu",
+    "frames": 106,
+    "props": {
+      "id": "functions-menu"
+    }
+  },
+  {
+    "id": "R-functions-access",
+    "frames": 203,
+    "props": {
+      "id": "functions-access"
+    }
+  },
+  {
+    "id": "R-functions-online",
+    "frames": 188,
+    "props": {
+      "id": "functions-online"
+    }
+  },
+  {
+    "id": "R-functions-check",
+    "frames": 164,
+    "props": {
+      "id": "functions-check"
+    }
+  },
+  {
+    "id": "R-functions-edit",
+    "frames": 101,
+    "props": {
+      "id": "functions-edit"
+    }
+  },
+  {
+    "id": "R-functions-trial",
+    "frames": 196,
+    "props": {
+      "id": "functions-trial"
+    }
+  },
+  {
+    "id": "R-functions-command",
+    "frames": 380,
+    "props": {
+      "id": "functions-command"
+    }
+  },
+  {
+    "id": "R-functions-compare",
+    "frames": 201,
+    "props": {
+      "id": "functions-compare"
+    }
+  },
+  {
+    "id": "R-review-intro",
+    "frames": 133,
+    "props": {
+      "id": "review-intro"
+    }
+  },
+  {
+    "id": "R-review-inputs",
+    "frames": 63,
+    "props": {
+      "id": "review-inputs"
+    }
+  },
+  {
+    "id": "R-review-requirements",
+    "frames": 187,
+    "props": {
+      "id": "review-requirements"
+    }
+  },
+  {
+    "id": "R-review-boundary",
+    "frames": 142,
+    "props": {
+      "id": "review-boundary"
+    }
+  },
+  {
+    "id": "R-review-missing",
+    "frames": 122,
+    "props": {
+      "id": "review-missing"
+    }
+  },
+  {
+    "id": "R-review-fields",
+    "frames": 82,
+    "props": {
+      "id": "review-fields"
+    }
+  },
+  {
+    "id": "R-review-actions",
+    "frames": 124,
+    "props": {
+      "id": "review-actions"
+    }
+  },
+  {
+    "id": "R-review-schedule",
+    "frames": 173,
+    "props": {
+      "id": "review-schedule"
+    }
+  },
+  {
+    "id": "R-review-verify",
+    "frames": 212,
+    "props": {
+      "id": "review-verify"
+    }
+  },
+  {
+    "id": "R-review-loop",
+    "frames": 147,
+    "props": {
+      "id": "review-loop"
+    }
+  },
+  {
+    "id": "R-closing-reading",
+    "frames": 108,
+    "props": {
+      "id": "closing-reading"
+    }
+  }
+]

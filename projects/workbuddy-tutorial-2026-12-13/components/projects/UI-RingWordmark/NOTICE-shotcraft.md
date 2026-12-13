@@ -1,0 +1,1 @@
+UI-RingWordmark: new implementation inspired by video-shotcraft logo-shrink-wordmark-lockup (Apache-2.0); synthesized Shouzhuo SFX (MIT). Brand marks from Lobe Icons and Devicon; chart from Lucide. See components/projects/UI-RingWordmark for sources and licenses.

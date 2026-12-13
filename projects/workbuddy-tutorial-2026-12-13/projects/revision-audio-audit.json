@@ -1,0 +1,303 @@
+{
+  "musicFile": "Audiio_Damian-Heat_Damian-Heat_Ain-t-Gonna-Stop-Me_Instrumental_high.mp3",
+  "musicSha256": "965f7927b0a68642f7f22123dc60bed9ecaa5533bf6ed2c22472aeae25800577",
+  "musicLoopCrossfadeSeconds": 2,
+  "musicFadeInSeconds": 2,
+  "musicFadeOutSeconds": 5,
+  "musicBaseGain": 0.024510173209135545,
+  "minimumVoiceMusicMarginDb": 22.999999495722648,
+  "medianVoiceMusicMarginDb": 27.78330795808477,
+  "masterGain": 1.0,
+  "preEncodePeakDbfs": -1.6671429386982604,
+  "samples": 22448000,
+  "voiceSpeed": 1,
+  "patches": [
+    {
+      "id": "opening-card",
+      "gain": 3.9845044026906726,
+      "voiceRmsDbfs": -17.895711881324146,
+      "sfxRmsDbfs": -51.34107261770717,
+      "peakDbfs": -27.388052047314755
+    },
+    {
+      "id": "opening-tool",
+      "gain": 0.208344237352596,
+      "voiceRmsDbfs": -19.162251888137856,
+      "sfxRmsDbfs": -50.10531142294802,
+      "peakDbfs": -32.512444060821906
+    },
+    {
+      "id": "opening-demo",
+      "gain": 2.6100230138204745,
+      "voiceRmsDbfs": -18.017958306090904,
+      "sfxRmsDbfs": -61.173849615641444,
+      "peakDbfs": -24.631489179889925
+    },
+    {
+      "id": "prepare-task",
+      "gain": 11.270106838105955,
+      "voiceRmsDbfs": -17.793962665050437,
+      "sfxRmsDbfs": -64.54267658190162,
+      "peakDbfs": -24.000000127289304
+    },
+    {
+      "id": "prepare-computer",
+      "gain": 10.090647007230745,
+      "voiceRmsDbfs": -18.754143049178392,
+      "sfxRmsDbfs": -61.422023716199696,
+      "peakDbfs": -24.000000127289304
+    },
+    {
+      "id": "browser-task",
+      "gain": 12.322755383976428,
+      "voiceRmsDbfs": -18.326657617200468,
+      "sfxRmsDbfs": -65.13813462893103,
+      "peakDbfs": -24.000000127289304
+    },
+    {
+      "id": "browser-scope",
+      "gain": 0.903731816875578,
+      "voiceRmsDbfs": -19.348164072977408,
+      "sfxRmsDbfs": -65.10964193767902,
+      "peakDbfs": -34.6859834119266
+    },
+    {
+      "id": "browser-result",
+      "gain": 10.030412589861058,
+      "voiceRmsDbfs": -18.806147374502274,
+      "sfxRmsDbfs": -59.90934665811434,
+      "peakDbfs": -23.999999101626976
+    },
+    {
+      "id": "browser-method",
+      "gain": 8.587458822952772,
+      "voiceRmsDbfs": -18.07144010619316,
+      "sfxRmsDbfs": -61.166325282896054,
+      "peakDbfs": -24.000000127289304
+    },
+    {
+      "id": "browser-links",
+      "gain": 8.608747990491823,
+      "voiceRmsDbfs": -17.715482292599802,
+      "sfxRmsDbfs": -63.03129630354145,
+      "peakDbfs": -24.000000127289304
+    },
+    {
+      "id": "browser-reuse",
+      "gain": 5.306009263879391,
+      "voiceRmsDbfs": -17.763215350130224,
+      "sfxRmsDbfs": -53.21563074618937,
+      "peakDbfs": -24.000000127289304
+    },
+    {
+      "id": "desktop-about",
+      "gain": 15.595946632851753,
+      "voiceRmsDbfs": -19.221241849508058,
+      "sfxRmsDbfs": -60.693612897840836,
+      "peakDbfs": -24.000000127289304
+    },
+    {
+      "id": "desktop-billing",
+      "gain": 15.174636739534698,
+      "voiceRmsDbfs": -18.99374652408905,
+      "sfxRmsDbfs": -59.45486168665367,
+      "peakDbfs": -24.000000127289304
+    },
+    {
+      "id": "audio-types",
+      "gain": 14.735358871435436,
+      "voiceRmsDbfs": -17.802227357870276,
+      "sfxRmsDbfs": -59.863870345786495,
+      "peakDbfs": -24.000000127289304
+    },
+    {
+      "id": "audio-missing",
+      "gain": 4.1883540175484795,
+      "voiceRmsDbfs": -19.13935100702372,
+      "sfxRmsDbfs": -59.58053502272614,
+      "peakDbfs": -24.000000127289304
+    },
+    {
+      "id": "audio-person",
+      "gain": 0.2320823488940188,
+      "voiceRmsDbfs": -51.519681100866464,
+      "sfxRmsDbfs": -79.73157399155284,
+      "peakDbfs": -45.651533795757146
+    },
+    {
+      "id": "audio-model",
+      "gain": 4.921701572179066,
+      "voiceRmsDbfs": -34.910546332773464,
+      "sfxRmsDbfs": -57.79515484430617,
+      "peakDbfs": -24.000000127289304
+    },
+    {
+      "id": "audio-point",
+      "gain": 11.019791646346729,
+      "voiceRmsDbfs": -19.561998939103336,
+      "sfxRmsDbfs": -63.18293654182878,
+      "peakDbfs": -24.000000127289304
+    },
+    {
+      "id": "audio-example",
+      "gain": 11.589685304474306,
+      "voiceRmsDbfs": -20.498305830443996,
+      "sfxRmsDbfs": -60.95023356849241,
+      "peakDbfs": -24.000000127289304
+    },
+    {
+      "id": "audio-action",
+      "gain": 1.0296411178271145,
+      "voiceRmsDbfs": -21.300479589784,
+      "sfxRmsDbfs": -68.66501036374659,
+      "peakDbfs": -32.71065865879823
+    },
+    {
+      "id": "audio-cost",
+      "gain": 9.781869441140225,
+      "voiceRmsDbfs": -20.89716542772419,
+      "sfxRmsDbfs": -59.27741557800005,
+      "peakDbfs": -24.000000127289304
+    },
+    {
+      "id": "audio-summary",
+      "gain": 7.719475200989189,
+      "voiceRmsDbfs": -20.72285641931343,
+      "sfxRmsDbfs": -60.8784467004962,
+      "peakDbfs": -24.000000127289304
+    },
+    {
+      "id": "functions-menu",
+      "gain": 9.22508695703716,
+      "voiceRmsDbfs": -20.260508539202586,
+      "sfxRmsDbfs": -47.99889101084826,
+      "peakDbfs": -24.000000127289304
+    },
+    {
+      "id": "functions-access",
+      "gain": 8.095769248814538,
+      "voiceRmsDbfs": -18.949588789245404,
+      "sfxRmsDbfs": -63.1615953180266,
+      "peakDbfs": -24.000000127289304
+    },
+    {
+      "id": "functions-online",
+      "gain": 7.8974048425424925,
+      "voiceRmsDbfs": -19.33726995327647,
+      "sfxRmsDbfs": -62.82821296178446,
+      "peakDbfs": -24.000000127289304
+    },
+    {
+      "id": "functions-check",
+      "gain": 12.537984597777964,
+      "voiceRmsDbfs": -18.88952250008275,
+      "sfxRmsDbfs": -62.2350726928089,
+      "peakDbfs": -24.000000127289304
+    },
+    {
+      "id": "functions-edit",
+      "gain": 7.8731780451477675,
+      "voiceRmsDbfs": -20.268798791105638,
+      "sfxRmsDbfs": -60.12984806757323,
+      "peakDbfs": -24.000000127289304
+    },
+    {
+      "id": "functions-trial",
+      "gain": 4.5783903533243535,
+      "voiceRmsDbfs": -18.198617196439642,
+      "sfxRmsDbfs": -54.50755379642261,
+      "peakDbfs": -24.000000127289304
+    },
+    {
+      "id": "functions-command",
+      "gain": 0.15233880193070604,
+      "voiceRmsDbfs": -18.99269026822627,
+      "sfxRmsDbfs": -56.977400912327376,
+      "peakDbfs": -35.231862955769934
+    },
+    {
+      "id": "functions-compare",
+      "gain": 12.030321959347402,
+      "voiceRmsDbfs": -18.85513793017132,
+      "sfxRmsDbfs": -60.07211349954669,
+      "peakDbfs": -24.000000127289304
+    },
+    {
+      "id": "review-intro",
+      "gain": 11.477133486671464,
+      "voiceRmsDbfs": -17.635854670602445,
+      "sfxRmsDbfs": -61.32515083750995,
+      "peakDbfs": -24.000000127289304
+    },
+    {
+      "id": "review-inputs",
+      "gain": 11.352010799133113,
+      "voiceRmsDbfs": -17.731067414812077,
+      "sfxRmsDbfs": -58.08004005257636,
+      "peakDbfs": -24.000000127289304
+    },
+    {
+      "id": "review-requirements",
+      "gain": 2.6042632500153498,
+      "voiceRmsDbfs": -19.8461839964855,
+      "sfxRmsDbfs": -55.941287111173885,
+      "peakDbfs": -24.632714157272027
+    },
+    {
+      "id": "review-boundary",
+      "gain": 11.346452368706407,
+      "voiceRmsDbfs": -17.735321439752468,
+      "sfxRmsDbfs": -61.609518557543026,
+      "peakDbfs": -24.000000127289304
+    },
+    {
+      "id": "review-missing",
+      "gain": 11.631792150889714,
+      "voiceRmsDbfs": -17.519590663600805,
+      "sfxRmsDbfs": -60.95023340957147,
+      "peakDbfs": -24.000000127289304
+    },
+    {
+      "id": "review-fields",
+      "gain": 0,
+      "voiceRmsDbfs": -18.799988419479224,
+      "sfxRmsDbfs": -240.0,
+      "peakDbfs": -240.0
+    },
+    {
+      "id": "review-actions",
+      "gain": 12.012632012517692,
+      "voiceRmsDbfs": -17.383300141460133,
+      "sfxRmsDbfs": -57.97436933462458,
+      "peakDbfs": -23.999999101626976
+    },
+    {
+      "id": "review-schedule",
+      "gain": 1.7478035364945979,
+      "voiceRmsDbfs": -18.550749462335983,
+      "sfxRmsDbfs": -66.58161939536483,
+      "peakDbfs": -28.114523367229566
+    },
+    {
+      "id": "review-verify",
+      "gain": 11.875037599761228,
+      "voiceRmsDbfs": -17.339823458675173,
+      "sfxRmsDbfs": -60.369223461538375,
+      "peakDbfs": -24.000000127289304
+    },
+    {
+      "id": "review-loop",
+      "gain": 9.96100097131534,
+      "voiceRmsDbfs": -16.381540907951862,
+      "sfxRmsDbfs": -61.75980769220025,
+      "peakDbfs": -24.000000127289304
+    },
+    {
+      "id": "closing-reading",
+      "gain": 4.003227140937045,
+      "voiceRmsDbfs": -19.42839932256439,
+      "sfxRmsDbfs": -60.42087207425083,
+      "peakDbfs": -24.000000127289304
+    }
+  ]
+}

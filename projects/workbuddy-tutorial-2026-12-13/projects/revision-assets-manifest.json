@@ -1,0 +1,66 @@
+{
+  "music": {
+    "id": "MAT-20261213-workbuddy-bgm-aint-gonna-stop-me",
+    "title": "WorkBuddy 教程配乐 Ain’t Gonna Stop Me Instrumental",
+    "aliases": [
+      "Audiio_Damian-Heat_Damian-Heat_Ain-t-Gonna-Stop-Me_Instrumental_high.mp3",
+      "WorkBuddy背景音乐",
+      "Damian Heat"
+    ],
+    "tags": [
+      "背景音乐",
+      "WorkBuddy",
+      "用户提供",
+      "低音量"
+    ],
+    "kind": "audio",
+    "status": "archived",
+    "createdOn": "2026-12-13",
+    "archivedOn": "2026-12-13",
+    "source": {
+      "kind": "user-provided-local-audio",
+      "originalFilename": "Audiio_Damian-Heat_Damian-Heat_Ain-t-Gonna-Stop-Me_Instrumental_high.mp3",
+      "description": "用户选定配乐 完整原文件归档"
+    },
+    "media": {
+      "filename": "MAT-20261213-workbuddy-bgm-aint-gonna-stop-me.mp3",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-13/MAT-20261213-workbuddy-bgm-aint-gonna-stop-me.mp3",
+      "releaseTag": "materials-2026-12-13",
+      "bytes": 4136234,
+      "sha256": "965f7927b0a68642f7f22123dc60bed9ecaa5533bf6ed2c22472aeae25800577",
+      "durationSeconds": 164.079958,
+      "container": "mp3",
+      "audioCodec": "mp3",
+      "sampleRateHz": 48000,
+      "channels": 2,
+      "path": "audio/MAT-20261213-workbuddy-bgm-aint-gonna-stop-me.mp3"
+    },
+    "usedIn": [
+      {
+        "projectId": "workbuddy-tutorial-2026-12-13",
+        "revision": "v2",
+        "purpose": "全片低音量配乐 人声时进一步压低 首尾淡化",
+        "sourceSpeed": 1
+      }
+    ],
+    "notes": "用户提供的制作素材 不改变原文件 按 SHA256 调取"
+  },
+  "derivedAssetPack": {
+    "filename": "workbuddy-revision-v2-assets.zip",
+    "bytes": 25485799,
+    "sha256": "98013573567d0957e0ec87ebc00189408ef5c50f89439f813e5cc1ae04ac6111",
+    "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-13/workbuddy-revision-v2-assets.zip"
+  },
+  "logos": [
+    {
+      "path": "revision/workbuddy-official.svg",
+      "url": "https://assets.workbuddy.cn/web/workbuddy/5be26cfd913638ae96eb8a40f563b6db02c68f77/assets/logo.svg",
+      "page": "https://www.workbuddy.cn/"
+    },
+    {
+      "path": "revision/codebuddy-official.svg",
+      "url": "https://download.codebuddy.cn/web/website/c3e784ac2eb7d9ce0dfade72df9b02c0905f8a71/assets/logo.svg",
+      "page": "https://www.codebuddy.cn/"
+    }
+  ]
+}

@@ -1,0 +1,485 @@
+[
+  {
+    "source": "[local-workspace]\\out\\revision\\R-opening-card.mp4",
+    "start": 0,
+    "frames": 247,
+    "id": "opening-card",
+    "normalized": "[local-workspace]\\out\\revision\\span-000.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\revision\\R-opening-tool.mp4",
+    "start": 0,
+    "frames": 146,
+    "id": "opening-tool",
+    "normalized": "[local-workspace]\\out\\revision\\span-001.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\revision\\R-opening-demo.mp4",
+    "start": 0,
+    "frames": 221,
+    "id": "opening-demo",
+    "normalized": "[local-workspace]\\out\\revision\\span-002.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\WorkBuddy-tutorial-complete-1080p.mp4",
+    "start": 614,
+    "frames": 446,
+    "id": "old-614",
+    "normalized": "[local-workspace]\\out\\revision\\span-003.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\revision\\R-prepare-task.mp4",
+    "start": 0,
+    "frames": 279,
+    "id": "prepare-task",
+    "normalized": "[local-workspace]\\out\\revision\\span-004.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\WorkBuddy-tutorial-complete-1080p.mp4",
+    "start": 1339,
+    "frames": 264,
+    "id": "old-1339",
+    "normalized": "[local-workspace]\\out\\revision\\span-005.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\revision\\R-prepare-computer.mp4",
+    "start": 0,
+    "frames": 136,
+    "id": "prepare-computer",
+    "normalized": "[local-workspace]\\out\\revision\\span-006.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\WorkBuddy-tutorial-complete-1080p.mp4",
+    "start": 1739,
+    "frames": 260,
+    "id": "old-1739",
+    "normalized": "[local-workspace]\\out\\revision\\span-007.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\revision\\R-browser-task.mp4",
+    "start": 0,
+    "frames": 320,
+    "id": "browser-task",
+    "normalized": "[local-workspace]\\out\\revision\\span-008.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\revision\\R-browser-scope.mp4",
+    "start": 0,
+    "frames": 189,
+    "id": "browser-scope",
+    "normalized": "[local-workspace]\\out\\revision\\span-009.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\revision\\R-browser-result.mp4",
+    "start": 0,
+    "frames": 96,
+    "id": "browser-result",
+    "normalized": "[local-workspace]\\out\\revision\\span-010.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\revision\\R-browser-method.mp4",
+    "start": 0,
+    "frames": 255,
+    "id": "browser-method",
+    "normalized": "[local-workspace]\\out\\revision\\span-011.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\revision\\R-browser-links.mp4",
+    "start": 0,
+    "frames": 197,
+    "id": "browser-links",
+    "normalized": "[local-workspace]\\out\\revision\\span-012.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\WorkBuddy-tutorial-complete-1080p.mp4",
+    "start": 3056,
+    "frames": 376,
+    "id": "old-3056",
+    "normalized": "[local-workspace]\\out\\revision\\span-013.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\revision\\R-browser-reuse.mp4",
+    "start": 0,
+    "frames": 353,
+    "id": "browser-reuse",
+    "normalized": "[local-workspace]\\out\\revision\\span-014.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\WorkBuddy-tutorial-complete-1080p.mp4",
+    "start": 3785,
+    "frames": 157,
+    "id": "old-3785",
+    "normalized": "[local-workspace]\\out\\revision\\span-015.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\revision\\R-desktop-about.mp4",
+    "start": 0,
+    "frames": 115,
+    "id": "desktop-about",
+    "normalized": "[local-workspace]\\out\\revision\\span-016.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\WorkBuddy-tutorial-complete-1080p.mp4",
+    "start": 4057,
+    "frames": 912,
+    "id": "old-4057",
+    "normalized": "[local-workspace]\\out\\revision\\span-017.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\revision\\R-desktop-billing.mp4",
+    "start": 0,
+    "frames": 87,
+    "id": "desktop-billing",
+    "normalized": "[local-workspace]\\out\\revision\\span-018.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\WorkBuddy-tutorial-complete-1080p.mp4",
+    "start": 5056,
+    "frames": 575,
+    "id": "old-5056",
+    "normalized": "[local-workspace]\\out\\revision\\span-019.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\revision\\R-audio-types.mp4",
+    "start": 0,
+    "frames": 95,
+    "id": "audio-types",
+    "normalized": "[local-workspace]\\out\\revision\\span-020.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\WorkBuddy-tutorial-complete-1080p.mp4",
+    "start": 5726,
+    "frames": 497,
+    "id": "old-5726",
+    "normalized": "[local-workspace]\\out\\revision\\span-021.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\revision\\R-audio-missing.mp4",
+    "start": 0,
+    "frames": 89,
+    "id": "audio-missing",
+    "normalized": "[local-workspace]\\out\\revision\\span-022.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\WorkBuddy-tutorial-complete-1080p.mp4",
+    "start": 6312,
+    "frames": 234,
+    "id": "old-6312",
+    "normalized": "[local-workspace]\\out\\revision\\span-023.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\revision\\R-audio-person.mp4",
+    "start": 0,
+    "frames": 63,
+    "id": "audio-person",
+    "normalized": "[local-workspace]\\out\\revision\\span-024.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\WorkBuddy-tutorial-complete-1080p.mp4",
+    "start": 6609,
+    "frames": 68,
+    "id": "old-6609",
+    "normalized": "[local-workspace]\\out\\revision\\span-025.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\revision\\R-audio-model.mp4",
+    "start": 0,
+    "frames": 59,
+    "id": "audio-model",
+    "normalized": "[local-workspace]\\out\\revision\\span-026.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\revision\\R-audio-point.mp4",
+    "start": 0,
+    "frames": 204,
+    "id": "audio-point",
+    "normalized": "[local-workspace]\\out\\revision\\span-027.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\revision\\R-audio-example.mp4",
+    "start": 0,
+    "frames": 122,
+    "id": "audio-example",
+    "normalized": "[local-workspace]\\out\\revision\\span-028.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\WorkBuddy-tutorial-complete-1080p.mp4",
+    "start": 7062,
+    "frames": 197,
+    "id": "old-7062",
+    "normalized": "[local-workspace]\\out\\revision\\span-029.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\revision\\R-audio-action.mp4",
+    "start": 0,
+    "frames": 97,
+    "id": "audio-action",
+    "normalized": "[local-workspace]\\out\\revision\\span-030.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\WorkBuddy-tutorial-complete-1080p.mp4",
+    "start": 7356,
+    "frames": 127,
+    "id": "old-7356",
+    "normalized": "[local-workspace]\\out\\revision\\span-031.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\revision\\R-audio-cost.mp4",
+    "start": 0,
+    "frames": 83,
+    "id": "audio-cost",
+    "normalized": "[local-workspace]\\out\\revision\\span-032.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\WorkBuddy-tutorial-complete-1080p.mp4",
+    "start": 7566,
+    "frames": 91,
+    "id": "old-7566",
+    "normalized": "[local-workspace]\\out\\revision\\span-033.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\revision\\R-audio-summary.mp4",
+    "start": 0,
+    "frames": 120,
+    "id": "audio-summary",
+    "normalized": "[local-workspace]\\out\\revision\\span-034.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\WorkBuddy-tutorial-complete-1080p.mp4",
+    "start": 7777,
+    "frames": 72,
+    "id": "old-7777",
+    "normalized": "[local-workspace]\\out\\revision\\span-035.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\revision\\R-functions-menu.mp4",
+    "start": 0,
+    "frames": 106,
+    "id": "functions-menu",
+    "normalized": "[local-workspace]\\out\\revision\\span-036.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\WorkBuddy-tutorial-complete-1080p.mp4",
+    "start": 7955,
+    "frames": 328,
+    "id": "old-7955",
+    "normalized": "[local-workspace]\\out\\revision\\span-037.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\revision\\R-functions-access.mp4",
+    "start": 0,
+    "frames": 203,
+    "id": "functions-access",
+    "normalized": "[local-workspace]\\out\\revision\\span-038.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\WorkBuddy-tutorial-complete-1080p.mp4",
+    "start": 8486,
+    "frames": 280,
+    "id": "old-8486",
+    "normalized": "[local-workspace]\\out\\revision\\span-039.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\revision\\R-functions-online.mp4",
+    "start": 0,
+    "frames": 188,
+    "id": "functions-online",
+    "normalized": "[local-workspace]\\out\\revision\\span-040.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\WorkBuddy-tutorial-complete-1080p.mp4",
+    "start": 8954,
+    "frames": 223,
+    "id": "old-8954",
+    "normalized": "[local-workspace]\\out\\revision\\span-041.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\revision\\R-functions-check.mp4",
+    "start": 0,
+    "frames": 164,
+    "id": "functions-check",
+    "normalized": "[local-workspace]\\out\\revision\\span-042.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\WorkBuddy-tutorial-complete-1080p.mp4",
+    "start": 9341,
+    "frames": 284,
+    "id": "old-9341",
+    "normalized": "[local-workspace]\\out\\revision\\span-043.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\revision\\R-functions-edit.mp4",
+    "start": 0,
+    "frames": 101,
+    "id": "functions-edit",
+    "normalized": "[local-workspace]\\out\\revision\\span-044.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\WorkBuddy-tutorial-complete-1080p.mp4",
+    "start": 9726,
+    "frames": 147,
+    "id": "old-9726",
+    "normalized": "[local-workspace]\\out\\revision\\span-045.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\revision\\R-functions-trial.mp4",
+    "start": 0,
+    "frames": 196,
+    "id": "functions-trial",
+    "normalized": "[local-workspace]\\out\\revision\\span-046.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\WorkBuddy-tutorial-complete-1080p.mp4",
+    "start": 10069,
+    "frames": 83,
+    "id": "old-10069",
+    "normalized": "[local-workspace]\\out\\revision\\span-047.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\revision\\R-functions-command.mp4",
+    "start": 0,
+    "frames": 380,
+    "id": "functions-command",
+    "normalized": "[local-workspace]\\out\\revision\\span-048.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\revision\\R-functions-compare.mp4",
+    "start": 0,
+    "frames": 201,
+    "id": "functions-compare",
+    "normalized": "[local-workspace]\\out\\revision\\span-049.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\WorkBuddy-tutorial-complete-1080p.mp4",
+    "start": 10733,
+    "frames": 148,
+    "id": "old-10733",
+    "normalized": "[local-workspace]\\out\\revision\\span-050.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\revision\\R-review-intro.mp4",
+    "start": 0,
+    "frames": 133,
+    "id": "review-intro",
+    "normalized": "[local-workspace]\\out\\revision\\span-051.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\WorkBuddy-tutorial-complete-1080p.mp4",
+    "start": 11014,
+    "frames": 405,
+    "id": "old-11014",
+    "normalized": "[local-workspace]\\out\\revision\\span-052.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\revision\\R-review-inputs.mp4",
+    "start": 0,
+    "frames": 63,
+    "id": "review-inputs",
+    "normalized": "[local-workspace]\\out\\revision\\span-053.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\WorkBuddy-tutorial-complete-1080p.mp4",
+    "start": 11482,
+    "frames": 75,
+    "id": "old-11482",
+    "normalized": "[local-workspace]\\out\\revision\\span-054.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\revision\\R-review-requirements.mp4",
+    "start": 0,
+    "frames": 187,
+    "id": "review-requirements",
+    "normalized": "[local-workspace]\\out\\revision\\span-055.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\revision\\R-review-boundary.mp4",
+    "start": 0,
+    "frames": 142,
+    "id": "review-boundary",
+    "normalized": "[local-workspace]\\out\\revision\\span-056.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\WorkBuddy-tutorial-complete-1080p.mp4",
+    "start": 11886,
+    "frames": 146,
+    "id": "old-11886",
+    "normalized": "[local-workspace]\\out\\revision\\span-057.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\revision\\R-review-missing.mp4",
+    "start": 0,
+    "frames": 122,
+    "id": "review-missing",
+    "normalized": "[local-workspace]\\out\\revision\\span-058.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\WorkBuddy-tutorial-complete-1080p.mp4",
+    "start": 12154,
+    "frames": 202,
+    "id": "old-12154",
+    "normalized": "[local-workspace]\\out\\revision\\span-059.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\revision\\R-review-fields.mp4",
+    "start": 0,
+    "frames": 82,
+    "id": "review-fields",
+    "normalized": "[local-workspace]\\out\\revision\\span-060.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\WorkBuddy-tutorial-complete-1080p.mp4",
+    "start": 12438,
+    "frames": 172,
+    "id": "old-12438",
+    "normalized": "[local-workspace]\\out\\revision\\span-061.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\revision\\R-review-actions.mp4",
+    "start": 0,
+    "frames": 124,
+    "id": "review-actions",
+    "normalized": "[local-workspace]\\out\\revision\\span-062.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\revision\\R-review-schedule.mp4",
+    "start": 0,
+    "frames": 173,
+    "id": "review-schedule",
+    "normalized": "[local-workspace]\\out\\revision\\span-063.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\revision\\R-review-verify.mp4",
+    "start": 0,
+    "frames": 212,
+    "id": "review-verify",
+    "normalized": "[local-workspace]\\out\\revision\\span-064.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\revision\\R-review-loop.mp4",
+    "start": 0,
+    "frames": 147,
+    "id": "review-loop",
+    "normalized": "[local-workspace]\\out\\revision\\span-065.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\WorkBuddy-tutorial-complete-1080p.mp4",
+    "start": 13266,
+    "frames": 506,
+    "id": "old-13266",
+    "normalized": "[local-workspace]\\out\\revision\\span-066.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\revision\\R-closing-reading.mp4",
+    "start": 0,
+    "frames": 108,
+    "id": "closing-reading",
+    "normalized": "[local-workspace]\\out\\revision\\span-067.mp4"
+  },
+  {
+    "source": "[local-workspace]\\out\\WorkBuddy-tutorial-complete-1080p.mp4",
+    "start": 13880,
+    "frames": 150,
+    "id": "old-13880",
+    "normalized": "[local-workspace]\\out\\revision\\span-068.mp4"
+  }
+]

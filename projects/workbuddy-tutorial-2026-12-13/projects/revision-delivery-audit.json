@@ -1,0 +1,273 @@
+{
+  "output": {
+    "file": "D:\\CroliData\\chat-sessions\\2026-12-10\\5d9f60da2a1c4f1389f80ec002555ac2\\workbuddy-opening\\out\\WorkBuddy-tutorial-revised-1080p.mp4",
+    "frames": 14030,
+    "videoDuration": 467.666667,
+    "audioDuration": 467.666667,
+    "sampleRate": 48000,
+    "channels": 2,
+    "fps": "30/1"
+  },
+  "timeline": {
+    "decodedVideoFrames": 14030,
+    "firstVideoTimestamp": 0.0,
+    "lastVideoTimestamp": 467.633333,
+    "maximumFrameTimestampErrorSeconds": 3.333333467026023e-07,
+    "exactAudioSamplesBeforeEncoding": 22448000,
+    "decodedAudioSamples": 22448000,
+    "aacTailPaddingSamples": 0,
+    "fullAudioVideoDecode": true
+  },
+  "sha256": "f96544de17e6e8ab58429eb380bd6d345c186a3172e7763480391de84196815a",
+  "bytes": 148187197,
+  "encodedPeakDbfs": -1.6732527734574743,
+  "patches": [
+    {
+      "id": "opening-card",
+      "fromFrame": 0,
+      "toFrame": 247,
+      "kind": "collab"
+    },
+    {
+      "id": "opening-tool",
+      "fromFrame": 247,
+      "toFrame": 393,
+      "kind": "ring"
+    },
+    {
+      "id": "opening-demo",
+      "fromFrame": 393,
+      "toFrame": 614,
+      "kind": "opening-demo"
+    },
+    {
+      "id": "prepare-task",
+      "fromFrame": 1060,
+      "toFrame": 1339,
+      "kind": "task-result"
+    },
+    {
+      "id": "prepare-computer",
+      "fromFrame": 1603,
+      "toFrame": 1739,
+      "kind": "computer-install"
+    },
+    {
+      "id": "browser-task",
+      "fromFrame": 1999,
+      "toFrame": 2319,
+      "kind": "browser-task"
+    },
+    {
+      "id": "browser-scope",
+      "fromFrame": 2319,
+      "toFrame": 2508,
+      "kind": "scope"
+    },
+    {
+      "id": "browser-result",
+      "fromFrame": 2508,
+      "toFrame": 2604,
+      "kind": "result"
+    },
+    {
+      "id": "browser-method",
+      "fromFrame": 2604,
+      "toFrame": 2859,
+      "kind": "browser-method"
+    },
+    {
+      "id": "browser-links",
+      "fromFrame": 2859,
+      "toFrame": 3056,
+      "kind": "links"
+    },
+    {
+      "id": "browser-reuse",
+      "fromFrame": 3432,
+      "toFrame": 3785,
+      "kind": "browser-reuse"
+    },
+    {
+      "id": "desktop-about",
+      "fromFrame": 3942,
+      "toFrame": 4057,
+      "kind": "desktop-about"
+    },
+    {
+      "id": "desktop-billing",
+      "fromFrame": 4969,
+      "toFrame": 5056,
+      "kind": "billing"
+    },
+    {
+      "id": "audio-types",
+      "fromFrame": 5631,
+      "toFrame": 5726,
+      "kind": "audio-types"
+    },
+    {
+      "id": "audio-missing",
+      "fromFrame": 6223,
+      "toFrame": 6312,
+      "kind": "audio-missing"
+    },
+    {
+      "id": "audio-person",
+      "fromFrame": 6546,
+      "toFrame": 6609,
+      "kind": "person"
+    },
+    {
+      "id": "audio-model",
+      "fromFrame": 6677,
+      "toFrame": 6736,
+      "kind": "model"
+    },
+    {
+      "id": "audio-point",
+      "fromFrame": 6736,
+      "toFrame": 6940,
+      "kind": "point"
+    },
+    {
+      "id": "audio-example",
+      "fromFrame": 6940,
+      "toFrame": 7062,
+      "kind": "example"
+    },
+    {
+      "id": "audio-action",
+      "fromFrame": 7259,
+      "toFrame": 7356,
+      "kind": "action"
+    },
+    {
+      "id": "audio-cost",
+      "fromFrame": 7483,
+      "toFrame": 7566,
+      "kind": "audio-cost"
+    },
+    {
+      "id": "audio-summary",
+      "fromFrame": 7657,
+      "toFrame": 7777,
+      "kind": "summary"
+    },
+    {
+      "id": "functions-menu",
+      "fromFrame": 7849,
+      "toFrame": 7955,
+      "kind": "functions-menu"
+    },
+    {
+      "id": "functions-access",
+      "fromFrame": 8283,
+      "toFrame": 8486,
+      "kind": "connectors"
+    },
+    {
+      "id": "functions-online",
+      "fromFrame": 8766,
+      "toFrame": 8954,
+      "kind": "assistant"
+    },
+    {
+      "id": "functions-check",
+      "fromFrame": 9177,
+      "toFrame": 9341,
+      "kind": "function-check"
+    },
+    {
+      "id": "functions-edit",
+      "fromFrame": 9625,
+      "toFrame": 9726,
+      "kind": "memory"
+    },
+    {
+      "id": "functions-trial",
+      "fromFrame": 9873,
+      "toFrame": 10069,
+      "kind": "model-trial"
+    },
+    {
+      "id": "functions-command",
+      "fromFrame": 10152,
+      "toFrame": 10532,
+      "kind": "command"
+    },
+    {
+      "id": "functions-compare",
+      "fromFrame": 10532,
+      "toFrame": 10733,
+      "kind": "compare"
+    },
+    {
+      "id": "review-intro",
+      "fromFrame": 10881,
+      "toFrame": 11014,
+      "kind": "review-intro"
+    },
+    {
+      "id": "review-inputs",
+      "fromFrame": 11419,
+      "toFrame": 11482,
+      "kind": "review-inputs"
+    },
+    {
+      "id": "review-requirements",
+      "fromFrame": 11557,
+      "toFrame": 11744,
+      "kind": "review-requirements"
+    },
+    {
+      "id": "review-boundary",
+      "fromFrame": 11744,
+      "toFrame": 11886,
+      "kind": "review-boundary"
+    },
+    {
+      "id": "review-missing",
+      "fromFrame": 12032,
+      "toFrame": 12154,
+      "kind": "review-missing"
+    },
+    {
+      "id": "review-fields",
+      "fromFrame": 12356,
+      "toFrame": 12438,
+      "kind": "review-fields"
+    },
+    {
+      "id": "review-actions",
+      "fromFrame": 12610,
+      "toFrame": 12734,
+      "kind": "review-actions"
+    },
+    {
+      "id": "review-schedule",
+      "fromFrame": 12734,
+      "toFrame": 12907,
+      "kind": "review-schedule"
+    },
+    {
+      "id": "review-verify",
+      "fromFrame": 12907,
+      "toFrame": 13119,
+      "kind": "review-verify"
+    },
+    {
+      "id": "review-loop",
+      "fromFrame": 13119,
+      "toFrame": 13266,
+      "kind": "review-loop"
+    },
+    {
+      "id": "closing-reading",
+      "fromFrame": 13772,
+      "toFrame": 13880,
+      "kind": "closing-reading"
+    }
+  ],
+  "music": true
+}

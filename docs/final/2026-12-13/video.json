@@ -1,9 +1,9 @@
 {
-  "title": "WorkBuddy 完整教程",
+  "title": "WorkBuddy 完整教程 · 修订版",
   "date": "2026-12-13",
-  "url": "https://github.com/cheeryeee/youiz/releases/download/workbuddy-tutorial-2026-12-13/WorkBuddy-tutorial-complete-1080p.mp4",
-  "sha256": "14a3b73cf2744ff1b6222cb013fcb20fd1b9f634922fa53d86cca54999c5f103",
-  "bytes": 131325044,
+  "url": "https://github.com/cheeryeee/youiz/releases/download/workbuddy-tutorial-2026-12-13-v2/WorkBuddy-tutorial-revised-1080p.mp4",
+  "sha256": "f96544de17e6e8ab58429eb380bd6d345c186a3172e7763480391de84196815a",
+  "bytes": 148187197,
   "video": {
     "codec": "h264",
     "width": 1920,
@@ -18,7 +18,12 @@
     "channels": 2,
     "decodedSamples": 22448000,
     "tailPaddingSamples": 0,
-    "samplePeakDbfs": -1.66895027927456
+    "samplePeakDbfs": -1.6732527734574743,
+    "backgroundMusic": {
+      "materialId": "MAT-20261213-workbuddy-bgm-aint-gonna-stop-me",
+      "minimumVoiceMusicMarginDb": 22.999999495722648,
+      "medianVoiceMusicMarginDb": 27.78330795808477
+    }
   },
   "subtitles": {
     "burnedIn": true,
@@ -33,11 +38,13 @@
     "frameAndSampleTimeline": true,
     "seamsVisuallyReviewed": true,
     "originalVoiceSpeed": 1,
-    "music": false,
+    "music": true,
     "retiredBadge": false,
     "fixedOutroCount": 1,
-    "fixedOutroFrames": 150
+    "fixedOutroFrames": 150,
+    "revisionPatches": 41
   },
   "reference": "https://x.com/leaf_sanren/status/2127711989682295062",
-  "note": "内容复盘使用演示数据及组件图解 不表示AI实际执行复盘或定时任务与微信回传已经验证成功"
+  "note": "内容复盘使用演示数据及组件图解 不表示AI实际执行复盘或定时任务与微信回传已经验证成功",
+  "revision": "v2"
 }

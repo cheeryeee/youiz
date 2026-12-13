@@ -1,0 +1,74 @@
+[
+  {
+    "file": "narration.mp3",
+    "fromFrame": 0,
+    "frames": 614,
+    "gain": 0.9978814110507596,
+    "correlation": 0.9999198635917771,
+    "preservedMasterDelaySamples": 2048
+  },
+  {
+    "file": "segment2-narration.wav",
+    "fromFrame": 614,
+    "frames": 246,
+    "gain": 0.9980449757965235,
+    "correlation": 0.9999404190564628,
+    "preservedMasterDelaySamples": 2048
+  },
+  {
+    "file": "segment3-narration.wav",
+    "fromFrame": 860,
+    "frames": 1139,
+    "gain": 0.9981569028724674,
+    "correlation": 0.9999397981406509,
+    "preservedMasterDelaySamples": 2048
+  },
+  {
+    "file": "segment4-narration.wav",
+    "fromFrame": 1999,
+    "frames": 1786,
+    "gain": 0.9979414840202783,
+    "correlation": 0.9999334970175372,
+    "preservedMasterDelaySamples": 2048
+  },
+  {
+    "file": "segment5/voice.wav",
+    "fromFrame": 3785,
+    "frames": 1732,
+    "gain": 0.9977842576547501,
+    "correlation": 0.9999280991142724,
+    "preservedMasterDelaySamples": 2048
+  },
+  {
+    "file": "segment6/voice.wav",
+    "fromFrame": 5517,
+    "frames": 2260,
+    "gain": 0.9979261172657736,
+    "correlation": 0.9999314809187646,
+    "preservedMasterDelaySamples": 2048
+  },
+  {
+    "file": "segment7/voice.wav",
+    "fromFrame": 7777,
+    "frames": 3104,
+    "gain": 0.8497449030547481,
+    "correlation": 0.9996043284195076,
+    "preservedMasterDelaySamples": 0
+  },
+  {
+    "file": "review8/voice.wav",
+    "fromFrame": 10881,
+    "frames": 2385,
+    "gain": 0.9996037512201088,
+    "correlation": 0.9996766520458701,
+    "preservedMasterDelaySamples": 0
+  },
+  {
+    "file": "closing9/voice.wav",
+    "fromFrame": 13266,
+    "frames": 614,
+    "gain": 0.999579774387717,
+    "correlation": 0.9971099976187365,
+    "preservedMasterDelaySamples": 0
+  }
+]

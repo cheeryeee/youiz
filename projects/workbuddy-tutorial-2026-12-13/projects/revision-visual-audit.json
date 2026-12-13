@@ -1,0 +1,13 @@
+{
+  "revision": "v2",
+  "patchCount": 41,
+  "changedPictureSeconds": 220.16666666666666,
+  "sampledFinalFrames": 150,
+  "contactSheets": 7,
+  "reviewed": true,
+  "checks": ["opening matches requested white collaborative board group", "true video evidence retained", "varied approved native library components", "source examples match transcript excerpts", "short comparison blank interval removed", "loading-only connector shot replaced", "subtitle and image layouts reviewed", "original fixed ending retained once"],
+  "voiceSpeed": 1,
+  "captionCues": 221,
+  "captionPunctuation": false,
+  "reference": "out/revision/quality-1.jpg through quality-7.jpg"
+}

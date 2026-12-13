@@ -1,0 +1,33 @@
+{
+  "file": "youiz-ai-tools-icon-field.mp4",
+  "video": {
+    "codec": "h264",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "frames": 210
+  },
+  "audio": {
+    "codec": "aac",
+    "meanDbfs": -61.0,
+    "maxDbfs": -36.1,
+    "narrationRelativeMixChecked": false
+  },
+  "containerDurationSeconds": 7.061333,
+  "fullDecodePassed": true,
+  "typescriptPassed": true,
+  "inspectedFrames": [
+    85,
+    209
+  ],
+  "status": "approved-ready-no-logo",
+  "logoRemoved": true,
+  "packageTypecheckPassed": true,
+  "packagedFrame209VisualMatch": true,
+  "maxChannelDifference": 1,
+  "meanAbsoluteChannelDifference": [
+    1.3020833333333334e-05,
+    1.0609567901234568e-05,
+    1.3020833333333334e-05
+  ]
+}
