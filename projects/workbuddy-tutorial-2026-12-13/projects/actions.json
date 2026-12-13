@@ -1,0 +1,122 @@
+{
+  "duration_sec": 20.4667,
+  "seed": 1212,
+  "actions": [
+    {
+      "action": "soft_click",
+      "at_sec": 0.0,
+      "gain_db": -22,
+      "pan": 0,
+      "label": "Opening title settles"
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 2.0,
+      "gain_db": -23,
+      "pan": 0.1,
+      "label": "Where to start question appears"
+    },
+    {
+      "action": "match_cut",
+      "at_sec": 3.48,
+      "duration_sec": 0.4,
+      "easing": "cubic-in-out",
+      "gain_db": -22,
+      "pan_from": -0.2,
+      "pan_to": 0.2,
+      "label": "Cut to task list"
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 3.48,
+      "gain_db": -21,
+      "pan": -0.3,
+      "label": "Research task settles"
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 4.28,
+      "gain_db": -22,
+      "pan": 0,
+      "label": "Recording task settles"
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 5.1,
+      "gain_db": -23,
+      "pan": 0.3,
+      "label": "Spreadsheet task settles"
+    },
+    {
+      "action": "match_cut",
+      "at_sec": 8.22,
+      "duration_sec": 0.45,
+      "easing": "cubic-in-out",
+      "gain_db": -22,
+      "pan_from": -0.1,
+      "pan_to": 0.1,
+      "label": "Cut to WorkBuddy hero"
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 10.0,
+      "gain_db": -22,
+      "pan": -0.15,
+      "label": "Basic settings dot settles"
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 11.05,
+      "gain_db": -22,
+      "pan": 0.15,
+      "label": "Practical operation dot settles"
+    },
+    {
+      "action": "match_cut",
+      "at_sec": 13.1,
+      "duration_sec": 0.45,
+      "easing": "cubic-in-out",
+      "gain_db": -22,
+      "pan_from": 0.2,
+      "pan_to": -0.2,
+      "label": "Cut to step detail"
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 13.1,
+      "gain_db": -21,
+      "pan": -0.25,
+      "label": "Where to click settles"
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 14.82,
+      "gain_db": -22,
+      "pan": 0,
+      "label": "How to ask settles"
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 15.64,
+      "gain_db": -23,
+      "pan": 0.25,
+      "label": "How to check settles"
+    },
+    {
+      "action": "match_cut",
+      "at_sec": 17.86,
+      "duration_sec": 0.4,
+      "easing": "cubic-in-out",
+      "gain_db": -22,
+      "pan_from": -0.1,
+      "pan_to": 0.1,
+      "label": "Cut to closing invitation"
+    },
+    {
+      "action": "select",
+      "peak_at_sec": 19.04,
+      "gain_db": -23,
+      "label": "First task confirmed"
+    }
+  ]
+}

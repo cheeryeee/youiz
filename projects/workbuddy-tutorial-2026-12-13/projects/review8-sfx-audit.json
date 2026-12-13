@@ -1,0 +1,373 @@
+{
+  "frames": 2385,
+  "seconds": 79.5,
+  "voice_speed": 1,
+  "voice_gain_db": 0,
+  "music": false,
+  "sound_ownership": "One Shouzhuo track with native component effects disabled",
+  "minimum_margin_db": 16.438031761917806,
+  "sfx_sample_peak_dbfs": -20.9953944672288,
+  "mixed_sample_peak_dbfs": -4.56730317052083,
+  "groups": [
+    {
+      "start": 0.0,
+      "end": 0.069187,
+      "indices": [
+        0
+      ],
+      "voice_dbfs": -14.217397400875523,
+      "sfx_before_dbfs": -44.08140826181941,
+      "adjustment_db": 8.794691021167544,
+      "target_margin_db": 16.5,
+      "sfx_dbfs": -35.2782068695807,
+      "margin_db": 21.060809468705177
+    },
+    {
+      "start": 4.706667,
+      "end": 5.109187,
+      "indices": [
+        1,
+        2,
+        3
+      ],
+      "voice_dbfs": -15.024310629305315,
+      "sfx_before_dbfs": -44.05783601212838,
+      "adjustment_db": 8.552503687427524,
+      "target_margin_db": 16.5,
+      "sfx_dbfs": -35.45899208084692,
+      "margin_db": 20.434681451541604
+    },
+    {
+      "start": 11.38,
+      "end": 11.449187,
+      "indices": [
+        4
+      ],
+      "voice_dbfs": -17.339069500149222,
+      "sfx_before_dbfs": -44.41062083113551,
+      "adjustment_db": 8.893488935323202,
+      "target_margin_db": 16.5,
+      "sfx_dbfs": -35.4994237284887,
+      "margin_db": 18.16035422833948
+    },
+    {
+      "start": 14.806667,
+      "end": 15.209187,
+      "indices": [
+        5,
+        6,
+        7
+      ],
+      "voice_dbfs": -18.05223480720288,
+      "sfx_before_dbfs": -44.2052559093963,
+      "adjustment_db": 8.811079497044659,
+      "target_margin_db": 16.5,
+      "sfx_dbfs": -35.36434145084259,
+      "margin_db": 17.31210664363971
+    },
+    {
+      "start": 17.94,
+      "end": 18.409187,
+      "indices": [
+        8,
+        9,
+        10
+      ],
+      "voice_dbfs": -17.67665430063639,
+      "sfx_before_dbfs": -43.72960965238188,
+      "adjustment_db": 8.40253912346121,
+      "target_margin_db": 16.5,
+      "sfx_dbfs": -35.35675231325955,
+      "margin_db": 17.68009801262316
+    },
+    {
+      "start": 20.04,
+      "end": 20.775854,
+      "indices": [
+        11,
+        12,
+        13
+      ],
+      "voice_dbfs": -16.421036952383737,
+      "sfx_before_dbfs": -44.10165884163807,
+      "adjustment_db": 8.504866147700138,
+      "target_margin_db": 16.5,
+      "sfx_dbfs": -35.5355991884162,
+      "margin_db": 19.114562236032462
+    },
+    {
+      "start": 22.54,
+      "end": 22.609187,
+      "indices": [
+        14
+      ],
+      "voice_dbfs": -19.18806904212469,
+      "sfx_before_dbfs": -43.75679396960492,
+      "adjustment_db": 8.068724927480233,
+      "target_margin_db": 16.5,
+      "sfx_dbfs": -35.722364647537525,
+      "margin_db": 16.534295605412836
+    },
+    {
+      "start": 24.72,
+      "end": 24.789187,
+      "indices": [
+        15
+      ],
+      "voice_dbfs": -18.788630302261353,
+      "sfx_before_dbfs": -43.81897032634855,
+      "adjustment_db": 8.530340024087195,
+      "target_margin_db": 16.5,
+      "sfx_dbfs": -35.22666206417916,
+      "margin_db": 16.438031761917806
+    },
+    {
+      "start": 25.96,
+      "end": 26.029187,
+      "indices": [
+        16
+      ],
+      "voice_dbfs": -20.28711586148556,
+      "sfx_before_dbfs": -44.09438193236401,
+      "adjustment_db": 7.307266070878448,
+      "target_margin_db": 16.5,
+      "sfx_dbfs": -36.787708751120874,
+      "margin_db": 16.500592889635314
+    },
+    {
+      "start": 28.78,
+      "end": 28.849187,
+      "indices": [
+        17
+      ],
+      "voice_dbfs": -14.580098463156483,
+      "sfx_before_dbfs": -44.16974193009143,
+      "adjustment_db": 8.737573645343605,
+      "target_margin_db": 16.5,
+      "sfx_dbfs": -35.3796662824521,
+      "margin_db": 20.799567819295618
+    },
+    {
+      "start": 34.366667,
+      "end": 34.548334,
+      "indices": [
+        18
+      ],
+      "voice_dbfs": -16.896047505165686,
+      "sfx_before_dbfs": -28.697740100379164,
+      "adjustment_db": -4.698307404786519,
+      "target_margin_db": 16.5,
+      "sfx_dbfs": -33.391375428782474,
+      "margin_db": 16.495327923616788
+    },
+    {
+      "start": 38.36,
+      "end": 38.429187,
+      "indices": [
+        19
+      ],
+      "voice_dbfs": -15.088480089396366,
+      "sfx_before_dbfs": -44.31616822248944,
+      "adjustment_db": 8.885212717795596,
+      "target_margin_db": 16.5,
+      "sfx_dbfs": -35.4306106358917,
+      "margin_db": 20.342130546495337
+    },
+    {
+      "start": 38.96,
+      "end": 39.029187,
+      "indices": [
+        20
+      ],
+      "voice_dbfs": -14.165311091916289,
+      "sfx_before_dbfs": -44.1198376568325,
+      "adjustment_db": 8.713209282557248,
+      "target_margin_db": 16.5,
+      "sfx_dbfs": -35.3804460707428,
+      "margin_db": 21.215134978826512
+    },
+    {
+      "start": 42.42,
+      "end": 42.885000000000005,
+      "indices": [
+        21
+      ],
+      "voice_dbfs": -15.71909316582232,
+      "sfx_before_dbfs": -27.89370029253518,
+      "adjustment_db": -4.325392873287143,
+      "target_margin_db": 16.5,
+      "sfx_dbfs": -32.21707614847,
+      "margin_db": 16.497982982647677
+    },
+    {
+      "start": 44.753333,
+      "end": 45.218333,
+      "indices": [
+        22
+      ],
+      "voice_dbfs": -17.32398200483541,
+      "sfx_before_dbfs": -27.556274763510658,
+      "adjustment_db": -6.267707241324757,
+      "target_margin_db": 16.5,
+      "sfx_dbfs": -33.812755951579014,
+      "margin_db": 16.488773946743603
+    },
+    {
+      "start": 49.18,
+      "end": 49.58252,
+      "indices": [
+        23,
+        24
+      ],
+      "voice_dbfs": -18.083821884334775,
+      "sfx_before_dbfs": -43.84480984865014,
+      "adjustment_db": 8.41820349134614,
+      "target_margin_db": 16.5,
+      "sfx_dbfs": -35.46641697727746,
+      "margin_db": 17.382595092942687
+    },
+    {
+      "start": 50.18,
+      "end": 50.249187,
+      "indices": [
+        25
+      ],
+      "voice_dbfs": -17.77954107801442,
+      "sfx_before_dbfs": -43.589195944866646,
+      "adjustment_db": 8.449617231330759,
+      "target_margin_db": 16.5,
+      "sfx_dbfs": -35.166057310948,
+      "margin_db": 17.386516232933577
+    },
+    {
+      "start": 51.9,
+      "end": 52.365,
+      "indices": [
+        26
+      ],
+      "voice_dbfs": -16.216707789686836,
+      "sfx_before_dbfs": -28.117526039692375,
+      "adjustment_db": -4.599181749994461,
+      "target_margin_db": 16.5,
+      "sfx_dbfs": -32.71591045794161,
+      "margin_db": 16.499202668254775
+    },
+    {
+      "start": 54.933333,
+      "end": 55.398333,
+      "indices": [
+        27
+      ],
+      "voice_dbfs": -16.03138801955341,
+      "sfx_before_dbfs": -28.82162265412714,
+      "adjustment_db": -3.7097653654262714,
+      "target_margin_db": 16.5,
+      "sfx_dbfs": -32.52790160104918,
+      "margin_db": 16.49651358149577
+    },
+    {
+      "start": 57.62,
+      "end": 57.689187,
+      "indices": [
+        28
+      ],
+      "voice_dbfs": -17.201878836722994,
+      "sfx_before_dbfs": -43.929769574824206,
+      "adjustment_db": 8.504866147700138,
+      "target_margin_db": 16.5,
+      "sfx_dbfs": -35.37322968116448,
+      "margin_db": 18.171350844441488
+    },
+    {
+      "start": 59.786667,
+      "end": 59.855854,
+      "indices": [
+        29
+      ],
+      "voice_dbfs": -16.348623841088955,
+      "sfx_before_dbfs": -43.88249213985808,
+      "adjustment_db": 8.520716315671617,
+      "target_margin_db": 16.5,
+      "sfx_dbfs": -35.20297718505978,
+      "margin_db": 18.854353343970825
+    },
+    {
+      "start": 63.846667,
+      "end": 64.026896,
+      "indices": [
+        30
+      ],
+      "voice_dbfs": -17.651930089048605,
+      "sfx_before_dbfs": -29.034068930330314,
+      "adjustment_db": -5.117861158718291,
+      "target_margin_db": 16.5,
+      "sfx_dbfs": -34.13815858503389,
+      "margin_db": 16.486228495985287
+    },
+    {
+      "start": 67.54,
+      "end": 67.609187,
+      "indices": [
+        31
+      ],
+      "voice_dbfs": -17.010875550020792,
+      "sfx_before_dbfs": -44.007901782779335,
+      "adjustment_db": 8.648569805536145,
+      "target_margin_db": 16.5,
+      "sfx_dbfs": -35.3335831462769,
+      "margin_db": 18.32270759625611
+    },
+    {
+      "start": 68.873333,
+      "end": 69.066958,
+      "indices": [
+        32
+      ],
+      "voice_dbfs": -17.21966504554359,
+      "sfx_before_dbfs": -36.68982824186617,
+      "adjustment_db": 0.5635027509918871,
+      "target_margin_db": 16.5,
+      "sfx_dbfs": -36.12623796631454,
+      "margin_db": 18.90657292077095
+    },
+    {
+      "start": 69.773333,
+      "end": 69.965104,
+      "indices": [
+        33
+      ],
+      "voice_dbfs": -17.46021576947955,
+      "sfx_before_dbfs": -36.534169320078476,
+      "adjustment_db": 0.6881597924766503,
+      "target_margin_db": 16.5,
+      "sfx_dbfs": -35.76871312665489,
+      "margin_db": 18.308497357175337
+    },
+    {
+      "start": 71.073333,
+      "end": 71.262416,
+      "indices": [
+        34
+      ],
+      "voice_dbfs": -15.130634473632421,
+      "sfx_before_dbfs": -36.93455786318268,
+      "adjustment_db": 0.7204134115586065,
+      "target_margin_db": 16.5,
+      "sfx_dbfs": -36.123221339460024,
+      "margin_db": 20.992586865827604
+    },
+    {
+      "start": 74.6,
+      "end": 74.669187,
+      "indices": [
+        35
+      ],
+      "voice_dbfs": -14.72267975161551,
+      "sfx_before_dbfs": -43.903852840160326,
+      "adjustment_db": 8.544545931819993,
+      "target_margin_db": 16.5,
+      "sfx_dbfs": -35.31621562077147,
+      "margin_db": 20.593535869155964
+    }
+  ]
+}

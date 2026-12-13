@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WorkBuddy 完整教程 · 成片预览 · youiz</title>
+<style>
+body{margin:0;background:#0b0d12;color:#f5f7fb;font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+main{max-width:1180px;margin:0 auto;padding:36px 24px 64px}
+a{color:#f2c66d}h1{font-size:32px;margin:10px 0}
+p{color:#b7beca;line-height:1.7}
+video{width:100%;aspect-ratio:16/9;background:#000;border-radius:14px;margin:18px 0;box-shadow:0 18px 50px #0008}
+.meta{display:flex;gap:10px;flex-wrap:wrap}
+.chip{padding:6px 10px;border:1px solid #343a46;border-radius:999px;color:#cfd5df;font-size:13px}
+.chapters{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:10px}
+.chapters a{display:block;padding:12px 14px;border:1px solid #343a46;border-radius:10px;text-decoration:none}
+.chapters a:hover,.chapters a:focus-visible{background:#1b202b;border-color:#f2c66d}
+.chapters time{display:inline-block;min-width:52px;font-variant-numeric:tabular-nums;color:#b7beca}
+h2{font-size:20px;margin-top:30px}.hint{font-size:14px}
+</style>
+</head>
+<body><main>
+<p><a href="../../gallery/">← 返回 youiz 卡片库</a></p>
+<h1>WorkBuddy 完整教程</h1>
+<p>从准备工作开始，演示浏览器操控、电脑操控和录音整理，再介绍六项功能与内容复盘。</p>
+<div class="meta">
+<span class="chip">1920×1080</span>
+<span class="chip">30fps</span>
+<span class="chip">7 分 47.7 秒</span>
+<span class="chip">中文字幕 · 无语句标点</span>
+<span class="chip">原声口播 + 轻音效 · 无背景音乐</span>
+</div>
+<video id="tutorial" controls playsinline preload="metadata" poster="poster.jpg" src="https://github.com/cheeryeee/youiz/releases/download/workbuddy-tutorial-2026-12-13/WorkBuddy-tutorial-complete-1080p.mp4" aria-label="WorkBuddy 完整教程 1080p 成片">
+<track kind="chapters" src="chapters.vtt" srclang="zh-CN" label="章节" default>
+<track kind="subtitles" src="workbuddy-tutorial.zh-CN.vtt" srclang="zh-CN" label="中文可选字幕">
+你的浏览器不支持视频播放，可通过下方链接下载查看。
+</video>
+<p><a href="https://github.com/cheeryeee/youiz/releases/download/workbuddy-tutorial-2026-12-13/WorkBuddy-tutorial-complete-1080p.mp4" download>下载完整 1080p 视频</a> · <a href="workbuddy-tutorial.zh-CN.srt" download>下载中文字幕 SRT</a></p>
+<p class="hint">本期参考 <a href="https://x.com/leaf_sanren/status/2127711989682295062" target="_blank" rel="noopener noreferrer">Leaf 整理的 WorkBuddy 教程原文</a>，操作与画面按本次演示整理。</p>
+<p class="hint">点击播放后，可用播放器的声音按钮调整音量。点击下方章节可跳到对应片段。画面已含字幕，播放器另有可选中文字幕。</p>
+<h2>章节</h2>
+<ol class="chapters" aria-label="视频章节">
+<li><a href="#t=0" data-frame="0"><time>00:00</time>开场</a></li>
+<li><a href="#t=20.466667" data-frame="614"><time>00:20</time>准备工作</a></li>
+<li><a href="#t=66.633333" data-frame="1999"><time>01:06</time>浏览器操控</a></li>
+<li><a href="#t=126.166667" data-frame="3785"><time>02:06</time>电脑操控</a></li>
+<li><a href="#t=183.9" data-frame="5517"><time>03:03</time>录音转文档</a></li>
+<li><a href="#t=259.233333" data-frame="7777"><time>04:19</time>其余六项功能</a></li>
+<li><a href="#t=362.7" data-frame="10881"><time>06:02</time>内容复盘与下周选题</a></li>
+<li><a href="#t=442.2" data-frame="13266"><time>07:22</time>收尾</a></li>
+<li><a href="#t=462.666667" data-frame="13880"><time>07:42</time>隔壁的大柚 · 片尾</a></li>
+</ol>
+</main>
+<script>
+const video = document.getElementById('tutorial');
+let pendingSeek = null;
+function seek(seconds, play) {
+  if (!Number.isFinite(seconds) || seconds < 0) return;
+  if (video.readyState === 0) {
+    pendingSeek = {seconds, play};
+    video.load();
+    return;
+  }
+  video.currentTime = Math.min(seconds, Number.isFinite(video.duration) ? video.duration : seconds);
+  if (play) video.play().catch(() => {});
+}
+video.addEventListener('loadedmetadata', () => {
+  if (pendingSeek) {
+    const {seconds, play} = pendingSeek;
+    pendingSeek = null;
+    seek(seconds, play);
+  }
+});
+document.querySelectorAll('[data-frame]').forEach(link => {
+  link.addEventListener('click', event => {
+    event.preventDefault();
+    history.replaceState(null, '', link.getAttribute('href'));
+    seek(Number(link.dataset.frame) / 30, true);
+  });
+});
+const initialTime = /^#t=(\d+(?:\.\d+)?)$/.exec(location.hash);
+if (initialTime) seek(Number(initialTime[1]), false);
+</script>
+</body>
+</html>

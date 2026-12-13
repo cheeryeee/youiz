@@ -1,0 +1,149 @@
+[
+  {
+    "from": 0,
+    "name": "files",
+    "title": "一段录音整理出四份文档",
+    "highlight": "四份文档",
+    "english": "AUDIO TO DOCUMENTS"
+  },
+  {
+    "from": 114,
+    "name": "types",
+    "title": "会议录音和个人口播都能整理",
+    "highlight": "个人口播",
+    "english": "CHOOSE A RECORDING"
+  },
+  {
+    "from": 209,
+    "name": "input",
+    "title": "这次提取视频里的口播",
+    "highlight": "视频",
+    "english": "SOURCE FILE"
+  },
+  {
+    "from": 268,
+    "name": "send",
+    "title": "在工作文件夹里提交任务",
+    "highlight": "工作文件夹",
+    "english": "SEND THE REQUEST"
+  },
+  {
+    "from": 349,
+    "name": "list",
+    "title": "先看四份交付文件",
+    "highlight": "四份",
+    "english": "FOUR OUTPUTS"
+  },
+  {
+    "from": 550,
+    "name": "empty",
+    "title": "负责人和日期都要有出处",
+    "highlight": "出处",
+    "english": "CHECK THE SOURCE"
+  },
+  {
+    "from": 706,
+    "name": "rule",
+    "title": "没有明确待办怎么办",
+    "highlight": "明确待办",
+    "english": "MISSING INFORMATION"
+  },
+  {
+    "from": 795,
+    "name": "scroll",
+    "title": "先核对专有名词",
+    "highlight": "专有名词",
+    "english": "CHECK PROPER NAMES"
+  },
+  {
+    "from": 984,
+    "name": "name",
+    "title": "回听原片里的自我介绍",
+    "highlight": "自我介绍",
+    "english": "SOURCE VIDEO   00:04"
+  },
+  {
+    "from": 1029,
+    "name": "person",
+    "title": "人名待核   两处写法不同",
+    "highlight": "人名待核",
+    "english": "CHECK THE TRANSCRIPT"
+  },
+  {
+    "from": 1092,
+    "name": "model",
+    "title": "回听原片里的模型名",
+    "highlight": "模型名",
+    "english": "SOURCE VIDEO   01:02"
+  },
+  {
+    "from": 1160,
+    "name": "claude",
+    "title": "逐字稿写的是 Claude",
+    "highlight": "Claude",
+    "english": "CHECK THE TRANSCRIPT"
+  },
+  {
+    "from": 1219,
+    "name": "point",
+    "title": "摘要有没有改变原意",
+    "highlight": "原意",
+    "english": "SUMMARY AND TRANSCRIPT"
+  },
+  {
+    "from": 1423,
+    "name": "example",
+    "title": "举例不能写成已经发生的事",
+    "highlight": "举例",
+    "english": "EXAMPLE OR FACT"
+  },
+  {
+    "from": 1545,
+    "name": "todo",
+    "title": "回查待办表第 3 条",
+    "highlight": "第 3 条",
+    "english": "CHECK THE ACTION ITEM"
+  },
+  {
+    "from": 1655,
+    "name": "promise",
+    "title": "听听原片里怎么说",
+    "highlight": "原片",
+    "english": "SOURCE VIDEO   03:43"
+  },
+  {
+    "from": 1742,
+    "name": "action",
+    "title": "分清明确行动和举例",
+    "highlight": "明确行动",
+    "english": "COMMITMENT OR EXAMPLE"
+  },
+  {
+    "from": 1839,
+    "name": "usage",
+    "title": "本次任务显示已消耗 0",
+    "highlight": "已消耗 0",
+    "english": "TASK USAGE"
+  },
+  {
+    "from": 1966,
+    "name": "cost",
+    "title": "模型价格不能代表整笔费用",
+    "highlight": "整笔费用",
+    "english": "AUDIO PROCESSING"
+  },
+  {
+    "from": 2049,
+    "name": "files",
+    "title": "回到四份文件",
+    "highlight": "四份文件",
+    "english": "REVIEW THE OUTPUTS"
+  },
+  {
+    "from": 2140,
+    "name": "summary",
+    "title": "把内容摘要带到下一步复盘",
+    "highlight": "内容摘要",
+    "english": "INPUT FOR THE NEXT REVIEW"
+  }
+]

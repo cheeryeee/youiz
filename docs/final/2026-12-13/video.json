@@ -1,0 +1,43 @@
+{
+  "title": "WorkBuddy ????",
+  "date": "2026-12-13",
+  "url": "https://github.com/cheeryeee/youiz/releases/download/workbuddy-tutorial-2026-12-13/WorkBuddy-tutorial-complete-1080p.mp4",
+  "sha256": "14a3b73cf2744ff1b6222cb013fcb20fd1b9f634922fa53d86cca54999c5f103",
+  "bytes": 131325044,
+  "video": {
+    "codec": "h264",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "frames": 14030,
+    "durationSeconds": 467.666667
+  },
+  "audio": {
+    "codec": "aac",
+    "sampleRate": 48000,
+    "channels": 2,
+    "decodedSamples": 22448000,
+    "tailPaddingSamples": 0,
+    "samplePeakDbfs": -1.66895027927456
+  },
+  "subtitles": {
+    "burnedIn": true,
+    "punctuation": false,
+    "cueCount": 221,
+    "srt": "workbuddy-tutorial.zh-CN.srt",
+    "vtt": "workbuddy-tutorial.zh-CN.vtt",
+    "srtSha256": "58e229b556a0b35b703be651345a427e2a634e74668031e143b1b857ffd24662"
+  },
+  "checks": {
+    "fullAudioVideoDecode": true,
+    "frameAndSampleTimeline": true,
+    "seamsVisuallyReviewed": true,
+    "originalVoiceSpeed": 1,
+    "music": false,
+    "retiredBadge": false,
+    "fixedOutroCount": 1,
+    "fixedOutroFrames": 150
+  },
+  "reference": "https://x.com/leaf_sanren/status/2127711989682295062",
+  "note": "??????????????? ???AI??????????????????????"
+}

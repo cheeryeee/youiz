@@ -1,0 +1,19 @@
+{
+  "file": "docs/gallery/clips/ui-letterspacewateroutro.mp4",
+  "video": {
+    "codec": "h264",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "frames": 150
+  },
+  "fullDecodePassed": true,
+  "typescriptPassed": true,
+  "inspectedFrames": [
+    45,
+    110,
+    149
+  ],
+  "status": "approved-fixed-outro",
+  "designedAudio": false
+}

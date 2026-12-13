@@ -1,0 +1,234 @@
+{
+  "duration_sec": 79.5,
+  "seed": 20261213,
+  "actions": [
+    {
+      "action": "soft_click",
+      "at_sec": 0,
+      "label": "复盘标题板落位",
+      "gain_db": -8.205308978832456
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 4.706666666666667,
+      "label": "样例播放条按比例生长",
+      "gain_db": -8.447496312572476
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 4.873333333333334,
+      "label": "样例播放条按比例生长",
+      "gain_db": -8.447496312572476
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 5.04,
+      "label": "样例播放条按比例生长",
+      "gain_db": -8.447496312572476
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 11.38,
+      "label": "真实记录文字出现",
+      "gain_db": -8.106511064676798
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 14.806666666666667,
+      "label": "样例收藏率条按比例生长",
+      "gain_db": -8.188920502955341
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 14.973333333333333,
+      "label": "样例收藏率条按比例生长",
+      "gain_db": -8.188920502955341
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 15.139999999999999,
+      "label": "样例收藏率条按比例生长",
+      "gain_db": -8.188920502955341
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 17.94,
+      "label": "复盘输入资料卡落位",
+      "gain_db": -8.59746087653879
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 18.14,
+      "label": "复盘输入资料卡落位",
+      "gain_db": -8.59746087653879
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 18.34,
+      "label": "复盘输入资料卡落位",
+      "gain_db": -8.59746087653879
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 20.04,
+      "label": "候选选题卡落位",
+      "gain_db": -8.495133852299862
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 20.37333333333333,
+      "label": "候选选题卡落位",
+      "gain_db": -8.495133852299862
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 20.706666666666667,
+      "label": "候选选题卡落位",
+      "gain_db": -8.495133852299862
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 22.54,
+      "label": "选题依据出现",
+      "gain_db": -8.931275072519767
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 24.72,
+      "label": "所需素材出现",
+      "gain_db": -8.469659975912805
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 25.96,
+      "label": "验证方法出现",
+      "gain_db": -9.692733929121552
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 28.78,
+      "label": "三条演示数据结论板落位",
+      "gain_db": -8.262426354656395
+    },
+    {
+      "action": "select",
+      "at_sec": 34.36666666666667,
+      "label": "锁定数据事实",
+      "gain_db": -21.69830740478652
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 38.36,
+      "label": "缺少的字段出现",
+      "gain_db": -8.114787282204404
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 38.96,
+      "label": "缺少的字段出现",
+      "gain_db": -8.286790717442752
+    },
+    {
+      "action": "whoosh",
+      "at_sec": 42.42,
+      "label": "前项退后新结论进入",
+      "gain_db": -21.325392873287143,
+      "duration_sec": 0.4,
+      "peak_at_sec": 42.52,
+      "easing": "spring"
+    },
+    {
+      "action": "whoosh",
+      "at_sec": 44.75333333333334,
+      "label": "前项退后新结论进入",
+      "gain_db": -23.267707241324757,
+      "duration_sec": 0.4,
+      "peak_at_sec": 44.85333333333334,
+      "easing": "spring"
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 49.18,
+      "label": "补充字段流程卡出现",
+      "gain_db": -8.58179650865386
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 49.513333333333335,
+      "label": "补充字段流程卡出现",
+      "gain_db": -8.58179650865386
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 50.18,
+      "label": "补充字段流程卡出现",
+      "gain_db": -8.550382768669241
+    },
+    {
+      "action": "whoosh",
+      "at_sec": 51.9,
+      "label": "前项退后新结论进入",
+      "gain_db": -21.59918174999446,
+      "duration_sec": 0.4,
+      "peak_at_sec": 52.0,
+      "easing": "spring"
+    },
+    {
+      "action": "whoosh",
+      "at_sec": 54.93333333333333,
+      "label": "前项退后新结论进入",
+      "gain_db": -20.70976536542627,
+      "duration_sec": 0.4,
+      "peak_at_sec": 55.03333333333333,
+      "easing": "spring"
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 57.62,
+      "label": "原空泛建议出现",
+      "gain_db": -8.495133852299862
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 59.78666666666666,
+      "label": "具体动作卡落位",
+      "gain_db": -8.479283684328383
+    },
+    {
+      "action": "select",
+      "at_sec": 63.84666666666667,
+      "label": "确认每周运行条件",
+      "gain_db": -22.11786115871829
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 67.54,
+      "label": "验证结果底板出现",
+      "gain_db": -8.351430194463855
+    },
+    {
+      "action": "click",
+      "at_sec": 68.87333333333333,
+      "label": "检查结果类别点亮",
+      "gain_db": -16.436497249008113
+    },
+    {
+      "action": "click",
+      "at_sec": 69.77333333333334,
+      "label": "检查结果类别点亮",
+      "gain_db": -16.31184020752335
+    },
+    {
+      "action": "click",
+      "at_sec": 71.07333333333334,
+      "label": "检查结果类别点亮",
+      "gain_db": -16.279586588441394
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 74.6,
+      "label": "复盘记录收束板落位",
+      "gain_db": -8.455454068180007
+    }
+  ]
+}

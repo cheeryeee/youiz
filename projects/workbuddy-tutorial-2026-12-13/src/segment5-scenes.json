@@ -1,0 +1,107 @@
+[
+  {
+    "from": 0,
+    "name": "submit",
+    "highlight": "电脑操控",
+    "english": "DESKTOP CONTROL",
+    "title": "让电脑操控处理本地任务"
+  },
+  {
+    "from": 157,
+    "name": "about",
+    "highlight": "系统信息",
+    "english": "WINDOWS SETTINGS",
+    "title": "打开 Windows 系统信息"
+  },
+  {
+    "from": 272,
+    "name": "summary",
+    "highlight": "三项",
+    "english": "SYSTEM SUMMARY",
+    "title": "把三项信息写入系统摘要"
+  },
+  {
+    "from": 438,
+    "name": "compare",
+    "highlight": "可用",
+    "english": "CHECK THE VALUES",
+    "title": "安装 16 GB    可用约 15.1 GB"
+  },
+  {
+    "from": 557,
+    "name": "steps",
+    "highlight": "启用",
+    "english": "DESKTOP CONTROL WORKFLOW",
+    "title": "启用电脑操控后怎么操作"
+  },
+  {
+    "from": 675,
+    "name": "hold",
+    "highlight": "鼠标键盘",
+    "english": "WHILE IT RUNS",
+    "title": "先把鼠标键盘交给它"
+  },
+  {
+    "from": 839,
+    "name": "browser",
+    "highlight": "浏览器操控",
+    "english": "WEB TASKS",
+    "title": "网页任务优先用浏览器操控"
+  },
+  {
+    "from": 970,
+    "name": "system",
+    "highlight": "本地软件",
+    "english": "WINDOWS SETTINGS",
+    "title": "操作本地软件时再切换"
+  },
+  {
+    "from": 1076,
+    "name": "explain",
+    "highlight": "只读接口",
+    "english": "HOW THIS RUN WORKED",
+    "title": "这次用的是系统只读接口"
+  },
+  {
+    "from": 1184,
+    "name": "cost",
+    "highlight": "屏幕识别",
+    "english": "CHECK THE BILLING RULES",
+    "title": "屏幕识别可能另外计费"
+  },
+  {
+    "from": 1271,
+    "name": "bill",
+    "highlight": "限时免费",
+    "english": "HY4 FLASH",
+    "title": "录制时模型限时免费"
+  },
+  {
+    "from": 1407,
+    "name": "amount",
+    "highlight": "消耗明细",
+    "english": "USAGE DETAILS",
+    "title": "点开消耗明细核对实际账单"
+  },
+  {
+    "from": 1523,
+    "name": "complete",
+    "highlight": "已保存",
+    "english": "TASK HISTORY",
+    "title": "任务记录显示文件已保存"
+  },
+  {
+    "from": 1584,
+    "name": "summary",
+    "highlight": "系统摘要",
+    "english": "SAVED FILE",
+    "title": "打开系统摘要.md"
+  },
+  {
+    "from": 1655,
+    "name": "compare",
+    "highlight": "关于",
+    "english": "VERIFY IN WINDOWS",
+    "title": "回到 Windows 关于页核对"
+  }
+]
