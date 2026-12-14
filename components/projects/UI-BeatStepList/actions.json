@@ -1,0 +1,96 @@
+{
+  "duration_sec": 18,
+  "seed": 268,
+  "actions": [
+    {
+      "action": "soft_click",
+      "at_sec": 1,
+      "gain_db": -6,
+      "label": "List, pill and stage synchronize on beat 30"
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 1.6,
+      "gain_db": -6,
+      "label": "List, pill and stage synchronize on beat 48"
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 2.2,
+      "gain_db": -6,
+      "label": "List, pill and stage synchronize on beat 66"
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 2.8,
+      "gain_db": -6,
+      "label": "List, pill and stage synchronize on beat 84"
+    },
+    {
+      "action": "select",
+      "peak_at_sec": 3.6,
+      "gain_db": -14,
+      "label": "Final choice settles"
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 7,
+      "gain_db": -6,
+      "label": "List, pill and stage synchronize on beat 30"
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 7.6,
+      "gain_db": -6,
+      "label": "List, pill and stage synchronize on beat 48"
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 8.2,
+      "gain_db": -6,
+      "label": "List, pill and stage synchronize on beat 66"
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 8.8,
+      "gain_db": -6,
+      "label": "List, pill and stage synchronize on beat 84"
+    },
+    {
+      "action": "select",
+      "peak_at_sec": 9.6,
+      "gain_db": -14,
+      "label": "Final choice settles"
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 13,
+      "gain_db": -6,
+      "label": "List, pill and stage synchronize on beat 30"
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 13.6,
+      "gain_db": -6,
+      "label": "List, pill and stage synchronize on beat 48"
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 14.2,
+      "gain_db": -6,
+      "label": "List, pill and stage synchronize on beat 66"
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 14.8,
+      "gain_db": -6,
+      "label": "List, pill and stage synchronize on beat 84"
+    },
+    {
+      "action": "select",
+      "peak_at_sec": 15.6,
+      "gain_db": -14,
+      "label": "Final choice settles"
+    }
+  ]
+}

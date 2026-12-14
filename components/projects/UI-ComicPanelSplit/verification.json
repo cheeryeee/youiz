@@ -1,0 +1,60 @@
+{
+  "name": "Comic",
+  "file": "out\\Comic.mp4",
+  "sha256": "c37e1ae4843b9d04dc771183569eeedbfa8ba8890c492f1a56088669f5c87603",
+  "frames": 540,
+  "duration": 18,
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "audio_channels": 2,
+  "audio_peak_dbfs": -9.9,
+  "decode": "passed",
+  "warnings": [],
+  "inspected_frames": [
+    0,
+    35,
+    76,
+    145,
+    180,
+    215,
+    256,
+    325,
+    360,
+    395,
+    436,
+    505
+  ],
+  "status": "approved",
+  "approved": "2026-12-13",
+  "assets": {
+    "claude.svg": "a3101f3047a119aa11825ad9369510f0c472428c8c52d420e31bc62db44a8364",
+    "claude.wav": "3df9e8619716fa30edd84193bdfcc090cd2de6f1b4709a63b32b15f81133aab8",
+    "cursor.svg": "0cb51bddf264ae108926fd554c063ef40fc1aac3c5c921ddb39ad184e4e5d0ef",
+    "cursor.wav": "4f4fdfacebf5a59921d865e19b8496eea09e9b80f210cebd05d4b7071c936bda",
+    "HarmonyOS_Sans_Medium.ttf": "c5cd8af4e5e3c259cdf48af0b05443bc68b6f0b2e5ea88b0378b8ea848e72e5c",
+    "MiSans-Heavy.otf": "8fae3777f38c0b87cf0f3f0cf16bc00f433f94207044db39e4fa717c9eae66cb",
+    "MiSans-License.txt": "15efcfccb69a4305b52561d97fcad2038ab623cf78b0acda92953153a05d42e9",
+    "perplexity.svg": "8353f3ab20822f1a933224b0ea32cc39f0c32d5740f4af8c254b0f418e0a3a70",
+    "workflow.wav": "e7ced61df22763103ed690259a6fc71025ac20f4638c91894058f4fa1c04d41d"
+  },
+  "libraryRenderMeanErrors": {
+    "0": 0.9322432806069959,
+    "44": 1.2180758101851852,
+    "76": 0.978466595936214,
+    "145": 1.063056841563786,
+    "180": 0.8988614004629629,
+    "224": 1.1598734889403293,
+    "256": 0.9568806262860082,
+    "325": 1.0319558577674897,
+    "360": 0.89998247813786,
+    "404": 1.154579314557613,
+    "436": 0.9532736947016461,
+    "505": 1.044301697530864
+  },
+  "typescript": "passed",
+  "builtInAudioMatchesApproved": true,
+  "galleryVideoSha256": "c37e1ae4843b9d04dc771183569eeedbfa8ba8890c492f1a56088669f5c87603"
+}

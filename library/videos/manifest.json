@@ -2,6 +2,21 @@
   "description": "External reference URLs and locally rendered gallery previews; composed previews may contain licensed sound, standalone samples are not redistributed.",
   "videos": [
     {
+      "id": "UI-QuadParallel",
+      "url": "docs/gallery/clips/ui-quadparallel.mp4",
+      "duration": 18
+    },
+    {
+      "id": "UI-ComicPanelSplit",
+      "url": "docs/gallery/clips/ui-comicpanelsplit.mp4",
+      "duration": 18
+    },
+    {
+      "id": "UI-BeatStepList",
+      "url": "docs/gallery/clips/ui-beatsteplist.mp4",
+      "duration": 18
+    },
+    {
       "id": "UI-FlashFocus",
       "url": "docs/gallery/clips/ui-flashfocus.mp4",
       "duration": 18

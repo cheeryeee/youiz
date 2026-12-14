@@ -1,0 +1,1 @@
+Motion reference: video-shotcraft, Apache-2.0, https://github.com/vincentwei1021/video-shotcraft . This BeatStepList adaptation uses user-approved authored demo content, shared FlowBg and Shouzhuo SFX. Brand icons: lobe-icons (MIT); trademarks belong to their respective owners. See sources.json and retained licenses.

@@ -98,9 +98,9 @@
 | 状态 | 卡 | 一句话 | 预览 |
 | --- | --- | --- | --- |
 | 已改 | [beat-cut-moves](cards/rhythm/beat-cut-moves.md) | 三次闪切定格 · 重点高光：工具推荐、提示词重点、首版成果、核心结论、核实后的重要数字、作品展示、比较后的最终选择、产品发布高光、名词或一句重点加重。 | 1 |
-| 待改 | [beat-step-list-theme-cycle](cards/rhythm/beat-step-list-theme-cycle.md) | 三通道节拍器——深色场形容词列表逐拍上移一行，视口中央固定胶囊"接住"下一个词并换色，整场底色同拍跟换；行、色、场三通道 | 1 |
-| 待改 | [panel-grid-moves](cards/rhythm/panel-grid-moves.md) | 分格节奏——comic-panel-split 漫画斜格劈出同一主体的三个机位，咔咔咔三格定格后末格斜边吃屏成海报 | 1 |
-| 待改 | [quad-split-parallel-scenes](cards/rhythm/quad-split-parallel-scenes.md) | 画面硬切 2×2 四宫格，四个象限并行跑各自的微场景（打字、急推、逐词、交互链），关键节拍错开 3–6 帧制造信息轰炸 | 1 |
+| 已改 | [beat-step-list-theme-cycle](cards/rhythm/beat-step-list-theme-cycle.md) | 节拍列表 · 能力、流程与表达：适合口播连续列举能力、功能、判断标准；预告有先后顺序的流程；对照同一内容的几种表达风格；概览阶段、章节或关键词。词条简短、逐拍跟口播，停留时间按实际语速调整。 | 1 |
+| 已改 | [panel-grid-moves](cards/rhythm/panel-grid-moves.md) | 漫画斜分格 · 全貌、细节与结果：适合介绍同一个工具或产品的全貌、操作细节和关键结果；讲一个案例的问题、处理过程与成果；教程先展示全局，再放大关键步骤；历史人物或事件围绕同一主体切换相关素材。 | 1 |
+| 已改 | [quad-split-parallel-scenes](cards/rhythm/quad-split-parallel-scenes.md) | 四宫格并行 · 多任务与多视角：适合快速总览内容创作、软件开发、资料研究等多任务流程；展示项目中资料、编辑、验证、交付等并行窗口；介绍一个事件的多个维度；回顾协作分工或阶段进展。 | 1 |
 | 待改 | [rhythm-interrupt-moves](cards/rhythm/rhythm-interrupt-moves.md) | 打断节奏——jump-cut-punch-in 三级跳切推近：同构图三次无补间硬跳放大，逐级逼近目标 | 1 |
 | 待改 | [sakuga-timing-shift](cards/rhythm/sakuga-timing-shift.md) | 一拍三转一拍一——元素先以每 3 帧一步的手翻书顿挫移动，高潮瞬间切成逐帧丝滑冲刺，帧率量化的突变本身就是看点 | 1 |
 | 待改 | [speed-ramp-freeze](cards/rhythm/speed-ramp-freeze.md) | 帧号非线性 remap 的节奏手法——定格标注（流动→定格圈注→解冻） | 1 |

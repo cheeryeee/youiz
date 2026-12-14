@@ -1,0 +1,14 @@
+import React from 'react';
+import {AbsoluteFill,Img,Sequence,staticFile,delayRender,continueRender,cancelRender} from 'remotion';
+import {FlowBg} from '../../ui-kit/FlowBg';
+const gate=delayRender('approved-card-fonts',{timeoutInMilliseconds:120000});
+Promise.all([['Heavy','MiSans-Heavy.otf'],['Body','HarmonyOS_Sans_Medium.ttf']].map(async([n,f])=>{const font=await new FontFace(n,'url('+staticFile('comic-panel-split/'+f)+')').load();document.fonts.add(font)})).then(()=>continueRender(gate)).catch(cancelRender);
+export const C={accent:'#f19b5c',paper:'#faf5ec',muted:'#b9b0a4',ink:'#201b17'};
+export const cl=(v:number)=>Math.max(0,Math.min(1,v));
+export const p=(f:number,s:number,d:number)=>cl((f-s)/d);
+export const out=(t:number)=>1-(1-cl(t))**3;
+export const lerp=(a:number,b:number,t:number)=>a+(b-a)*t;
+export const Stage:React.FC<{children:React.ReactNode;backgroundOffsetFrames?:number}>=({children,backgroundOffsetFrames=0})=><AbsoluteFill style={{background:'#080B12',fontFamily:'Body',color:C.paper,overflow:'hidden'}}><Sequence from={-backgroundOffsetFrames}><FlowBg opacity={.65}/></Sequence>{children}</AbsoluteFill>;
+export const Caption:React.FC<{en:string,title:string}>=({en,title})=><div style={{position:'absolute',left:110,top:66}}><div style={{color:C.accent,fontSize:18,letterSpacing:4,marginBottom:12}}>{en}</div><div style={{fontFamily:'Heavy',fontSize:40}}>{title}</div></div>;
+export const Logo:React.FC<{name:string,size?:number}>=({name,size=70})=><Img src={(/^https?:|^data:/.test(name)?name:staticFile(name.includes('/')||name.endsWith('.svg')?name:'comic-panel-split/'+name+'.svg'))} style={{width:size,height:size,objectFit:'contain'}}/>;
+export const Cursor:React.FC<{x:number,y:number,opacity?:number,scale?:number}>=({x,y,opacity=1,scale=1})=><svg width={34} height={44} viewBox="0 0 14 18" style={{position:'absolute',left:x,top:y,opacity,transform:'scale('+scale+')',transformOrigin:'1px 1px',filter:'drop-shadow(0 3px 4px #0006)',zIndex:20}}><path d="M1 1L1 15L4.6 11.6L7.2 17L9.4 16L6.9 10.7L12 10.7Z" fill="#faf7f1" stroke="#282828" strokeWidth="1"/></svg>;

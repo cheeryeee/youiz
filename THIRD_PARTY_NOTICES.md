@@ -61,3 +61,7 @@ Motion inspired by video-shotcraft neon-triple-marquee, Apache-2.0. New Chinese 
 ## Approved Shotcraft cards 23–25
 
 UI-StripAwayOutro, UI-UiToSymbolMorph, UI-FlashFocus: video-shotcraft motion references, Apache-2.0; Shouzhuo generated SFX, MIT. Fonts remain under library/fonts licenses. Tool SVG source URLs and SHA256 are in each package sources.json; the Claude/Cursor marks remain their owners trademarks. UI layouts and conceptual flow symbol were authored for these examples.
+
+## Approved Shotcraft cards 26–28
+
+UI-BeatStepList, UI-ComicPanelSplit, UI-QuadParallel: motion references from video-shotcraft, Apache-2.0; synchronized Shouzhuo SFX, MIT. Font and icon licenses, source URLs, and checksums are retained in each component package. Brand marks remain the property of their respective owners; interface mockups are original illustrations.

@@ -1,0 +1,280 @@
+{
+  "duration_sec": 18,
+  "seed": 268,
+  "actions": [
+    {
+      "action": "typing",
+      "at_sec": 0,
+      "text": "这期讲AI如何帮你工作",
+      "key_times_sec": [
+        0.13333333333333333,
+        0.26666666666666666,
+        0.36666666666666664,
+        0.5,
+        0.6333333333333333,
+        0.7333333333333333,
+        0.8666666666666667,
+        1,
+        1.1,
+        1.2333333333333334,
+        1.3333333333333333
+      ],
+      "gain_db": -15,
+      "label": "Top-left request types on exact character frames"
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 0.4666666666666667,
+      "gain_db": -11,
+      "label": "First bottom-left keyword"
+    },
+    {
+      "action": "click",
+      "at_sec": 0.8333333333333334,
+      "gain_db": -10,
+      "label": "Bottom-right first check"
+    },
+    {
+      "action": "whoosh",
+      "at_sec": 1.2333333333333334,
+      "duration_sec": 0.3333333333333333,
+      "velocity_curve": [
+        1,
+        0.9384765625,
+        0.87890625,
+        0.8212890625,
+        0.765625,
+        0.7119140625,
+        0.66015625,
+        0.6103515625,
+        0.5625,
+        0.5166015625,
+        0.47265625,
+        0.4306640625,
+        0.390625,
+        0.3525390625,
+        0.31640625,
+        0.2822265625,
+        0.25,
+        0.2197265625,
+        0.19140625,
+        0.1650390625,
+        0.140625,
+        0.1181640625,
+        0.09765625,
+        0.0791015625,
+        0.0625,
+        0.0478515625,
+        0.03515625,
+        0.0244140625,
+        0.015625,
+        0.0087890625,
+        0.00390625,
+        0.0009765625,
+        0
+      ],
+      "gain_db": -14,
+      "label": "Top-right result zoom"
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 1.6333333333333333,
+      "gain_db": -12,
+      "label": "Last bottom-left keyword"
+    },
+    {
+      "action": "click",
+      "at_sec": 1.7333333333333334,
+      "gain_db": -11,
+      "label": "Bottom-right final action"
+    },
+    {
+      "action": "select",
+      "peak_at_sec": 2.2666666666666666,
+      "gain_db": -15,
+      "label": "Final task notice lands"
+    },
+    {
+      "action": "typing",
+      "at_sec": 6,
+      "text": "做一个任务管理小工具",
+      "key_times_sec": [
+        6.133333333333334,
+        6.266666666666667,
+        6.4,
+        6.533333333333333,
+        6.666666666666667,
+        6.8,
+        6.933333333333334,
+        7.066666666666666,
+        7.2,
+        7.333333333333333
+      ],
+      "gain_db": -15,
+      "label": "Top-left request types on exact character frames"
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 6.466666666666667,
+      "gain_db": -11,
+      "label": "First bottom-left keyword"
+    },
+    {
+      "action": "click",
+      "at_sec": 6.833333333333333,
+      "gain_db": -10,
+      "label": "Bottom-right first check"
+    },
+    {
+      "action": "whoosh",
+      "at_sec": 7.233333333333333,
+      "duration_sec": 0.3333333333333333,
+      "velocity_curve": [
+        1,
+        0.9384765625,
+        0.87890625,
+        0.8212890625,
+        0.765625,
+        0.7119140625,
+        0.66015625,
+        0.6103515625,
+        0.5625,
+        0.5166015625,
+        0.47265625,
+        0.4306640625,
+        0.390625,
+        0.3525390625,
+        0.31640625,
+        0.2822265625,
+        0.25,
+        0.2197265625,
+        0.19140625,
+        0.1650390625,
+        0.140625,
+        0.1181640625,
+        0.09765625,
+        0.0791015625,
+        0.0625,
+        0.0478515625,
+        0.03515625,
+        0.0244140625,
+        0.015625,
+        0.0087890625,
+        0.00390625,
+        0.0009765625,
+        0
+      ],
+      "gain_db": -14,
+      "label": "Top-right result zoom"
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 7.633333333333333,
+      "gain_db": -12,
+      "label": "Last bottom-left keyword"
+    },
+    {
+      "action": "click",
+      "at_sec": 7.733333333333333,
+      "gain_db": -11,
+      "label": "Bottom-right final action"
+    },
+    {
+      "action": "select",
+      "peak_at_sec": 8.266666666666666,
+      "gain_db": -15,
+      "label": "Final task notice lands"
+    },
+    {
+      "action": "typing",
+      "at_sec": 12,
+      "text": "查清概念、证据与来源",
+      "key_times_sec": [
+        12.133333333333333,
+        12.266666666666667,
+        12.4,
+        12.533333333333333,
+        12.666666666666666,
+        12.8,
+        12.933333333333334,
+        13.066666666666666,
+        13.2,
+        13.333333333333334
+      ],
+      "gain_db": -15,
+      "label": "Top-left request types on exact character frames"
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 12.466666666666667,
+      "gain_db": -11,
+      "label": "First bottom-left keyword"
+    },
+    {
+      "action": "click",
+      "at_sec": 12.833333333333334,
+      "gain_db": -10,
+      "label": "Bottom-right first check"
+    },
+    {
+      "action": "whoosh",
+      "at_sec": 13.233333333333334,
+      "duration_sec": 0.3333333333333333,
+      "velocity_curve": [
+        1,
+        0.9384765625,
+        0.87890625,
+        0.8212890625,
+        0.765625,
+        0.7119140625,
+        0.66015625,
+        0.6103515625,
+        0.5625,
+        0.5166015625,
+        0.47265625,
+        0.4306640625,
+        0.390625,
+        0.3525390625,
+        0.31640625,
+        0.2822265625,
+        0.25,
+        0.2197265625,
+        0.19140625,
+        0.1650390625,
+        0.140625,
+        0.1181640625,
+        0.09765625,
+        0.0791015625,
+        0.0625,
+        0.0478515625,
+        0.03515625,
+        0.0244140625,
+        0.015625,
+        0.0087890625,
+        0.00390625,
+        0.0009765625,
+        0
+      ],
+      "gain_db": -14,
+      "label": "Top-right result zoom"
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 13.633333333333333,
+      "gain_db": -12,
+      "label": "Last bottom-left keyword"
+    },
+    {
+      "action": "click",
+      "at_sec": 13.733333333333334,
+      "gain_db": -11,
+      "label": "Bottom-right final action"
+    },
+    {
+      "action": "select",
+      "peak_at_sec": 14.266666666666666,
+      "gain_db": -15,
+      "label": "Final task notice lands"
+    }
+  ]
+}

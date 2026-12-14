@@ -1433,6 +1433,153 @@
       ],
       "components": [
         {
+          "id": "UI-QuadParallel",
+          "name": "四宫格并行 · 多任务与多视角",
+          "component": "QuadParallel",
+          "duration": 18,
+          "durationInFrames": 540,
+          "demoDuration": 18,
+          "demoDurationInFrames": 540,
+          "fps": 30,
+          "width": 1920,
+          "height": 1080,
+          "status": "ready",
+          "approved": "2026-12-14",
+          "basedOn": "presets/shotcraft/cards/rhythm/quad-split-parallel-scenes.md",
+          "variants": [
+            "creation",
+            "development",
+            "research"
+          ],
+          "useWhen": "适合快速总览内容创作、软件开发、资料研究等多任务流程；展示项目中资料、编辑、验证、交付等并行窗口；介绍一个事件的多个维度；回顾协作分工或阶段进展。",
+          "triggerPhrases": [
+            "与此同时",
+            "分四个方向来看",
+            "几件事一起推进",
+            "先看整个流程"
+          ],
+          "avoidWhen": "不适合四格都放长篇文字、高强度动作，或在没有事实依据时暗示多个工具真实同步自动运行。",
+          "selectionRule": "需要先总览四个相关任务或视角，再逐项展开时使用；只有三项内容时选择三栏或列表卡。",
+          "keepMotion": "四格同时出现，各自有轻微动作，主要变化错峰发生；最后留白停读。",
+          "editPolicy": "按口播替换四格标题、内容与界面元素。涉及现实事件、数字或图片时先查找核实来源；示例界面均为自绘示意。",
+          "background": "FlowBg opacity=0.65, orange/red diffusion; no youiz author logo",
+          "sound": {
+            "builtIn": true,
+            "source": "Shouzhuo synchronized actions",
+            "ownership": "Built-in WAV per variant; set withSfx=false when mixing externally; dialogue mix must be checked against actual narration."
+          },
+          "source": "components/projects/UI-QuadParallel/index.tsx",
+          "config": "components/projects/UI-QuadParallel/config.json",
+          "video": "docs/gallery/clips/ui-quadparallel.mp4",
+          "poster": "docs/gallery/clips/ui-quadparallel.jpg",
+          "external": false,
+          "componentDuration": 6,
+          "componentDurationInFrames": 180,
+          "tags": [
+            "节奏",
+            "口播",
+            "信息呈现"
+          ]
+        },
+        {
+          "id": "UI-ComicPanelSplit",
+          "name": "漫画斜分格 · 全貌、细节与结果",
+          "component": "ComicPanelSplit",
+          "duration": 18,
+          "durationInFrames": 540,
+          "demoDuration": 18,
+          "demoDurationInFrames": 540,
+          "fps": 30,
+          "width": 1920,
+          "height": 1080,
+          "status": "ready",
+          "approved": "2026-12-14",
+          "basedOn": "presets/shotcraft/cards/rhythm/panel-grid-moves.md",
+          "variants": [
+            "claude",
+            "cursor",
+            "workflow"
+          ],
+          "useWhen": "适合介绍同一个工具或产品的全貌、操作细节和关键结果；讲一个案例的问题、处理过程与成果；教程先展示全局，再放大关键步骤；历史人物或事件围绕同一主体切换相关素材。",
+          "triggerPhrases": [
+            "先看整体",
+            "关键就在这里",
+            "来看这个案例",
+            "最后得到的结果是"
+          ],
+          "avoidWhen": "不适合把互不相关的主题硬塞进同一组三格，也不适合密集解释复杂事实。",
+          "selectionRule": "需要同一对象从多种尺度推进，并以末格放大承接下一段时使用；并列比较优先选择多栏卡片。",
+          "keepMotion": "三格斜边错峰进入，素材保持同一主题，末格斜边吞屏后落到标题停读。",
+          "editPolicy": "替换三格标签、主体素材、标题和说明；需要真实图片时围绕口播在线查找并保留来源。示例中的任务界面是自绘示意，不是产品实录。",
+          "background": "FlowBg opacity=0.65, orange/red diffusion; no youiz author logo",
+          "sound": {
+            "builtIn": true,
+            "source": "Shouzhuo synchronized actions",
+            "ownership": "Built-in WAV per variant; set withSfx=false when mixing externally; dialogue mix must be checked against actual narration."
+          },
+          "source": "components/projects/UI-ComicPanelSplit/index.tsx",
+          "config": "components/projects/UI-ComicPanelSplit/config.json",
+          "video": "docs/gallery/clips/ui-comicpanelsplit.mp4",
+          "poster": "docs/gallery/clips/ui-comicpanelsplit.jpg",
+          "external": false,
+          "componentDuration": 6,
+          "componentDurationInFrames": 180,
+          "tags": [
+            "节奏",
+            "口播",
+            "信息呈现"
+          ]
+        },
+        {
+          "id": "UI-BeatStepList",
+          "name": "节拍列表 · 能力、流程与表达",
+          "component": "BeatStepList",
+          "duration": 18,
+          "durationInFrames": 540,
+          "demoDuration": 18,
+          "demoDurationInFrames": 540,
+          "fps": 30,
+          "width": 1920,
+          "height": 1080,
+          "status": "ready",
+          "approved": "2026-12-14",
+          "basedOn": "presets/shotcraft/cards/rhythm/beat-step-list-theme-cycle.md",
+          "variants": [
+            "capabilities",
+            "process",
+            "tone"
+          ],
+          "useWhen": "适合口播连续列举能力、功能、判断标准；预告有先后顺序的流程；对照同一内容的几种表达风格；概览阶段、章节或关键词。词条简短、逐拍跟口播，停留时间按实际语速调整。",
+          "triggerPhrases": [
+            "分别是……",
+            "可以分成几步",
+            "接下来按这个流程",
+            "同一个意思也可以换种表达"
+          ],
+          "avoidWhen": "不适合长句说明、无停顿的持续滚动或需要逐字阅读的资料。",
+          "selectionRule": "口播正在逐项列举且需要强调每项转换时使用；长流程图或复杂对比改用对应信息卡。",
+          "keepMotion": "固定胶囊接住逐拍上移的词条；胶囊、词色和背景颜色同步变化；末项留出阅读时间。",
+          "editPolicy": "按口播替换引导语、词条、标题和说明；词条应精简，数量和节拍需跟口播一致。",
+          "background": "FlowBg opacity=0.65, orange/red diffusion; no youiz author logo",
+          "sound": {
+            "builtIn": true,
+            "source": "Shouzhuo synchronized actions",
+            "ownership": "Built-in WAV per variant; set withSfx=false when mixing externally; dialogue mix must be checked against actual narration."
+          },
+          "source": "components/projects/UI-BeatStepList/index.tsx",
+          "config": "components/projects/UI-BeatStepList/config.json",
+          "video": "docs/gallery/clips/ui-beatsteplist.mp4",
+          "poster": "docs/gallery/clips/ui-beatsteplist.jpg",
+          "external": false,
+          "componentDuration": 6,
+          "componentDurationInFrames": 180,
+          "tags": [
+            "节奏",
+            "口播",
+            "信息呈现"
+          ]
+        },
+        {
           "id": "UI-FlashFocus",
           "name": "三次闪切定格 · 重点高光",
           "component": "FlashFocus",

@@ -1,0 +1,37 @@
+{
+  "id": "UI-ComicPanelSplit",
+  "name": "漫画斜分格 · 全貌、细节与结果",
+  "component": "ComicPanelSplit",
+  "duration": 6,
+  "durationInFrames": 180,
+  "demoDuration": 18,
+  "demoDurationInFrames": 540,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "ready",
+  "approved": "2026-12-14",
+  "basedOn": "presets/shotcraft/cards/rhythm/panel-grid-moves.md",
+  "variants": [
+    "claude",
+    "cursor",
+    "workflow"
+  ],
+  "useWhen": "适合介绍同一个工具或产品的全貌、操作细节和关键结果；讲一个案例的问题、处理过程与成果；教程先展示全局，再放大关键步骤；历史人物或事件围绕同一主体切换相关素材。",
+  "triggerPhrases": [
+    "先看整体",
+    "关键就在这里",
+    "来看这个案例",
+    "最后得到的结果是"
+  ],
+  "avoidWhen": "不适合把互不相关的主题硬塞进同一组三格，也不适合密集解释复杂事实。",
+  "selectionRule": "需要同一对象从多种尺度推进，并以末格放大承接下一段时使用；并列比较优先选择多栏卡片。",
+  "keepMotion": "三格斜边错峰进入，素材保持同一主题，末格斜边吞屏后落到标题停读。",
+  "editPolicy": "替换三格标签、主体素材、标题和说明；需要真实图片时围绕口播在线查找并保留来源。示例中的任务界面是自绘示意，不是产品实录。",
+  "background": "FlowBg opacity=0.65, orange/red diffusion; no youiz author logo",
+  "sound": {
+    "builtIn": true,
+    "source": "Shouzhuo synchronized actions",
+    "ownership": "Built-in WAV per variant; set withSfx=false when mixing externally; dialogue mix must be checked against actual narration."
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "UI-BeatStepList",
+  "name": "节拍列表 · 能力、流程与表达",
+  "component": "BeatStepList",
+  "duration": 6,
+  "durationInFrames": 180,
+  "demoDuration": 18,
+  "demoDurationInFrames": 540,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "ready",
+  "approved": "2026-12-14",
+  "basedOn": "presets/shotcraft/cards/rhythm/beat-step-list-theme-cycle.md",
+  "variants": [
+    "capabilities",
+    "process",
+    "tone"
+  ],
+  "useWhen": "适合口播连续列举能力、功能、判断标准；预告有先后顺序的流程；对照同一内容的几种表达风格；概览阶段、章节或关键词。词条简短、逐拍跟口播，停留时间按实际语速调整。",
+  "triggerPhrases": [
+    "分别是……",
+    "可以分成几步",
+    "接下来按这个流程",
+    "同一个意思也可以换种表达"
+  ],
+  "avoidWhen": "不适合长句说明、无停顿的持续滚动或需要逐字阅读的资料。",
+  "selectionRule": "口播正在逐项列举且需要强调每项转换时使用；长流程图或复杂对比改用对应信息卡。",
+  "keepMotion": "固定胶囊接住逐拍上移的词条；胶囊、词色和背景颜色同步变化；末项留出阅读时间。",
+  "editPolicy": "按口播替换引导语、词条、标题和说明；词条应精简，数量和节拍需跟口播一致。",
+  "background": "FlowBg opacity=0.65, orange/red diffusion; no youiz author logo",
+  "sound": {
+    "builtIn": true,
+    "source": "Shouzhuo synchronized actions",
+    "ownership": "Built-in WAV per variant; set withSfx=false when mixing externally; dialogue mix must be checked against actual narration."
+  }
+}

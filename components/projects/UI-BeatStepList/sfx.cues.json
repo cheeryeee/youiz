@@ -1,0 +1,193 @@
+{
+  "duration_sec": 18.0,
+  "sample_rate": 48000,
+  "peak_dbfs_before_limiter": -15.415,
+  "mix_gain_db": 0.0,
+  "engine_summary": {
+    "total_cues": 15,
+    "counts": {
+      "click": 12,
+      "type": 0,
+      "select": 3,
+      "whoosh": 0
+    },
+    "ratios": {
+      "click": 0.8,
+      "type": 0.0,
+      "select": 0.2,
+      "whoosh": 0.0
+    },
+    "max_consecutive_select_primary": 1
+  },
+  "warnings": [],
+  "cues": [
+    {
+      "action": "soft_click",
+      "at_sec": 1.0,
+      "label": "List, pill and stage synchronize on beat 30",
+      "engine": "click",
+      "variant": "soft",
+      "status": "rendered",
+      "start_sec": 1.0,
+      "duration_sec": 0.069187,
+      "gain_db": -6.0
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 1.6,
+      "label": "List, pill and stage synchronize on beat 48",
+      "engine": "click",
+      "variant": "soft",
+      "status": "rendered",
+      "start_sec": 1.6,
+      "duration_sec": 0.069187,
+      "gain_db": -6.0
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 2.2,
+      "label": "List, pill and stage synchronize on beat 66",
+      "engine": "click",
+      "variant": "soft",
+      "status": "rendered",
+      "start_sec": 2.2,
+      "duration_sec": 0.069187,
+      "gain_db": -6.0
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 2.8,
+      "label": "List, pill and stage synchronize on beat 84",
+      "engine": "click",
+      "variant": "soft",
+      "status": "rendered",
+      "start_sec": 2.8,
+      "duration_sec": 0.069187,
+      "gain_db": -6.0
+    },
+    {
+      "action": "select",
+      "at_sec": 3.6,
+      "label": "Final choice settles",
+      "model_peak_sec": 3.6,
+      "engine": "select",
+      "variant": "select",
+      "status": "rendered",
+      "start_sec": 3.465028,
+      "duration_sec": 0.181021,
+      "gain_db": -14.0
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 7.0,
+      "label": "List, pill and stage synchronize on beat 30",
+      "engine": "click",
+      "variant": "soft",
+      "status": "rendered",
+      "start_sec": 7.0,
+      "duration_sec": 0.069187,
+      "gain_db": -6.0
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 7.6,
+      "label": "List, pill and stage synchronize on beat 48",
+      "engine": "click",
+      "variant": "soft",
+      "status": "rendered",
+      "start_sec": 7.6,
+      "duration_sec": 0.069187,
+      "gain_db": -6.0
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 8.2,
+      "label": "List, pill and stage synchronize on beat 66",
+      "engine": "click",
+      "variant": "soft",
+      "status": "rendered",
+      "start_sec": 8.2,
+      "duration_sec": 0.069187,
+      "gain_db": -6.0
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 8.8,
+      "label": "List, pill and stage synchronize on beat 84",
+      "engine": "click",
+      "variant": "soft",
+      "status": "rendered",
+      "start_sec": 8.8,
+      "duration_sec": 0.069187,
+      "gain_db": -6.0
+    },
+    {
+      "action": "select",
+      "at_sec": 9.6,
+      "label": "Final choice settles",
+      "model_peak_sec": 9.6,
+      "engine": "select",
+      "variant": "select",
+      "status": "rendered",
+      "start_sec": 9.463433,
+      "duration_sec": 0.182958,
+      "gain_db": -14.0
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 13.0,
+      "label": "List, pill and stage synchronize on beat 30",
+      "engine": "click",
+      "variant": "soft",
+      "status": "rendered",
+      "start_sec": 13.0,
+      "duration_sec": 0.069187,
+      "gain_db": -6.0
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 13.6,
+      "label": "List, pill and stage synchronize on beat 48",
+      "engine": "click",
+      "variant": "soft",
+      "status": "rendered",
+      "start_sec": 13.6,
+      "duration_sec": 0.069187,
+      "gain_db": -6.0
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 14.2,
+      "label": "List, pill and stage synchronize on beat 66",
+      "engine": "click",
+      "variant": "soft",
+      "status": "rendered",
+      "start_sec": 14.2,
+      "duration_sec": 0.069187,
+      "gain_db": -6.0
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 14.8,
+      "label": "List, pill and stage synchronize on beat 84",
+      "engine": "click",
+      "variant": "soft",
+      "status": "rendered",
+      "start_sec": 14.8,
+      "duration_sec": 0.069187,
+      "gain_db": -6.0
+    },
+    {
+      "action": "select",
+      "at_sec": 15.6,
+      "label": "Final choice settles",
+      "model_peak_sec": 15.6,
+      "engine": "select",
+      "variant": "select",
+      "status": "rendered",
+      "start_sec": 15.465797,
+      "duration_sec": 0.180104,
+      "gain_db": -14.0
+    }
+  ]
+}

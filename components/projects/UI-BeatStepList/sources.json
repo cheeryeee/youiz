@@ -1,0 +1,26 @@
+[
+  {
+    "id": "claude",
+    "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/claude-color.svg",
+    "sha256": "a3101f3047a119aa11825ad9369510f0c472428c8c52d420e31bc62db44a8364",
+    "pageUrl": "https://claude.com/product/overview",
+    "usage": "Tool identity; other interface graphics are authored examples, not real product screenshots",
+    "retrieved": "2026-12-13"
+  },
+  {
+    "id": "cursor",
+    "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/cursor.svg",
+    "sha256": "0cb51bddf264ae108926fd554c063ef40fc1aac3c5c921ddb39ad184e4e5d0ef",
+    "pageUrl": "https://cursor.com/",
+    "usage": "Tool identity; other interface graphics are authored examples, not real product screenshots",
+    "retrieved": "2026-12-13"
+  },
+  {
+    "id": "perplexity",
+    "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/perplexity-color.svg",
+    "sha256": "8353f3ab20822f1a933224b0ea32cc39f0c32d5740f4af8c254b0f418e0a3a70",
+    "pageUrl": "https://www.perplexity.ai/",
+    "usage": "Tool identity; other interface graphics are authored examples, not real product screenshots",
+    "retrieved": "2026-12-13"
+  }
+]

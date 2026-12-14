@@ -1,0 +1,299 @@
+{
+  "duration_sec": 18.0,
+  "sample_rate": 48000,
+  "peak_dbfs_before_limiter": -14.636,
+  "mix_gain_db": 0.0,
+  "engine_summary": {
+    "total_cues": 21,
+    "counts": {
+      "click": 12,
+      "type": 3,
+      "select": 3,
+      "whoosh": 3
+    },
+    "ratios": {
+      "click": 0.5714,
+      "type": 0.1429,
+      "select": 0.1429,
+      "whoosh": 0.1429
+    },
+    "max_consecutive_select_primary": 1
+  },
+  "warnings": [],
+  "cues": [
+    {
+      "action": "typing",
+      "at_sec": 0.0,
+      "label": "Top-left request types on exact character frames",
+      "engine": "type",
+      "variant": "typing",
+      "key_times_sec": [
+        0.133333,
+        0.266667,
+        0.366667,
+        0.5,
+        0.633333,
+        0.733333,
+        0.866667,
+        1.0,
+        1.1,
+        1.233333,
+        1.333333
+      ],
+      "status": "rendered",
+      "start_sec": 0.0,
+      "duration_sec": 1.428333,
+      "gain_db": -15.0
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 0.4666666666666667,
+      "label": "First bottom-left keyword",
+      "engine": "click",
+      "variant": "soft",
+      "status": "rendered",
+      "start_sec": 0.466667,
+      "duration_sec": 0.069187,
+      "gain_db": -11.0
+    },
+    {
+      "action": "click",
+      "at_sec": 0.8333333333333334,
+      "label": "Bottom-right first check",
+      "engine": "click",
+      "variant": "click",
+      "status": "rendered",
+      "start_sec": 0.833333,
+      "duration_sec": 0.195188,
+      "gain_db": -10.0
+    },
+    {
+      "action": "whoosh",
+      "at_sec": 1.2333333333333334,
+      "label": "Top-right result zoom",
+      "model_peak_sec": 1.233333,
+      "engine": "whoosh",
+      "variant": "short",
+      "status": "rendered",
+      "start_sec": 1.233333,
+      "duration_sec": 0.398333,
+      "gain_db": -14.0
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 1.6333333333333333,
+      "label": "Last bottom-left keyword",
+      "engine": "click",
+      "variant": "soft",
+      "status": "rendered",
+      "start_sec": 1.633333,
+      "duration_sec": 0.069187,
+      "gain_db": -12.0
+    },
+    {
+      "action": "click",
+      "at_sec": 1.7333333333333334,
+      "label": "Bottom-right final action",
+      "engine": "click",
+      "variant": "click",
+      "status": "rendered",
+      "start_sec": 1.733333,
+      "duration_sec": 0.193875,
+      "gain_db": -11.0
+    },
+    {
+      "action": "select",
+      "at_sec": 2.2666666666666666,
+      "label": "Final task notice lands",
+      "model_peak_sec": 2.266667,
+      "engine": "select",
+      "variant": "select",
+      "status": "rendered",
+      "start_sec": 2.131763,
+      "duration_sec": 0.180938,
+      "gain_db": -15.0
+    },
+    {
+      "action": "typing",
+      "at_sec": 6.0,
+      "label": "Top-left request types on exact character frames",
+      "engine": "type",
+      "variant": "typing",
+      "key_times_sec": [
+        6.133333,
+        6.266667,
+        6.4,
+        6.533333,
+        6.666667,
+        6.8,
+        6.933333,
+        7.066667,
+        7.2,
+        7.333333
+      ],
+      "status": "rendered",
+      "start_sec": 6.0,
+      "duration_sec": 1.428333,
+      "gain_db": -15.0
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 6.466666666666667,
+      "label": "First bottom-left keyword",
+      "engine": "click",
+      "variant": "soft",
+      "status": "rendered",
+      "start_sec": 6.466667,
+      "duration_sec": 0.069187,
+      "gain_db": -11.0
+    },
+    {
+      "action": "click",
+      "at_sec": 6.833333333333333,
+      "label": "Bottom-right first check",
+      "engine": "click",
+      "variant": "click",
+      "status": "rendered",
+      "start_sec": 6.833333,
+      "duration_sec": 0.190438,
+      "gain_db": -10.0
+    },
+    {
+      "action": "whoosh",
+      "at_sec": 7.233333333333333,
+      "label": "Top-right result zoom",
+      "model_peak_sec": 7.233333,
+      "engine": "whoosh",
+      "variant": "short",
+      "status": "rendered",
+      "start_sec": 7.233333,
+      "duration_sec": 0.398333,
+      "gain_db": -14.0
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 7.633333333333333,
+      "label": "Last bottom-left keyword",
+      "engine": "click",
+      "variant": "soft",
+      "status": "rendered",
+      "start_sec": 7.633333,
+      "duration_sec": 0.069187,
+      "gain_db": -12.0
+    },
+    {
+      "action": "click",
+      "at_sec": 7.733333333333333,
+      "label": "Bottom-right final action",
+      "engine": "click",
+      "variant": "click",
+      "status": "rendered",
+      "start_sec": 7.733333,
+      "duration_sec": 0.19475,
+      "gain_db": -11.0
+    },
+    {
+      "action": "select",
+      "at_sec": 8.266666666666666,
+      "label": "Final task notice lands",
+      "model_peak_sec": 8.266667,
+      "engine": "select",
+      "variant": "select",
+      "status": "rendered",
+      "start_sec": 8.132428,
+      "duration_sec": 0.180146,
+      "gain_db": -15.0
+    },
+    {
+      "action": "typing",
+      "at_sec": 12.0,
+      "label": "Top-left request types on exact character frames",
+      "engine": "type",
+      "variant": "typing",
+      "key_times_sec": [
+        12.133333,
+        12.266667,
+        12.4,
+        12.533333,
+        12.666667,
+        12.8,
+        12.933333,
+        13.066667,
+        13.2,
+        13.333333
+      ],
+      "status": "rendered",
+      "start_sec": 12.0,
+      "duration_sec": 1.428354,
+      "gain_db": -15.0
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 12.466666666666667,
+      "label": "First bottom-left keyword",
+      "engine": "click",
+      "variant": "soft",
+      "status": "rendered",
+      "start_sec": 12.466667,
+      "duration_sec": 0.069187,
+      "gain_db": -11.0
+    },
+    {
+      "action": "click",
+      "at_sec": 12.833333333333334,
+      "label": "Bottom-right first check",
+      "engine": "click",
+      "variant": "click",
+      "status": "rendered",
+      "start_sec": 12.833333,
+      "duration_sec": 0.192854,
+      "gain_db": -10.0
+    },
+    {
+      "action": "whoosh",
+      "at_sec": 13.233333333333334,
+      "label": "Top-right result zoom",
+      "model_peak_sec": 13.233333,
+      "engine": "whoosh",
+      "variant": "short",
+      "status": "rendered",
+      "start_sec": 13.233333,
+      "duration_sec": 0.398333,
+      "gain_db": -14.0
+    },
+    {
+      "action": "soft_click",
+      "at_sec": 13.633333333333333,
+      "label": "Last bottom-left keyword",
+      "engine": "click",
+      "variant": "soft",
+      "status": "rendered",
+      "start_sec": 13.633333,
+      "duration_sec": 0.069187,
+      "gain_db": -12.0
+    },
+    {
+      "action": "click",
+      "at_sec": 13.733333333333334,
+      "label": "Bottom-right final action",
+      "engine": "click",
+      "variant": "click",
+      "status": "rendered",
+      "start_sec": 13.733333,
+      "duration_sec": 0.188938,
+      "gain_db": -11.0
+    },
+    {
+      "action": "select",
+      "at_sec": 14.266666666666666,
+      "label": "Final task notice lands",
+      "model_peak_sec": 14.266667,
+      "engine": "select",
+      "variant": "select",
+      "status": "rendered",
+      "start_sec": 14.1311,
+      "duration_sec": 0.18175,
+      "gain_db": -15.0
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "name": "Quad",
+  "file": "out\\Quad.mp4",
+  "sha256": "db67e158744fe65cefe5c046448c78222f28595a2328854236c9f6af964f7f76",
+  "frames": 540,
+  "duration": 18,
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "audio_channels": 2,
+  "audio_peak_dbfs": -14.6,
+  "decode": "passed",
+  "warnings": [],
+  "inspected_frames": [
+    0,
+    35,
+    76,
+    145,
+    180,
+    215,
+    256,
+    325,
+    360,
+    395,
+    436,
+    505
+  ],
+  "status": "approved",
+  "approved": "2026-12-13",
+  "assets": {
+    "claude.svg": "a3101f3047a119aa11825ad9369510f0c472428c8c52d420e31bc62db44a8364",
+    "creation.wav": "f3deda80dad80dd169a04c7b7bf38d840cdeba1ae3eb70a9c85c32a8de046bfc",
+    "cursor.svg": "0cb51bddf264ae108926fd554c063ef40fc1aac3c5c921ddb39ad184e4e5d0ef",
+    "development.wav": "8e61560a81a9ac0a0350951432023e664dc29d2814f5c9c96f8745ba296d9334",
+    "HarmonyOS_Sans_Medium.ttf": "c5cd8af4e5e3c259cdf48af0b05443bc68b6f0b2e5ea88b0378b8ea848e72e5c",
+    "MiSans-Heavy.otf": "8fae3777f38c0b87cf0f3f0cf16bc00f433f94207044db39e4fa717c9eae66cb",
+    "MiSans-License.txt": "15efcfccb69a4305b52561d97fcad2038ab623cf78b0acda92953153a05d42e9",
+    "perplexity.svg": "8353f3ab20822f1a933224b0ea32cc39f0c32d5740f4af8c254b0f418e0a3a70",
+    "research.wav": "ff52579148cfccdf977960dfb3f5c0bfeef044a16d6376c2e2dd1800e11b6d85"
+  },
+  "libraryRenderMeanErrors": {
+    "0": 0.9326826131687243,
+    "44": 1.1451020769032922,
+    "76": 1.2573976015946502,
+    "145": 1.2558191872427984,
+    "180": 0.9256757973251029,
+    "224": 1.133854809670782,
+    "256": 1.2552329282407408,
+    "325": 1.254150591563786,
+    "360": 0.9229697145061728,
+    "404": 1.1453626543209876,
+    "436": 1.2910308963477366,
+    "505": 1.294143197016461
+  },
+  "typescript": "passed",
+  "builtInAudioMatchesApproved": true,
+  "galleryVideoSha256": "db67e158744fe65cefe5c046448c78222f28595a2328854236c9f6af964f7f76"
+}
