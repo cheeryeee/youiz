@@ -245,3 +245,8 @@
 默认库内FlowBg橙红扩散，不加作者Logo；单次6秒，内置Shouzhuo同步音效。
 
 [组件与用途](../../../components/projects/UI-QuadParallel/README.md) · [独立演示](../../../docs/gallery/clips/ui-quadparallel.mp4)
+
+## 教程录屏与重点聚焦（2026-12-14 用户确认）
+
+录屏为主，讲到重点时压暗外围、保留重点区域原亮度，并用圈选或描边定位。必要的库内卡片叠在录屏上随口播演示，尽量少切独立卡片。完整规则见 [教程录屏与重点聚焦规范](tutorial-recording-focus.md)。本条覆盖旧的每句选独立卡片、相邻句必须换组件等要求。
+
