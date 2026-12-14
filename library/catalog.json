@@ -148,6 +148,32 @@
           "status": "ready",
           "useWhen": "先提出一个主题，再按顺序讲 2–3 个具体点；标题区固定位置、68px 白色标题，当前卡片金色描边，其余灰色。",
           "notes": "用户确认样片：标题和英文小字全部白色；其他重点区域继续使用黄色。"
+        },
+        {
+          "id": "UI-AccentTitle",
+          "name": "重点标题 AccentTitle",
+          "source": "components/ui-kit/AccentTitle.tsx",
+          "tags": [
+            "ui-kit"
+          ],
+          "external": false,
+          "status": "ready",
+          "video": "docs/gallery/clips/ui-accenttitle.mp4",
+          "duration": 5.0,
+          "poster": "docs/gallery/clips/ui-accenttitle.jpg"
+        },
+        {
+          "id": "UI-CollabTopicOpener",
+          "name": "主题开场：中央打字与相关便签",
+          "source": "components/projects/UI-CollabTopicOpener/index.tsx",
+          "config": "components/projects/UI-CollabTopicOpener/config.json",
+          "sc": "opening",
+          "tags": [],
+          "external": false,
+          "status": "ready",
+          "video": "docs/gallery/clips/ui-collabtopicopener.mp4",
+          "duration": 13.2,
+          "poster": "docs/gallery/clips/ui-collabtopicopener.jpg"
         }
       ]
     },
@@ -377,6 +403,25 @@
             }
           },
           "addedAt": "2026-11-30T15:51:44.363649+00:00"
+        },
+        {
+          "id": "T05s",
+          "name": "两句话反差：一方面要钱，另一方面要脸",
+          "source": "components/projects/T05s/index.tsx",
+          "config": "components/projects/T05s/config.json",
+          "sc": "comparison",
+          "tags": [
+            "对照",
+            "反差",
+            "转折",
+            "双方面",
+            "general"
+          ],
+          "external": false,
+          "status": "ready",
+          "video": "docs/gallery/clips/t05s-contrast.mp4",
+          "duration": 5.2,
+          "poster": "docs/gallery/clips/t05s-contrast.jpg"
         }
       ]
     },
@@ -395,7 +440,7 @@
           "id": "UI-GlassCard",
           "name": "玻璃类别卡（代码复刻）：5 种渐变磨砂卡，左图标右文字",
           "source": "components/ui-kit/GlassCard.tsx",
-          "poster": "library/ui-kit/glass-cards/ref.png",
+          "poster": "docs/gallery/clips/ui-glasscard.jpg",
           "external": false,
           "sc": "list",
           "layer": "content",
@@ -406,13 +451,16 @@
             "列表",
             "ui-kit",
             "general"
-          ]
+          ],
+          "status": "ready",
+          "video": "docs/gallery/clips/ui-glasscard.mp4",
+          "duration": 8.0
         },
         {
           "id": "UI-SubtopicCards",
           "name": "小类进度卡：左侧大类标题 + 一排竖卡，讲到一项变黄一张",
           "source": "components/ui-kit/SubtopicCards.tsx",
-          "poster": "library/ui-kit/subtopic-cards/ref-1-lit.png",
+          "poster": "docs/gallery/clips/ui-subtopiccards.jpg",
           "external": false,
           "sc": "list",
           "layer": "content",
@@ -424,13 +472,16 @@
             "导航",
             "ui-kit",
             "general"
-          ]
+          ],
+          "status": "ready",
+          "video": "docs/gallery/clips/ui-subtopiccards.mp4",
+          "duration": 7.0
         },
         {
           "id": "UI-StitchPlate",
           "name": "缝线底板：深色磨砂圆角板 + 虚线缝线；可选大号水印 + 流光",
           "source": "components/ui-kit/StitchPlate.tsx",
-          "poster": "library/ui-kit/stitch-plate/ref.png",
+          "poster": "docs/gallery/clips/ui-stitchplate.jpg",
           "external": false,
           "sc": "card",
           "layer": "content",
@@ -443,7 +494,10 @@
             "底板",
             "ui-kit",
             "general"
-          ]
+          ],
+          "status": "ready",
+          "video": "docs/gallery/clips/ui-stitchplate.mp4",
+          "duration": 6.0
         },
         {
           "id": "T02k",
@@ -575,7 +629,7 @@
           "id": "UI-ChromeCard",
           "name": "深色科技卡：角标+◇装饰+大号序号，金=激活灰=未激活；三卡特征行/编号流程卡/竖排标签卡",
           "source": "components/ui-kit/ChromeCard.tsx",
-          "poster": "library/ui-kit/chrome-cards/ref-feature-row.png",
+          "poster": "docs/gallery/clips/ui-chromecard.jpg",
           "external": false,
           "sc": "card",
           "layer": "content",
@@ -587,13 +641,16 @@
             "序号",
             "ui-kit",
             "general"
-          ]
+          ],
+          "status": "ready",
+          "video": "docs/gallery/clips/ui-chromecard.mp4",
+          "duration": 10.0
         },
         {
           "id": "UI-RankBars",
           "name": "排行榜条形图：排名+图标+名称+数值，条按占比，第一名金色发光",
           "source": "components/ui-kit/RankBars.tsx",
-          "poster": "library/ui-kit/chrome-cards/ref-rank-bars.png",
+          "poster": "docs/gallery/clips/ui-rankbars.jpg",
           "external": false,
           "sc": "number",
           "layer": "content",
@@ -605,7 +662,76 @@
             "榜单",
             "ui-kit",
             "general"
-          ]
+          ],
+          "status": "ready",
+          "video": "docs/gallery/clips/ui-rankbars.mp4",
+          "duration": 7.0
+        },
+        {
+          "id": "UI-OptionSelectCard",
+          "name": "要素单选 OptionSelectCard",
+          "source": "components/ui-kit/OptionSelectCard.tsx",
+          "tags": [
+            "ui-kit"
+          ],
+          "external": false,
+          "status": "ready",
+          "video": "docs/gallery/clips/ui-optionselectcard.mp4",
+          "duration": 8.0,
+          "poster": "docs/gallery/clips/ui-optionselectcard.jpg"
+        },
+        {
+          "id": "UI-AvatarBracketCarousel",
+          "name": "视频质感第一要素：固定句槽内轮换声音图标",
+          "source": "components/projects/UI-AvatarBracketCarousel/index.tsx",
+          "config": "components/projects/UI-AvatarBracketCarousel/config.json",
+          "sc": "list",
+          "tags": [
+            "要点",
+            "声音",
+            "视频质感",
+            "固定句槽",
+            "Shotcraft改编",
+            "general"
+          ],
+          "external": false,
+          "status": "ready",
+          "video": "docs/gallery/clips/ui-avatarbracketcarousel.mp4",
+          "duration": 5.2,
+          "poster": "docs/gallery/clips/ui-avatarbracketcarousel.jpg"
+        },
+        {
+          "id": "UI-BezierSourceConvergeMerge",
+          "name": "四要素汇聚为一个功能：聊天、生图、代码、视频 → DOT",
+          "source": "components/projects/UI-BezierSourceConvergeMerge/index.tsx",
+          "config": "components/projects/UI-BezierSourceConvergeMerge/config.json",
+          "sc": "list",
+          "tags": [
+            "四要素",
+            "汇聚",
+            "功能归属",
+            "合并",
+            "Shotcraft改编",
+            "general"
+          ],
+          "external": false,
+          "status": "ready",
+          "video": "docs/gallery/clips/ui-bezier-source-converge-merge.mp4",
+          "duration": 5.6,
+          "poster": "docs/gallery/clips/ui-bezier-source-converge-merge.jpg"
+        },
+        {
+          "id": "UI-ClonerDepthEcho",
+          "name": "Claude 八种用法：八张卡片排开再合并",
+          "source": "components/projects/UI-ClonerDepthEcho/index.tsx",
+          "config": "components/projects/UI-ClonerDepthEcho/config.json",
+          "sc": "list",
+          "tags": [],
+          "external": false,
+          "status": "ready",
+          "video": "docs/gallery/clips/ui-clonerdepthecho.mp4",
+          "duration": 4.6,
+          "poster": "docs/gallery/clips/ui-clonerdepthecho.jpg"
         }
       ]
     },
@@ -716,6 +842,19 @@
             }
           },
           "addedAt": "2026-11-30T15:51:44.373622+00:00"
+        },
+        {
+          "id": "UI-AxisRescaleCard",
+          "name": "超出预期的数据 AxisRescaleCard",
+          "source": "components/ui-kit/AxisRescaleCard.tsx",
+          "tags": [
+            "ui-kit"
+          ],
+          "external": false,
+          "status": "ready",
+          "video": "docs/gallery/clips/ui-axisrescalecard.mp4",
+          "duration": 5.333333333333333,
+          "poster": "docs/gallery/clips/ui-axisrescalecard.jpg"
         }
       ]
     },
@@ -1090,6 +1229,32 @@
             }
           },
           "addedAt": "2026-11-30T15:51:44.390634+00:00"
+        },
+        {
+          "id": "UI-CameraFlight",
+          "name": "镜头推进 CameraFlight",
+          "source": "components/ui-kit/CameraFlight.tsx",
+          "tags": [
+            "ui-kit"
+          ],
+          "external": false,
+          "status": "ready",
+          "video": "docs/gallery/clips/ui-cameraflight.mp4",
+          "duration": 9.0,
+          "poster": "docs/gallery/clips/ui-cameraflight.jpg"
+        },
+        {
+          "id": "UI-CircleIrisTransition",
+          "name": "圆形转场 CircleIrisTransition",
+          "source": "components/ui-kit/CircleIrisTransition.tsx",
+          "tags": [
+            "ui-kit"
+          ],
+          "external": false,
+          "status": "ready",
+          "video": "docs/gallery/clips/ui-circleiristransition.mp4",
+          "duration": 10.0,
+          "poster": "docs/gallery/clips/ui-circleiristransition.jpg"
         }
       ]
     },
@@ -2433,7 +2598,7 @@
           "id": "UI-FlowBg",
           "name": "浅色流动渐变底：柔和色块漂移+模糊，可叠模糊视频",
           "source": "components/ui-kit/FlowBg.tsx",
-          "poster": "library/ui-kit/backgrounds/flow-light-ref.png",
+          "poster": "docs/gallery/clips/ui-flowbg.jpg",
           "external": false,
           "sc": "background",
           "layer": "base",
@@ -2444,7 +2609,10 @@
             "渐变",
             "ui-kit",
             "general"
-          ]
+          ],
+          "status": "ready",
+          "video": "docs/gallery/clips/ui-flowbg.mp4",
+          "duration": 6.0
         },
         {
           "id": "UI-FlowBgDark",
@@ -2470,7 +2638,7 @@
           "id": "UI-BackdropTitle",
           "name": "标题放大当背景：当前标题铺满画面，6–10% 透明度",
           "source": "components/ui-kit/RecedeStack.tsx",
-          "poster": "",
+          "poster": "docs/gallery/clips/ui-backdroptitle.jpg",
           "external": false,
           "sc": "background",
           "layer": "base",
@@ -2480,13 +2648,16 @@
             "标题",
             "ui-kit",
             "general"
-          ]
+          ],
+          "status": "ready",
+          "video": "docs/gallery/clips/ui-backdroptitle.mp4",
+          "duration": 6.0
         },
         {
           "id": "UI-RecedeStack",
           "name": "退后叠层：新内容在最上层进场，上一句画面压暗模糊退到后面",
           "source": "components/ui-kit/RecedeStack.tsx",
-          "poster": "library/ui-kit/backgrounds/recede-ref.png",
+          "poster": "docs/gallery/clips/ui-recedestack.jpg",
           "external": false,
           "sc": "background",
           "layer": "base",
@@ -2497,7 +2668,35 @@
             "转场",
             "ui-kit",
             "general"
-          ]
+          ],
+          "status": "ready",
+          "video": "docs/gallery/clips/ui-recedestack.mp4",
+          "duration": 7.0
+        }
+      ]
+    },
+    {
+      "id": "CASE",
+      "name": "整片案例",
+      "components": [
+        {
+          "id": "CURSOR-SITE",
+          "name": "指尖工坊：免费鼠标皮肤网站介绍片（31.7 秒整片案例）",
+          "source": "components/projects/CURSOR-SITE/index.tsx",
+          "config": "components/projects/CURSOR-SITE/config.json",
+          "sc": "case",
+          "tags": [
+            "整片案例",
+            "鼠标皮肤",
+            "网站介绍",
+            "流式光标",
+            "多场景"
+          ],
+          "external": false,
+          "status": "ready",
+          "video": "docs/gallery/clips/zhijian-cursor.mp4",
+          "duration": 31.7,
+          "poster": "docs/gallery/clips/zhijian-cursor.jpg"
         }
       ]
     }
