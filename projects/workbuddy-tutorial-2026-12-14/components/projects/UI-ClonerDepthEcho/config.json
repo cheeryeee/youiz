@@ -1,0 +1,16 @@
+{
+  "id": "UI-ClonerDepthEcho",
+  "category": "T08",
+  "sc": "list",
+  "name": "Claude 八种用法：八张卡片排开再合并",
+  "duration": 4.6,
+  "fps": 30,
+  "durationInFrames": 138,
+  "action": "保留原荧光绿卡片及克隆纵深，逐张弹出后吸回合体",
+  "triggerWords": [
+    "八个子集",
+    "多种用法",
+    "八种用法"
+  ],
+  "soundProfile": "cloner-depth-echo"
+}

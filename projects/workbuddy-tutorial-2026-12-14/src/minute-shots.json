@@ -1,0 +1,104 @@
+[
+  {
+    "from": 273,
+    "frames": 55,
+    "file": "minute/00.mp4",
+    "source": "segment2/media.mp4"
+  },
+  {
+    "from": 328,
+    "frames": 67,
+    "file": "minute/01.mp4",
+    "source": "segment2/create.mp4"
+  },
+  {
+    "from": 395,
+    "frames": 41,
+    "file": "minute/02.mp4",
+    "source": "segment2/name.mp4"
+  },
+  {
+    "from": 436,
+    "frames": 61,
+    "file": "minute/03.mp4",
+    "source": "segment2/media.mp4"
+  },
+  {
+    "from": 497,
+    "frames": 32,
+    "file": "minute/04.mp4",
+    "source": "segment2/menu.mp4"
+  },
+  {
+    "from": 529,
+    "frames": 48,
+    "file": "minute/05.mp4",
+    "source": "segment2/picker.mp4"
+  },
+  {
+    "from": 577,
+    "frames": 229,
+    "file": "minute/06.mp4",
+    "source": "retake/task.mp4"
+  },
+  {
+    "from": 806,
+    "frames": 204,
+    "file": "minute/07.mp4",
+    "source": "segment3/instruction.png"
+  },
+  {
+    "from": 1010,
+    "frames": 86,
+    "file": "minute/08.mp4",
+    "source": "retake/task.mp4"
+  },
+  {
+    "from": 1096,
+    "frames": 77,
+    "file": "minute/09.mp4",
+    "source": "segment3/browser-settings.mp4"
+  },
+  {
+    "from": 1173,
+    "frames": 43,
+    "file": "minute/10.mp4",
+    "source": "segment3/browser-installed.png"
+  },
+  {
+    "from": 1216,
+    "frames": 48,
+    "file": "minute/11.mp4",
+    "source": "segment3/browser-enable.mp4"
+  },
+  {
+    "from": 1264,
+    "frames": 103,
+    "file": "minute/12.mp4",
+    "source": "segment3/browser-installed.png"
+  },
+  {
+    "from": 1367,
+    "frames": 158,
+    "file": "minute/13.mp4",
+    "source": "revision/access-entry.mp4"
+  },
+  {
+    "from": 1525,
+    "frames": 184,
+    "file": "minute/14.mp4",
+    "source": "segment3/models.mp4"
+  },
+  {
+    "from": 1709,
+    "frames": 77,
+    "file": "minute/15.mp4",
+    "source": "segment3/elapsed.png"
+  },
+  {
+    "from": 1786,
+    "frames": 79,
+    "file": "minute/16.mp4",
+    "source": "segment3/usage.png"
+  }
+]

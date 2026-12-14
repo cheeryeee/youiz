@@ -1,0 +1,2920 @@
+{
+  "projectId": "workbuddy-tutorial-2026-12-14",
+  "date": "2026-12-14",
+  "narrationId": "MAT-20261214-workbuddy-tutorial-narration",
+  "narrationSha256": "a2b556aa85c0363c0a617719c4ae8ffcd14cb539774992160b7aba54c75dc78a",
+  "files": [
+    {
+      "path": "out/WorkBuddy-minute-focus-v2.mp4",
+      "bytes": 14437729,
+      "sha256": "10d3cf0600652bf21e8414aba35aba89a0de511bb3c45eb2828fda7b998bfa7a",
+      "role": "approved-prefix"
+    },
+    {
+      "path": "public/full-retake/buddy.mp4",
+      "bytes": 4619094,
+      "sha256": "e3054fb6b032357f2025689e07d8f0bd1a2b2f1bf1fa50ee558cd2522fb46f88",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/cli.png",
+      "bytes": 86463,
+      "sha256": "5776d4032c1a4a819edee6bbed9fd459629fd0b7733dee077b1b1eaaab8cea6e",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/csv.png",
+      "bytes": 156301,
+      "sha256": "09e6bf5a21606d3ce810c17904c0c6d6c3321255736f7f7604db590dab496e57",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/demo.png",
+      "bytes": 73368,
+      "sha256": "c18cdf0c8715331bfd56874dcddc8222e0188f302cf8dc90e5b09f21fe2ca883",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/example.png",
+      "bytes": 55308,
+      "sha256": "b5f1cd0edc111ae51177c236445575c02681bb3a6d721fe5aa114e4ef947c768",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/facts.png",
+      "bytes": 96633,
+      "sha256": "db4578189d694dd01d3e2225fa870015c9cd1e2a2fe5587993f7b935972dec87",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/files.png",
+      "bytes": 55051,
+      "sha256": "f7c12290eeb23d1ffb855ef99728a6661119e28fcd583c6c9ed8e67565af52a0",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/action-in-0.png",
+      "bytes": 10908,
+      "sha256": "be6a21ffae174215804f7ab95f0ef396627e45398551254f15267dc91792fb7a",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/action-in-1.png",
+      "bytes": 10909,
+      "sha256": "dfa5a81736a25b8590f1009f03bb12546e786f10f051258d960c796d46abf7f0",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/action-in-2.png",
+      "bytes": 10904,
+      "sha256": "809f1149754047543a18f5620a5bdad48da84bf77b6e535099a294143343bd2f",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/action-in-3.png",
+      "bytes": 10909,
+      "sha256": "5d55c604c3f64edc690e59c6d30d8da9d3971d3fe048ce02bdddca7b9cc019a6",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/action-in-4.png",
+      "bytes": 10904,
+      "sha256": "c65aa42138aabe4ff32b9f95d18c17918cf881bce543c7d1b8f1c2305e0ea9c6",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/action-out-0.png",
+      "bytes": 10909,
+      "sha256": "5d55c604c3f64edc690e59c6d30d8da9d3971d3fe048ce02bdddca7b9cc019a6",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/action-out-1.png",
+      "bytes": 10904,
+      "sha256": "809f1149754047543a18f5620a5bdad48da84bf77b6e535099a294143343bd2f",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/action-out-2.png",
+      "bytes": 10909,
+      "sha256": "dfa5a81736a25b8590f1009f03bb12546e786f10f051258d960c796d46abf7f0",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/action-out-3.png",
+      "bytes": 10908,
+      "sha256": "be6a21ffae174215804f7ab95f0ef396627e45398551254f15267dc91792fb7a",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/action-out-4.png",
+      "bytes": 9881,
+      "sha256": "0e46c47f43d0edaea382d7f9704be8a27e8dc786488814e40c62c47d51558ffd",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/action.png",
+      "bytes": 10904,
+      "sha256": "c65aa42138aabe4ff32b9f95d18c17918cf881bce543c7d1b8f1c2305e0ea9c6",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/audio-cost-in-0.png",
+      "bytes": 10899,
+      "sha256": "4580d3bec8893a5444d51879bea9fb0dda5a1980fec844da97c2687b3e177666",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/audio-cost-in-1.png",
+      "bytes": 10900,
+      "sha256": "14d2e13c363da351655587fd09dc173b8d96bf76562261823f73539126583c04",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/audio-cost-in-2.png",
+      "bytes": 10895,
+      "sha256": "3acbd0b07439ec78170ea2a08ec22d6281afa1e7e74dc828796c9e47eb546166",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/audio-cost-in-3.png",
+      "bytes": 10901,
+      "sha256": "4a8a4535e1433d3bf8e45b36c1bbb1cf5615498e0205b6a389e3606e4360c61b",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/audio-cost-in-4.png",
+      "bytes": 10895,
+      "sha256": "deb6d2f53cf9ab8f517cb83e479ea0a08d2257dfc03f35d7af21e39e68ddcddd",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/audio-cost-out-0.png",
+      "bytes": 10901,
+      "sha256": "4a8a4535e1433d3bf8e45b36c1bbb1cf5615498e0205b6a389e3606e4360c61b",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/audio-cost-out-1.png",
+      "bytes": 10895,
+      "sha256": "3acbd0b07439ec78170ea2a08ec22d6281afa1e7e74dc828796c9e47eb546166",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/audio-cost-out-2.png",
+      "bytes": 10900,
+      "sha256": "14d2e13c363da351655587fd09dc173b8d96bf76562261823f73539126583c04",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/audio-cost-out-3.png",
+      "bytes": 10899,
+      "sha256": "4580d3bec8893a5444d51879bea9fb0dda5a1980fec844da97c2687b3e177666",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/audio-cost-out-4.png",
+      "bytes": 8694,
+      "sha256": "2bea96f567fb5079bc7e69e472346ae0544681a771c51149bc1088aceba18f36",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/audio-cost.png",
+      "bytes": 10895,
+      "sha256": "deb6d2f53cf9ab8f517cb83e479ea0a08d2257dfc03f35d7af21e39e68ddcddd",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/billing-card-in-0.png",
+      "bytes": 234513,
+      "sha256": "2ee5c0e4cf67d220003cc7104e70ee0603153fc58090af799d7eb701241b785d",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/billing-card-in-1.png",
+      "bytes": 238016,
+      "sha256": "584cf85329c512622968f02fdb8ca52a2543247e65f50ca3c49e4183fdd469b7",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/billing-card-in-2.png",
+      "bytes": 241250,
+      "sha256": "df3c0a3977aedb6bd57bd489098df326baad23bbfa676f56880d6e100f997ea7",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/billing-card-in-3.png",
+      "bytes": 243678,
+      "sha256": "d3cd9a9b5f8926b36819c5f0364f2d8f67b9b1a54d77531f971dd9ab025a546d",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/billing-card-in-4.png",
+      "bytes": 244819,
+      "sha256": "4222a6c85419e128c4bd136db975207bb5436282c1ddb051ef747b8e8a778863",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/billing-card-out-0.png",
+      "bytes": 243678,
+      "sha256": "d3cd9a9b5f8926b36819c5f0364f2d8f67b9b1a54d77531f971dd9ab025a546d",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/billing-card-out-1.png",
+      "bytes": 241250,
+      "sha256": "df3c0a3977aedb6bd57bd489098df326baad23bbfa676f56880d6e100f997ea7",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/billing-card-out-2.png",
+      "bytes": 238016,
+      "sha256": "584cf85329c512622968f02fdb8ca52a2543247e65f50ca3c49e4183fdd469b7",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/billing-card-out-3.png",
+      "bytes": 234513,
+      "sha256": "2ee5c0e4cf67d220003cc7104e70ee0603153fc58090af799d7eb701241b785d",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/billing-card-out-4.png",
+      "bytes": 228600,
+      "sha256": "8f0b3493aaa450a53e9998468d79a0323fccb07e9f49cb99773a074437e78601",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/billing-card.png",
+      "bytes": 244819,
+      "sha256": "4222a6c85419e128c4bd136db975207bb5436282c1ddb051ef747b8e8a778863",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/billing-row-in-0.png",
+      "bytes": 10915,
+      "sha256": "84ce29f6a8c8103121e4393d8f9161dccbfba0091bb83206043803c3a6032c85",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/billing-row-in-1.png",
+      "bytes": 10916,
+      "sha256": "f681d17cfdf52ee85ef358bf4e0c42ca617e808581ac006b540e0af7f60d6421",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/billing-row-in-2.png",
+      "bytes": 10911,
+      "sha256": "52d5a2aaeed0bac5e60050a228c7b5441e6225f297ccc22fa6c9c11edfd5d56b",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/billing-row-in-3.png",
+      "bytes": 10916,
+      "sha256": "4947e07a76292765293dc441df11262bed7820fe09e8014eb17260ba443c3a0b",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/billing-row-in-4.png",
+      "bytes": 10909,
+      "sha256": "e19e082de4742a0c7471ed82aa7734623a9f11559fa9ab5e1f88294d29985674",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/billing-row-out-0.png",
+      "bytes": 10916,
+      "sha256": "4947e07a76292765293dc441df11262bed7820fe09e8014eb17260ba443c3a0b",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/billing-row-out-1.png",
+      "bytes": 10911,
+      "sha256": "52d5a2aaeed0bac5e60050a228c7b5441e6225f297ccc22fa6c9c11edfd5d56b",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/billing-row-out-2.png",
+      "bytes": 10916,
+      "sha256": "f681d17cfdf52ee85ef358bf4e0c42ca617e808581ac006b540e0af7f60d6421",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/billing-row-out-3.png",
+      "bytes": 10915,
+      "sha256": "84ce29f6a8c8103121e4393d8f9161dccbfba0091bb83206043803c3a6032c85",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/billing-row-out-4.png",
+      "bytes": 8964,
+      "sha256": "47e3471e062641029c7324cdb961bb2165a999f4bc6b8f5554bcd9487d1b6cae",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/billing-row.png",
+      "bytes": 10909,
+      "sha256": "e19e082de4742a0c7471ed82aa7734623a9f11559fa9ab5e1f88294d29985674",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/blank.png",
+      "bytes": 8119,
+      "sha256": "f9708f9f8361d467ddfc7575e35f49343096b3b5a76cd81faf9b1dfc99462381",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/buddy-account-in-0.png",
+      "bytes": 10893,
+      "sha256": "960a26c391007cd13f082ee13e8f9f4d5ef1a1cfd9ee46fd1fe4fd92543559f1",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/buddy-account-in-1.png",
+      "bytes": 10894,
+      "sha256": "afcfc20ab82d3911358575ebb349318a568a6c395b1e3a60aaf36c87025618c0",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/buddy-account-in-2.png",
+      "bytes": 10889,
+      "sha256": "1b99bb519e0fd691cefd997321c0a1c159a0131049cf510bb4ac45ed729fb673",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/buddy-account-in-3.png",
+      "bytes": 10894,
+      "sha256": "dabb0b96ef2f99d3c3aa634883e546162e57f0f22f717388cfaa208e72e3a775",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/buddy-account-in-4.png",
+      "bytes": 10889,
+      "sha256": "dcc27af7ea5b333f8916079b919f954d5bc40c724ac8b055818ddd878dfdb8bd",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/buddy-account-out-0.png",
+      "bytes": 10894,
+      "sha256": "dabb0b96ef2f99d3c3aa634883e546162e57f0f22f717388cfaa208e72e3a775",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/buddy-account-out-1.png",
+      "bytes": 10889,
+      "sha256": "1b99bb519e0fd691cefd997321c0a1c159a0131049cf510bb4ac45ed729fb673",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/buddy-account-out-2.png",
+      "bytes": 10894,
+      "sha256": "afcfc20ab82d3911358575ebb349318a568a6c395b1e3a60aaf36c87025618c0",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/buddy-account-out-3.png",
+      "bytes": 10893,
+      "sha256": "960a26c391007cd13f082ee13e8f9f4d5ef1a1cfd9ee46fd1fe4fd92543559f1",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/buddy-account-out-4.png",
+      "bytes": 10507,
+      "sha256": "007d386bf0fad8a1e5c4ad7fa2d3da68a578bc11adf419eb87627dc5483183b1",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/buddy-account.png",
+      "bytes": 10889,
+      "sha256": "dcc27af7ea5b333f8916079b919f954d5bc40c724ac8b055818ddd878dfdb8bd",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/candidate-in-0.png",
+      "bytes": 10901,
+      "sha256": "e926a16c24f5d0e82a3f7a62be98ce6b1d4966027efc044e0e3128953c2c8817",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/candidate-in-1.png",
+      "bytes": 10901,
+      "sha256": "722d186de3ecc76ea845b4bc13e0372c47d60c2f37200e1ed6c7dbbf836ce270",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/candidate-in-2.png",
+      "bytes": 10896,
+      "sha256": "81285ba6e2a57906ec67d02e57b958b04278f8f1a5f1613a28e20ce66f50ecb9",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/candidate-in-3.png",
+      "bytes": 10902,
+      "sha256": "ac7bc95e16e49ae78ef6da4abc03088d0afc2d981dcbe81f29c59b492e2e14ae",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/candidate-in-4.png",
+      "bytes": 10903,
+      "sha256": "c05af1c7eb0c2fb4d2f9656a4a3959ab8f654425c1e9431adf0d8617ce073b58",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/candidate-out-0.png",
+      "bytes": 10902,
+      "sha256": "ac7bc95e16e49ae78ef6da4abc03088d0afc2d981dcbe81f29c59b492e2e14ae",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/candidate-out-1.png",
+      "bytes": 10896,
+      "sha256": "81285ba6e2a57906ec67d02e57b958b04278f8f1a5f1613a28e20ce66f50ecb9",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/candidate-out-2.png",
+      "bytes": 10901,
+      "sha256": "722d186de3ecc76ea845b4bc13e0372c47d60c2f37200e1ed6c7dbbf836ce270",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/candidate-out-3.png",
+      "bytes": 10901,
+      "sha256": "e926a16c24f5d0e82a3f7a62be98ce6b1d4966027efc044e0e3128953c2c8817",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/candidate-out-4.png",
+      "bytes": 9846,
+      "sha256": "006765edeeaaffd5d3e9798e6b2962c7d76fb64072edfed7bcd27694da6fa3d4",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/candidate.png",
+      "bytes": 10903,
+      "sha256": "c05af1c7eb0c2fb4d2f9656a4a3959ab8f654425c1e9431adf0d8617ce073b58",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/connector-in-0.png",
+      "bytes": 180253,
+      "sha256": "2a7f1c75075bea19336434b67b784e4c76c7c18d994d66d49447f1385f47073e",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/connector-in-1.png",
+      "bytes": 185015,
+      "sha256": "934fef5571e626d81d62dde7c10a9214dbcf6f8827ea0be8ee2dd3e297376aea",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/connector-in-2.png",
+      "bytes": 187826,
+      "sha256": "c2883d91ec3433421a27f378372e027e5cb8c95cd027c5836d97e56995c7e89a",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/connector-in-3.png",
+      "bytes": 190219,
+      "sha256": "aaf8b7fced9e50274777c2364a6a69341bbf55ff25be6f2d16b9de618a4ed4e4",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/connector-in-4.png",
+      "bytes": 191301,
+      "sha256": "2ccedc30e7ab8bc3b23a700eff8e3c2328402e7259281afb4b3a7a52ef5de80b",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/connector-out-0.png",
+      "bytes": 190219,
+      "sha256": "aaf8b7fced9e50274777c2364a6a69341bbf55ff25be6f2d16b9de618a4ed4e4",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/connector-out-1.png",
+      "bytes": 187826,
+      "sha256": "c2883d91ec3433421a27f378372e027e5cb8c95cd027c5836d97e56995c7e89a",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/connector-out-2.png",
+      "bytes": 185015,
+      "sha256": "934fef5571e626d81d62dde7c10a9214dbcf6f8827ea0be8ee2dd3e297376aea",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/connector-out-3.png",
+      "bytes": 180253,
+      "sha256": "2a7f1c75075bea19336434b67b784e4c76c7c18d994d66d49447f1385f47073e",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/connector-out-4.png",
+      "bytes": 172476,
+      "sha256": "32610781499ac209f6e3e0db27e914946f05caabebf6f62500188428f9a67484",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/connector.png",
+      "bytes": 191301,
+      "sha256": "2ccedc30e7ab8bc3b23a700eff8e3c2328402e7259281afb4b3a7a52ef5de80b",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/consent-in-0.png",
+      "bytes": 10890,
+      "sha256": "b8b800672062b5756a3d1e2cdfa2e0dcf3c027a1630f57d735c451f5e39546bc",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/consent-in-1.png",
+      "bytes": 10890,
+      "sha256": "9f6951db223e100e5b43897665126b2d0f9aeacec5f692bc771da4008e07bae8",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/consent-in-2.png",
+      "bytes": 10886,
+      "sha256": "bdde3fcdc5ebd1feba73637726e61f2db7bb9f88dbc7bcf879b237768b024581",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/consent-in-3.png",
+      "bytes": 10891,
+      "sha256": "d4b7d4b4377fd9161fb0dd438c44437d991ae8d41199681ab185408b72c7e521",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/consent-in-4.png",
+      "bytes": 10890,
+      "sha256": "e0f892e58c5ccf1a3c7c863ede8fbc42e35e4e6c41c96cca31c7ec5dca620e1b",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/consent-out-0.png",
+      "bytes": 10891,
+      "sha256": "d4b7d4b4377fd9161fb0dd438c44437d991ae8d41199681ab185408b72c7e521",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/consent-out-1.png",
+      "bytes": 10886,
+      "sha256": "bdde3fcdc5ebd1feba73637726e61f2db7bb9f88dbc7bcf879b237768b024581",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/consent-out-2.png",
+      "bytes": 10890,
+      "sha256": "9f6951db223e100e5b43897665126b2d0f9aeacec5f692bc771da4008e07bae8",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/consent-out-3.png",
+      "bytes": 10890,
+      "sha256": "b8b800672062b5756a3d1e2cdfa2e0dcf3c027a1630f57d735c451f5e39546bc",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/consent-out-4.png",
+      "bytes": 10513,
+      "sha256": "62b7f3c0e93cd5508d00f2ad2042ffc4d14f8d15006a05362e65426543eba36a",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/consent.png",
+      "bytes": 10890,
+      "sha256": "e0f892e58c5ccf1a3c7c863ede8fbc42e35e4e6c41c96cca31c7ec5dca620e1b",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/crosscheck-in-0.png",
+      "bytes": 10908,
+      "sha256": "5f2a87de982f314554a0877f43c69e3d2246af4d074bac35fa59fdafe87aa013",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/crosscheck-in-1.png",
+      "bytes": 10909,
+      "sha256": "ee4089737b262304a81893c2bf112c137860cc1a72e4c55abd1416cfad6fa185",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/crosscheck-in-2.png",
+      "bytes": 10904,
+      "sha256": "391187873c70df7273e65789591373a1bac192d58bc09cc326bdb6306ba44009",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/crosscheck-in-3.png",
+      "bytes": 10909,
+      "sha256": "bb9299cb8d933ede8c0050f7a1d427851c0da86e56b520f88607c0caf1baf77c",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/crosscheck-in-4.png",
+      "bytes": 10904,
+      "sha256": "5899eded604d99cdb95c0297a3996ebb305996a093ae6b4e26af888a6c5b9891",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/crosscheck-out-0.png",
+      "bytes": 10909,
+      "sha256": "bb9299cb8d933ede8c0050f7a1d427851c0da86e56b520f88607c0caf1baf77c",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/crosscheck-out-1.png",
+      "bytes": 10904,
+      "sha256": "391187873c70df7273e65789591373a1bac192d58bc09cc326bdb6306ba44009",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/crosscheck-out-2.png",
+      "bytes": 10909,
+      "sha256": "ee4089737b262304a81893c2bf112c137860cc1a72e4c55abd1416cfad6fa185",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/crosscheck-out-3.png",
+      "bytes": 10908,
+      "sha256": "5f2a87de982f314554a0877f43c69e3d2246af4d074bac35fa59fdafe87aa013",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/crosscheck-out-4.png",
+      "bytes": 9856,
+      "sha256": "dba9ee72bee6a6cf2a78f42a98b78c6482a14359f9e83984055e267682c7f542",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/crosscheck.png",
+      "bytes": 10904,
+      "sha256": "5899eded604d99cdb95c0297a3996ebb305996a093ae6b4e26af888a6c5b9891",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/csv-fields-in-0.png",
+      "bytes": 10908,
+      "sha256": "5f2a87de982f314554a0877f43c69e3d2246af4d074bac35fa59fdafe87aa013",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/csv-fields-in-1.png",
+      "bytes": 10909,
+      "sha256": "ee4089737b262304a81893c2bf112c137860cc1a72e4c55abd1416cfad6fa185",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/csv-fields-in-2.png",
+      "bytes": 10904,
+      "sha256": "391187873c70df7273e65789591373a1bac192d58bc09cc326bdb6306ba44009",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/csv-fields-in-3.png",
+      "bytes": 10909,
+      "sha256": "bb9299cb8d933ede8c0050f7a1d427851c0da86e56b520f88607c0caf1baf77c",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/csv-fields-in-4.png",
+      "bytes": 10904,
+      "sha256": "5899eded604d99cdb95c0297a3996ebb305996a093ae6b4e26af888a6c5b9891",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/csv-fields-out-0.png",
+      "bytes": 10909,
+      "sha256": "bb9299cb8d933ede8c0050f7a1d427851c0da86e56b520f88607c0caf1baf77c",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/csv-fields-out-1.png",
+      "bytes": 10904,
+      "sha256": "391187873c70df7273e65789591373a1bac192d58bc09cc326bdb6306ba44009",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/csv-fields-out-2.png",
+      "bytes": 10909,
+      "sha256": "ee4089737b262304a81893c2bf112c137860cc1a72e4c55abd1416cfad6fa185",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/csv-fields-out-3.png",
+      "bytes": 10908,
+      "sha256": "5f2a87de982f314554a0877f43c69e3d2246af4d074bac35fa59fdafe87aa013",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/csv-fields-out-4.png",
+      "bytes": 9856,
+      "sha256": "dba9ee72bee6a6cf2a78f42a98b78c6482a14359f9e83984055e267682c7f542",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/csv-fields.png",
+      "bytes": 10904,
+      "sha256": "5899eded604d99cdb95c0297a3996ebb305996a093ae6b4e26af888a6c5b9891",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/deliverables-in-0.png",
+      "bytes": 10901,
+      "sha256": "e926a16c24f5d0e82a3f7a62be98ce6b1d4966027efc044e0e3128953c2c8817",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/deliverables-in-1.png",
+      "bytes": 10901,
+      "sha256": "722d186de3ecc76ea845b4bc13e0372c47d60c2f37200e1ed6c7dbbf836ce270",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/deliverables-in-2.png",
+      "bytes": 10896,
+      "sha256": "81285ba6e2a57906ec67d02e57b958b04278f8f1a5f1613a28e20ce66f50ecb9",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/deliverables-in-3.png",
+      "bytes": 10902,
+      "sha256": "ac7bc95e16e49ae78ef6da4abc03088d0afc2d981dcbe81f29c59b492e2e14ae",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/deliverables-in-4.png",
+      "bytes": 10903,
+      "sha256": "c05af1c7eb0c2fb4d2f9656a4a3959ab8f654425c1e9431adf0d8617ce073b58",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/deliverables-out-0.png",
+      "bytes": 10902,
+      "sha256": "ac7bc95e16e49ae78ef6da4abc03088d0afc2d981dcbe81f29c59b492e2e14ae",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/deliverables-out-1.png",
+      "bytes": 10896,
+      "sha256": "81285ba6e2a57906ec67d02e57b958b04278f8f1a5f1613a28e20ce66f50ecb9",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/deliverables-out-2.png",
+      "bytes": 10901,
+      "sha256": "722d186de3ecc76ea845b4bc13e0372c47d60c2f37200e1ed6c7dbbf836ce270",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/deliverables-out-3.png",
+      "bytes": 10901,
+      "sha256": "e926a16c24f5d0e82a3f7a62be98ce6b1d4966027efc044e0e3128953c2c8817",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/deliverables-out-4.png",
+      "bytes": 9846,
+      "sha256": "006765edeeaaffd5d3e9798e6b2962c7d76fb64072edfed7bcd27694da6fa3d4",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/deliverables.png",
+      "bytes": 10903,
+      "sha256": "c05af1c7eb0c2fb4d2f9656a4a3959ab8f654425c1e9431adf0d8617ce073b58",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/example-in-0.png",
+      "bytes": 10908,
+      "sha256": "e425980e61c0cd553a639e705e2b4a25cb18dccfd06edb75ba3ec9f7cf86a912",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/example-in-1.png",
+      "bytes": 10909,
+      "sha256": "d0a2c31aa7b6be1a4e005b09d693de3c94fa3f8d03a52172f477c484b518fe88",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/example-in-2.png",
+      "bytes": 10904,
+      "sha256": "33c506f328b6f6c4e128330c7a9aaec98ad932f6f9f42b0d101b933e1652e6af",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/example-in-3.png",
+      "bytes": 10909,
+      "sha256": "b50316ea42a3035b7494577da01fb8289b4938a951007cde56356a61ed9fd0d1",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/example-in-4.png",
+      "bytes": 10904,
+      "sha256": "a34f5caa2c232847d8f32320b3d4affe67780360dbf97138b3ce72e611fb4be3",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/example-out-0.png",
+      "bytes": 10909,
+      "sha256": "b50316ea42a3035b7494577da01fb8289b4938a951007cde56356a61ed9fd0d1",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/example-out-1.png",
+      "bytes": 10904,
+      "sha256": "33c506f328b6f6c4e128330c7a9aaec98ad932f6f9f42b0d101b933e1652e6af",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/example-out-2.png",
+      "bytes": 10909,
+      "sha256": "d0a2c31aa7b6be1a4e005b09d693de3c94fa3f8d03a52172f477c484b518fe88",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/example-out-3.png",
+      "bytes": 10908,
+      "sha256": "e425980e61c0cd553a639e705e2b4a25cb18dccfd06edb75ba3ec9f7cf86a912",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/example-out-4.png",
+      "bytes": 9511,
+      "sha256": "f6d9549d9f33c0f2177a6ad06be2768e723a1c5cb2774b26f9e5c01fa7bd408e",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/example.png",
+      "bytes": 10904,
+      "sha256": "a34f5caa2c232847d8f32320b3d4affe67780360dbf97138b3ce72e611fb4be3",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/formula-in-0.png",
+      "bytes": 10901,
+      "sha256": "82a74921232c2873e571311aba169229ef8fe0c8aa65d083bb4bd996468b1e91",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/formula-in-1.png",
+      "bytes": 10901,
+      "sha256": "344cc22bfe941ac05c25971cedfd77d0923e93064bfd140546c24ceacca5e5ca",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/formula-in-2.png",
+      "bytes": 10896,
+      "sha256": "cd29fcff873ec591b7354b68e414bf5f7923a2ea7f90be51b7742061d6af5f71",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/formula-in-3.png",
+      "bytes": 10902,
+      "sha256": "25b2d17af4750e491d034cb61b2481600e9b7836e92d622eaafe3b8c71b1f0ca",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/formula-in-4.png",
+      "bytes": 10903,
+      "sha256": "c6ae935816a2c4d5871404097e378dd95b9689649c6b3ce7be9255b55042dabf",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/formula-out-0.png",
+      "bytes": 10902,
+      "sha256": "25b2d17af4750e491d034cb61b2481600e9b7836e92d622eaafe3b8c71b1f0ca",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/formula-out-1.png",
+      "bytes": 10896,
+      "sha256": "cd29fcff873ec591b7354b68e414bf5f7923a2ea7f90be51b7742061d6af5f71",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/formula-out-2.png",
+      "bytes": 10901,
+      "sha256": "344cc22bfe941ac05c25971cedfd77d0923e93064bfd140546c24ceacca5e5ca",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/formula-out-3.png",
+      "bytes": 10901,
+      "sha256": "82a74921232c2873e571311aba169229ef8fe0c8aa65d083bb4bd996468b1e91",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/formula-out-4.png",
+      "bytes": 9685,
+      "sha256": "f8e3a98de98db7fc3ef6d473a703395f7952bead33c29541e481da41a9bb8f77",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/formula.png",
+      "bytes": 10903,
+      "sha256": "c6ae935816a2c4d5871404097e378dd95b9689649c6b3ce7be9255b55042dabf",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/four-files-in-0.png",
+      "bytes": 10901,
+      "sha256": "e926a16c24f5d0e82a3f7a62be98ce6b1d4966027efc044e0e3128953c2c8817",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/four-files-in-1.png",
+      "bytes": 10901,
+      "sha256": "722d186de3ecc76ea845b4bc13e0372c47d60c2f37200e1ed6c7dbbf836ce270",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/four-files-in-2.png",
+      "bytes": 10896,
+      "sha256": "81285ba6e2a57906ec67d02e57b958b04278f8f1a5f1613a28e20ce66f50ecb9",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/four-files-in-3.png",
+      "bytes": 10902,
+      "sha256": "ac7bc95e16e49ae78ef6da4abc03088d0afc2d981dcbe81f29c59b492e2e14ae",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/four-files-in-4.png",
+      "bytes": 10903,
+      "sha256": "c05af1c7eb0c2fb4d2f9656a4a3959ab8f654425c1e9431adf0d8617ce073b58",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/four-files-out-0.png",
+      "bytes": 10902,
+      "sha256": "ac7bc95e16e49ae78ef6da4abc03088d0afc2d981dcbe81f29c59b492e2e14ae",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/four-files-out-1.png",
+      "bytes": 10896,
+      "sha256": "81285ba6e2a57906ec67d02e57b958b04278f8f1a5f1613a28e20ce66f50ecb9",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/four-files-out-2.png",
+      "bytes": 10901,
+      "sha256": "722d186de3ecc76ea845b4bc13e0372c47d60c2f37200e1ed6c7dbbf836ce270",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/four-files-out-3.png",
+      "bytes": 10901,
+      "sha256": "e926a16c24f5d0e82a3f7a62be98ce6b1d4966027efc044e0e3128953c2c8817",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/four-files-out-4.png",
+      "bytes": 9846,
+      "sha256": "006765edeeaaffd5d3e9798e6b2962c7d76fb64072edfed7bcd27694da6fa3d4",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/four-files.png",
+      "bytes": 10903,
+      "sha256": "c05af1c7eb0c2fb4d2f9656a4a3959ab8f654425c1e9431adf0d8617ce073b58",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/hardware-in-0.png",
+      "bytes": 10903,
+      "sha256": "809da44e3e04dcdf08d493d524ecc18b016cebf4d52df588b06a0ef036c13e07",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/hardware-in-1.png",
+      "bytes": 10903,
+      "sha256": "30a2603b068d83e6861d5aea0761dd33e26da50ec0f3076bc28cbcc799abced3",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/hardware-in-2.png",
+      "bytes": 10898,
+      "sha256": "6e2747fa99c9d1205983f4f64e7558ee622f335e9293fce15b96c5aa2df62a81",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/hardware-in-3.png",
+      "bytes": 10904,
+      "sha256": "f53251ef3c222f65ad9946d97435528ce8e771c2c3285c19d0eb0f4fc066e6f4",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/hardware-in-4.png",
+      "bytes": 10903,
+      "sha256": "1f69a50d00d537013546de00f7104a3eb3c13246587fe5a28421a50a2d00cb5d",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/hardware-out-0.png",
+      "bytes": 10904,
+      "sha256": "f53251ef3c222f65ad9946d97435528ce8e771c2c3285c19d0eb0f4fc066e6f4",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/hardware-out-1.png",
+      "bytes": 10898,
+      "sha256": "6e2747fa99c9d1205983f4f64e7558ee622f335e9293fce15b96c5aa2df62a81",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/hardware-out-2.png",
+      "bytes": 10903,
+      "sha256": "30a2603b068d83e6861d5aea0761dd33e26da50ec0f3076bc28cbcc799abced3",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/hardware-out-3.png",
+      "bytes": 10903,
+      "sha256": "809da44e3e04dcdf08d493d524ecc18b016cebf4d52df588b06a0ef036c13e07",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/hardware-out-4.png",
+      "bytes": 9988,
+      "sha256": "75d367bfe177613871bbe093b91d40fa08f9be08d784424723bbcc4c4881f3e1",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/hardware.png",
+      "bytes": 10903,
+      "sha256": "1f69a50d00d537013546de00f7104a3eb3c13246587fe5a28421a50a2d00cb5d",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/last-cost-in-0.png",
+      "bytes": 10899,
+      "sha256": "4580d3bec8893a5444d51879bea9fb0dda5a1980fec844da97c2687b3e177666",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/last-cost-in-1.png",
+      "bytes": 10900,
+      "sha256": "14d2e13c363da351655587fd09dc173b8d96bf76562261823f73539126583c04",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/last-cost-in-2.png",
+      "bytes": 10895,
+      "sha256": "3acbd0b07439ec78170ea2a08ec22d6281afa1e7e74dc828796c9e47eb546166",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/last-cost-in-3.png",
+      "bytes": 10901,
+      "sha256": "4a8a4535e1433d3bf8e45b36c1bbb1cf5615498e0205b6a389e3606e4360c61b",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/last-cost-in-4.png",
+      "bytes": 10895,
+      "sha256": "deb6d2f53cf9ab8f517cb83e479ea0a08d2257dfc03f35d7af21e39e68ddcddd",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/last-cost-out-0.png",
+      "bytes": 10901,
+      "sha256": "4a8a4535e1433d3bf8e45b36c1bbb1cf5615498e0205b6a389e3606e4360c61b",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/last-cost-out-1.png",
+      "bytes": 10895,
+      "sha256": "3acbd0b07439ec78170ea2a08ec22d6281afa1e7e74dc828796c9e47eb546166",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/last-cost-out-2.png",
+      "bytes": 10900,
+      "sha256": "14d2e13c363da351655587fd09dc173b8d96bf76562261823f73539126583c04",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/last-cost-out-3.png",
+      "bytes": 10899,
+      "sha256": "4580d3bec8893a5444d51879bea9fb0dda5a1980fec844da97c2687b3e177666",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/last-cost-out-4.png",
+      "bytes": 8694,
+      "sha256": "2bea96f567fb5079bc7e69e472346ae0544681a771c51149bc1088aceba18f36",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/last-cost.png",
+      "bytes": 10895,
+      "sha256": "deb6d2f53cf9ab8f517cb83e479ea0a08d2257dfc03f35d7af21e39e68ddcddd",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/memory-in-0.png",
+      "bytes": 10905,
+      "sha256": "cdb2d4dc77f75597008a00d0705a2c002fc3c401ca4cab9d84c2110b592b1f56",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/memory-in-1.png",
+      "bytes": 10905,
+      "sha256": "8f4f6498822e4d85f784c208fe000669c9d336aa0cc20f8f086ada96a8bfe3f7",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/memory-in-2.png",
+      "bytes": 10901,
+      "sha256": "4e72dbd7904e3347ef84d3b17d085cd301a75d493c4c9f42fb836e9a2f34a6ca",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/memory-in-3.png",
+      "bytes": 10906,
+      "sha256": "113d5b59595190f9b25e2914360e4a94bfb6d5fb1a26b539e3cce46fd8470d5a",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/memory-in-4.png",
+      "bytes": 10901,
+      "sha256": "d2bbaa1324c3ba6a2760e6ac147bad4e2404ea9104a48db3faa351c941a9d042",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/memory-out-0.png",
+      "bytes": 10906,
+      "sha256": "113d5b59595190f9b25e2914360e4a94bfb6d5fb1a26b539e3cce46fd8470d5a",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/memory-out-1.png",
+      "bytes": 10901,
+      "sha256": "4e72dbd7904e3347ef84d3b17d085cd301a75d493c4c9f42fb836e9a2f34a6ca",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/memory-out-2.png",
+      "bytes": 10905,
+      "sha256": "8f4f6498822e4d85f784c208fe000669c9d336aa0cc20f8f086ada96a8bfe3f7",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/memory-out-3.png",
+      "bytes": 10905,
+      "sha256": "cdb2d4dc77f75597008a00d0705a2c002fc3c401ca4cab9d84c2110b592b1f56",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/memory-out-4.png",
+      "bytes": 9507,
+      "sha256": "ddbae19b234e8c56e72b6b7f7188859897f9190f633723796e62a8030afcaba5",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/memory.png",
+      "bytes": 10901,
+      "sha256": "d2bbaa1324c3ba6a2760e6ac147bad4e2404ea9104a48db3faa351c941a9d042",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/missing-boundaries-in-0.png",
+      "bytes": 10908,
+      "sha256": "79a18dc058e64db472260031148bd8b534f2cecb644f896618013b3545491356",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/missing-boundaries-in-1.png",
+      "bytes": 10909,
+      "sha256": "74a451ed737442b3b893a88a6b1d45ec9d31a5c8739dff3328a5f106cf8614b0",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/missing-boundaries-in-2.png",
+      "bytes": 10904,
+      "sha256": "3725eae1aacf023a31c41ed198770d08bd9ad149c96a2167e95fc3851d697ae1",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/missing-boundaries-in-3.png",
+      "bytes": 10909,
+      "sha256": "1232aa1e1697c4c7ead5a616489c3711b5f2a384112368104bfcc5175e0baabb",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/missing-boundaries-in-4.png",
+      "bytes": 10904,
+      "sha256": "d3decddedb08a6b5f7757a9e7c069e61165251c6ef38bdeacea7b0fc6a192fd3",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/missing-boundaries-out-0.png",
+      "bytes": 10909,
+      "sha256": "1232aa1e1697c4c7ead5a616489c3711b5f2a384112368104bfcc5175e0baabb",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/missing-boundaries-out-1.png",
+      "bytes": 10904,
+      "sha256": "3725eae1aacf023a31c41ed198770d08bd9ad149c96a2167e95fc3851d697ae1",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/missing-boundaries-out-2.png",
+      "bytes": 10909,
+      "sha256": "74a451ed737442b3b893a88a6b1d45ec9d31a5c8739dff3328a5f106cf8614b0",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/missing-boundaries-out-3.png",
+      "bytes": 10908,
+      "sha256": "79a18dc058e64db472260031148bd8b534f2cecb644f896618013b3545491356",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/missing-boundaries-out-4.png",
+      "bytes": 9160,
+      "sha256": "08cf87b206e3a0daafe28e0011af8acb8c52d21741c83b613505b1942abe914d",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/missing-boundaries.png",
+      "bytes": 10904,
+      "sha256": "d3decddedb08a6b5f7757a9e7c069e61165251c6ef38bdeacea7b0fc6a192fd3",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/missing-fields-in-0.png",
+      "bytes": 10908,
+      "sha256": "6d2c3fd053cecff2629deaf593d719b02415f0763ec7be344e47ba9f86f19ca1",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/missing-fields-in-1.png",
+      "bytes": 10909,
+      "sha256": "226932271fc9ef63a6c7db2d2aeca5a105194e0a90f2c0b3717676de3ea9cb4e",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/missing-fields-in-2.png",
+      "bytes": 10904,
+      "sha256": "749ea5c65d034c2302201ebe410b3ea068e38fd223ca5d144742adfc0e47f363",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/missing-fields-in-3.png",
+      "bytes": 10909,
+      "sha256": "f1bd69f47c8c8cae6621a455903002fc9f507e671f25d51f7162c36a79a1ca13",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/missing-fields-in-4.png",
+      "bytes": 10904,
+      "sha256": "fb898fb4b9a4eca709abc0effe102c05c59ea2a7bf53931e3fd4f37c0373b677",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/missing-fields-out-0.png",
+      "bytes": 10909,
+      "sha256": "f1bd69f47c8c8cae6621a455903002fc9f507e671f25d51f7162c36a79a1ca13",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/missing-fields-out-1.png",
+      "bytes": 10904,
+      "sha256": "749ea5c65d034c2302201ebe410b3ea068e38fd223ca5d144742adfc0e47f363",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/missing-fields-out-2.png",
+      "bytes": 10909,
+      "sha256": "226932271fc9ef63a6c7db2d2aeca5a105194e0a90f2c0b3717676de3ea9cb4e",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/missing-fields-out-3.png",
+      "bytes": 10908,
+      "sha256": "6d2c3fd053cecff2629deaf593d719b02415f0763ec7be344e47ba9f86f19ca1",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/missing-fields-out-4.png",
+      "bytes": 9086,
+      "sha256": "1a428418eedbcc5a65e0d4ae5b29a471169569b8d38241c634167344c8bd1314",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/missing-fields.png",
+      "bytes": 10904,
+      "sha256": "fb898fb4b9a4eca709abc0effe102c05c59ea2a7bf53931e3fd4f37c0373b677",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/missing-time-in-0.png",
+      "bytes": 10908,
+      "sha256": "c4702aac3261da0ac3a29870daa6e2f391f93799b26c0dc3517250148faa7007",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/missing-time-in-1.png",
+      "bytes": 10909,
+      "sha256": "d8fa71ed5628a6e20f26fbbe72b5a1637dfa71a5f13333be97e8f99ec89dab1d",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/missing-time-in-2.png",
+      "bytes": 10904,
+      "sha256": "1ee534ce6da237b65dfb5f9ced9fdefed25c5f7f9b8367af7cfa0f6e0eec1685",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/missing-time-in-3.png",
+      "bytes": 10909,
+      "sha256": "2edca62f722fe732042cb71b182e88673abcde15ec7f275cbddd239a99f99e5f",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/missing-time-in-4.png",
+      "bytes": 10904,
+      "sha256": "38e27806e8161d4a40a08607f188908270627387b3d4f7d277dfb828c1cae9f3",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/missing-time-out-0.png",
+      "bytes": 10909,
+      "sha256": "2edca62f722fe732042cb71b182e88673abcde15ec7f275cbddd239a99f99e5f",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/missing-time-out-1.png",
+      "bytes": 10904,
+      "sha256": "1ee534ce6da237b65dfb5f9ced9fdefed25c5f7f9b8367af7cfa0f6e0eec1685",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/missing-time-out-2.png",
+      "bytes": 10909,
+      "sha256": "d8fa71ed5628a6e20f26fbbe72b5a1637dfa71a5f13333be97e8f99ec89dab1d",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/missing-time-out-3.png",
+      "bytes": 10908,
+      "sha256": "c4702aac3261da0ac3a29870daa6e2f391f93799b26c0dc3517250148faa7007",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/missing-time-out-4.png",
+      "bytes": 8898,
+      "sha256": "ebd9e427980476b9fb764d37eb62968afb432e9930b16785d8d1e1f1bb11650b",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/missing-time.png",
+      "bytes": 10904,
+      "sha256": "38e27806e8161d4a40a08607f188908270627387b3d4f7d277dfb828c1cae9f3",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/model-cost-in-0.png",
+      "bytes": 10900,
+      "sha256": "29191bc0f0e449580865236b84b5ad37bdf450d4d07462e97af86f4aec7686b7",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/model-cost-in-1.png",
+      "bytes": 10901,
+      "sha256": "d6b86a4ea4f338a77285f95f11d897dc75aa1eadf63a23f916b90fb7b0071a16",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/model-cost-in-2.png",
+      "bytes": 10896,
+      "sha256": "619f963558b4d9982cc9760fff28d6e58846716c905f66cca14cbd1a12ce09b4",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/model-cost-in-3.png",
+      "bytes": 10901,
+      "sha256": "a9897b64443ac97bbb7be2af1f198df9a1b6a7e17525a50dae8921e52a62759a",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/model-cost-in-4.png",
+      "bytes": 10898,
+      "sha256": "654d6eea7664796097d670b4d22c98a0e85f00cd13c5feeac927cdfab49b9d36",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/model-cost-out-0.png",
+      "bytes": 10901,
+      "sha256": "a9897b64443ac97bbb7be2af1f198df9a1b6a7e17525a50dae8921e52a62759a",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/model-cost-out-1.png",
+      "bytes": 10896,
+      "sha256": "619f963558b4d9982cc9760fff28d6e58846716c905f66cca14cbd1a12ce09b4",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/model-cost-out-2.png",
+      "bytes": 10901,
+      "sha256": "d6b86a4ea4f338a77285f95f11d897dc75aa1eadf63a23f916b90fb7b0071a16",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/model-cost-out-3.png",
+      "bytes": 10900,
+      "sha256": "29191bc0f0e449580865236b84b5ad37bdf450d4d07462e97af86f4aec7686b7",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/model-cost-out-4.png",
+      "bytes": 10447,
+      "sha256": "c424ec179d0fc5ae10de7e68a882b9a1ab69fad6a1f1cfe8b20e9501da344243",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/model-cost.png",
+      "bytes": 10898,
+      "sha256": "654d6eea7664796097d670b4d22c98a0e85f00cd13c5feeac927cdfab49b9d36",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/model-multipliers-in-0.png",
+      "bytes": 10900,
+      "sha256": "29191bc0f0e449580865236b84b5ad37bdf450d4d07462e97af86f4aec7686b7",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/model-multipliers-in-1.png",
+      "bytes": 10901,
+      "sha256": "d6b86a4ea4f338a77285f95f11d897dc75aa1eadf63a23f916b90fb7b0071a16",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/model-multipliers-in-2.png",
+      "bytes": 10896,
+      "sha256": "619f963558b4d9982cc9760fff28d6e58846716c905f66cca14cbd1a12ce09b4",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/model-multipliers-in-3.png",
+      "bytes": 10901,
+      "sha256": "a9897b64443ac97bbb7be2af1f198df9a1b6a7e17525a50dae8921e52a62759a",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/model-multipliers-in-4.png",
+      "bytes": 10898,
+      "sha256": "654d6eea7664796097d670b4d22c98a0e85f00cd13c5feeac927cdfab49b9d36",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/model-multipliers-out-0.png",
+      "bytes": 10901,
+      "sha256": "a9897b64443ac97bbb7be2af1f198df9a1b6a7e17525a50dae8921e52a62759a",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/model-multipliers-out-1.png",
+      "bytes": 10896,
+      "sha256": "619f963558b4d9982cc9760fff28d6e58846716c905f66cca14cbd1a12ce09b4",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/model-multipliers-out-2.png",
+      "bytes": 10901,
+      "sha256": "d6b86a4ea4f338a77285f95f11d897dc75aa1eadf63a23f916b90fb7b0071a16",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/model-multipliers-out-3.png",
+      "bytes": 10900,
+      "sha256": "29191bc0f0e449580865236b84b5ad37bdf450d4d07462e97af86f4aec7686b7",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/model-multipliers-out-4.png",
+      "bytes": 10447,
+      "sha256": "c424ec179d0fc5ae10de7e68a882b9a1ab69fad6a1f1cfe8b20e9501da344243",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/model-multipliers.png",
+      "bytes": 10898,
+      "sha256": "654d6eea7664796097d670b4d22c98a0e85f00cd13c5feeac927cdfab49b9d36",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/opinion-in-0.png",
+      "bytes": 10908,
+      "sha256": "375a40cab4ee4e93a88c6b24a3dc9f32bf76283d2b7de2f1801244d4dba184dc",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/opinion-in-1.png",
+      "bytes": 10909,
+      "sha256": "eb8795e93cb940095a5f15c669fbcad785a7f3df6be81537c4898b25fec74d77",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/opinion-in-2.png",
+      "bytes": 10904,
+      "sha256": "14f9ec8196b66adb2513bcd08fc3d43bc575028d8a85a8e267736a1e6157d522",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/opinion-in-3.png",
+      "bytes": 10909,
+      "sha256": "221ba251beccca267c709142ae389e8098047ecba575de9cd94a54579002c12f",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/opinion-in-4.png",
+      "bytes": 10904,
+      "sha256": "6c8259067f1af37dda030d83e304083315c0c911f72dd9332d8dc2693f0c24e3",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/opinion-out-0.png",
+      "bytes": 10909,
+      "sha256": "221ba251beccca267c709142ae389e8098047ecba575de9cd94a54579002c12f",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/opinion-out-1.png",
+      "bytes": 10904,
+      "sha256": "14f9ec8196b66adb2513bcd08fc3d43bc575028d8a85a8e267736a1e6157d522",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/opinion-out-2.png",
+      "bytes": 10909,
+      "sha256": "eb8795e93cb940095a5f15c669fbcad785a7f3df6be81537c4898b25fec74d77",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/opinion-out-3.png",
+      "bytes": 10908,
+      "sha256": "375a40cab4ee4e93a88c6b24a3dc9f32bf76283d2b7de2f1801244d4dba184dc",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/opinion-out-4.png",
+      "bytes": 9346,
+      "sha256": "f2b41de07f67c0c8f1b0f525f05e4317bada5e94dbb804e0fc51e51dd82d4ef5",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/opinion.png",
+      "bytes": 10904,
+      "sha256": "6c8259067f1af37dda030d83e304083315c0c911f72dd9332d8dc2693f0c24e3",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/sample-only-in-0.png",
+      "bytes": 10903,
+      "sha256": "2f222174d7c139dc8b46eadd7f5fc59bfbb914e4b2386d6e68394ac8356489ec",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/sample-only-in-1.png",
+      "bytes": 10903,
+      "sha256": "e1d84006ee8408250c8d5e21726ba7857814418c173354f091b593f9f787a63c",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/sample-only-in-2.png",
+      "bytes": 10899,
+      "sha256": "7a1c4319e080f1570b75c63ac5527d524e3973b991e3896bd2e99f26142008d0",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/sample-only-in-3.png",
+      "bytes": 10904,
+      "sha256": "8c4597f97423db329bb4daf66a524dd669e8c341c66b7e496bcfdca2c355a694",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/sample-only-in-4.png",
+      "bytes": 10899,
+      "sha256": "a47ece7620c3cfc818f23f9f3f1044fa272f4656f9feac59226f0554b462e98b",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/sample-only-out-0.png",
+      "bytes": 10904,
+      "sha256": "8c4597f97423db329bb4daf66a524dd669e8c341c66b7e496bcfdca2c355a694",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/sample-only-out-1.png",
+      "bytes": 10899,
+      "sha256": "7a1c4319e080f1570b75c63ac5527d524e3973b991e3896bd2e99f26142008d0",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/sample-only-out-2.png",
+      "bytes": 10903,
+      "sha256": "e1d84006ee8408250c8d5e21726ba7857814418c173354f091b593f9f787a63c",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/sample-only-out-3.png",
+      "bytes": 10903,
+      "sha256": "2f222174d7c139dc8b46eadd7f5fc59bfbb914e4b2386d6e68394ac8356489ec",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/sample-only-out-4.png",
+      "bytes": 9547,
+      "sha256": "4db69264d154c82a12d7122fb92095caf522a3a27cd54fbce8aeba878c9096d1",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/sample-only.png",
+      "bytes": 10899,
+      "sha256": "a47ece7620c3cfc818f23f9f3f1044fa272f4656f9feac59226f0554b462e98b",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/schedule-check-in-0.png",
+      "bytes": 10908,
+      "sha256": "5f2a87de982f314554a0877f43c69e3d2246af4d074bac35fa59fdafe87aa013",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/schedule-check-in-1.png",
+      "bytes": 10909,
+      "sha256": "ee4089737b262304a81893c2bf112c137860cc1a72e4c55abd1416cfad6fa185",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/schedule-check-in-2.png",
+      "bytes": 10904,
+      "sha256": "391187873c70df7273e65789591373a1bac192d58bc09cc326bdb6306ba44009",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/schedule-check-in-3.png",
+      "bytes": 10909,
+      "sha256": "bb9299cb8d933ede8c0050f7a1d427851c0da86e56b520f88607c0caf1baf77c",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/schedule-check-in-4.png",
+      "bytes": 10904,
+      "sha256": "5899eded604d99cdb95c0297a3996ebb305996a093ae6b4e26af888a6c5b9891",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/schedule-check-out-0.png",
+      "bytes": 10909,
+      "sha256": "bb9299cb8d933ede8c0050f7a1d427851c0da86e56b520f88607c0caf1baf77c",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/schedule-check-out-1.png",
+      "bytes": 10904,
+      "sha256": "391187873c70df7273e65789591373a1bac192d58bc09cc326bdb6306ba44009",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/schedule-check-out-2.png",
+      "bytes": 10909,
+      "sha256": "ee4089737b262304a81893c2bf112c137860cc1a72e4c55abd1416cfad6fa185",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/schedule-check-out-3.png",
+      "bytes": 10908,
+      "sha256": "5f2a87de982f314554a0877f43c69e3d2246af4d074bac35fa59fdafe87aa013",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/schedule-check-out-4.png",
+      "bytes": 9856,
+      "sha256": "dba9ee72bee6a6cf2a78f42a98b78c6482a14359f9e83984055e267682c7f542",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/schedule-check.png",
+      "bytes": 10904,
+      "sha256": "5899eded604d99cdb95c0297a3996ebb305996a093ae6b4e26af888a6c5b9891",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/source-time-in-0.png",
+      "bytes": 10901,
+      "sha256": "a424e29dd39a6f533cd8ca8719320e3c9d9a54ebcda3df1bd85eee5815821333",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/source-time-in-1.png",
+      "bytes": 10901,
+      "sha256": "b101b578a6bc124c9e457baebbd5e74a3c1990cc9bcc033becbdd0a064b3191d",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/source-time-in-2.png",
+      "bytes": 10896,
+      "sha256": "3ac51138335a6daa483780cf3ac9e7fb91ba67e2941f459e2ca1ea4dd9b7e439",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/source-time-in-3.png",
+      "bytes": 10902,
+      "sha256": "c42ffe8a3078e9a519cf553b60002cc688edf6eed15bfb0cee98ab925e2210e1",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/source-time-in-4.png",
+      "bytes": 10903,
+      "sha256": "19de5ad87c9c6c2a4821dbe4f420e1a9c1f12dc084f9b5ff6ee894dcab2f9f5e",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/source-time-out-0.png",
+      "bytes": 10902,
+      "sha256": "c42ffe8a3078e9a519cf553b60002cc688edf6eed15bfb0cee98ab925e2210e1",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/source-time-out-1.png",
+      "bytes": 10896,
+      "sha256": "3ac51138335a6daa483780cf3ac9e7fb91ba67e2941f459e2ca1ea4dd9b7e439",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/source-time-out-2.png",
+      "bytes": 10901,
+      "sha256": "b101b578a6bc124c9e457baebbd5e74a3c1990cc9bcc033becbdd0a064b3191d",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/source-time-out-3.png",
+      "bytes": 10901,
+      "sha256": "a424e29dd39a6f533cd8ca8719320e3c9d9a54ebcda3df1bd85eee5815821333",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/source-time-out-4.png",
+      "bytes": 9824,
+      "sha256": "6caaba0e52df02ea5cb3ed504c7db584a5f3009d3b6d92a6b41a61dcdaba8f45",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/source-time.png",
+      "bytes": 10903,
+      "sha256": "19de5ad87c9c6c2a4821dbe4f420e1a9c1f12dc084f9b5ff6ee894dcab2f9f5e",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/system-summary-in-0.png",
+      "bytes": 10901,
+      "sha256": "97050ddd914a223130c154e90ceb3726caba1d61701b0ebdde69d582b13b6f77",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/system-summary-in-1.png",
+      "bytes": 10901,
+      "sha256": "ad25e5e593e08ab3d9c014cf95971c327bf169ba848092f577107eeb782d32f2",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/system-summary-in-2.png",
+      "bytes": 10896,
+      "sha256": "3892dea8d036187a8df3fd6ad4d55cd8c119a0cfea206700bcecc01d70cc655b",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/system-summary-in-3.png",
+      "bytes": 10902,
+      "sha256": "4a16c7ff41760b005b66b92d673403454900dc68592b573f458d8f6ef9ba90fd",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/system-summary-in-4.png",
+      "bytes": 10903,
+      "sha256": "852607a9d7e31f47f9db525408f3db30a005f3e7fcbf13c4ac61b4e549d71cbe",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/system-summary-out-0.png",
+      "bytes": 10902,
+      "sha256": "4a16c7ff41760b005b66b92d673403454900dc68592b573f458d8f6ef9ba90fd",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/system-summary-out-1.png",
+      "bytes": 10896,
+      "sha256": "3892dea8d036187a8df3fd6ad4d55cd8c119a0cfea206700bcecc01d70cc655b",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/system-summary-out-2.png",
+      "bytes": 10901,
+      "sha256": "ad25e5e593e08ab3d9c014cf95971c327bf169ba848092f577107eeb782d32f2",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/system-summary-out-3.png",
+      "bytes": 10901,
+      "sha256": "97050ddd914a223130c154e90ceb3726caba1d61701b0ebdde69d582b13b6f77",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/system-summary-out-4.png",
+      "bytes": 9616,
+      "sha256": "68fddca9b3d5f487af4f518e6517d4fd2ab08b470507993ca98c9d57251d8929",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/system-summary.png",
+      "bytes": 10903,
+      "sha256": "852607a9d7e31f47f9db525408f3db30a005f3e7fcbf13c4ac61b4e549d71cbe",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/verbatim-in-0.png",
+      "bytes": 10908,
+      "sha256": "5ded5ba1d86cc13c9d59aebd749c70f9fc7be3d0e7c80f3a9934bffc3d0f4d5a",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/verbatim-in-1.png",
+      "bytes": 10909,
+      "sha256": "7d515ce6f27eb5a776097d89167b44bebd408b0225e6ad004c1c6764cd3f8917",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/verbatim-in-2.png",
+      "bytes": 10904,
+      "sha256": "f164f533b239889e24585132e47bf41a0256d57866e55c5bbb2968b59dc26bd2",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/verbatim-in-3.png",
+      "bytes": 10909,
+      "sha256": "f639b885e36d226690463e519adc4bf7a8ac260310266c68acafd742590212a1",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/verbatim-in-4.png",
+      "bytes": 10904,
+      "sha256": "c3ed08462a9811c7d08872ac0d64eb8214561bba8719e13c843d238b01cc982b",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/verbatim-out-0.png",
+      "bytes": 10909,
+      "sha256": "f639b885e36d226690463e519adc4bf7a8ac260310266c68acafd742590212a1",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/verbatim-out-1.png",
+      "bytes": 10904,
+      "sha256": "f164f533b239889e24585132e47bf41a0256d57866e55c5bbb2968b59dc26bd2",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/verbatim-out-2.png",
+      "bytes": 10909,
+      "sha256": "7d515ce6f27eb5a776097d89167b44bebd408b0225e6ad004c1c6764cd3f8917",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/verbatim-out-3.png",
+      "bytes": 10908,
+      "sha256": "5ded5ba1d86cc13c9d59aebd749c70f9fc7be3d0e7c80f3a9934bffc3d0f4d5a",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/verbatim-out-4.png",
+      "bytes": 9464,
+      "sha256": "3cf31f6f95f166b05410b0964a5b9c4ac78bae114f3a4e1fe2588d7cc01a87ec",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/verbatim.png",
+      "bytes": 10904,
+      "sha256": "c3ed08462a9811c7d08872ac0d64eb8214561bba8719e13c843d238b01cc982b",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/verify-number-in-0.png",
+      "bytes": 10901,
+      "sha256": "c831af486eed9d3171095d424715de3a9bfa032fcbfe0797fd999aca181357a5",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/verify-number-in-1.png",
+      "bytes": 10901,
+      "sha256": "93006232264f993f3b604377bab23ab296c49c65f0152f2f98fed771d0752b23",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/verify-number-in-2.png",
+      "bytes": 10896,
+      "sha256": "9b786f219dbb043929f6d371c72808206c2e841950b3df1e428a5be59935d3d0",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/verify-number-in-3.png",
+      "bytes": 10902,
+      "sha256": "b4f0c79d7a9309e39f9b6d0b0cee0459c708c9ec0d5cc43cb2561bb5c456be62",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/verify-number-in-4.png",
+      "bytes": 10903,
+      "sha256": "0860378f67f10008789a557fe0bf18bc34ae0aa7ead699f2d57a766e41cfc351",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/verify-number-out-0.png",
+      "bytes": 10902,
+      "sha256": "b4f0c79d7a9309e39f9b6d0b0cee0459c708c9ec0d5cc43cb2561bb5c456be62",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/verify-number-out-1.png",
+      "bytes": 10896,
+      "sha256": "9b786f219dbb043929f6d371c72808206c2e841950b3df1e428a5be59935d3d0",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/verify-number-out-2.png",
+      "bytes": 10901,
+      "sha256": "93006232264f993f3b604377bab23ab296c49c65f0152f2f98fed771d0752b23",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/verify-number-out-3.png",
+      "bytes": 10901,
+      "sha256": "c831af486eed9d3171095d424715de3a9bfa032fcbfe0797fd999aca181357a5",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/verify-number-out-4.png",
+      "bytes": 9778,
+      "sha256": "503ed45f67bdb0353d8c0c72f9431b69ceaf6af728ec9e7b00d9d685336477df",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/verify-number.png",
+      "bytes": 10903,
+      "sha256": "0860378f67f10008789a557fe0bf18bc34ae0aa7ead699f2d57a766e41cfc351",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/wechat-check-in-0.png",
+      "bytes": 10911,
+      "sha256": "d29b02669458599673f0dcf50fb59800c89c9bede57cf88391d471ad7cb02fbb",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/wechat-check-in-1.png",
+      "bytes": 10912,
+      "sha256": "498fce02b88041fce1e55c2f472ddd1ca30e63a5ed54ffeef73f7b2bab0b7090",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/wechat-check-in-2.png",
+      "bytes": 10907,
+      "sha256": "96cd14be84d66d3e339a03e324dcc347aa498d90617551a8714cf21e5215d0c6",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/wechat-check-in-3.png",
+      "bytes": 10912,
+      "sha256": "6d217bd1d305ecaf973b8e8904bc15ed63efea5492f81ad060f66e8b7f79f2f1",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/wechat-check-in-4.png",
+      "bytes": 10909,
+      "sha256": "4c455dada84876f065d589f9ef2a3998613a67a7f546456adf8b2f67fd0408a2",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/wechat-check-out-0.png",
+      "bytes": 10912,
+      "sha256": "6d217bd1d305ecaf973b8e8904bc15ed63efea5492f81ad060f66e8b7f79f2f1",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/wechat-check-out-1.png",
+      "bytes": 10907,
+      "sha256": "96cd14be84d66d3e339a03e324dcc347aa498d90617551a8714cf21e5215d0c6",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/wechat-check-out-2.png",
+      "bytes": 10912,
+      "sha256": "498fce02b88041fce1e55c2f472ddd1ca30e63a5ed54ffeef73f7b2bab0b7090",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/wechat-check-out-3.png",
+      "bytes": 10911,
+      "sha256": "d29b02669458599673f0dcf50fb59800c89c9bede57cf88391d471ad7cb02fbb",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/wechat-check-out-4.png",
+      "bytes": 9130,
+      "sha256": "73f5abe815975fa43e4fbedc7362fd2cd0ca8b3411bffce3e825d77ff7211993",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/wechat-check.png",
+      "bytes": 10909,
+      "sha256": "4c455dada84876f065d589f9ef2a3998613a67a7f546456adf8b2f67fd0408a2",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/wechat-condition-in-0.png",
+      "bytes": 199969,
+      "sha256": "47790522ccd2f933c622a6fd060045fe6f992f4e77aab8d7289d101769109c04",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/wechat-condition-in-1.png",
+      "bytes": 201739,
+      "sha256": "cfa79a4b5b8dc57ac8ae07a0c657f184750549358c1a451e37c40be2b9df4d82",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/wechat-condition-in-2.png",
+      "bytes": 203163,
+      "sha256": "589a6bf7eeba054d66904d3b7a0b202804da868f60ab4ef5b871766e5878bcea",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/wechat-condition-in-3.png",
+      "bytes": 204239,
+      "sha256": "1913dc7d10bf6a4095bcf85d39dd7fcf51920ef8d62f0cb22e6246a6d681d5dc",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/wechat-condition-in-4.png",
+      "bytes": 204811,
+      "sha256": "e81d0010b43d61f7c31033b1fee8263719c03d292b1fd44816809172740ccc9c",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/wechat-condition-out-0.png",
+      "bytes": 204239,
+      "sha256": "1913dc7d10bf6a4095bcf85d39dd7fcf51920ef8d62f0cb22e6246a6d681d5dc",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/wechat-condition-out-1.png",
+      "bytes": 203163,
+      "sha256": "589a6bf7eeba054d66904d3b7a0b202804da868f60ab4ef5b871766e5878bcea",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/wechat-condition-out-2.png",
+      "bytes": 201739,
+      "sha256": "cfa79a4b5b8dc57ac8ae07a0c657f184750549358c1a451e37c40be2b9df4d82",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/wechat-condition-out-3.png",
+      "bytes": 199969,
+      "sha256": "47790522ccd2f933c622a6fd060045fe6f992f4e77aab8d7289d101769109c04",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/wechat-condition-out-4.png",
+      "bytes": 196410,
+      "sha256": "819fe6d207c8c610d1c9d1a194b24435329b1477230d6d46842f592ac4ec363a",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/wechat-condition.png",
+      "bytes": 204811,
+      "sha256": "e81d0010b43d61f7c31033b1fee8263719c03d292b1fd44816809172740ccc9c",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/wechat-entry-in-0.png",
+      "bytes": 10911,
+      "sha256": "d29b02669458599673f0dcf50fb59800c89c9bede57cf88391d471ad7cb02fbb",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/wechat-entry-in-1.png",
+      "bytes": 10912,
+      "sha256": "498fce02b88041fce1e55c2f472ddd1ca30e63a5ed54ffeef73f7b2bab0b7090",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/wechat-entry-in-2.png",
+      "bytes": 10907,
+      "sha256": "96cd14be84d66d3e339a03e324dcc347aa498d90617551a8714cf21e5215d0c6",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/wechat-entry-in-3.png",
+      "bytes": 10912,
+      "sha256": "6d217bd1d305ecaf973b8e8904bc15ed63efea5492f81ad060f66e8b7f79f2f1",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/wechat-entry-in-4.png",
+      "bytes": 10909,
+      "sha256": "4c455dada84876f065d589f9ef2a3998613a67a7f546456adf8b2f67fd0408a2",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/wechat-entry-out-0.png",
+      "bytes": 10912,
+      "sha256": "6d217bd1d305ecaf973b8e8904bc15ed63efea5492f81ad060f66e8b7f79f2f1",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/wechat-entry-out-1.png",
+      "bytes": 10907,
+      "sha256": "96cd14be84d66d3e339a03e324dcc347aa498d90617551a8714cf21e5215d0c6",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/wechat-entry-out-2.png",
+      "bytes": 10912,
+      "sha256": "498fce02b88041fce1e55c2f472ddd1ca30e63a5ed54ffeef73f7b2bab0b7090",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/wechat-entry-out-3.png",
+      "bytes": 10911,
+      "sha256": "d29b02669458599673f0dcf50fb59800c89c9bede57cf88391d471ad7cb02fbb",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/wechat-entry-out-4.png",
+      "bytes": 9130,
+      "sha256": "73f5abe815975fa43e4fbedc7362fd2cd0ca8b3411bffce3e825d77ff7211993",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/focus/wechat-entry.png",
+      "bytes": 10909,
+      "sha256": "4c455dada84876f065d589f9ef2a3998613a67a7f546456adf8b2f67fd0408a2",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/glass-0.png",
+      "bytes": 479788,
+      "sha256": "00a2a1fce7d74dce909ade5e8a946add84a7d491aa1867a05cb6d07a59e4a63f",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/glass-1.png",
+      "bytes": 366638,
+      "sha256": "b0fc9d0dbd81c68acfe4fa54ac5aa496ac0fb8d3e616d94cef9a706cf190d297",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/glass-2.png",
+      "bytes": 365586,
+      "sha256": "3c4bedc62693e151df58c1ee6f7cb1728c96f0a0163b9d66c800f9736325dcfa",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/memory.mp4",
+      "bytes": 1360965,
+      "sha256": "1beb8d5b4455efec04377991a4f4108351540af3526997c87199740d074f12ab",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/missing.png",
+      "bytes": 77163,
+      "sha256": "8b260343f0bc4e036a6667b24391785bab5d6a42eabd8f080e48022453930cfa",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/outro.mov",
+      "bytes": 6389602,
+      "sha256": "1b0dd8a6425d38cfc72c4f817790e7b079ff5d9e65838cbda7decf7a65adccca",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/rates.png",
+      "bytes": 124083,
+      "sha256": "4b987e94866486a5192ae388a192013d6c6ce40de9394296312fe6267c08505c",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/reference.png",
+      "bytes": 68939,
+      "sha256": "9e5c50895d640f2a2af0ae0869ff1207f91cca6537a44ad7377e3476cbd252e1",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/review-inputs.png",
+      "bytes": 74396,
+      "sha256": "3491d2a948e4f4205ab220274c345c361d93821684e7c4a51c2e060d729aa07e",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/schedule.png",
+      "bytes": 84289,
+      "sha256": "f9adb56fa8857ce314752a7ee83e1ed2d4f8b53b5e2a6f4909934597aae86f07",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/search.mp4",
+      "bytes": 5438738,
+      "sha256": "4625e92da653b115d1659d05f86824f3411a106b0371c6dcc7289da5191d1eba",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/sources.png",
+      "bytes": 285925,
+      "sha256": "3ef5efafb4f2ebbe24d9c2d84769820b1d3773a561626ec8a678dd95466a9248",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/summary-meaning.png",
+      "bytes": 97095,
+      "sha256": "be622254e3f6ab1442a898bb928ced9f1781445c7ec0fcf388ea9c3f5ef1b24e",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/summary.png",
+      "bytes": 94072,
+      "sha256": "6720ba5d2801e470cd7aa31476caa73a1c8d408fa9728208ac812fc993b70715",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/todo.png",
+      "bytes": 71040,
+      "sha256": "82aba4a36a5d17aaca735ef007f4374709f1519c29bdba04b389e942c19d0078",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/topics.png",
+      "bytes": 146403,
+      "sha256": "d66d6b27484150ed755d7c05a000b7868efb1fc663548918c83bbfd00501da7f",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/transcript-point.png",
+      "bytes": 60744,
+      "sha256": "263d184fa77f6fc2ed56730ae2a86f091a5d6ccde899bb96559d412fe565d544",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/unmentioned.png",
+      "bytes": 69943,
+      "sha256": "dd87cd40f93e8bf6ea4f2ab5549c83628c2c603a80208034890003badba23ba0",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/full-retake/wechat.mp4",
+      "bytes": 5472285,
+      "sha256": "c1448763bc96411fb203bfd798245b1026b196027565e55466d9158a27c3e13d",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/minute-fonts/SmileySans.ttf",
+      "bytes": 2629764,
+      "sha256": "e23c4f9b9e0d9d8e02958453a262e40b7ce9dd89fa22d3544944e7251f8d2040",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/retake/result.mp4",
+      "bytes": 1638737,
+      "sha256": "d0e0ba0e70b647ce91c1613e49283a5a5c9d8e16d4e7d99b2887179f7c4b4781",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/retake/task.mp4",
+      "bytes": 766290,
+      "sha256": "44e3bbdab4a9262d3c6ab72fecbe197bde488749f61e09f65dfcb684c493e174",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/revision/doc-model.png",
+      "bytes": 23037,
+      "sha256": "66f57b2b6fe676e45a4bf50ec5cf8d090a4033f95cea28aa258d10c356b8aa5e",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/revision/links.mp4",
+      "bytes": 3016085,
+      "sha256": "bf7fbfa252127b8c0fa22dec4ca3fca54ee0c063a4553994f3cea447651a2d84",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/revision/task.mp4",
+      "bytes": 1549112,
+      "sha256": "535014be75de494d5a8b88179075fc103ed6a39d5f92d2e97d5c967190695f3a",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/segment3/browser-settings.mp4",
+      "bytes": 645994,
+      "sha256": "f4c2ea1920167c85c2f1fa936299196793ff8cda6f6ae0bb9ac85d7aa7c238f0",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/segment3/models.mp4",
+      "bytes": 288343,
+      "sha256": "822a65f8987f2afd62622655994ba45fed919b08d3497bc1859f86e15ea1b637",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/segment5/amount.png",
+      "bytes": 3125,
+      "sha256": "107ac2f2332956544275aae8e6d0ad9c3310bc1e559a7a791acfa7de947f0423",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/segment5/ask.mp4",
+      "bytes": 719739,
+      "sha256": "2f94bcb7548aaf38a3710df2ed9bea57be92452640d941c809284ff13d10ccd9",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/segment5/bill.png",
+      "bytes": 6932,
+      "sha256": "b133a7d0f5c3cf937e311e99c56cc9ab24039482dd95d84e4dc1fa1e75be016e",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/segment5/complete.png",
+      "bytes": 12627,
+      "sha256": "74ac64d1fc04070591d679dad307d9678731299504282c44ae7850d8e5550ba0",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/segment5/submit.mp4",
+      "bytes": 265279,
+      "sha256": "dfdd65562f801fd6fad806b4602121e4cb745c885b2f7e40a7ba7630a800cebd",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/segment5/system.mp4",
+      "bytes": 287583,
+      "sha256": "08cf08bb038d095b3c3d3f432ceaa8a4e86b70a41496ef417c19e37b647e5f24",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/segment5/windows.mp4",
+      "bytes": 596119,
+      "sha256": "fda8e01f8340cf2954550606a9fb46925d1b5ff608c6b633476288998abde609",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/segment6/input.png",
+      "bytes": 149993,
+      "sha256": "515fd90e958fa0ff04ded6aea93ec76f3c0c0d06aa82b91266af7a2d8f6fc47c",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/segment6/scroll.mp4",
+      "bytes": 3758817,
+      "sha256": "200506d4d4e20f8bc018492920d70c0e0f2aa97023751b44bad5254da3c0f91f",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/segment6/send.mp4",
+      "bytes": 553849,
+      "sha256": "996b9ec6bdcf4d1800c0d2df9bb1363d9689b1c2309185f32180f28a71e2e649",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/segment6/usage.png",
+      "bytes": 145017,
+      "sha256": "bf4775fa8348d40b94dc6046b398881c7ac3ea04a88a2d927d59c6cbc2d338d3",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/segment7/recording-buddy.mp4",
+      "bytes": 1916785,
+      "sha256": "b8571aefeb8645044bbfbaab93b17515d2fad08d8335caf2660d262eef47697f",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/segment7/recording-consent.mp4",
+      "bytes": 811909,
+      "sha256": "334cf8760a1614e6c441b00ad15b43a4d1f859e829896624a30d6ad7bf3d3461",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/segment7/recording-intro.mp4",
+      "bytes": 362854,
+      "sha256": "a3100eda1e625aa670734a950527c24efe2110db99bd61441f63b40423bc4e1a",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/segment7/recording-memory.mp4",
+      "bytes": 479775,
+      "sha256": "cd50254bee31b0bd127971cfbe6815d8bec308264d895ae54655557e6278efc9",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "public/segment7/recording-wechat.mp4",
+      "bytes": 1988972,
+      "sha256": "ac313ddd5606a02bc619eda2ef7246ae45337d5305bb6aa893101207fb3ca470",
+      "role": "used-derived-asset"
+    },
+    {
+      "path": "original-documents/01_逐字稿.md",
+      "bytes": 4463,
+      "sha256": "c8f0d92b1b28f9f49a6c7c4c97d23b77974dbfca8f5ea4489fd47806944695d1",
+      "role": "original-document"
+    },
+    {
+      "path": "original-documents/02_内容摘要.md",
+      "bytes": 3748,
+      "sha256": "6ff363c11a8b84d88a7645f5d48aa1b59277b96cecda4b8080e04a428548a497",
+      "role": "original-document"
+    },
+    {
+      "path": "original-documents/03_待办.csv",
+      "bytes": 869,
+      "sha256": "b9cb7cdb1b6a9b7d473efc2db15da37dcc54ef1c747ba8cce88ec73d7b3ab7fb",
+      "role": "original-document"
+    },
+    {
+      "path": "original-documents/04_待确认.md",
+      "bytes": 1741,
+      "sha256": "cb77d16253a89772af36a76b4f4f255b40bde827005800243dfd49eddbbcf58e",
+      "role": "original-document"
+    },
+    {
+      "path": "original-documents/系统摘要.md",
+      "bytes": 255,
+      "sha256": "37cd420bb6a2302afb48e97e8fea28d97aed74a1813d7bc2d89c5f06705428e2",
+      "role": "original-document"
+    },
+    {
+      "path": "original-documents/视频资料.csv",
+      "bytes": 843,
+      "sha256": "980597fc8c0ef9f143a3be7c1411c33273fb85930dc3fe2f4b4f332606cdee5e",
+      "role": "original-document"
+    },
+    {
+      "path": "original-documents/资料来源.md",
+      "bytes": 1690,
+      "sha256": "5b2117086868b77f51904efa28dc9646ac355a0a6a960bb64fdf09e3698460cf",
+      "role": "original-document"
+    },
+    {
+      "path": "original-documents/B站WorkBuddy教程视频数据.xlsx",
+      "bytes": 8044,
+      "sha256": "916e728a0ec0ce37fa7d7bf97e34dc69ca5d2feced491d3d73bd0d8f4e1abe36",
+      "role": "original-document"
+    },
+    {
+      "path": "original-documents/B站WorkBuddy教程视频数据_三条视频.xlsx",
+      "bytes": 7965,
+      "sha256": "5e6374ea7eccd6c77023849ff34d844a087110b3d03a7f779f8a20ad436fd5da",
+      "role": "original-document"
+    },
+    {
+      "path": "original-documents/12月11日_AI模型选择_1080p_最终版.mp4",
+      "bytes": 40051880,
+      "sha256": "ad0123cbd9087f5fb4124841895c5e6b541c518852a0547f2d6d6b1a66a1718e",
+      "role": "original-example-video"
+    }
+  ],
+  "reusableOriginals": [
+    {
+      "id": "MAT-20261212-workbuddy-folder-demo",
+      "media": {
+        "path": "videos/MAT-20261212-workbuddy-folder-demo.mp4",
+        "filename": "MAT-20261212-workbuddy-folder-demo.mp4",
+        "bytes": 310327849,
+        "sha256": "564c3ba6557f6e9d5ce43604b97ad510ddb5c18fdac166836b974200064f1486",
+        "durationSeconds": 26.983333,
+        "container": "mov,mp4,m4a,3gp,3g2,mj2",
+        "width": 3840,
+        "height": 2160,
+        "fps": 60,
+        "videoCodec": "h264",
+        "audioCodec": null,
+        "releaseTag": "materials-2026-12-12",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-12/MAT-20261212-workbuddy-folder-demo.mp4"
+      }
+    },
+    {
+      "id": "MAT-20261212-workbuddy-browser-research-demo",
+      "media": {
+        "path": "videos/MAT-20261212-workbuddy-browser-research-demo.mp4",
+        "filename": "MAT-20261212-workbuddy-browser-research-demo.mp4",
+        "bytes": 215261039,
+        "sha256": "62452d904605b7ad8dcff4f8d3a926beef90f14a601ef917f201a68fce323e66",
+        "durationSeconds": 30.133333,
+        "container": "mov,mp4,m4a,3gp,3g2,mj2",
+        "width": 3840,
+        "height": 2160,
+        "fps": 60,
+        "videoCodec": "h264",
+        "audioCodec": null,
+        "releaseTag": "materials-2026-12-12",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-12/MAT-20261212-workbuddy-browser-research-demo.mp4"
+      }
+    },
+    {
+      "id": "MAT-20261212-workbuddy-model-selection-demo",
+      "media": {
+        "path": "videos/MAT-20261212-workbuddy-model-selection-demo.mp4",
+        "filename": "MAT-20261212-workbuddy-model-selection-demo.mp4",
+        "bytes": 41304010,
+        "sha256": "4cf72a68824dbda4c830bebc6982278da32d833970fb574e2ce0d8b2512d63d8",
+        "durationSeconds": 20.083333,
+        "container": "mov,mp4,m4a,3gp,3g2,mj2",
+        "width": 3456,
+        "height": 2160,
+        "fps": 60,
+        "videoCodec": "h264",
+        "audioCodec": null,
+        "releaseTag": "materials-2026-12-12",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-12/MAT-20261212-workbuddy-model-selection-demo.mp4"
+      }
+    },
+    {
+      "id": "MAT-20261212-workbuddy-desktop-task",
+      "media": {
+        "path": "videos/MAT-20261212-workbuddy-desktop-task.mp4",
+        "filename": "MAT-20261212-workbuddy-desktop-task.mp4",
+        "bytes": 265279,
+        "sha256": "dfdd65562f801fd6fad806b4602121e4cb745c885b2f7e40a7ba7630a800cebd",
+        "width": 1440,
+        "height": 522,
+        "durationSeconds": 2.233333,
+        "container": "mp4",
+        "releaseTag": "materials-2026-12-12",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-12/MAT-20261212-workbuddy-desktop-task.mp4",
+        "videoCodec": "h264",
+        "fps": 30,
+        "audioCodec": null
+      }
+    },
+    {
+      "id": "MAT-20261212-workbuddy-desktop-settings",
+      "media": {
+        "path": "videos/MAT-20261212-workbuddy-desktop-settings.mp4",
+        "filename": "MAT-20261212-workbuddy-desktop-settings.mp4",
+        "bytes": 287583,
+        "sha256": "08cf08bb038d095b3c3d3f432ceaa8a4e86b70a41496ef417c19e37b647e5f24",
+        "width": 1440,
+        "height": 654,
+        "durationSeconds": 2.4,
+        "container": "mp4",
+        "releaseTag": "materials-2026-12-12",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-12/MAT-20261212-workbuddy-desktop-settings.mp4",
+        "videoCodec": "h264",
+        "fps": 30,
+        "audioCodec": null
+      }
+    },
+    {
+      "id": "MAT-20261212-workbuddy-audio-request",
+      "media": {
+        "path": "videos/MAT-20261212-workbuddy-audio-request.mp4",
+        "filename": "MAT-20261212-workbuddy-audio-request.mp4",
+        "bytes": 553849,
+        "sha256": "996b9ec6bdcf4d1800c0d2df9bb1363d9689b1c2309185f32180f28a71e2e649",
+        "width": 1440,
+        "height": 716,
+        "durationSeconds": 2.266016,
+        "container": "mp4",
+        "releaseTag": "materials-2026-12-12",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-12/MAT-20261212-workbuddy-audio-request.mp4",
+        "videoCodec": "h264",
+        "fps": 30,
+        "audioCodec": null
+      }
+    },
+    {
+      "id": "MAT-20261212-workbuddy-audio-transcript",
+      "media": {
+        "path": "videos/MAT-20261212-workbuddy-audio-transcript.mp4",
+        "filename": "MAT-20261212-workbuddy-audio-transcript.mp4",
+        "bytes": 3758817,
+        "sha256": "200506d4d4e20f8bc018492920d70c0e0f2aa97023751b44bad5254da3c0f91f",
+        "width": 900,
+        "height": 1160,
+        "durationSeconds": 5.7,
+        "container": "mp4",
+        "releaseTag": "materials-2026-12-12",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-12/MAT-20261212-workbuddy-audio-transcript.mp4",
+        "videoCodec": "h264",
+        "fps": 30,
+        "audioCodec": null
+      }
+    },
+    {
+      "id": "MAT-20261213-workbuddy-settings-wechat",
+      "media": {
+        "path": "videos/MAT-20261213-workbuddy-settings-wechat.mp4",
+        "filename": "MAT-20261213-workbuddy-settings-wechat.mp4",
+        "bytes": 1496938,
+        "sha256": "b3e7e41f1733fd9eb0f66ea5be6dbb88abe23f1305b18eddc69ec7fc6a448f65",
+        "width": 1388,
+        "height": 864,
+        "durationSeconds": 3.8,
+        "container": "mp4",
+        "releaseTag": "materials-2026-12-12",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-12/MAT-20261213-workbuddy-settings-wechat.mp4",
+        "videoCodec": "h264",
+        "fps": 30,
+        "audioCodec": null
+      }
+    },
+    {
+      "id": "MAT-20261213-workbuddy-settings-memory",
+      "media": {
+        "path": "videos/MAT-20261213-workbuddy-settings-memory.mp4",
+        "filename": "MAT-20261213-workbuddy-settings-memory.mp4",
+        "bytes": 459955,
+        "sha256": "694dd8b72d18f1cd193c3613d0a972c3c3178aeae25fcd7eec696569685124d7",
+        "width": 1388,
+        "height": 864,
+        "durationSeconds": 4.666667,
+        "container": "mp4",
+        "releaseTag": "materials-2026-12-12",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-12/MAT-20261213-workbuddy-settings-memory.mp4",
+        "videoCodec": "h264",
+        "fps": 30,
+        "audioCodec": null
+      }
+    },
+    {
+      "id": "MAT-20261213-workbuddy-settings-models",
+      "media": {
+        "path": "videos/MAT-20261213-workbuddy-settings-models.mp4",
+        "filename": "MAT-20261213-workbuddy-settings-models.mp4",
+        "bytes": 1023010,
+        "sha256": "9f4207f9d498928128a6bcfcbd870e65350476c972a23ce5bb53c75bcfa7cead",
+        "width": 1388,
+        "height": 864,
+        "durationSeconds": 5.1,
+        "container": "mp4",
+        "releaseTag": "materials-2026-12-12",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-12/MAT-20261213-workbuddy-settings-models.mp4",
+        "videoCodec": "h264",
+        "fps": 30,
+        "audioCodec": null
+      }
+    },
+    {
+      "id": "MAT-20261213-workbuddy-settings-source",
+      "media": {
+        "path": "videos/MAT-20261213-workbuddy-settings-source.mp4",
+        "filename": "MAT-20261213-workbuddy-settings-source.mp4",
+        "bytes": 216718471,
+        "sha256": "7de631b13dfe562f9207225c13c1cbfbd9b5e3cc66166441c363cf097b9a2f0d",
+        "durationSeconds": 90.283333,
+        "container": "mov,mp4,m4a,3gp,3g2,mj2",
+        "width": 3468,
+        "height": 2160,
+        "fps": 60,
+        "videoCodec": "h264",
+        "audioCodec": null,
+        "releaseTag": "materials-2026-12-12",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-12/MAT-20261213-workbuddy-settings-source.mp4"
+      }
+    },
+    {
+      "id": "MAT-20261212-workbuddy-desktop-result",
+      "media": {
+        "path": "images/MAT-20261212-workbuddy-desktop-result.png",
+        "filename": "MAT-20261212-workbuddy-desktop-result.png",
+        "bytes": 12627,
+        "sha256": "74ac64d1fc04070591d679dad307d9678731299504282c44ae7850d8e5550ba0",
+        "width": 542,
+        "height": 355
+      }
+    },
+    {
+      "id": "MAT-20261212-workbuddy-desktop-summary",
+      "media": {
+        "path": "images/MAT-20261212-workbuddy-desktop-summary.png",
+        "filename": "MAT-20261212-workbuddy-desktop-summary.png",
+        "bytes": 7345,
+        "sha256": "b3f06ecb57b2688fbcc6e9b6c25402e08caad21d5170d1d64cbb6090a594d2e1",
+        "width": 547,
+        "height": 299
+      }
+    },
+    {
+      "id": "MAT-20261212-workbuddy-desktop-usage",
+      "media": {
+        "path": "images/MAT-20261212-workbuddy-desktop-usage.png",
+        "filename": "MAT-20261212-workbuddy-desktop-usage.png",
+        "bytes": 6932,
+        "sha256": "b133a7d0f5c3cf937e311e99c56cc9ab24039482dd95d84e4dc1fa1e75be016e",
+        "width": 541,
+        "height": 201
+      }
+    },
+    {
+      "id": "MAT-20261212-workbuddy-desktop-spec",
+      "media": {
+        "path": "images/MAT-20261212-workbuddy-desktop-spec.png",
+        "filename": "MAT-20261212-workbuddy-desktop-spec.png",
+        "bytes": 49474,
+        "sha256": "3992e70f593dfe4b1f27257c4457b0bb7b367d19a7aea6426c2a87e4f81cf08a",
+        "width": 1356,
+        "height": 144
+      }
+    },
+    {
+      "id": "MAT-20261212-workbuddy-audio-files",
+      "media": {
+        "path": "images/MAT-20261212-workbuddy-audio-files.png",
+        "filename": "MAT-20261212-workbuddy-audio-files.png",
+        "bytes": 114327,
+        "sha256": "a4d60dd6efa2a0207abd3e11b642f883fb5dcd60400de673070fc7c0ab78a8da",
+        "width": 1260,
+        "height": 500
+      }
+    },
+    {
+      "id": "MAT-20261212-workbuddy-audio-usage",
+      "media": {
+        "path": "images/MAT-20261212-workbuddy-audio-usage.png",
+        "filename": "MAT-20261212-workbuddy-audio-usage.png",
+        "bytes": 145017,
+        "sha256": "bf4775fa8348d40b94dc6046b398881c7ac3ea04a88a2d927d59c6cbc2d338d3",
+        "width": 1256,
+        "height": 642
+      }
+    },
+    {
+      "id": "MAT-20261212-workbuddy-audio-commitment",
+      "media": {
+        "path": "images/MAT-20261212-workbuddy-audio-commitment.png",
+        "filename": "MAT-20261212-workbuddy-audio-commitment.png",
+        "bytes": 44358,
+        "sha256": "b05300f439567f2cd8f5f5cd661ef28c27238124d80561d31f3c2bd3a68823ba",
+        "width": 1400,
+        "height": 382
+      }
+    },
+    {
+      "id": "MAT-20261212-workbuddy-audio-fields",
+      "media": {
+        "path": "images/MAT-20261212-workbuddy-audio-fields.png",
+        "filename": "MAT-20261212-workbuddy-audio-fields.png",
+        "bytes": 41441,
+        "sha256": "a43274b7f288c6f1ed522c5359c789112895fbc2dca7658e55a2c88da10b08e7",
+        "width": 1400,
+        "height": 382
+      }
+    },
+    {
+      "id": "MAT-20261212-workbuddy-tutorial-narration-02",
+      "media": {
+        "path": "audio/MAT-20261212-workbuddy-tutorial-narration-02.mp3",
+        "filename": "MAT-20261212-workbuddy-tutorial-narration-02.mp3",
+        "bytes": 732314,
+        "sha256": "a5d79aee5c02b7950eefd4d3edcad784ec066b8fdb2f47622015cecd6ed5cf86",
+        "durationSeconds": 45.7665,
+        "container": "mp3",
+        "audioCodec": "mp3",
+        "sampleRateHz": 44100,
+        "channels": 2,
+        "bitRateBitsPerSecond": 128000,
+        "releaseTag": "materials-2026-12-12",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-12/MAT-20261212-workbuddy-tutorial-narration-02.mp3"
+      }
+    },
+    {
+      "id": "MAT-20261212-workbuddy-tutorial-narration-03",
+      "media": {
+        "path": "audio/MAT-20261212-workbuddy-tutorial-narration-03.mp3",
+        "filename": "MAT-20261212-workbuddy-tutorial-narration-03.mp3",
+        "bytes": 945891,
+        "sha256": "83a355656d4c995b61093bbb05616adb9b899ff918fe9ff3c70db05217084140",
+        "durationSeconds": 59.115063,
+        "container": "mp3",
+        "audioCodec": "mp3",
+        "sampleRateHz": 44100,
+        "channels": 2,
+        "bitRateBitsPerSecond": 128000,
+        "releaseTag": "materials-2026-12-12",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-12/MAT-20261212-workbuddy-tutorial-narration-03.mp3"
+      }
+    },
+    {
+      "id": "MAT-20261212-workbuddy-tutorial-narration-04",
+      "media": {
+        "path": "audio/MAT-20261212-workbuddy-tutorial-narration-04.mp3",
+        "filename": "MAT-20261212-workbuddy-tutorial-narration-04.mp3",
+        "bytes": 917052,
+        "sha256": "d4ce5d78d7cd970aeb45e34e5d0ea6cec02c6b6fea22089d68de712aa0154398",
+        "durationSeconds": 57.312625,
+        "container": "mp3",
+        "releaseTag": "materials-2026-12-12",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-12/MAT-20261212-workbuddy-tutorial-narration-04.mp3",
+        "audioCodec": "mp3",
+        "sampleRateHz": 44100,
+        "channels": 2,
+        "bitRateBitsPerSecond": 128000
+      }
+    },
+    {
+      "id": "MAT-20261212-workbuddy-tutorial-narration-05",
+      "media": {
+        "path": "audio/MAT-20261212-workbuddy-tutorial-narration-05.mp3",
+        "filename": "MAT-20261212-workbuddy-tutorial-narration-05.mp3",
+        "bytes": 1035334,
+        "sha256": "c8d92676f76a8c81bfa7d91a6f6998a64def74203fab579a713e0b85a9f42eca",
+        "durationSeconds": 64.70525,
+        "container": "mp3",
+        "releaseTag": "materials-2026-12-12",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-12/MAT-20261212-workbuddy-tutorial-narration-05.mp3",
+        "audioCodec": "mp3",
+        "sampleRateHz": 44100,
+        "channels": 2,
+        "bitRateBitsPerSecond": 128000
+      }
+    },
+    {
+      "id": "MAT-20261213-workbuddy-tutorial-narration-06",
+      "media": {
+        "path": "audio/MAT-20261213-workbuddy-tutorial-narration-06.mp3",
+        "filename": "MAT-20261213-workbuddy-tutorial-narration-06.mp3",
+        "bytes": 2927018,
+        "sha256": "b253ca3fd35d6cb4c1a1f1dba0726642e68e096137e7907954dfdedf29c0fd4d",
+        "durationSeconds": 182.9355,
+        "container": "mp3",
+        "releaseTag": "materials-2026-12-12",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-12/MAT-20261213-workbuddy-tutorial-narration-06.mp3",
+        "audioCodec": "mp3",
+        "sampleRateHz": 44100,
+        "channels": 2,
+        "bitRateBitsPerSecond": 128000
+      }
+    },
+    {
+      "id": "MAT-20261213-workbuddy-closing-narration",
+      "media": {
+        "path": "audio/MAT-20261213-workbuddy-closing-narration.mp3",
+        "filename": "MAT-20261213-workbuddy-closing-narration.mp3",
+        "bytes": 327312,
+        "sha256": "705695bef7813b6da222bec00762d13b96a7598e0359a66a1a4b8df2b97cc87d",
+        "durationSeconds": 20.453875,
+        "container": "mp3",
+        "audioCodec": "mp3",
+        "sampleRateHz": 44100,
+        "channels": 2,
+        "bitRateBitsPerSecond": 128000,
+        "releaseTag": "materials-2026-12-12",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-12/MAT-20261213-workbuddy-closing-narration.mp3"
+      }
+    },
+    {
+      "id": "MAT-20261213-workbuddy-bgm-aint-gonna-stop-me",
+      "media": {
+        "filename": "MAT-20261213-workbuddy-bgm-aint-gonna-stop-me.mp3",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-13/MAT-20261213-workbuddy-bgm-aint-gonna-stop-me.mp3",
+        "releaseTag": "materials-2026-12-13",
+        "bytes": 4136234,
+        "sha256": "965f7927b0a68642f7f22123dc60bed9ecaa5533bf6ed2c22472aeae25800577",
+        "durationSeconds": 164.079958,
+        "container": "mp3",
+        "audioCodec": "mp3",
+        "sampleRateHz": 48000,
+        "channels": 2,
+        "path": "audio/MAT-20261213-workbuddy-bgm-aint-gonna-stop-me.mp3"
+      }
+    },
+    {
+      "id": "MAT-20261214-workbuddy-tutorial-narration",
+      "media": {
+        "filename": "MAT-20261214-workbuddy-tutorial-narration.mp3",
+        "path": "audio/MAT-20261214-workbuddy-tutorial-narration.mp3",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-14/MAT-20261214-workbuddy-tutorial-narration.mp3",
+        "releaseTag": "materials-2026-12-14",
+        "bytes": 6693666,
+        "sha256": "a2b556aa85c0363c0a617719c4ae8ffcd14cb539774992160b7aba54c75dc78a",
+        "durationSeconds": 418.351,
+        "sampleRateHz": 44100,
+        "channels": 2,
+        "audioCodec": "mp3"
+      }
+    }
+  ],
+  "notes": [
+    "The first 1865 video frames are the approved focus preview unchanged",
+    "Original recordings already cataloged are reused by ID; exact used crops and document excerpts are in this archive",
+    "Review sheets are explicitly labeled demonstration data and are not captured execution results",
+    "Body regenerated with projects/full-retake-plan.py and finish-full-retake.py; restore the approved prefix from this pack",
+    "No background music added to the newly approved audio style"
+  ]
+}

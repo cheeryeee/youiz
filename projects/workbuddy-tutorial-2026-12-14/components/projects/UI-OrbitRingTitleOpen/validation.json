@@ -1,0 +1,17 @@
+{
+  "id": "UI-OrbitRingTitleOpen",
+  "approved": "2026-12-12",
+  "video": "docs/gallery/clips/ui-orbitringtitleopen.mp4",
+  "videoSha256": "7e63374ceb9d71de946fcc219466d7fae1371360944efa4dc014943551bde17d",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "frames": 240,
+  "fullDecode": "passed",
+  "typescript": "passed with DOM.Iterable lib",
+  "assetSha256": "6/6 passed",
+  "catalogAndConfig": "passed",
+  "textEncoding": "passed",
+  "audioScope": "Approved visual preview; narration mix not evaluated",
+  "renderedLibraryComponent": "five keyframes rendered; frames 100 and 239 visually verified"
+}

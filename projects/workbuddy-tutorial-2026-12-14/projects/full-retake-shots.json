@@ -1,0 +1,662 @@
+[
+  {
+    "id": 0,
+    "source": "retake/task.mp4",
+    "fromSource": 62.166667,
+    "toSource": 64.66,
+    "fromFrame": 1865,
+    "toFrame": 1940,
+    "frames": 75,
+    "file": "full-retake/shot-00.mp4"
+  },
+  {
+    "id": 1,
+    "source": "revision/task.mp4",
+    "fromSource": 64.66,
+    "toSource": 70.28,
+    "fromFrame": 1940,
+    "toFrame": 2108,
+    "frames": 168,
+    "file": "full-retake/shot-01.mp4"
+  },
+  {
+    "id": 2,
+    "source": "full-retake/csv.png",
+    "fromSource": 70.28,
+    "toSource": 77.56,
+    "fromFrame": 2108,
+    "toFrame": 2327,
+    "frames": 219,
+    "file": "full-retake/shot-02.mp4"
+  },
+  {
+    "id": 3,
+    "source": "full-retake/sources.png",
+    "fromSource": 77.56,
+    "toSource": 83.36,
+    "fromFrame": 2327,
+    "toFrame": 2501,
+    "frames": 174,
+    "file": "full-retake/shot-03.mp4"
+  },
+  {
+    "id": 4,
+    "source": "retake/result.mp4",
+    "fromSource": 83.36,
+    "toSource": 90.9,
+    "fromFrame": 2501,
+    "toFrame": 2727,
+    "frames": 226,
+    "file": "full-retake/shot-04.mp4"
+  },
+  {
+    "id": 5,
+    "source": "segment3/browser-settings.mp4",
+    "fromSource": 90.9,
+    "toSource": 96.64,
+    "fromFrame": 2727,
+    "toFrame": 2899,
+    "frames": 172,
+    "file": "full-retake/shot-05.mp4"
+  },
+  {
+    "id": 6,
+    "source": "revision/task.mp4",
+    "fromSource": 96.64,
+    "toSource": 102.24,
+    "fromFrame": 2899,
+    "toFrame": 3067,
+    "frames": 168,
+    "file": "full-retake/shot-06.mp4"
+  },
+  {
+    "id": 7,
+    "source": "retake/result.mp4",
+    "fromSource": 102.24,
+    "toSource": 105.3,
+    "fromFrame": 3067,
+    "toFrame": 3159,
+    "frames": 92,
+    "file": "full-retake/shot-07.mp4"
+  },
+  {
+    "id": 8,
+    "source": "full-retake/csv.png",
+    "fromSource": 105.3,
+    "toSource": 110.82,
+    "fromFrame": 3159,
+    "toFrame": 3325,
+    "frames": 166,
+    "file": "full-retake/shot-08.mp4"
+  },
+  {
+    "id": 9,
+    "source": "full-retake/sources.png",
+    "fromSource": 110.82,
+    "toSource": 118.78,
+    "fromFrame": 3325,
+    "toFrame": 3563,
+    "frames": 238,
+    "file": "full-retake/shot-09.mp4"
+  },
+  {
+    "id": 10,
+    "source": "revision/links.mp4",
+    "fromSource": 118.78,
+    "toSource": 125,
+    "fromFrame": 3563,
+    "toFrame": 3750,
+    "frames": 187,
+    "file": "full-retake/shot-10.mp4"
+  },
+  {
+    "id": 11,
+    "source": "segment5/ask.mp4",
+    "fromSource": 125,
+    "toSource": 132.08,
+    "fromFrame": 3750,
+    "toFrame": 3962,
+    "frames": 212,
+    "file": "full-retake/shot-11.mp4"
+  },
+  {
+    "id": 12,
+    "source": "segment5/windows.mp4",
+    "fromSource": 132.08,
+    "toSource": 138.24,
+    "fromFrame": 3962,
+    "toFrame": 4147,
+    "frames": 185,
+    "file": "full-retake/shot-12.mp4"
+  },
+  {
+    "id": 13,
+    "source": "full-retake/summary.png",
+    "fromSource": 138.24,
+    "toSource": 143.3,
+    "fromFrame": 4147,
+    "toFrame": 4299,
+    "frames": 152,
+    "file": "full-retake/shot-13.mp4"
+  },
+  {
+    "id": 14,
+    "source": "segment5/submit.mp4",
+    "fromSource": 143.3,
+    "toSource": 147.36,
+    "fromFrame": 4299,
+    "toFrame": 4421,
+    "frames": 122,
+    "file": "full-retake/shot-14.mp4"
+  },
+  {
+    "id": 15,
+    "source": "segment5/system.mp4",
+    "fromSource": 147.36,
+    "toSource": 153.68,
+    "fromFrame": 4421,
+    "toFrame": 4610,
+    "frames": 189,
+    "file": "full-retake/shot-15.mp4"
+  },
+  {
+    "id": 16,
+    "source": "retake/task.mp4",
+    "fromSource": 153.68,
+    "toSource": 157.2,
+    "fromFrame": 4610,
+    "toFrame": 4716,
+    "frames": 106,
+    "file": "full-retake/shot-16.mp4"
+  },
+  {
+    "id": 17,
+    "source": "segment5/windows.mp4",
+    "fromSource": 157.2,
+    "toSource": 160.9,
+    "fromFrame": 4716,
+    "toFrame": 4827,
+    "frames": 111,
+    "file": "full-retake/shot-17.mp4"
+  },
+  {
+    "id": 18,
+    "source": "segment5/complete.png",
+    "fromSource": 160.9,
+    "toSource": 164,
+    "fromFrame": 4827,
+    "toFrame": 4920,
+    "frames": 93,
+    "file": "full-retake/shot-18.mp4"
+  },
+  {
+    "id": 19,
+    "source": "segment5/bill.png",
+    "fromSource": 164,
+    "toSource": 170.22,
+    "fromFrame": 4920,
+    "toFrame": 5107,
+    "frames": 187,
+    "file": "full-retake/shot-19.mp4"
+  },
+  {
+    "id": 20,
+    "source": "segment5/amount.png",
+    "fromSource": 170.22,
+    "toSource": 176.96,
+    "fromFrame": 5107,
+    "toFrame": 5309,
+    "frames": 202,
+    "file": "full-retake/shot-20.mp4"
+  },
+  {
+    "id": 21,
+    "source": "segment5/complete.png",
+    "fromSource": 176.96,
+    "toSource": 179.3,
+    "fromFrame": 5309,
+    "toFrame": 5379,
+    "frames": 70,
+    "file": "full-retake/shot-21.mp4"
+  },
+  {
+    "id": 22,
+    "source": "full-retake/summary.png",
+    "fromSource": 179.3,
+    "toSource": 182.14,
+    "fromFrame": 5379,
+    "toFrame": 5464,
+    "frames": 85,
+    "file": "full-retake/shot-22.mp4"
+  },
+  {
+    "id": 23,
+    "source": "segment6/send.mp4",
+    "fromSource": 182.14,
+    "toSource": 190,
+    "fromFrame": 5464,
+    "toFrame": 5700,
+    "frames": 236,
+    "file": "full-retake/shot-23.mp4"
+  },
+  {
+    "id": 24,
+    "source": "segment6/input.png",
+    "fromSource": 190,
+    "toSource": 196.16,
+    "fromFrame": 5700,
+    "toFrame": 5885,
+    "frames": 185,
+    "file": "full-retake/shot-24.mp4"
+  },
+  {
+    "id": 25,
+    "source": "full-retake/files.png",
+    "fromSource": 196.16,
+    "toSource": 204.94,
+    "fromFrame": 5885,
+    "toFrame": 6148,
+    "frames": 263,
+    "file": "full-retake/shot-25.mp4"
+  },
+  {
+    "id": 26,
+    "source": "full-retake/unmentioned.png",
+    "fromSource": 204.94,
+    "toSource": 211,
+    "fromFrame": 6148,
+    "toFrame": 6330,
+    "frames": 182,
+    "file": "full-retake/shot-26.mp4"
+  },
+  {
+    "id": 27,
+    "source": "segment6/scroll.mp4",
+    "fromSource": 211,
+    "toSource": 215.64,
+    "fromFrame": 6330,
+    "toFrame": 6469,
+    "frames": 139,
+    "file": "full-retake/shot-27.mp4"
+  },
+  {
+    "id": 28,
+    "source": "revision/doc-model.png",
+    "fromSource": 215.64,
+    "toSource": 218.44,
+    "fromFrame": 6469,
+    "toFrame": 6553,
+    "frames": 84,
+    "file": "full-retake/shot-28.mp4"
+  },
+  {
+    "id": 29,
+    "source": "full-retake/summary-meaning.png",
+    "fromSource": 218.44,
+    "toSource": 221.52,
+    "fromFrame": 6553,
+    "toFrame": 6646,
+    "frames": 93,
+    "file": "full-retake/shot-29.mp4"
+  },
+  {
+    "id": 30,
+    "source": "full-retake/transcript-point.png",
+    "fromSource": 221.52,
+    "toSource": 228.26,
+    "fromFrame": 6646,
+    "toFrame": 6848,
+    "frames": 202,
+    "file": "full-retake/shot-30.mp4"
+  },
+  {
+    "id": 31,
+    "source": "full-retake/todo.png",
+    "fromSource": 228.26,
+    "toSource": 232.84,
+    "fromFrame": 6848,
+    "toFrame": 6985,
+    "frames": 137,
+    "file": "full-retake/shot-31.mp4"
+  },
+  {
+    "id": 32,
+    "source": "full-retake/example.png",
+    "fromSource": 232.84,
+    "toSource": 238.52,
+    "fromFrame": 6985,
+    "toFrame": 7156,
+    "frames": 171,
+    "file": "full-retake/shot-32.mp4"
+  },
+  {
+    "id": 33,
+    "source": "segment6/usage.png",
+    "fromSource": 238.52,
+    "toSource": 242.2,
+    "fromFrame": 7156,
+    "toFrame": 7266,
+    "frames": 110,
+    "file": "full-retake/shot-33.mp4"
+  },
+  {
+    "id": 34,
+    "source": "full-retake/files.png",
+    "fromSource": 242.2,
+    "toSource": 246.34,
+    "fromFrame": 7266,
+    "toFrame": 7390,
+    "frames": 124,
+    "file": "full-retake/shot-34.mp4"
+  },
+  {
+    "id": 35,
+    "source": "full-retake/summary-meaning.png",
+    "fromSource": 246.34,
+    "toSource": 248.88,
+    "fromFrame": 7390,
+    "toFrame": 7466,
+    "frames": 76,
+    "file": "full-retake/shot-35.mp4"
+  },
+  {
+    "id": 36,
+    "source": "segment7/recording-intro.mp4",
+    "fromSource": 248.88,
+    "toSource": 251.66,
+    "fromFrame": 7466,
+    "toFrame": 7550,
+    "frames": 84,
+    "file": "full-retake/shot-36.mp4"
+  },
+  {
+    "id": 37,
+    "source": "full-retake/buddy.mp4",
+    "fromSource": 251.66,
+    "toSource": 255,
+    "fromFrame": 7550,
+    "toFrame": 7650,
+    "frames": 100,
+    "file": "full-retake/shot-37.mp4"
+  },
+  {
+    "id": 38,
+    "source": "full-retake/search.mp4",
+    "fromSource": 255,
+    "toSource": 259.16,
+    "fromFrame": 7650,
+    "toFrame": 7775,
+    "frames": 125,
+    "file": "full-retake/shot-38.mp4"
+  },
+  {
+    "id": 39,
+    "source": "segment7/recording-buddy.mp4",
+    "fromSource": 259.16,
+    "toSource": 265.2,
+    "fromFrame": 7775,
+    "toFrame": 7956,
+    "frames": 181,
+    "file": "full-retake/shot-39.mp4"
+  },
+  {
+    "id": 40,
+    "source": "segment7/recording-consent.mp4",
+    "fromSource": 265.2,
+    "toSource": 268.18,
+    "fromFrame": 7956,
+    "toFrame": 8045,
+    "frames": 89,
+    "file": "full-retake/shot-40.mp4"
+  },
+  {
+    "id": 41,
+    "source": "full-retake/wechat.mp4",
+    "fromSource": 268.18,
+    "toSource": 274.68,
+    "fromFrame": 8045,
+    "toFrame": 8240,
+    "frames": 195,
+    "file": "full-retake/shot-41.mp4"
+  },
+  {
+    "id": 42,
+    "source": "segment7/recording-wechat.mp4",
+    "fromSource": 274.68,
+    "toSource": 279.2,
+    "fromFrame": 8240,
+    "toFrame": 8376,
+    "frames": 136,
+    "file": "full-retake/shot-42.mp4"
+  },
+  {
+    "id": 43,
+    "source": "full-retake/schedule.png",
+    "fromSource": 279.2,
+    "toSource": 287.5,
+    "fromFrame": 8376,
+    "toFrame": 8625,
+    "frames": 249,
+    "file": "full-retake/shot-43.mp4"
+  },
+  {
+    "id": 44,
+    "source": "segment7/recording-memory.mp4",
+    "fromSource": 287.5,
+    "toSource": 294.92,
+    "fromFrame": 8625,
+    "toFrame": 8848,
+    "frames": 223,
+    "file": "full-retake/shot-44.mp4"
+  },
+  {
+    "id": 45,
+    "source": "full-retake/memory.mp4",
+    "fromSource": 294.92,
+    "toSource": 299.64,
+    "fromFrame": 8848,
+    "toFrame": 8989,
+    "frames": 141,
+    "file": "full-retake/shot-45.mp4"
+  },
+  {
+    "id": 46,
+    "source": "segment3/models.mp4",
+    "fromSource": 299.64,
+    "toSource": 306.1,
+    "fromFrame": 8989,
+    "toFrame": 9183,
+    "frames": 194,
+    "file": "full-retake/shot-46.mp4"
+  },
+  {
+    "id": 47,
+    "source": "full-retake/csv.png",
+    "fromSource": 306.1,
+    "toSource": 310.88,
+    "fromFrame": 9183,
+    "toFrame": 9326,
+    "frames": 143,
+    "file": "full-retake/shot-47.mp4"
+  },
+  {
+    "id": 48,
+    "source": "segment3/models.mp4",
+    "fromSource": 310.88,
+    "toSource": 314.26,
+    "fromFrame": 9326,
+    "toFrame": 9428,
+    "frames": 102,
+    "file": "full-retake/shot-48.mp4"
+  },
+  {
+    "id": 49,
+    "source": "full-retake/cli.png",
+    "fromSource": 314.26,
+    "toSource": 326.7,
+    "fromFrame": 9428,
+    "toFrame": 9801,
+    "frames": 373,
+    "file": "full-retake/shot-49.mp4"
+  },
+  {
+    "id": 50,
+    "source": "segment7/recording-intro.mp4",
+    "fromSource": 326.7,
+    "toSource": 333.28,
+    "fromFrame": 9801,
+    "toFrame": 9998,
+    "frames": 197,
+    "file": "full-retake/shot-50.mp4"
+  },
+  {
+    "id": 51,
+    "source": "full-retake/demo.png",
+    "fromSource": 333.28,
+    "toSource": 340.02,
+    "fromFrame": 9998,
+    "toFrame": 10201,
+    "frames": 203,
+    "file": "full-retake/shot-51.mp4"
+  },
+  {
+    "id": 52,
+    "source": "full-retake/rates.png",
+    "fromSource": 340.02,
+    "toSource": 344.96,
+    "fromFrame": 10201,
+    "toFrame": 10349,
+    "frames": 148,
+    "file": "full-retake/shot-52.mp4"
+  },
+  {
+    "id": 53,
+    "source": "full-retake/review-inputs.png",
+    "fromSource": 344.96,
+    "toSource": 346.92,
+    "fromFrame": 10349,
+    "toFrame": 10408,
+    "frames": 59,
+    "file": "full-retake/shot-53.mp4"
+  },
+  {
+    "id": 54,
+    "source": "full-retake/topics.png",
+    "fromSource": 346.92,
+    "toSource": 353.16,
+    "fromFrame": 10408,
+    "toFrame": 10595,
+    "frames": 187,
+    "file": "full-retake/shot-54.mp4"
+  },
+  {
+    "id": 55,
+    "source": "full-retake/facts.png",
+    "fromSource": 353.16,
+    "toSource": 354.68,
+    "fromFrame": 10595,
+    "toFrame": 10640,
+    "frames": 45,
+    "file": "full-retake/shot-55.mp4"
+  },
+  {
+    "id": 56,
+    "source": "full-retake/missing.png",
+    "fromSource": 354.68,
+    "toSource": 369.1,
+    "fromFrame": 10640,
+    "toFrame": 11073,
+    "frames": 433,
+    "file": "full-retake/shot-56.mp4"
+  },
+  {
+    "id": 57,
+    "source": "full-retake/rates.png",
+    "fromSource": 369.1,
+    "toSource": 374.72,
+    "fromFrame": 11073,
+    "toFrame": 11242,
+    "frames": 169,
+    "file": "full-retake/shot-57.mp4"
+  },
+  {
+    "id": 58,
+    "source": "full-retake/schedule.png",
+    "fromSource": 374.72,
+    "toSource": 385,
+    "fromFrame": 11242,
+    "toFrame": 11550,
+    "frames": 308,
+    "file": "full-retake/shot-58.mp4"
+  },
+  {
+    "id": 59,
+    "source": "full-retake/wechat.mp4",
+    "fromSource": 385,
+    "toSource": 389.48,
+    "fromFrame": 11550,
+    "toFrame": 11684,
+    "frames": 134,
+    "file": "full-retake/shot-59.mp4"
+  },
+  {
+    "id": 60,
+    "source": "full-retake/review-inputs.png",
+    "fromSource": 389.48,
+    "toSource": 394.98,
+    "fromFrame": 11684,
+    "toFrame": 11849,
+    "frames": 165,
+    "file": "full-retake/shot-60.mp4"
+  },
+  {
+    "id": 61,
+    "source": "retake/result.mp4",
+    "fromSource": 394.98,
+    "toSource": 401,
+    "fromFrame": 11849,
+    "toFrame": 12030,
+    "frames": 181,
+    "file": "full-retake/shot-61.mp4"
+  },
+  {
+    "id": 62,
+    "source": "full-retake/files.png",
+    "fromSource": 401,
+    "toSource": 408.56,
+    "fromFrame": 12030,
+    "toFrame": 12257,
+    "frames": 227,
+    "file": "full-retake/shot-62.mp4"
+  },
+  {
+    "id": 63,
+    "source": "segment6/usage.png",
+    "fromSource": 408.56,
+    "toSource": 411.28,
+    "fromFrame": 12257,
+    "toFrame": 12338,
+    "frames": 81,
+    "file": "full-retake/shot-63.mp4"
+  },
+  {
+    "id": 64,
+    "source": "full-retake/schedule.png",
+    "fromSource": 411.28,
+    "toSource": 414.7,
+    "fromFrame": 12338,
+    "toFrame": 12441,
+    "frames": 103,
+    "file": "full-retake/shot-64.mp4"
+  },
+  {
+    "id": 65,
+    "source": "full-retake/reference.png",
+    "fromSource": 414.7,
+    "toSource": 418.366667,
+    "fromFrame": 12441,
+    "toFrame": 12551,
+    "frames": 110,
+    "file": "full-retake/shot-65.mp4"
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "previewUrl": "https://cheeryeee.github.io/youiz/final/2026-12-14/",
+  "sourceUrl": "https://github.com/cheeryeee/youiz/tree/main/projects/workbuddy-tutorial-2026-12-14",
+  "media": {
+    "filename": "WorkBuddy-tutorial-screenfocus-1080p.mp4",
+    "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-14/WorkBuddy-tutorial-screenfocus-1080p.mp4",
+    "releaseTag": "materials-2026-12-14",
+    "bytes": 56235368,
+    "sha256": "f60a6def7c983aa4bd92684ff99e643e2cb4fa9676209c7265b13bebf2fa17aa",
+    "durationSeconds": 418.1,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "assets": {
+    "id": "DERIVED-20261214-workbuddy-screenfocus",
+    "filename": "WorkBuddy-retake-20261214-used-assets.zip",
+    "bytes": 107335297,
+    "sha256": "c9a3bab60475e8e505621bf61519046acc0f3f47087a235df75d4d81e29454a6",
+    "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-14/WorkBuddy-retake-20261214-used-assets.zip",
+    "releaseTag": "materials-2026-12-14",
+    "files": 414
+  },
+  "rulesUrl": "https://github.com/cheeryeee/youiz/blob/main/skills/youiz-remotion-output/references/tutorial-recording-focus.md"
+}
