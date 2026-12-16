@@ -13,6 +13,8 @@ metadata:
 
 口播音效按 [音效使用规范](references/narration-sfx.md) 选声与混音：音效随具体动作和信息落点触发，人声优先，同一动作不重复叠声。
 
+叙事配乐跟随本期口播内容、情绪和画面，按 [叙事配乐与留白](references/narrative-audio.md) 确定是否入乐、选曲和退场。
+
 **2026-12-14 用户确认重点聚焦版：录屏为主，重点区域保持原亮度，外围压暗并圈选或描边；必要的库内卡片叠在录屏上随口播演示。** 具体实现、声音、验收及素材归档见 [教程录屏与重点聚焦规范](references/tutorial-recording-focus.md)。本条覆盖旧的每句切独立卡片、相邻句必须换组件等通用要求。
 
 **2026-12-13 用户最新要求：教程类视频以真实录屏为主，在录屏基础上加重点标注、局部放大和必要说明，尽量少调用卡片。** 能靠录屏讲清的操作不要改成独立卡片；只有确需卡片的部分才进入下方组件候选与复用流程。本条优先于旧的每句选组件要求。用户稍后会补充具体做法，先不固定比例或效果。详见 [教程类视频规范](references/production-standards.md#教程类视频录屏优先2026-12-13-用户最新要求)。
@@ -109,7 +111,7 @@ AI 常见问题是只用熟悉的两三个组件，或者直接写大字页。�
 ## 输出
 
 - 1920×1080 横屏或 1080×1920 竖屏，按用户要求；30fps；H.264 / AAC。
-- 默认沿用库中暂定 BGM，人声优先；所有卡片默认进行声音设计，主动作配声、装饰留白：按文字、卡片材质、数据、转场和合拢动作分别选声；pop/swipe/merge 只是动作分类，不限定音色。保留自带声音、不重复叠加，实际混音始终低于人声；后续可自行上网选用合适素材。新增效果先读 `skills/shouzhuo-sfx/SKILL.md` 并按源码生成actions.json；下载素材兼容路线才运行 `scripts/prepare_card_sfx.py --output <工程>/public/sfx`。密集动画按叙事节流或成组配声。
+- 按口播与镜头决定是否使用 BGM，遵守已确认的声音方案，人声优先；所有卡片默认进行声音设计，主动作配声、装饰留白：按文字、卡片材质、数据、转场和合拢动作分别选声；pop/swipe/merge 只是动作分类，不限定音色。保留自带声音、不重复叠加，实际混音始终低于人声；后续可自行上网选用合适素材。新增效果先读 `skills/shouzhuo-sfx/SKILL.md` 并按源码生成actions.json；下载素材兼容路线才运行 `scripts/prepare_card_sfx.py --output <工程>/public/sfx`。密集动画按叙事节流或成组配声。
 - 在相邻场景间尽量轮换使用不同的 ready 卡片组件；只有组件数量不足或场景表达确实需要时才重复组件。不要使用用户已弃用的左上角斜切章节标签。
 - 用户提供的制作素材统一按稳定 ID 归档到独立仓库 [youiz-materials](https://github.com/cheeryeee/youiz-materials)，本地使用同级的 `../youiz-materials/`；不再写入本仓库。索引记录名称、别名、标签、来源、SHA256、版本关系和 usedIn 场景；图片原件随该仓库 Git 保存，完整视频与口播放在该仓库的素材 Release。检索和追加约定见其 [README](https://github.com/cheeryeee/youiz-materials/blob/main/README.md)，本机来源绝对路径只进 ignored provenance 文件。工程 `public/materials/` 仅作为渲染工作副本。
 - 预览：`npx remotion studio src/index.ts --port=3123 --no-open`，在 Croli 内置浏览器打开给用户看。
