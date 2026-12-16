@@ -1,0 +1,23 @@
+{
+  "source": "C:\\Users\\Administrator\\youiz\\library\\sfx\\cc0-source\\wyzowl-whoosh-fast-soft.wav",
+  "sha256": "ecc83a9cab2342eba9fa71dc321776156ffefbdcda2c672298fda385a4e0a103",
+  "license": "CC0-1.0",
+  "url": "https://raw.githubusercontent.com/wyzowl/sfx-kit/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-fast-soft.wav",
+  "cues": [
+    {
+      "frame": 35,
+      "peak_at_sec": 1.1666666666666667,
+      "start_sec": 1.0676666666666668,
+      "gain": 0.055,
+      "source": "swipe"
+    },
+    {
+      "frame": 70,
+      "peak_at_sec": 2.3333333333333335,
+      "start_sec": 2.2343333333333333,
+      "gain": 0.075,
+      "source": "swipe"
+    }
+  ],
+  "peak_dbfs": -36.047340393066406
+}

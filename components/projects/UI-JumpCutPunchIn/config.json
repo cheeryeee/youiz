@@ -1,0 +1,38 @@
+{
+  "id": "UI-JumpCutPunchIn",
+  "name": "三级跳切推近 · 从全局锁定重点",
+  "component": "JumpCutPunchIn",
+  "duration": 4.5,
+  "durationInFrames": 135,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "ready",
+  "approved": "2026-12-16",
+  "basedOn": "video-shotcraft/demos/rhythm/rhythm-interrupt-moves/JumpCutPunchIn.tsx",
+  "useWhen": "从全局或多个因素中聚焦一个关键点；教程从界面总览切到重点区域；讲解经济、政治、工具或案例时，从背景推进到当前重点。",
+  "triggerPhrases": [
+    "先看整体",
+    "关键就在这里",
+    "先看利率",
+    "其中最重要的是"
+  ],
+  "avoidWhen": "长段正文阅读、连续数据变化、无明确聚焦对象；不要把本示例仪表盘当作实时金融行情。",
+  "selectionRule": "需要用两次硬切放大强化同一重点时使用；不是切换三个不同主题。",
+  "keepMotion": "1920×1080，30fps，135帧；第35帧1.6倍，第70帧2.6倍；原构图、CSS zoom、选中框、微漂移、暗角和末尾颗粒冻结保持。",
+  "editPolicy": "必须基于随包原组件改字，不另画仿制版。目标文字可传title/value/caption/chip；其他卡片按口播在Fixtures文字表中替换。涉及现实数字、图片、政治经济材料先上网核实并保留来源，不加仅供参考等文字。",
+  "background": "保留本次验收原仪表盘背景；左上角logo和品牌文字隐藏且保留占位，避免布局错位；默认无youiz作者logo。",
+  "sound": {
+    "builtIn": true,
+    "source": "库内swipe / Wyzowl whoosh-fast-soft / CC0-1.0",
+    "frames": [
+      35,
+      70
+    ],
+    "gains": [
+      0.055,
+      0.075
+    ],
+    "ownership": "默认内置完整4.5秒WAV；外部混音设置withSfx=false，避免双声；正式口播需按真实人声调音量。"
+  }
+}

@@ -1,0 +1,1 @@
+Source: https://github.com/vincentwei1021/video-shotcraft (Apache-2.0). Original JumpCutPunchIn motion source retained byte-for-byte. Fixtures adapted for approved text, hidden vendor branding, and optional text overrides. Sound: Wyzowl SFX Kit whoosh-fast-soft, CC0-1.0; source and SHA256 in sfx.cues.json. No upstream endorsement implied.

@@ -1,0 +1,90 @@
+{
+  "version": "1.0.0",
+  "originalComponentSha256": "a193238c06a5bc111e7e5c80af6f43339aaa328c0714449e5b30bbf0858bbec8",
+  "approvedPreviewSha256": "29d40016293f41ee4ebc2fc23cb656f85b1e0c4f57932b31357379f46f67f02e",
+  "sound": {
+    "source": "C:\\Users\\Administrator\\youiz\\library\\sfx\\cc0-source\\wyzowl-whoosh-fast-soft.wav",
+    "sha256": "ecc83a9cab2342eba9fa71dc321776156ffefbdcda2c672298fda385a4e0a103",
+    "license": "CC0-1.0",
+    "url": "https://raw.githubusercontent.com/wyzowl/sfx-kit/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-fast-soft.wav",
+    "cues": [
+      {
+        "frame": 35,
+        "peak_at_sec": 1.1666666666666667,
+        "start_sec": 1.0676666666666668,
+        "gain": 0.055,
+        "source": "swipe"
+      },
+      {
+        "frame": 70,
+        "peak_at_sec": 2.3333333333333335,
+        "start_sec": 2.2343333333333333,
+        "gain": 0.075,
+        "source": "swipe"
+      }
+    ],
+    "peak_dbfs": -36.047340393066406
+  },
+  "files": [
+    {
+      "path": "config.json",
+      "size": 1897,
+      "sha256": "d6c5ebd3c026fe41573f5bc179dcdfb267d7c3f139f677b3ab27a35b725ff57d"
+    },
+    {
+      "path": "index.tsx",
+      "size": 662,
+      "sha256": "24d329c48dbd09579a6097c186d4e067aff9d72dc543a8f81934de03e1a7f22e"
+    },
+    {
+      "path": "LICENSE-shotcraft",
+      "size": 11340,
+      "sha256": "b2ce9877a55547ada9b870150664d1468ff777e67cc9888806a73927d31c5771"
+    },
+    {
+      "path": "NOTICE.md",
+      "size": 342,
+      "sha256": "a77bf86fd43efea12c7ff43a8277c84733e08f8ccb51392111cdcf139ab7dfb4"
+    },
+    {
+      "path": "prepare-assets.mjs",
+      "size": 380,
+      "sha256": "fc08e5a7d6e7c178cd85e4d9b934f1d929c73cabea7ef9ce0b75fc1e2e17f12a"
+    },
+    {
+      "path": "README.md",
+      "size": 2338,
+      "sha256": "939d71e435ef7c53fd6458691f73d9075b9dbbacb2729467c14ffff816d25847"
+    },
+    {
+      "path": "sfx.cues.json",
+      "size": 735,
+      "sha256": "bbfd401c8159a110bcd4d0afccf84785640a6f0d45e2cbf2812dabba8e17cd15"
+    },
+    {
+      "path": "assets/sfx.wav",
+      "size": 864044,
+      "sha256": "212a2e9c1db301689a0d23afa57f54d5cfb4fffeb8df3451af59726b3ebed9e6"
+    },
+    {
+      "path": "source/_fixtures/Brand.tsx",
+      "size": 6181,
+      "sha256": "7c2e412276a860605737952143050f2a316dfc95a5bd6ad4c517ebf52ee5adf4"
+    },
+    {
+      "path": "source/_fixtures/Fixtures.tsx",
+      "size": 36924,
+      "sha256": "41b78b45566927e708ad07055619d76c80fd7024e02b7885789e4fb8414838f1"
+    },
+    {
+      "path": "source/_fixtures/Polish.tsx",
+      "size": 13719,
+      "sha256": "21dfe2f36325c07ccaa1a619007e24a2b5b3d6a82030d3c1772de902551c2842"
+    },
+    {
+      "path": "source/rhythm/rhythm-interrupt-moves/JumpCutPunchIn.tsx",
+      "size": 5009,
+      "sha256": "a193238c06a5bc111e7e5c80af6f43339aaa328c0714449e5b30bbf0858bbec8"
+    }
+  ]
+}

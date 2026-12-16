@@ -2,6 +2,11 @@
   "description": "External reference URLs and locally rendered gallery previews; composed previews may contain licensed sound, standalone samples are not redistributed.",
   "videos": [
     {
+      "id": "UI-JumpCutPunchIn",
+      "url": "docs/gallery/clips/ui-jumpcutpunchin.mp4",
+      "duration": 4.5
+    },
+    {
       "id": "UI-QuadParallel",
       "url": "docs/gallery/clips/ui-quadparallel.mp4",
       "duration": 18
