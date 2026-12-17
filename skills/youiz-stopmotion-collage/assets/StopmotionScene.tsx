@@ -47,8 +47,9 @@ export const StopmotionScene:React.FC<{
             fontFamily:l.fontFamily||titleFont,fontSize:(l.size||80)*scale,color:l.color||'#211f1d',lineHeight:1.2,
           }}>
             {l.src&&<Img src={source(l.src)} style={{width:'100%',height:'100%',objectFit:'contain',filter:'drop-shadow(0 10px 9px #271e182c)'}}/>}
-            {l.text&&<div style={{whiteSpace:'pre-wrap',clipPath:l.kinetic?`inset(-20px ${100-reveal*100}% -20px -20px)`:undefined}}>
+            {l.text&&<div style={{whiteSpace:'nowrap',clipPath:l.kinetic?`inset(-20px ${100-reveal*100}% -20px -20px)`:undefined}}>
               {[...l.text].map((char,i)=>{
+                if(char==='\n')return <br key={i}/>;
                 const cp=spring({frame:Math.max(0,local-i*1.5),fps,config:{damping:15,stiffness:150}});
                 return <span key={i} style={{display:'inline-block',whiteSpace:'pre',transform:l.kinetic?
                   `translate(${1.4*Math.sin(13*i+pose*4)*scale}px,${(14*(1-cp)+2.4*Math.cos(7*i+pose*5))*scale}px) rotate(${1.4*Math.sin(9*i+pose*2)}deg)`:undefined}}>{char}</span>;
