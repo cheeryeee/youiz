@@ -40,5 +40,5 @@ for x in media:
 assert data['transitionCompilation'] in assets
 print(json.dumps({'valid': True, 'counts': audit['counts'],
                   'releaseAssetsChecked': checked + 1, 'consistentKeyTracks': consistent,
-                  'referenceReleaseIsDraft': next(r['draft'] for r in releases
-                                                  if r['tag_name'] == 'music-reference-2026-12-17')}, indent=2))
+                  'referenceReleaseIsDraft': next((r['draft'] for r in releases
+                                                  if r['tag_name'] == 'music-reference-2026-12-17'), None)}, indent=2))
