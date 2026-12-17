@@ -3,6 +3,7 @@
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 
 /* Shared with the personal site's yellow, purple and black controls. */
+.cover video{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
 :root{--paper:#f5f5f2;--ink:#111;--muted:#626260;--line:#ccc;--accent:#4c0bfa;--green:#4c0bfa;--yellow:#e7ff00;--control-border:2px solid #111}
 button,a,input,select,summary{-webkit-tap-highlight-color:transparent}
 button,a{transition:background-color .15s,color .15s,border-color .15s,box-shadow .15s}

@@ -4,7 +4,7 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt
 const fmt = s => `${Math.floor(Number(s || 0) / 60)}:${String(Math.floor(Number(s || 0) % 60)).padStart(2, '0')}`;
 const keyName = s => s === 'segment-dependent' ? '分段调性不同' : String(s || '').replace('major','大调').replace('minor','小调');
 const tabs = [
-  ['components','动态组件','每张卡片都有实际渲染预览。点击看动画，查看使用场景和调用示例。'],
+  ['components','动态组件','卡片在可视区域内静音循环播放。点击放大预览，查看使用场景和调用示例。'],
   ['music','配乐选曲','按场景、曲风和实际片段选曲。调性来自三段自动估计，用于初筛；实际衔接处仍需试听。'],
   ['transitions','音乐转场','三种已确认的剪法。先判断口播为什么需要换曲，再核对实际出入点的主音和大小调。'],
   ['sfx','动作音效','仅收录两批试听中保留的条目。按动作与落点选声，同一动作优先沿用组件已有声音。'],
@@ -13,6 +13,34 @@ const tabs = [
 ];
 let data, type='components', records=new Map(), stopAt=null, now=null, toastTimer;
 const audio=$('#audio'), dialog=$('#preview');
+let coverObserver;
+const visibleCovers=new Set();
+function updateCoverPlayback(){
+  for(const video of visibleCovers){
+    if(document.hidden||dialog.open)video.pause();
+    else video.play().catch(()=>{});
+  }
+}
+function clearCoverPlayback(){
+  coverObserver?.disconnect();
+  for(const video of document.querySelectorAll('.cover video')){
+    video.pause();video.removeAttribute('src');video.load();
+  }
+  visibleCovers.clear();
+}
+function observeCovers(){
+  coverObserver=new IntersectionObserver(entries=>{
+    for(const {target:video,isIntersecting,intersectionRatio} of entries){
+      if(isIntersecting&&intersectionRatio>=0.15){
+        if(!video.getAttribute('src'))video.src=video.dataset.src;
+        video.muted=true;visibleCovers.add(video);
+      }else{visibleCovers.delete(video);video.pause();}
+    }
+    updateCoverPlayback();
+  },{threshold:[0,0.15]});
+  document.querySelectorAll('.cover video').forEach(v=>coverObserver.observe(v));
+}
+document.addEventListener('visibilitychange',updateCoverPlayback);
 
 function link(url,label,cls='') { return `<a class="${cls}" href="${esc(url)}" target="_blank" rel="noopener">${label}</a>`; }
 function copyButton(id,label='复制编号'){return `<button data-action="copy" data-id="${esc(id)}">${label}</button>`;}
@@ -41,10 +69,12 @@ function stateURL(){
 }
 
 function render(){
+  clearCoverPlayback();
   const q=$('#search').value.trim().toLocaleLowerCase(), cat=$('#category').value, key=type==='music'?$('#key').value:'';
   const rows=data[type].filter(x=>(!q||JSON.stringify(x).toLocaleLowerCase().includes(q))&&(!cat||x.category===cat)&&matchKey(x,key)&&(!(type==='music'&&$('#stable').checked)||x.consistent));
   $('#count').textContent=`${rows.length} / ${data[type].length}`;
   $('#grid').innerHTML=rows.length?rows.map(type==='rules'?ruleCard:card).join(''):'<div class="empty">没有匹配的素材。试试其他关键词，或点击「重置」。</div>';
+  observeCovers();
   stateURL();
 }
 
@@ -56,7 +86,7 @@ function art(mode){
 function card(x){
   let visual='', main='', chips='', actions='';
   if(type==='components'){
-    visual=`<button class="cover" data-action="preview" data-id="${esc(x.id)}" aria-label="预览 ${esc(x.title)}">${x.poster?`<img src="${esc(x.poster)}" alt="${esc(x.title)}预览帧" loading="lazy">`:''}<span class="play-circle"><span>▶</span></span></button>`;
+    visual=`<button class="cover" data-action="preview" data-id="${esc(x.id)}" aria-label="放大预览 ${esc(x.title)}"><video muted autoplay loop playsinline preload="none" tabindex="-1" aria-hidden="true" ${x.poster?`poster="${esc(x.poster)}"`:''} data-src="${esc(x.url)}"></video></button>`;
     main=`<p class="cue clamp">${esc(x.cue)}</p>`;
     actions=`<button class="primary" data-action="preview" data-id="${esc(x.id)}">看动画与用法 ↗</button>${copyButton(x.id)}`;
   }else if(type==='music'){
@@ -125,10 +155,11 @@ function preview(x){
   $('#detail-meta').innerHTML=`<p class="metadata">${esc(x.id)}${x.artist?'<br>'+esc(x.artist):''}${x.license?'<br>授权：'+esc(x.license):''}${x.notes?'<br>'+esc(x.notes):''}${x.sha256?'<br>SHA256：'+esc(x.sha256):''}${x.bytes?'<br>文件大小：'+Number(x.bytes).toLocaleString()+' bytes':''}</p>`;
   $('#detail-actions').innerHTML=`${copyButton(x.id)}${link(x.source,'来源 / 源码 ↗')}${x.url?link(x.url,'打开原文件 ↗'):''}${x.licenseUrl?link(x.licenseUrl,'授权说明 ↗'):''}`;
   dialog.showModal();
+  updateCoverPlayback();
   const v=dialog.querySelector('video');if(v)v.addEventListener('play',()=>audio.pause());
 }
 $('#close-preview').onclick=()=>dialog.close();
-dialog.addEventListener('close',()=>{const v=dialog.querySelector('video');if(v)v.pause();});
+dialog.addEventListener('close',()=>{const v=dialog.querySelector('video');if(v)v.pause();updateCoverPlayback();});
 dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close();}});
 async function copy(text){
   try{await navigator.clipboard.writeText(text);toast('已复制素材编号');}
