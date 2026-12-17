@@ -1,0 +1,81 @@
+{
+  "id": "UI-FreezeAnnotate",
+  "name": "定格圈注 · 停下来划重点",
+  "status": "ready",
+  "approvedOn": "2026-12-17",
+  "version": "1.0.0",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "durationInFrames": 158,
+  "duration": 5.266666666666667,
+  "component": "FreezeAnnotateReal",
+  "scenes": [
+    {
+      "id": "Tutorial",
+      "scene": "教程划重点",
+      "annotation": "这个要打开",
+      "focus": "自动保存别忘开"
+    },
+    {
+      "id": "Process",
+      "scene": "流程找问题",
+      "annotation": "问题在这步",
+      "focus": "先核实再写稿"
+    },
+    {
+      "id": "Selection",
+      "scene": "方案筛选",
+      "annotation": "就选这个",
+      "focus": "先做最小版本"
+    },
+    {
+      "id": "Concept",
+      "scene": "概念讲解",
+      "annotation": "先懂这个词",
+      "focus": "把任务拆成步骤"
+    },
+    {
+      "id": "Prompt",
+      "scene": "提示词拆解",
+      "annotation": "别漏这一句",
+      "focus": "把输出要求说清"
+    },
+    {
+      "id": "Review",
+      "scene": "成品复盘",
+      "annotation": "这里最关键",
+      "focus": "让结论有依据"
+    },
+    {
+      "id": "Risk",
+      "scene": "操作避坑",
+      "annotation": "先别点这里",
+      "focus": "确认对象再删除"
+    },
+    {
+      "id": "Priority",
+      "scene": "任务优先级",
+      "annotation": "先解决这个",
+      "focus": "先排除关键依赖"
+    },
+    {
+      "id": "Comparison",
+      "scene": "方案对比",
+      "annotation": "重点比这个",
+      "focus": "先看能否完成任务"
+    },
+    {
+      "id": "Recap",
+      "scene": "章节回顾",
+      "annotation": "记住这一点",
+      "focus": "每个结论都要核实"
+    }
+  ],
+  "source": "https://github.com/vincentwei1021/video-shotcraft",
+  "sound": "本次验收为无音效画面；正式使用按输出帧对齐定格、画笔及解冻动作，不重复叠加卡片已有音效。",
+  "usage": "口播注意这里、问题在这步、重点比这个、先解决这个时，定格并圈出唯一重点；停留时间跟随实际讲解，读清再继续。",
+  "motion": "保留原组件导轨remap、速度模糊、f45定格、圈注箭头、其他卡退淡、抬升、f112解冻和随卡图钉。",
+  "editPolicy": "在原组件基础上替换内容，禁止另画仿制动效。实际界面教程优先对真实录屏重点圈注；本包卡片为通用文字示例，不是产品截图。涉及事实、数据和图片联网核实，保留出处。",
+  "avoidWhen": "没有明确重点的普通列举、整段长文阅读；30秒内同类定格最多2次作为起点，按叙事克制安排。"
+}

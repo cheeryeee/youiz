@@ -1,0 +1,12 @@
+import React from 'react';import {Composition,registerRoot} from 'remotion';
+import {FreezeAnnotateReal as Tutorial} from './source/Tutorial';
+import {FreezeAnnotateReal as Process} from './source/Process';
+import {FreezeAnnotateReal as Selection} from './source/Selection';
+import {FreezeAnnotateReal as Concept} from './source/Concept';
+import {FreezeAnnotateReal as Prompt} from './source/Prompt';
+import {FreezeAnnotateReal as Review} from './source/Review';
+import {FreezeAnnotateReal as Risk} from './source/Risk';
+import {FreezeAnnotateReal as Priority} from './source/Priority';
+import {FreezeAnnotateReal as Comparison} from './source/Comparison';
+import {FreezeAnnotateReal as Recap} from './source/Recap';
+const Root=()=> <><Composition id="Tutorial" component={Tutorial} durationInFrames={158} fps={30} width={1920} height={1080} /><Composition id="Process" component={Process} durationInFrames={158} fps={30} width={1920} height={1080} /><Composition id="Selection" component={Selection} durationInFrames={158} fps={30} width={1920} height={1080} /><Composition id="Concept" component={Concept} durationInFrames={158} fps={30} width={1920} height={1080} /><Composition id="Prompt" component={Prompt} durationInFrames={158} fps={30} width={1920} height={1080} /><Composition id="Review" component={Review} durationInFrames={158} fps={30} width={1920} height={1080} /><Composition id="Risk" component={Risk} durationInFrames={158} fps={30} width={1920} height={1080} /><Composition id="Priority" component={Priority} durationInFrames={158} fps={30} width={1920} height={1080} /><Composition id="Comparison" component={Comparison} durationInFrames={158} fps={30} width={1920} height={1080} /><Composition id="Recap" component={Recap} durationInFrames={158} fps={30} width={1920} height={1080} /></>;registerRoot(Root);

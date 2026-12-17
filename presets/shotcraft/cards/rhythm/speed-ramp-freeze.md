@@ -11,9 +11,9 @@ name: speed-ramp-freeze
 
 | 项 | 内容 |
 | --- | --- |
-| 状态 | 待改 |
-| 我的名字 | |
-| 什么时候用（口播说到什么） | |
+| 状态 | 已改 |
+| 我的名字 | 定格圈注 |
+| 什么时候用（口播说到什么） | 注意这里、问题在这步、重点比这个、先解决这个；10种场景及口播落点见组件规范 |
 | 不要用的情况 | |
 | 背景 | 浅色 FlowBg（不用黑底） |
 | 主色 | 橙 #F07A1A |
@@ -64,3 +64,7 @@ name: speed-ramp-freeze
 ## 参考实现
 demos/rhythm/speed-ramp-freeze/
 （FreezeAnnotateReal.tsx）
+
+## 已确认版本
+
+[10种场景与使用规范](../../../../components/projects/UI-FreezeAnnotate/README.md) · [验收合集](https://github.com/cheeryeee/youiz-materials/releases/download/card31-freeze-annotate-v1.0.0/Ten-examples.mp4)
