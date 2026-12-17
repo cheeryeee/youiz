@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-17",
+  "sourceCommits": {
+    "youiz": "821782a73012968871e0a9bd18d0fb7763cf8afd",
+    "youiz-materials": "88404439263be859094d7af0e6825503ef3b4800"
+  },
+  "inputs": [
+    {
+      "repository": "youiz-materials",
+      "path": "audio-catalog.json",
+      "sha256": "b8b5d9ba4dc3cb7d4e313c4438185fe71f920d763e8164942a59307a609d32e1"
+    },
+    {
+      "repository": "youiz-materials",
+      "path": "audio/music-bulk-2026-12-17/index.json",
+      "sha256": "cd28f812b5f1437c8bb176249182bd604ad5dfcb2fab436d68d25a2d000f39ab"
+    },
+    {
+      "repository": "youiz-materials",
+      "path": "audio/music-bulk-2026-12-17/keys.json",
+      "sha256": "4385391c4ea367e7b6ac5cc2e22ea810a3678de18fb06d171b7ff38b54126d88"
+    },
+    {
+      "repository": "youiz-materials",
+      "path": "sfx/2026-12-14/approved.json",
+      "sha256": "7bff170ca4fcd33d6ace37f535005a86f240355f2766f220d90c24e166a225a4"
+    },
+    {
+      "repository": "youiz-materials",
+      "path": "sfx/2026-12-14-batch2/approved.json",
+      "sha256": "4416c2a353892f03f040d86b8cf49b253062be350743559e0feb7ed61eed3d19"
+    },
+    {
+      "repository": "youiz-materials",
+      "path": "audio/music-transitions-2026-12-17/manifest.json",
+      "sha256": "59e38869c7917556b85bae65f04ebde2028dcc3a4f00216f1dcc380401763fc8"
+    },
+    {
+      "repository": "youiz-materials",
+      "path": "audio/music-reference-2026-12-17/index.json",
+      "sha256": "e93f1261589389bce225da71786569abaac0adab0ca8a7551ace501eea023c11"
+    },
+    {
+      "repository": "youiz-visual-library-20261217",
+      "path": "library/catalog.json",
+      "sha256": "b076d11f686d14999917664ee740f384f04fef37bfb0c411d59d89da0139523d"
+    },
+    {
+      "repository": "youiz-visual-library-20261217",
+      "path": "docs/gallery/index.html",
+      "sha256": "332dcc0c65babd5ee2bc0a8f6f051682ea11225334bcf15b1d401e754163374b"
+    },
+    {
+      "repository": "youiz-visual-library-20261217",
+      "path": "skills/youiz-remotion-output/references/narrative-audio.md",
+      "sha256": "81f903518d64752635afdfa64784eb35cb3ace3ae407a5247362827142bf913c"
+    },
+    {
+      "repository": "youiz-visual-library-20261217",
+      "path": "skills/youiz-remotion-output/references/narration-sfx.md",
+      "sha256": "45f48548000194977554dd152d105dad80d732a5daf225128a0fc9873e45e81d"
+    },
+    {
+      "repository": "youiz-visual-library-20261217",
+      "path": "skills/youiz-remotion-output/references/tutorial-recording-focus.md",
+      "sha256": "4d506dae3acc733b65bd261b823b7b681c5ffd36dc566a3a7348b6c9097c90f1"
+    },
+    {
+      "repository": "youiz-visual-library-20261217",
+      "path": "skills/youiz-remotion-output/references/production-standards.md",
+      "sha256": "41dcfabfe084d88a33718182b52995e459aa3100589137b83ab16e58499ac9a8"
+    }
+  ],
+  "counts": {
+    "components": 47,
+    "music": 145,
+    "sfx": 29,
+    "transitions": 3,
+    "references": 8,
+    "rules": 4
+  },
+  "consistentKeyTracks": 61,
+  "notes": [
+    "Only keep decisions are included from SFX review.",
+    "Key estimates are not manual verification.",
+    "Reference music has no public audio URL; original source links are retained.",
+    "No original recordings, local paths, or private draft-release links are exported."
+  ]
+}

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>youiz · 创作素材库</title>
+<meta name="description" content="浏览 youiz 动态卡片、配乐、动作音效和音乐转场。按口播场景和调性查找，直接预览和试听。">
+<link rel="stylesheet" href="library.css">
+</head>
+<body>
+<header class="top"><a class="brand" href="./"><span>y.</span> youiz <small>创作素材库</small></a><div><a href="../gallery/">原组件库 ↗</a><a href="https://github.com/cheeryeee/youiz" target="_blank" rel="noopener">GitHub ↗</a></div></header>
+<main>
+<section class="intro"><div><p class="eyebrow">THE CREATOR’S SHELF / 2026.12</p><h1>给下一句口播<br>找到合适的表达<span>。</span></h1><p class="lead">看一张卡片，听一段音乐。把画面、声音与使用方法放在一起，<br class="desktop">下次制作时，直接按场景找。</p></div><aside id="summary" aria-label="收录统计"><span>正在核对素材索引…</span></aside></section>
+<nav class="tabs" aria-label="素材分类" id="tabs"></nav>
+<section class="toolbar" aria-label="检索条件"><label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="搜索名称、场景或素材编号" aria-label="搜索素材"></label><select id="category" aria-label="用途分类"><option value="">全部用途</option></select><select id="key" aria-label="调性"><option value="">全部调性</option></select><label id="stable-wrap" class="check"><input type="checkbox" id="stable">三段调性一致</label><button id="reset" class="quiet">重置</button></section>
+<section class="section-heading"><div><h2 id="section-title">素材</h2><p id="section-note"></p></div><span id="count" role="status" aria-live="polite"></span></section>
+<div id="special"></div><section id="grid" class="grid" aria-label="素材列表"><p>正在加载…</p></section>
+<footer><span id="updated"></span><div><a href="audit.json" target="_blank">核对记录 ↗</a><a href="data.json" target="_blank">完整索引 ↗</a><a href="https://github.com/cheeryeee/youiz-materials" target="_blank" rel="noopener">素材仓库 ↗</a></div></footer>
+</main>
+<section id="playerbar" class="playerbar" hidden aria-label="试听播放器"><div><span class="eyebrow">NOW PLAYING</span><strong id="playing-title"></strong><small id="playing-detail"></small></div><audio id="audio" controls preload="none"></audio><button id="close-player" class="quiet" aria-label="停止并关闭试听">✕</button><p id="play-error" role="alert" hidden></p></section>
+<dialog id="preview"><button id="close-preview" class="close" aria-label="关闭预览">✕</button><div id="preview-media"></div><div class="detail"><span id="detail-label" class="eyebrow"></span><h2 id="detail-title"></h2><p id="detail-cue"></p><pre id="detail-code"></pre><div id="detail-meta"></div><div id="detail-actions" class="actions"></div></div></dialog>
+<div id="toast" role="status" hidden></div>
+<script src="library.js" defer></script>
+</body></html>

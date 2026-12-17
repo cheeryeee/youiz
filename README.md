@@ -31,6 +31,8 @@
 
 ## 画面预览
 
+[**打开创作素材库**](https://cheeryeee.github.io/youiz/resources/)：组件动态预览、145 首分段配乐试听、29 条已选音效、3 种音乐转场和最新使用规范。支持场景、调性筛选与素材编号复制。
+
 [最新规范与 1080p 动态检查页](https://cheeryeee.github.io/youiz/gallery/production-standards.html) · [制作规范源码](skills/youiz-remotion-output/references/production-standards.md)
 
 顶部标题默认 TopTitle：英文小字在上、中文居中在下、两侧金色装饰，中文约 62px（1080p），重点黄色、其余白色。背景使用黑底可见但柔和的 FlowBg 流动橙红渐变。真实图片用 MediaFrame：等比贴边圆角、弹性入场、当前项金色生长描边，其余灰边。旧通用背景已移除。原卡保留各自确认的背景、布局和动画，按口播触发词出场。每个都有源码和演示视频（`docs/gallery/clips/`）。
