@@ -19,6 +19,10 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,su
 .quiet:hover,.actions button:hover,.actions a:hover,.segments button:hover{background:#efefed;border-color:var(--ink)}
 .actions .primary{background:var(--yellow);color:var(--ink);border-color:var(--ink)}
 .actions .primary:hover{background:#d4ec00}
+.actions button,.actions a,.toolbar>.quiet{box-shadow:4px 4px 0 var(--ink);translate:0 0;transition:translate .16s ease,box-shadow .16s ease,background-color .16s,color .16s}
+.actions{gap:12px}.segments{gap:8px}
+@media(hover:hover) and (pointer:fine){.actions button:hover,.actions a:hover,.toolbar>.quiet:hover{translate:-2px -2px;box-shadow:6px 6px 0 var(--ink)}}
+.actions button:active,.actions a:active,.toolbar>.quiet:active{translate:4px 4px;box-shadow:0 0 0 var(--ink)}
 .segments button{display:block;text-align:left;min-height:46px;font-variant-numeric:tabular-nums}
 .segments button.match{background:var(--yellow);border-color:var(--ink)}
 .segments small{font-size:10px;font-weight:400;color:var(--muted);margin-top:3px}
