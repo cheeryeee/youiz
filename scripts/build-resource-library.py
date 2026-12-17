@@ -29,7 +29,7 @@ def build(materials):
 
     def source(repo, rel):
         p = repo / rel
-        inputs.append({'repository': repo.name, 'path': rel,
+        inputs.append({'repository': 'youiz' if repo == ROOT else 'youiz-materials', 'path': rel,
                        'sha256': hashlib.sha256(p.read_bytes()).hexdigest()})
         return p
 
@@ -146,9 +146,14 @@ def build(materials):
         text = source(ROOT, rel).read_text('utf8')
         rules.append({'id': filename, 'title': title, 'text': text, 'source': GIT + 'youiz/blob/main/' + rel})
     commits = {}
+    dates = []
     for name, repo in [('youiz', ROOT), ('youiz-materials', materials)]:
-        commits[name] = subprocess.check_output(['git', '-C', str(repo), 'rev-parse', 'HEAD'], text=True).strip()
-    result = {'version': 1, 'updated': '2026-12-17', 'sourceCommits': commits,
+        paths = [x['path'] for x in inputs if x['repository'] == name]
+        if name == 'youiz':
+            paths.append('scripts/build-resource-library.py')
+        commits[name] = subprocess.check_output(['git', '-C', str(repo), 'log', '-1', '--format=%H', '--', *paths], text=True).strip()
+        dates.append(subprocess.check_output(['git', '-C', str(repo), 'show', '-s', '--format=%cs', commits[name]], text=True).strip())
+    result = {'version': 1, 'updated': max(dates), 'sourceCommits': commits,
               'components': components, 'music': music, 'sfx': sfx, 'transitions': transitions,
               'references': references, 'rules': rules, 'transitionCompilation': manifest[-1]['url']}
     out = ROOT / 'docs/resources'

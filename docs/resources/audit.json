@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "sourceCommits": {
-    "youiz": "821782a73012968871e0a9bd18d0fb7763cf8afd",
+    "youiz": "fe5935df07f175150507af340d86942fb0dec308",
     "youiz-materials": "88404439263be859094d7af0e6825503ef3b4800"
   },
   "inputs": [
@@ -41,32 +41,32 @@
       "sha256": "e93f1261589389bce225da71786569abaac0adab0ca8a7551ace501eea023c11"
     },
     {
-      "repository": "youiz-visual-library-20261217",
+      "repository": "youiz",
       "path": "library/catalog.json",
       "sha256": "b076d11f686d14999917664ee740f384f04fef37bfb0c411d59d89da0139523d"
     },
     {
-      "repository": "youiz-visual-library-20261217",
+      "repository": "youiz",
       "path": "docs/gallery/index.html",
       "sha256": "332dcc0c65babd5ee2bc0a8f6f051682ea11225334bcf15b1d401e754163374b"
     },
     {
-      "repository": "youiz-visual-library-20261217",
+      "repository": "youiz",
       "path": "skills/youiz-remotion-output/references/narrative-audio.md",
       "sha256": "81f903518d64752635afdfa64784eb35cb3ace3ae407a5247362827142bf913c"
     },
     {
-      "repository": "youiz-visual-library-20261217",
+      "repository": "youiz",
       "path": "skills/youiz-remotion-output/references/narration-sfx.md",
       "sha256": "45f48548000194977554dd152d105dad80d732a5daf225128a0fc9873e45e81d"
     },
     {
-      "repository": "youiz-visual-library-20261217",
+      "repository": "youiz",
       "path": "skills/youiz-remotion-output/references/tutorial-recording-focus.md",
       "sha256": "4d506dae3acc733b65bd261b823b7b681c5ffd36dc566a3a7348b6c9097c90f1"
     },
     {
-      "repository": "youiz-visual-library-20261217",
+      "repository": "youiz",
       "path": "skills/youiz-remotion-output/references/production-standards.md",
       "sha256": "41dcfabfe084d88a33718182b52995e459aa3100589137b83ab16e58499ac9a8"
     }

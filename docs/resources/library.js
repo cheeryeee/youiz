@@ -138,7 +138,7 @@ function toast(msg){const t=$('#toast');t.textContent=msg;t.hidden=false;clearTi
 document.addEventListener('click',e=>{const b=e.target.closest('[data-action]');if(!b)return;const x=records.get(b.dataset.id);if(!x)return;if(b.dataset.action==='copy')copy(x.id);if(b.dataset.action==='preview')preview(x);if(b.dataset.action==='play')play(x,Number(b.dataset.start||0),Number(b.dataset.limit||0));});
 
 async function init(){
-  const r=await fetch('data.json');if(!r.ok)throw Error('索引加载失败：'+r.status);data=await r.json();
+  const r=await fetch('data.json',{cache:'no-cache'});if(!r.ok)throw Error('索引加载失败：'+r.status);data=await r.json();
   for(const [key] of tabs)for(const x of data[key])records.set(x.id,x);
   $('#tabs').innerHTML=tabs.map(([id,title])=>`<button data-tab="${id}" role="tab" aria-selected="false">${title}<small>${data[id].length}</small></button>`).join('');
   $('#tabs').setAttribute('role','tablist');$('#tabs').querySelectorAll('button').forEach(b=>b.onclick=()=>setTab(b.dataset.tab));
@@ -151,5 +151,20 @@ async function init(){
   $('#search').value=params.get('q')||'';$('#category').value=params.get('category')||'';$('#key').value=params.get('key')||'';$('#stable').checked=params.get('stable')==='1';render();
   $('#search').addEventListener('input',render);['category','key','stable'].forEach(k=>$('#'+k).addEventListener('change',render));
   $('#reset').onclick=()=>setTab(type);
+  // Both deployments read the same generated index. Refresh idle views only;
+  // leave active playback and open details uninterrupted, preserving the hash.
+  let checking=false;
+  const checkUpdates=async()=>{
+    if(checking||document.hidden||dialog.open||!audio.paused)return;
+    checking=true;
+    try{
+      const r=await fetch('data.json',{cache:'no-store'});if(!r.ok)return;
+      const next=await r.json();
+      if(JSON.stringify(next)!==JSON.stringify(data))location.reload();
+    }catch(e){/* Keep the current usable index during temporary network failure. */}
+    finally{checking=false;}
+  };
+  setInterval(checkUpdates,300000);
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkUpdates();});
 }
 init().catch(e=>{$('#grid').innerHTML=`<p class="empty">${esc(e.message)}。请通过网站或本地 HTTP 服务打开本页。</p>`;console.error(e);});

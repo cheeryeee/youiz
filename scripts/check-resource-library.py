@@ -10,8 +10,9 @@ audit = json.loads((ROOT / 'docs/resources/audit.json').read_text('utf8'))
 items = [x for k in ['components', 'music', 'sfx', 'transitions', 'references'] for x in data[k]]
 assert len({x['id'] for x in items}) == len(items), 'Duplicate resource IDs'
 assert not any('ChapterTitle' in x['id'] for x in items), 'Retired component returned'
-assert len(data['music']) == 145 and len(data['sfx']) == 29 and len(data['transitions']) == 3
-assert sum(x['consistent'] for x in data['music']) == 61
+assert all(len(data[k]) == audit['counts'][k] > 0 for k in audit['counts'])
+consistent = sum(x['consistent'] for x in data['music'])
+assert consistent == audit['consistentKeyTracks']
 assert all(not x['url'] for x in data['references']), 'Private reference media was exposed'
 for x in data['components']:
     for field in ['url', 'poster']:
@@ -38,6 +39,6 @@ for x in media:
     checked += 1
 assert data['transitionCompilation'] in assets
 print(json.dumps({'valid': True, 'counts': audit['counts'],
-                  'releaseAssetsChecked': checked + 1, 'consistentKeyTracks': 61,
+                  'releaseAssetsChecked': checked + 1, 'consistentKeyTracks': consistent,
                   'referenceReleaseIsDraft': next(r['draft'] for r in releases
                                                   if r['tag_name'] == 'music-reference-2026-12-17')}, indent=2))

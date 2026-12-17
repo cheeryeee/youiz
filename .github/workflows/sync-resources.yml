@@ -1,0 +1,60 @@
+name: Synchronize resource index
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '*/5 * * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'library/catalog.json'
+      - 'docs/gallery/**'
+      - 'skills/youiz-remotion-output/references/**'
+      - 'scripts/build-resource-library.py'
+      - '.github/workflows/sync-resources.yml'
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: synchronize-resource-index
+  cancel-in-progress: false
+
+jobs:
+  synchronize:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/checkout@v4
+        with:
+          repository: cheeryeee/youiz-materials
+          path: .resource-materials
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Generate the shared index
+        run: python scripts/build-resource-library.py --materials .resource-materials
+      - name: Verify published audio assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/check-resource-library.py
+      - name: Publish changed metadata
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- docs/resources/data.json docs/resources/audit.json; then
+            echo 'Source indexes are unchanged.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add docs/resources/data.json docs/resources/audit.json
+          git commit -m 'Synchronize approved resource metadata'
+          git pull --rebase origin main
+          git push origin HEAD:main
+          gh workflow run deploy-library.yml --ref main

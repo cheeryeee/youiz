@@ -27,4 +27,10 @@ python -m http.server 8769 --directory docs
 
 打开 `http://localhost:8769/resources/`。构建脚本生成 `data.json` 与 `audit.json`，后者保留输入文件 SHA256、源仓库提交号和收录统计。校验脚本核对全部公开音频的 Release 状态、文件大小，以及 GitHub 提供的 SHA256。
 
-更新两个源仓库之后重新生成并提交，库页面才会反映变化。静态快照不会宣称已自动同步未入库的新素材。
+## 两端自动更新
+
+`sync-resources.yml` 在组件或规范更新时、手动触发时，以及每 5 分钟检查两个源仓库，重新生成索引；内容无变化时不提交。输入提交号按实际输入文件的最新提交计算，避免仅因自动生成提交而反复更新。校验成功才发布并触发 Pages 部署。
+
+个人站 `https://youzi.douyouai.xyz/#/materials` 使用同一套页面、脚本和数据的同源镜像，服务器每 5 分钟检查 `youiz/main`，核对 Git blob 后原子切换；下载失败继续保留前一版。入口对应 `/repository/docs/resources/`，`/repository/sync.json` 记录镜像提交及六类资源数量。实际更新时间受 Actions 排队和服务器任务执行影响。
+
+已打开的素材库每 5 分钟及重新显示时检查索引；无播放、无打开详情时自动刷新，保留筛选链接。播放与查看详情期间推迟刷新。
