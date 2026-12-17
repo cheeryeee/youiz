@@ -1,74 +1,74 @@
 {
   "date": "2026-12-17",
   "sourceCommits": {
-    "youiz": "fe5935df07f175150507af340d86942fb0dec308",
+    "youiz": "014e194b6b54057b11367a0f65c30276cedd9c6e",
     "youiz-materials": "88404439263be859094d7af0e6825503ef3b4800"
   },
   "inputs": [
     {
       "repository": "youiz-materials",
       "path": "audio-catalog.json",
-      "sha256": "b8b5d9ba4dc3cb7d4e313c4438185fe71f920d763e8164942a59307a609d32e1"
+      "sha256": "c3753c3033939c247aa869b8dce39bd83a35395cce5dc303e9729262f8156344"
     },
     {
       "repository": "youiz-materials",
       "path": "audio/music-bulk-2026-12-17/index.json",
-      "sha256": "cd28f812b5f1437c8bb176249182bd604ad5dfcb2fab436d68d25a2d000f39ab"
+      "sha256": "eb32522cbf7ab6f9263cbb22127064f73bd22e3e2b1521308d97029244715286"
     },
     {
       "repository": "youiz-materials",
       "path": "audio/music-bulk-2026-12-17/keys.json",
-      "sha256": "4385391c4ea367e7b6ac5cc2e22ea810a3678de18fb06d171b7ff38b54126d88"
+      "sha256": "02f7dbae03d07685755fd27d7b66af7f598e0df8290c029a74c7b064b9b57f7f"
     },
     {
       "repository": "youiz-materials",
       "path": "sfx/2026-12-14/approved.json",
-      "sha256": "7bff170ca4fcd33d6ace37f535005a86f240355f2766f220d90c24e166a225a4"
+      "sha256": "fad0a3958ee8b6e8fcc65ce24acff0880ca00c5b939fe51130e4617577a7cc0d"
     },
     {
       "repository": "youiz-materials",
       "path": "sfx/2026-12-14-batch2/approved.json",
-      "sha256": "4416c2a353892f03f040d86b8cf49b253062be350743559e0feb7ed61eed3d19"
+      "sha256": "0830fb18e64741fdda82b78df647a6a82588f72401470b820b8509528c3dc370"
     },
     {
       "repository": "youiz-materials",
       "path": "audio/music-transitions-2026-12-17/manifest.json",
-      "sha256": "59e38869c7917556b85bae65f04ebde2028dcc3a4f00216f1dcc380401763fc8"
+      "sha256": "86b103266ecc6728e3a803b61aa09f169200ed1a1e05cd8163188fdc846504df"
     },
     {
       "repository": "youiz-materials",
       "path": "audio/music-reference-2026-12-17/index.json",
-      "sha256": "e93f1261589389bce225da71786569abaac0adab0ca8a7551ace501eea023c11"
+      "sha256": "811dfe264bd2aa5da7d76961e4b78851ef873fb6e80f8d33aca557157eca348d"
     },
     {
       "repository": "youiz",
       "path": "library/catalog.json",
-      "sha256": "b076d11f686d14999917664ee740f384f04fef37bfb0c411d59d89da0139523d"
+      "sha256": "32f30583bec2f50a83f3661d9b594c60ee6c10e27d5491290fb6b659296a27b4"
     },
     {
       "repository": "youiz",
       "path": "docs/gallery/index.html",
-      "sha256": "332dcc0c65babd5ee2bc0a8f6f051682ea11225334bcf15b1d401e754163374b"
+      "sha256": "5f71d03e9e14433cff911aa804e2f54731ac765210487e77231931c7a204dbbe"
     },
     {
       "repository": "youiz",
       "path": "skills/youiz-remotion-output/references/narrative-audio.md",
-      "sha256": "81f903518d64752635afdfa64784eb35cb3ace3ae407a5247362827142bf913c"
+      "sha256": "22e2b80d843672fe073a084f12248a3bc75c37668d56e64825bdcd1da3efd937"
     },
     {
       "repository": "youiz",
       "path": "skills/youiz-remotion-output/references/narration-sfx.md",
-      "sha256": "45f48548000194977554dd152d105dad80d732a5daf225128a0fc9873e45e81d"
+      "sha256": "d09c1ce029afcc49c0855dd16f551e2f439dc2b5fc41b57da4cdd04f218ec70c"
     },
     {
       "repository": "youiz",
       "path": "skills/youiz-remotion-output/references/tutorial-recording-focus.md",
-      "sha256": "4d506dae3acc733b65bd261b823b7b681c5ffd36dc566a3a7348b6c9097c90f1"
+      "sha256": "8e8f8a095e4752481545b5b2df02923fcfed7ea049e67d6890706ef98e396322"
     },
     {
       "repository": "youiz",
       "path": "skills/youiz-remotion-output/references/production-standards.md",
-      "sha256": "41dcfabfe084d88a33718182b52995e459aa3100589137b83ab16e58499ac9a8"
+      "sha256": "b45a7f9bd0b5375c4c0dbae15dade9b3948b25e1dec95d562fa160abb53bfda0"
     }
   ],
   "counts": {
