@@ -10,6 +10,7 @@ on:
       - 'library/catalog.json'
       - 'docs/gallery/**'
       - 'skills/youiz-remotion-output/references/**'
+      - 'skills/youiz-stopmotion-collage/**'
       - 'scripts/build-resource-library.py'
       - 'scripts/check-resource-library.py'
       - '.github/workflows/sync-resources.yml'

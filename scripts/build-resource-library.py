@@ -145,6 +145,14 @@ def build(materials):
         rel = 'skills/youiz-remotion-output/references/' + filename
         text = source(ROOT, rel).read_text('utf8')
         rules.append({'id': filename, 'title': title, 'text': text, 'source': GIT + 'youiz/blob/main/' + rel})
+    rel = 'skills/youiz-stopmotion-collage/SKILL.md'
+    style_text = source(ROOT, rel).read_text('utf8')
+    style_text = re.sub(r'^---\n.*?\n---\n', '', style_text, count=1, flags=re.S)
+    detail_rel = 'skills/youiz-stopmotion-collage/references/style-and-production.md'
+    detail_text = source(ROOT, detail_rel).read_text('utf8')
+    rules.append({'id': 'youiz-stopmotion-collage', 'title': '定格拼贴风格 · AI 焦虑同款 Skill',
+                  'text': style_text + '\n\n' + detail_text,
+                  'source': GIT + 'youiz/blob/main/' + rel})
     commits = {}
     dates = []
     for name, repo in [('youiz', ROOT), ('youiz-materials', materials)]:

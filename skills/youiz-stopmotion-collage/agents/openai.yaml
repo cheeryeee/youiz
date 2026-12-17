@@ -1,0 +1,4 @@
+interface:
+  display_name: "Youiz 定格拼贴视频"
+  short_description: "AI 焦虑同款黑白网点、撕纸分层、抖字与空间镜头"
+  default_prompt: "使用 $youiz-stopmotion-collage，按我的口播和音频制作定格拼贴视频，复用当前素材库并交付可编辑分层工程。"

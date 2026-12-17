@@ -7,6 +7,8 @@ metadata:
 
 # youiz 口播视频
 
+用户明确选择「定格动画」「撕纸拼贴」「AI 焦虑同款」时，转到独立风格 [youiz-stopmotion-collage](../youiz-stopmotion-collage/SKILL.md)。该风格的分层素材、背景、文字与相机规则由其 Skill 决定，不套用下方常规 FlowBg 与每句卡片布局。普通操作教程仍按录屏优先规范制作。
+
 取用组件前先核对 `origin/main` 最新的 [`library/catalog.json`](../../library/catalog.json) 和 [`DESIGN.md`](DESIGN.md)。旧工作树、项目副本或缓存中的组件若已从主分支移除，即使本地仍可导入也禁止使用。
 
 ## 教程类视频先保留录屏
