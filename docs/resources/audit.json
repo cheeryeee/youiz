@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "sourceCommits": {
-    "youiz": "014e194b6b54057b11367a0f65c30276cedd9c6e",
+    "youiz": "09d03522fb89cbad04deea42608b6381129c5e57",
     "youiz-materials": "88404439263be859094d7af0e6825503ef3b4800"
   },
   "inputs": [
@@ -69,6 +69,16 @@
       "repository": "youiz",
       "path": "skills/youiz-remotion-output/references/production-standards.md",
       "sha256": "b45a7f9bd0b5375c4c0dbae15dade9b3948b25e1dec95d562fa160abb53bfda0"
+    },
+    {
+      "repository": "youiz",
+      "path": "skills/youiz-stopmotion-collage/SKILL.md",
+      "sha256": "ef395e2c46b998e976d8ca887c0482a208114ccfd175257ec6d131546c4bf13f"
+    },
+    {
+      "repository": "youiz",
+      "path": "skills/youiz-stopmotion-collage/references/style-and-production.md",
+      "sha256": "6dc3e889da99f4499f59c8c558381afe47d4bdcbd318df59b11b7967ae2269d2"
     }
   ],
   "counts": {
@@ -77,7 +87,7 @@
     "sfx": 29,
     "transitions": 3,
     "references": 8,
-    "rules": 4
+    "rules": 5
   },
   "consistentKeyTracks": 61,
   "notes": [
