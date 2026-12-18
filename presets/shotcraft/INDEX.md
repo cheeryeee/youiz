@@ -115,7 +115,7 @@
 | 已改 | [card-flock-tumble](cards/transition/card-flock-tumble.md) | 三张 UI 页卡从侧棱薄边 3D 翻飞成阶梯站定（全程清晰、样条连续丝滑），站定后保持慢转不停，快速收束吸入中心，炸出单 | 1 |
 | 已改 | [circle-match-iris](cards/transition/circle-match-iris.md) | 圆形扩张转场：列表或数据页进入指标页；CircleIrisTransition 保留原布局、灰阶和粗体 MiSans | 1 |
 | 已改 | [gradient-transition](cards/transition/gradient-transition.md) | 背景在 linear、radial、conic 三类 CSS 渐变间平滑过渡——角度、色标、中心、半径逐参数插值，段间交 | 1 |
-| 待改 | [line-carry-transition](cards/transition/line-carry-transition.md) | 线条接力横移转场——场景 A 的进度条延伸出画，镜头跟线横移，线在移动中拐角围出场景 B 的卡框，全程无剪切 | 1 |
+| 已改 | [line-carry-transition](cards/transition/line-carry-transition.md) | 线条接力横移转场——场景 A 的进度条延伸出画，镜头跟线横移，线在移动中拐角围出场景 B 的卡框，全程无剪切 | 1 |
 | 待改 | [mosaic-reframe](cards/transition/mosaic-reframe.md) | 12 张瓦片在规则网格、feature mosaic、对角瀑布串三种排版间连续变形，位置宽高各自插值、逐片微错峰，段间留 | 1 |
 | 待改 | [page-turn-transitions](cards/transition/page-turn-transitions.md) | 整页体块转场——barn-door-split 对开门裂幕（旧页裂两半滑出、新页迎上） | 1 |
 | 待改 | [print-texture-transitions](cards/transition/print-texture-transitions.md) | 印刷质感转场——ink-bleed-reveal 墨渗揭示（须状渗边洇开吃掉旧景） | 1 |

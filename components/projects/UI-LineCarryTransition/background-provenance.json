@@ -1,0 +1,11 @@
+{
+  "repository": "cheeryeee/youiz",
+  "path": "components/ui-kit/FlowBg.tsx",
+  "gitBlob": "59691fbbc40b9b46c2c050bb8946766aff0d0dae",
+  "sha256": "c5440691609d40c18f1a696cd8a1affe958c9cbeaf7ba28df6d62bd9fe6e9437",
+  "props": {
+    "theme": "dark",
+    "blur": 150,
+    "opacity": 1.35
+  }
+}

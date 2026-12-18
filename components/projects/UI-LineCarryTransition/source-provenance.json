@@ -1,0 +1,29 @@
+{
+  "source": "https://github.com/vincentwei1021/video-shotcraft",
+  "component": "demos/transition/line-carry-transition/LineCarryTransition.tsx",
+  "originalSha256": "34f5a0f1c78ba5f136f2dd04b9c05455fa5797bfaf1bc998ae3d87bb8d75a701",
+  "license": "Apache-2.0",
+  "retained": [
+    "Original cream card and poster palette",
+    "190-frame timeline",
+    "Path and all camera/tip functions",
+    "Poster sun and hills",
+    "Horizontal motion blur and sharp line"
+  ],
+  "changes": [
+    "Chinese text",
+    "Font embedding",
+    "Remove vendor brand and unrelated export size",
+    "Library FlowBg dark stage blur150 opacity1.35",
+    "Light stage text and outside-card line for contrast"
+  ],
+  "timing": {
+    "fps": 30,
+    "frames": 190,
+    "pan": [
+      56,
+      112
+    ],
+    "frameClosed": 136
+  }
+}

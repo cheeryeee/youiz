@@ -1,0 +1,12 @@
+import React from 'react';import {Composition,registerRoot} from 'remotion';
+import {LineCarryTransition as Export} from './source/Export';
+import {LineCarryTransition as Research} from './source/Research';
+import {LineCarryTransition as Script} from './source/Script';
+import {LineCarryTransition as Storyboard} from './source/Storyboard';
+import {LineCarryTransition as Solution} from './source/Solution';
+import {LineCarryTransition as Test} from './source/Test';
+import {LineCarryTransition as Handoff} from './source/Handoff';
+import {LineCarryTransition as Practice} from './source/Practice';
+import {LineCarryTransition as Focus} from './source/Focus';
+import {LineCarryTransition as Action} from './source/Action';
+const Root=()=> <><Composition id="Export" component={Export} durationInFrames={190} fps={30} width={1920} height={1080} /><Composition id="Research" component={Research} durationInFrames={190} fps={30} width={1920} height={1080} /><Composition id="Script" component={Script} durationInFrames={190} fps={30} width={1920} height={1080} /><Composition id="Storyboard" component={Storyboard} durationInFrames={190} fps={30} width={1920} height={1080} /><Composition id="Solution" component={Solution} durationInFrames={190} fps={30} width={1920} height={1080} /><Composition id="Test" component={Test} durationInFrames={190} fps={30} width={1920} height={1080} /><Composition id="Handoff" component={Handoff} durationInFrames={190} fps={30} width={1920} height={1080} /><Composition id="Practice" component={Practice} durationInFrames={190} fps={30} width={1920} height={1080} /><Composition id="Focus" component={Focus} durationInFrames={190} fps={30} width={1920} height={1080} /><Composition id="Action" component={Action} durationInFrames={190} fps={30} width={1920} height={1080} /></>;registerRoot(Root);
