@@ -1,0 +1,12 @@
+import React from 'react';import {Composition,registerRoot} from 'remotion';
+import {MosaicReframe as tools} from './source/tools';
+import {MosaicReframe as workflow} from './source/workflow';
+import {MosaicReframe as teamwork} from './source/teamwork';
+import {MosaicReframe as products} from './source/products';
+import {MosaicReframe as workspace} from './source/workspace';
+import {MosaicReframe as cities} from './source/cities';
+import {MosaicReframe as travel} from './source/travel';
+import {MosaicReframe as nature} from './source/nature';
+import {MosaicReframe as moodboard} from './source/moodboard';
+import {MosaicReframe as recap} from './source/recap';
+const Root=()=> <><Composition id="tools" component={tools} durationInFrames={214} fps={30} width={1920} height={1080} /><Composition id="workflow" component={workflow} durationInFrames={214} fps={30} width={1920} height={1080} /><Composition id="teamwork" component={teamwork} durationInFrames={214} fps={30} width={1920} height={1080} /><Composition id="products" component={products} durationInFrames={214} fps={30} width={1920} height={1080} /><Composition id="workspace" component={workspace} durationInFrames={214} fps={30} width={1920} height={1080} /><Composition id="cities" component={cities} durationInFrames={214} fps={30} width={1920} height={1080} /><Composition id="travel" component={travel} durationInFrames={214} fps={30} width={1920} height={1080} /><Composition id="nature" component={nature} durationInFrames={214} fps={30} width={1920} height={1080} /><Composition id="moodboard" component={moodboard} durationInFrames={214} fps={30} width={1920} height={1080} /><Composition id="recap" component={recap} durationInFrames={214} fps={30} width={1920} height={1080} /></>;registerRoot(Root);

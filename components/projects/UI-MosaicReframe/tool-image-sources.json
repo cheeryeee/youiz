@@ -1,0 +1,110 @@
+[
+  {
+    "name": "ChatGPT",
+    "domain": "chatgpt.com",
+    "path": "tool-chatgpt.com.png",
+    "url": "https://www.google.com/s2/favicons?domain=chatgpt.com&sz=128",
+    "source": "https://chatgpt.com",
+    "rights": "Product mark owned by respective brand; used for identification",
+    "sha256": "91b60e952ab099892cebe83697957ece0f9a0f3e8a96533b412b48fca987ed89"
+  },
+  {
+    "name": "Claude",
+    "domain": "claude.ai",
+    "path": "tool-claude.ai.png",
+    "url": "https://www.google.com/s2/favicons?domain=claude.ai&sz=128",
+    "source": "https://claude.ai",
+    "rights": "Product mark owned by respective brand; used for identification",
+    "sha256": "d42c74c8c2ae3c712a6aedc050b3f0adff27a3b88950caae3abd1377e0bc1433"
+  },
+  {
+    "name": "Gemini",
+    "domain": "gemini.google.com",
+    "path": "tool-gemini.google.com.png",
+    "url": "https://www.google.com/s2/favicons?domain=gemini.google.com&sz=128",
+    "source": "https://gemini.google.com",
+    "rights": "Product mark owned by respective brand; used for identification",
+    "sha256": "4a6b4a2df0102d1cf592fcac6dc502c954324474f2cbb01e694260c273ec4a12"
+  },
+  {
+    "name": "DeepSeek",
+    "domain": "deepseek.com",
+    "path": "tool-deepseek.com.png",
+    "url": "https://www.google.com/s2/favicons?domain=deepseek.com&sz=128",
+    "source": "https://deepseek.com",
+    "rights": "Product mark owned by respective brand; used for identification",
+    "sha256": "379e91319f8bf2d9bfb3d2804d0b3ac5fee6fb171b26af3916fd407f3257352f"
+  },
+  {
+    "name": "Copilot",
+    "domain": "github.com",
+    "path": "tool-github.com.png",
+    "url": "https://www.google.com/s2/favicons?domain=github.com&sz=128",
+    "source": "https://github.com",
+    "rights": "Product mark owned by respective brand; used for identification",
+    "sha256": "1a81fbfbf0a8efe0a8a9a16f0951e679dbbda131fe014a150176056199968e06"
+  },
+  {
+    "name": "Cursor",
+    "domain": "cursor.com",
+    "path": "tool-cursor.com.png",
+    "url": "https://www.google.com/s2/favicons?domain=cursor.com&sz=128",
+    "source": "https://cursor.com",
+    "rights": "Product mark owned by respective brand; used for identification",
+    "sha256": "5c4d01615064ba91e5e14b96612e0b4fc7d6c94b491052582db93f902bcb5dfb"
+  },
+  {
+    "name": "Canva",
+    "domain": "canva.com",
+    "path": "tool-canva.com.png",
+    "url": "https://www.google.com/s2/favicons?domain=canva.com&sz=128",
+    "source": "https://canva.com",
+    "rights": "Product mark owned by respective brand; used for identification",
+    "sha256": "89e47d33adbb2f53253cfba659ef6d444bee1c49753fc63f13a33afa8ebfb089"
+  },
+  {
+    "name": "Figma",
+    "domain": "figma.com",
+    "path": "tool-figma.com.png",
+    "url": "https://www.google.com/s2/favicons?domain=figma.com&sz=128",
+    "source": "https://figma.com",
+    "rights": "Product mark owned by respective brand; used for identification",
+    "sha256": "f072e59a9c0fc36b5005ed541c0eb7d2f94ad9f3ef8204f8fe62f55cd01eaa98"
+  },
+  {
+    "name": "CapCut",
+    "domain": "capcut.com",
+    "path": "tool-capcut.com.png",
+    "url": "https://www.google.com/s2/favicons?domain=capcut.com&sz=128",
+    "source": "https://capcut.com",
+    "rights": "Product mark owned by respective brand; used for identification",
+    "sha256": "c119a2ed52875bfaa719400c3e5983f0425d6be4f5df872dceca1be5329019a9"
+  },
+  {
+    "name": "Notion",
+    "domain": "notion.so",
+    "path": "tool-notion.so.png",
+    "url": "https://www.google.com/s2/favicons?domain=notion.so&sz=128",
+    "source": "https://notion.so",
+    "rights": "Product mark owned by respective brand; used for identification",
+    "sha256": "1ed28dcaed4e4c326206e7fc8e552bb473c84762bff6999194c13328c8637c06"
+  },
+  {
+    "name": "Perplexity",
+    "domain": "perplexity.ai",
+    "path": "tool-perplexity.ai.png",
+    "url": "https://www.google.com/s2/favicons?domain=perplexity.ai&sz=128",
+    "source": "https://perplexity.ai",
+    "rights": "Product mark owned by respective brand; used for identification",
+    "sha256": "1154a99c21d0b9da491064ceeaa02941ec8721d0f4ac630e51add2a72aaca8fb"
+  },
+  {
+    "name": "Runway",
+    "domain": "runwayml.com",
+    "path": "tool-runwayml.com.png",
+    "url": "https://www.google.com/s2/favicons?domain=runwayml.com&sz=128",
+    "source": "https://runwayml.com",
+    "rights": "Product mark owned by respective brand; used for identification",
+    "sha256": "31ce3bd8e808c34a638c04ec221eabbe398e9d6d384668b43a113b479001d450"
+  }
+]

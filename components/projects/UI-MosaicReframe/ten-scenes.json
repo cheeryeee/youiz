@@ -1,0 +1,198 @@
+[
+  {
+    "id": "tools",
+    "scene": "AI工具清单",
+    "trigger": "做AI工具选型时 先按用途总览 再进入工具实测",
+    "usage": "整体总览→突出主图→瀑布摊开收束",
+    "images": [
+      "tool-chatgpt.com.png",
+      "tool-claude.ai.png",
+      "tool-gemini.google.com.png",
+      "tool-deepseek.com.png",
+      "tool-github.com.png",
+      "tool-cursor.com.png",
+      "tool-canva.com.png",
+      "tool-figma.com.png",
+      "tool-capcut.com.png",
+      "tool-notion.so.png",
+      "tool-perplexity.ai.png",
+      "tool-runwayml.com.png"
+    ],
+    "labels": [
+      "ChatGPT",
+      "Claude",
+      "Gemini",
+      "DeepSeek",
+      "Copilot",
+      "Cursor",
+      "Canva",
+      "Figma",
+      "CapCut",
+      "Notion",
+      "Perplexity",
+      "Runway"
+    ]
+  },
+  {
+    "id": "workflow",
+    "scene": "创作流程",
+    "trigger": "讲视频如何制作时 先看完整流程 再拆一个环节",
+    "usage": "整体总览→突出主图→瀑布摊开收束",
+    "images": [
+      "study",
+      "desk",
+      "camera",
+      "laptop"
+    ],
+    "labels": [
+      "选题研究",
+      "内容整理",
+      "画面拍摄",
+      "剪辑制作"
+    ]
+  },
+  {
+    "id": "teamwork",
+    "scene": "团队协作",
+    "trigger": "讲团队合作时 先给全局 再聚焦沟通与执行",
+    "usage": "整体总览→突出主图→瀑布摊开收束",
+    "images": [
+      "team",
+      "meeting",
+      "office",
+      "desk"
+    ],
+    "labels": [
+      "协作讨论",
+      "明确目标",
+      "工作环境",
+      "任务执行"
+    ]
+  },
+  {
+    "id": "products",
+    "scene": "产品对比",
+    "trigger": "讲设备怎么选时 先展示用途 再聚焦一个需求",
+    "usage": "整体总览→突出主图→瀑布摊开收束",
+    "images": [
+      "laptop",
+      "camera",
+      "computer",
+      "desk"
+    ],
+    "labels": [
+      "移动办公",
+      "影像记录",
+      "硬件开发",
+      "桌面工作"
+    ]
+  },
+  {
+    "id": "workspace",
+    "scene": "工作环境",
+    "trigger": "讲工作环境时 用多场景总览引出重点",
+    "usage": "整体总览→突出主图→瀑布摊开收束",
+    "images": [
+      "desk",
+      "office",
+      "study",
+      "books"
+    ],
+    "labels": [
+      "独立工作",
+      "开放办公",
+      "安静学习",
+      "资料查阅"
+    ]
+  },
+  {
+    "id": "cities",
+    "scene": "城市案例",
+    "trigger": "讲城市空间时 先给多视角 再放大观察点",
+    "usage": "整体总览→突出主图→瀑布摊开收束",
+    "images": [
+      "city",
+      "street",
+      "skyline",
+      "building"
+    ],
+    "labels": [
+      "城市夜景",
+      "街道尺度",
+      "天际轮廓",
+      "建筑空间"
+    ]
+  },
+  {
+    "id": "travel",
+    "scene": "旅行路线",
+    "trigger": "讲旅行规划时 先展示候选场景 再挑一站展开",
+    "usage": "整体总览→突出主图→瀑布摊开收束",
+    "images": [
+      "travel",
+      "mountain",
+      "lake",
+      "sea"
+    ],
+    "labels": [
+      "出行准备",
+      "山地风光",
+      "湖畔停留",
+      "海边休息"
+    ]
+  },
+  {
+    "id": "nature",
+    "scene": "自然选题",
+    "trigger": "讲自然主题时 先总览不同环境 再选一个展开",
+    "usage": "整体总览→突出主图→瀑布摊开收束",
+    "images": [
+      "mountain",
+      "forest",
+      "lake",
+      "sea"
+    ],
+    "labels": [
+      "山地地貌",
+      "森林生态",
+      "湖泊水面",
+      "海岸环境"
+    ]
+  },
+  {
+    "id": "moodboard",
+    "scene": "视觉风格参考",
+    "trigger": "讲视觉风格时 从多张参考图提炼主视觉",
+    "usage": "整体总览→突出主图→瀑布摊开收束",
+    "images": [
+      "road",
+      "forest",
+      "city",
+      "camera"
+    ],
+    "labels": [
+      "自然氛围",
+      "深绿质感",
+      "夜色光点",
+      "影像表达"
+    ]
+  },
+  {
+    "id": "recap",
+    "scene": "片尾回顾",
+    "trigger": "结尾回顾时 把讲过的环节收回一张素材板",
+    "usage": "整体总览→突出主图→瀑布摊开收束",
+    "images": [
+      "books",
+      "team",
+      "camera",
+      "laptop"
+    ],
+    "labels": [
+      "资料准备",
+      "共同讨论",
+      "画面拍摄",
+      "完成制作"
+    ]
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "source": "https://github.com/vincentwei1021/video-shotcraft/tree/main/demos/transition/mosaic-reframe",
+  "sha256": "b01d5e7040bce1afca3ecea4e85f3f710e8a3c7c44a583c5d4574851263570a8",
+  "frames": 214,
+  "retained": [
+    "A/B/C layouts",
+    "tileAt geometry and easing",
+    "camera push-in",
+    "214 frame timeline"
+  ],
+  "changes": [
+    "topic photos",
+    "Chinese text",
+    "library FlowBg",
+    "remove vendor brand"
+  ]
+}
