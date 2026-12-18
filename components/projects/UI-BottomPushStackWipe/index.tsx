@@ -1,0 +1,12 @@
+import React from 'react';import {Composition,registerRoot} from 'remotion';
+import {BottomPushStackWipe as Chapter} from './source/Chapter';
+import {BottomPushStackWipe as Steps} from './source/Steps';
+import {BottomPushStackWipe as Tools} from './source/Tools';
+import {BottomPushStackWipe as Case} from './source/Case';
+import {BottomPushStackWipe as Solution} from './source/Solution';
+import {BottomPushStackWipe as Compare} from './source/Compare';
+import {BottomPushStackWipe as Argument} from './source/Argument';
+import {BottomPushStackWipe as Stages} from './source/Stages';
+import {BottomPushStackWipe as Groups} from './source/Groups';
+import {BottomPushStackWipe as Recap} from './source/Recap';
+const Root=()=> <><Composition id="Chapter" component={Chapter} durationInFrames={270} fps={30} width={1920} height={1080} /><Composition id="Steps" component={Steps} durationInFrames={270} fps={30} width={1920} height={1080} /><Composition id="Tools" component={Tools} durationInFrames={270} fps={30} width={1920} height={1080} /><Composition id="Case" component={Case} durationInFrames={270} fps={30} width={1920} height={1080} /><Composition id="Solution" component={Solution} durationInFrames={270} fps={30} width={1920} height={1080} /><Composition id="Compare" component={Compare} durationInFrames={270} fps={30} width={1920} height={1080} /><Composition id="Argument" component={Argument} durationInFrames={270} fps={30} width={1920} height={1080} /><Composition id="Stages" component={Stages} durationInFrames={270} fps={30} width={1920} height={1080} /><Composition id="Groups" component={Groups} durationInFrames={270} fps={30} width={1920} height={1080} /><Composition id="Recap" component={Recap} durationInFrames={270} fps={30} width={1920} height={1080} /></>;registerRoot(Root);

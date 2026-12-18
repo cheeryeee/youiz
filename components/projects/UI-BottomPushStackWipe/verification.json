@@ -1,0 +1,112 @@
+[
+  {
+    "file": "Chapter.mp4",
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "30/1",
+    "nb_frames": "270",
+    "side_data_list": [
+      {}
+    ]
+  },
+  {
+    "file": "Steps.mp4",
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "30/1",
+    "nb_frames": "270",
+    "side_data_list": [
+      {}
+    ]
+  },
+  {
+    "file": "Tools.mp4",
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "30/1",
+    "nb_frames": "270",
+    "side_data_list": [
+      {}
+    ]
+  },
+  {
+    "file": "Case.mp4",
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "30/1",
+    "nb_frames": "270",
+    "side_data_list": [
+      {}
+    ]
+  },
+  {
+    "file": "Solution.mp4",
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "30/1",
+    "nb_frames": "270",
+    "side_data_list": [
+      {}
+    ]
+  },
+  {
+    "file": "Compare.mp4",
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "30/1",
+    "nb_frames": "270",
+    "side_data_list": [
+      {}
+    ]
+  },
+  {
+    "file": "Argument.mp4",
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "30/1",
+    "nb_frames": "270",
+    "side_data_list": [
+      {}
+    ]
+  },
+  {
+    "file": "Stages.mp4",
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "30/1",
+    "nb_frames": "270",
+    "side_data_list": [
+      {}
+    ]
+  },
+  {
+    "file": "Groups.mp4",
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "30/1",
+    "nb_frames": "270",
+    "side_data_list": [
+      {}
+    ]
+  },
+  {
+    "file": "Recap.mp4",
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "30/1",
+    "nb_frames": "270",
+    "side_data_list": [
+      {}
+    ]
+  },
+  {
+    "file": "Ten-examples.mp4",
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "30/1",
+    "nb_frames": "2700",
+    "side_data_list": [
+      {}
+    ]
+  }
+]
