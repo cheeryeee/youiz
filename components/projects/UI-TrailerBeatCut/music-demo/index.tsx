@@ -1,0 +1,1 @@
+import React from 'react';import {Composition,registerRoot} from 'remotion';import {TrailerBumper} from './BeatCut';registerRoot(()=> <Composition id="BeatCut" component={TrailerBumper} durationInFrames={192} fps={30} width={1920} height={1080}/>);

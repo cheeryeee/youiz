@@ -104,7 +104,7 @@
 | 待改 | [rhythm-interrupt-moves](cards/rhythm/rhythm-interrupt-moves.md) | 打断节奏——jump-cut-punch-in 三级跳切推近：同构图三次无补间硬跳放大，逐级逼近目标 | 1 |
 | 待改 | [sakuga-timing-shift](cards/rhythm/sakuga-timing-shift.md) | 一拍三转一拍一——元素先以每 3 帧一步的手翻书顿挫移动，高潮瞬间切成逐帧丝滑冲刺，帧率量化的突变本身就是看点 | 1 |
 | 已改 | [speed-ramp-freeze](cards/rhythm/speed-ramp-freeze.md) | 帧号非线性 remap 的节奏手法——定格标注（流动→定格圈注→解冻） | 1 |
-| 待改 | [trailer-grammar-moves](cards/rhythm/trailer-grammar-moves.md) | 预告片语法一式——trailer-bumper 前置速剪钩子：三镜 9f 速剪 + 黑场静默一拍，再开场标题 | 1 |
+| 已改 | [trailer-grammar-moves](cards/rhythm/trailer-grammar-moves.md) | 预告片语法一式——trailer-bumper 前置速剪钩子：三镜 9f 速剪 + 黑场静默一拍，再开场标题 | 1 |
 
 ## 转场 `transition`（15）
 

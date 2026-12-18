@@ -12,7 +12,7 @@ name: trailer-grammar-moves
 
 | 项 | 内容 |
 | --- | --- |
-| 状态 | 待改 |
+| 状态 | 已改 |
 | 我的名字 | |
 | 什么时候用（口播说到什么） | |
 | 不要用的情况 | |
@@ -58,3 +58,9 @@ name: trailer-grammar-moves
 ## 参考实现
 demos/rhythm/trailer-grammar-moves/
 （TrailerBumper.tsx）
+
+## 最终确认规范
+
+基于原TrailerBumper修改；全景、中景、特写跟随快节奏音乐鼓点硬切，标题踩下一拍进入；音乐连续，默认无黑场或静音。 实际音乐节拍决定切点，不能固定套用帧长。示例150BPM、30fps，每12帧一拍：0/12/24三镜，36帧标题。相邻画面尽量拉开景别；特写目标保持清晰。图片和事实联网核实，保存出处。
+
+[10种用途与源码](../../../../components/projects/UI-TrailerBeatCut/README.md)

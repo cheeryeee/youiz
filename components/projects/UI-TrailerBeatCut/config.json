@@ -1,0 +1,229 @@
+{
+  "id": "UI-TrailerBeatCut",
+  "name": "鼓点快切开场 · 三镜接标题",
+  "version": "1.0.0",
+  "status": "ready",
+  "approvedOn": "2026-12-18",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "duration": 6.4,
+  "durationInFrames": 192,
+  "component": "TrailerBumper",
+  "scenes": [
+    {
+      "id": "Results",
+      "scene": "成果预告",
+      "title": "先看最后的效果",
+      "sub": "再带你一步一步做出来",
+      "eyebrow": "成果先行",
+      "focus": "成片就绪",
+      "a": [
+        "素材整理",
+        "画面设计",
+        "字幕排版"
+      ],
+      "b": [
+        "逐段检查",
+        "声音对齐",
+        "导出成片"
+      ],
+      "trigger": "先给你看最终效果",
+      "kind": "video"
+    },
+    {
+      "id": "Tutorial",
+      "scene": "工具教程",
+      "title": "从零跑通工作流",
+      "sub": "从输入到结果  一次讲清",
+      "eyebrow": "本期实操",
+      "focus": "流程跑通",
+      "a": [
+        "输入任务",
+        "准备资料",
+        "明确要求"
+      ],
+      "b": [
+        "生成初稿",
+        "检查修改",
+        "拿到结果"
+      ],
+      "trigger": "今天带你把这个流程跑一遍",
+      "kind": "flow"
+    },
+    {
+      "id": "Case",
+      "scene": "案例拆解",
+      "title": "这个案例怎么做",
+      "sub": "从问题到动作  再到结果",
+      "eyebrow": "拆开看清楚",
+      "focus": "关键动作",
+      "a": [
+        "原始需求",
+        "已有条件",
+        "遇到问题"
+      ],
+      "b": [
+        "调整思路",
+        "执行方案",
+        "观察结果"
+      ],
+      "trigger": "先看这个案例  再拆它的做法",
+      "kind": "case"
+    },
+    {
+      "id": "Chapter",
+      "scene": "章节切换",
+      "title": "接下来讲怎么做",
+      "sub": "原理讲完  开始实际操作",
+      "eyebrow": "进入实操",
+      "focus": "开始动手",
+      "a": [
+        "理解原理",
+        "识别边界",
+        "确定目标"
+      ],
+      "b": [
+        "准备输入",
+        "执行步骤",
+        "核对输出"
+      ],
+      "trigger": "原理说完了  接下来直接实操",
+      "kind": "steps"
+    },
+    {
+      "id": "Compare",
+      "scene": "前后对比",
+      "title": "换个方法试试看",
+      "sub": "同一件事  两种处理路径",
+      "eyebrow": "方法对照",
+      "focus": "减少重复",
+      "a": [
+        "复制材料",
+        "手动整理",
+        "逐项改写"
+      ],
+      "b": [
+        "集中输入",
+        "明确规则",
+        "统一检查"
+      ],
+      "trigger": "同一件事  换个方法会怎样",
+      "kind": "compare"
+    },
+    {
+      "id": "Opinion",
+      "scene": "观点引入",
+      "title": "工具多就更高效吗",
+      "sub": "先看任务  再决定用什么",
+      "eyebrow": "换个角度",
+      "focus": "任务优先",
+      "a": [
+        "收藏工具",
+        "来回切换",
+        "反复设置"
+      ],
+      "b": [
+        "明确目标",
+        "减少切换",
+        "验证结果"
+      ],
+      "trigger": "工具装得越多  就一定越高效吗",
+      "kind": "question"
+    },
+    {
+      "id": "Overview",
+      "scene": "流程总览",
+      "title": "一条内容怎么完成",
+      "sub": "选题  研究  写稿  制作",
+      "eyebrow": "先看全局",
+      "focus": "完整流程",
+      "a": [
+        "找到问题",
+        "查找资料",
+        "提炼观点"
+      ],
+      "b": [
+        "组织文稿",
+        "画面包装",
+        "成片检查"
+      ],
+      "trigger": "先给你看完整流程  再逐步展开",
+      "kind": "flow"
+    },
+    {
+      "id": "Diagnosis",
+      "scene": "问题诊断",
+      "title": "到底卡在哪一步",
+      "sub": "先找堵点  再谈换工具",
+      "eyebrow": "定位问题",
+      "focus": "找出堵点",
+      "a": [
+        "目标模糊",
+        "输入缺失",
+        "反复尝试"
+      ],
+      "b": [
+        "核对目标",
+        "补齐材料",
+        "缩小任务"
+      ],
+      "trigger": "一直做不出来  到底卡在了哪里",
+      "kind": "diagnosis"
+    },
+    {
+      "id": "Checklist",
+      "scene": "清单预告",
+      "title": "开工前先查这几项",
+      "sub": "把容易漏掉的地方先检查一遍",
+      "eyebrow": "准备清单",
+      "focus": "检查通过",
+      "a": [
+        "目标清楚",
+        "资料齐全",
+        "路径确认"
+      ],
+      "b": [
+        "版本正确",
+        "原件备份",
+        "输出明确"
+      ],
+      "trigger": "开始之前  先检查这几个地方",
+      "kind": "check"
+    },
+    {
+      "id": "Series",
+      "scene": "系列开场",
+      "title": "把 AI 用到工作里",
+      "sub": "这一期  先从整理资料开始",
+      "eyebrow": "AI 实用课",
+      "focus": "本期资料",
+      "a": [
+        "收集来源",
+        "归类材料",
+        "标记疑问"
+      ],
+      "b": [
+        "提取要点",
+        "核对出处",
+        "整理成稿"
+      ],
+      "trigger": "这一期  我们先把资料整理清楚",
+      "kind": "notes"
+    }
+  ],
+  "source": "components/projects/UI-TrailerBeatCut/music-demo/BeatCut.tsx",
+  "config": "components/projects/UI-TrailerBeatCut/config.json",
+  "video": "https://github.com/cheeryeee/youiz-materials/releases/download/card32-trailer-bumper-v1.0.0/BeatCut-continuous-music.mp4",
+  "external": true,
+  "tags": [
+    "鼓点快切",
+    "景别变化",
+    "开场",
+    "10种场景"
+  ],
+  "usage": "成果预告、工具教程、案例拆解、章节切换、前后对比、观点引入、流程总览、问题诊断、清单预告、系列开场。依据实际口播选择，避免平稳讲解中频繁插入。",
+  "motion": "基于原TrailerBumper修改；全景、中景、特写跟随快节奏音乐鼓点硬切，标题踩下一拍进入；音乐连续，默认无黑场或静音。",
+  "editPolicy": "实际音乐节拍决定切点，不能固定套用帧长。示例150BPM、30fps，每12帧一拍：0/12/24三镜，36帧标题。相邻画面尽量拉开景别；特写目标保持清晰。图片和事实联网核实，保存出处。",
+  "sound": "Cipher / Kevin MacLeod，CC BY 4.0。示例纯音乐，无口播。实际成片按人声调整；鼓点承担切镜，不重复叠重击。换曲保持同主音同大小调。"
+}

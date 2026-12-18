@@ -1,0 +1,49 @@
+{
+  "track": {
+    "id": "MAT-20261217-bgm-cipher",
+    "title": "Cipher",
+    "artist": "Kevin MacLeod",
+    "style": "科技律动",
+    "cue": "AI工具揭晓、产品能力演示",
+    "key": null,
+    "windows": [
+      [
+        41.616,
+        "E major"
+      ],
+      [
+        110.976,
+        "E major"
+      ],
+      [
+        175.712,
+        "B major"
+      ]
+    ],
+    "bpm": "150",
+    "url": "file:///D:/CroliData/chat-sessions/2026-12-10/6ccef67d630c4468b497fecafbc7b849/music-expansion/release/MAT-20261217-bgm-cipher.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100844"
+  },
+  "sourcePath": "D:/CroliData/chat-sessions/2026-12-10/6ccef67d630c4468b497fecafbc7b849/music-expansion/release/MAT-20261217-bgm-cipher.mp3",
+  "sourceStartSeconds": 48.81197278911564,
+  "bpm": 150,
+  "beatSeconds": 0.4,
+  "beatOnsetOffsetsSeconds": [
+    0.0,
+    0.0005,
+    0.0011,
+    0.0016,
+    0.0022,
+    -0.0031,
+    0.0033,
+    0.0038,
+    -0.0015,
+    -0.0009,
+    -0.0004,
+    0.0002,
+    0.0007,
+    0.0013,
+    0.0018,
+    0.0024
+  ]
+}
