@@ -1,0 +1,38 @@
+{
+  "source": "https://github.com/vincentwei1021/video-shotcraft",
+  "component": "demos/transition/gradient-transition/GradientTransition.tsx",
+  "originalSha256": "be0fc8c9d9f8f3be775877e08db9e7ff7e0d8ed7e867acd8fe889689fe2daeb1",
+  "license": "Apache-2.0",
+  "changes": [
+    "Chinese editorial content",
+    "Warm orange palette",
+    "Remove branding and development readouts",
+    "Retime original transitions for reading"
+  ],
+  "timing": {
+    "fps": 30,
+    "frames": 240,
+    "linear": [
+      0,
+      80
+    ],
+    "radial": [
+      66,
+      158
+    ],
+    "conic": [
+      142,
+      240
+    ],
+    "crossfades": [
+      [
+        66,
+        80
+      ],
+      [
+        142,
+        158
+      ]
+    ]
+  }
+}

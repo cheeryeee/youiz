@@ -1,0 +1,12 @@
+import React from 'react';import {Composition,registerRoot} from 'remotion';
+import {GradientTransition as Opening} from './source/Opening';
+import {GradientTransition as Chapter} from './source/Chapter';
+import {GradientTransition as Concept} from './source/Concept';
+import {GradientTransition as Solution} from './source/Solution';
+import {GradientTransition as Case} from './source/Case';
+import {GradientTransition as Argument} from './source/Argument';
+import {GradientTransition as Waiting} from './source/Waiting';
+import {GradientTransition as Checklist} from './source/Checklist';
+import {GradientTransition as Pause} from './source/Pause';
+import {GradientTransition as Recap} from './source/Recap';
+const Root=()=> <><Composition id="Opening" component={Opening} durationInFrames={240} fps={30} width={1920} height={1080} /><Composition id="Chapter" component={Chapter} durationInFrames={240} fps={30} width={1920} height={1080} /><Composition id="Concept" component={Concept} durationInFrames={240} fps={30} width={1920} height={1080} /><Composition id="Solution" component={Solution} durationInFrames={240} fps={30} width={1920} height={1080} /><Composition id="Case" component={Case} durationInFrames={240} fps={30} width={1920} height={1080} /><Composition id="Argument" component={Argument} durationInFrames={240} fps={30} width={1920} height={1080} /><Composition id="Waiting" component={Waiting} durationInFrames={240} fps={30} width={1920} height={1080} /><Composition id="Checklist" component={Checklist} durationInFrames={240} fps={30} width={1920} height={1080} /><Composition id="Pause" component={Pause} durationInFrames={240} fps={30} width={1920} height={1080} /><Composition id="Recap" component={Recap} durationInFrames={240} fps={30} width={1920} height={1080} /></>;registerRoot(Root);
