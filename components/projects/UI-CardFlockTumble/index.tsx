@@ -1,0 +1,12 @@
+import React from 'react';import {Composition,registerRoot} from 'remotion';
+import {CardFlockTumble as Toolkit} from './source/Toolkit';
+import {CardFlockTumble as Workflow} from './source/Workflow';
+import {CardFlockTumble as Deliverables} from './source/Deliverables';
+import {CardFlockTumble as Method} from './source/Method';
+import {CardFlockTumble as Chapter} from './source/Chapter';
+import {CardFlockTumble as CaseSynthesis} from './source/CaseSynthesis';
+import {CardFlockTumble as Focus} from './source/Focus';
+import {CardFlockTumble as Selection} from './source/Selection';
+import {CardFlockTumble as Course} from './source/Course';
+import {CardFlockTumble as Action} from './source/Action';
+const Root=()=> <><Composition id="Toolkit" component={Toolkit} durationInFrames={180} fps={30} width={1920} height={1080} /><Composition id="Workflow" component={Workflow} durationInFrames={180} fps={30} width={1920} height={1080} /><Composition id="Deliverables" component={Deliverables} durationInFrames={180} fps={30} width={1920} height={1080} /><Composition id="Method" component={Method} durationInFrames={180} fps={30} width={1920} height={1080} /><Composition id="Chapter" component={Chapter} durationInFrames={180} fps={30} width={1920} height={1080} /><Composition id="CaseSynthesis" component={CaseSynthesis} durationInFrames={180} fps={30} width={1920} height={1080} /><Composition id="Focus" component={Focus} durationInFrames={180} fps={30} width={1920} height={1080} /><Composition id="Selection" component={Selection} durationInFrames={180} fps={30} width={1920} height={1080} /><Composition id="Course" component={Course} durationInFrames={180} fps={30} width={1920} height={1080} /><Composition id="Action" component={Action} durationInFrames={180} fps={30} width={1920} height={1080} /></>;registerRoot(Root);

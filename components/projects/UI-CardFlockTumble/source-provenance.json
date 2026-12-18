@@ -1,0 +1,26 @@
+{
+  "source": "https://github.com/vincentwei1021/video-shotcraft",
+  "component": "demos/transition/card-flock-tumble/CardFlockTumble.tsx",
+  "originalSha256": "6d1e16821b3d245d4fb7ecd735d3748bce120db744fb6b6053dc2842a6317502",
+  "license": "Apache-2.0",
+  "changes": [
+    "Chinese UI content",
+    "Orange palette",
+    "Remove vendor branding",
+    "Longer moving display and end hold"
+  ],
+  "timing": {
+    "fps": 30,
+    "frames": 180,
+    "flight": [
+      10,
+      54
+    ],
+    "converge": [
+      78,
+      88
+    ],
+    "ring": 86,
+    "title": 90
+  }
+}
