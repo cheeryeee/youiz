@@ -1,0 +1,12 @@
+import React from 'react';import {Composition,registerRoot} from 'remotion';
+import {CardFlipReveal as Questions} from './source/Questions';
+import {CardFlipReveal as Functions} from './source/Functions';
+import {CardFlipReveal as Myths} from './source/Myths';
+import {CardFlipReveal as Solutions} from './source/Solutions';
+import {CardFlipReveal as BeforeAfter} from './source/BeforeAfter';
+import {CardFlipReveal as Terms} from './source/Terms';
+import {CardFlipReveal as Outputs} from './source/Outputs';
+import {CardFlipReveal as Criteria} from './source/Criteria';
+import {CardFlipReveal as Preview} from './source/Preview';
+import {CardFlipReveal as Actions} from './source/Actions';
+const Root=()=> <><Composition id="Questions" component={Questions} durationInFrames={240} fps={30} width={1920} height={1080} /><Composition id="Functions" component={Functions} durationInFrames={240} fps={30} width={1920} height={1080} /><Composition id="Myths" component={Myths} durationInFrames={240} fps={30} width={1920} height={1080} /><Composition id="Solutions" component={Solutions} durationInFrames={240} fps={30} width={1920} height={1080} /><Composition id="BeforeAfter" component={BeforeAfter} durationInFrames={240} fps={30} width={1920} height={1080} /><Composition id="Terms" component={Terms} durationInFrames={240} fps={30} width={1920} height={1080} /><Composition id="Outputs" component={Outputs} durationInFrames={240} fps={30} width={1920} height={1080} /><Composition id="Criteria" component={Criteria} durationInFrames={240} fps={30} width={1920} height={1080} /><Composition id="Preview" component={Preview} durationInFrames={240} fps={30} width={1920} height={1080} /><Composition id="Actions" component={Actions} durationInFrames={240} fps={30} width={1920} height={1080} /></>;registerRoot(Root);

@@ -1,0 +1,22 @@
+{
+  "source": "https://github.com/vincentwei1021/video-shotcraft",
+  "component": "demos/transition/card-flip-reveal/CardFlipReveal.tsx",
+  "originalSha256": "14b2c471993adb40100e41d3c817d9fc566e379ec88876b51e195682f44bca4e",
+  "license": "Apache-2.0",
+  "changes": [
+    "Chinese content",
+    "Orange palette",
+    "Font embedding",
+    "Longer holds",
+    "Remove brand and unverified numerical claims"
+  ],
+  "timing": {
+    "fps": 30,
+    "frames": 240,
+    "flipStart": 66,
+    "stagger": 14,
+    "anticipation": 4,
+    "flip": 16,
+    "peakDegrees": 194
+  }
+}
