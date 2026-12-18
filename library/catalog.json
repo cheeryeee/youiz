@@ -1598,6 +1598,222 @@
       ],
       "components": [
         {
+          "id": "UI-BarnDoorSplit",
+          "name": "对开门裂幕",
+          "version": "1.0.0",
+          "status": "ready",
+          "approvedOn": "2026-12-18",
+          "fps": 30,
+          "width": 1920,
+          "height": 1080,
+          "duration": 5.0,
+          "durationInFrames": 150,
+          "component": "BarnDoorSplit",
+          "scenes": [
+            {
+              "id": "workflow",
+              "scene": "旧方法换新流程",
+              "fromTitle": "原有方法",
+              "toTitle": "换个流程",
+              "trigger": "这个做法先放一边 接下来换个流程",
+              "usage": "旧方法解释完后以开门动作引出新流程 不把新方法描述为已经验证有效",
+              "fromItems": [
+                "想起再做",
+                "临时查找",
+                "做完再看"
+              ],
+              "toItems": [
+                "列出步骤",
+                "集中资料",
+                "逐项检查"
+              ]
+            },
+            {
+              "id": "ai",
+              "scene": "手动处理到AI协作",
+              "fromTitle": "手动处理",
+              "toTitle": "人机协作",
+              "trigger": "这些重复环节可以让AI参与 我们换个协作方式",
+              "usage": "从人工重复操作转入AI辅助演示 保留人工核验 不承诺自动完成",
+              "fromItems": [
+                "自己起草",
+                "逐项整理",
+                "手动检查"
+              ],
+              "toItems": [
+                "协助起草",
+                "辅助归类",
+                "人工核验"
+              ]
+            },
+            {
+              "id": "solution",
+              "scene": "问题到解法",
+              "fromTitle": "问题在哪",
+              "toTitle": "尝试改法",
+              "trigger": "问题说清楚了 接下来看看可以怎么改",
+              "usage": "分析问题之后引出待验证方案 避免用开门动画暗示问题已解决",
+              "fromItems": [
+                "现象",
+                "条件",
+                "原因"
+              ],
+              "toItems": [
+                "提改法",
+                "小步试",
+                "看结果"
+              ]
+            },
+            {
+              "id": "practice",
+              "scene": "原理到实操",
+              "fromTitle": "原理讲完",
+              "toTitle": "开始实操",
+              "trigger": "原理讲到这里 下面我们实际操作一次",
+              "usage": "理论部分结束转到真实操作 新页停留后接录屏 不用卡片代替实操",
+              "fromItems": [
+                "概念",
+                "逻辑",
+                "边界"
+              ],
+              "toItems": [
+                "建任务",
+                "跟着做",
+                "查输出"
+              ]
+            },
+            {
+              "id": "script",
+              "scene": "资料到成稿",
+              "fromTitle": "资料收集",
+              "toTitle": "组织成稿",
+              "trigger": "材料已经整理好了 接下来把它组织成一篇稿子",
+              "usage": "从资料研究进入写作 图中文字按实际主题替换 不能把拟写任务当作已完成成果",
+              "fromItems": [
+                "找材料",
+                "记出处",
+                "分主题"
+              ],
+              "toItems": [
+                "定重点",
+                "排顺序",
+                "写初稿"
+              ]
+            },
+            {
+              "id": "editing",
+              "scene": "素材到成片",
+              "fromTitle": "素材齐了",
+              "toTitle": "开始剪辑",
+              "trigger": "素材已经准备好了 下面把它们剪成一条片子",
+              "usage": "素材展示结束接剪辑过程或成片 成片尚未完成时使用开始剪辑文案",
+              "fromItems": [
+                "视频",
+                "声音",
+                "文稿"
+              ],
+              "toItems": [
+                "定顺序",
+                "排节奏",
+                "对声音"
+              ]
+            },
+            {
+              "id": "version",
+              "scene": "旧版到新版",
+              "fromTitle": "原来界面",
+              "toTitle": "新版体验",
+              "trigger": "旧版我们看过了 现在切到新版看看具体变化",
+              "usage": "适合真实版本更新对比 具体功能截图与版本信息使用时联网核实",
+              "fromItems": [
+                "入口",
+                "步骤",
+                "反馈"
+              ],
+              "toItems": [
+                "找入口",
+                "跑流程",
+                "看反馈"
+              ]
+            },
+            {
+              "id": "evidence",
+              "scene": "直觉到证据",
+              "fromTitle": "先凭感觉",
+              "toTitle": "对照证据",
+              "trigger": "先别急着下结论 我们把证据拿出来对照一下",
+              "usage": "观点之后引出证据展示 保留样本与条件 不把相关性当成因果",
+              "fromItems": [
+                "印象",
+                "推测",
+                "结论"
+              ],
+              "toItems": [
+                "找出处",
+                "看样本",
+                "查条件"
+              ]
+            },
+            {
+              "id": "execution",
+              "scene": "计划到执行",
+              "fromTitle": "计划确定",
+              "toTitle": "进入执行",
+              "trigger": "计划先定到这里 接下来开始执行",
+              "usage": "项目规划或教程准备结束接实际行动 不伪造任务进度和完成状态",
+              "fromItems": [
+                "目标",
+                "顺序",
+                "资源"
+              ],
+              "toItems": [
+                "拆任务",
+                "定负责",
+                "查进度"
+              ]
+            },
+            {
+              "id": "outro",
+              "scene": "结尾预告",
+              "fromTitle": "本期回顾",
+              "toTitle": "下期继续",
+              "trigger": "这一期先讲到这里 下一期我们继续往下做",
+              "usage": "结尾回顾转预告 下一期主题根据真实计划填写 再接用户已确认片尾",
+              "fromItems": [
+                "讲了什么",
+                "怎么操作",
+                "哪里注意"
+              ],
+              "toItems": [
+                "新问题",
+                "新案例",
+                "新任务"
+              ]
+            }
+          ],
+          "source": "components/projects/UI-BarnDoorSplit/source/workflow.tsx",
+          "config": "components/projects/UI-BarnDoorSplit/config.json",
+          "video": "https://github.com/cheeryeee/youiz-materials/releases/download/card39-barn-door-split-v1.0.0/Ten-examples.mp4",
+          "external": true,
+          "approvedVariant": "library-flowbg-150f",
+          "tags": [
+            "对开门裂幕",
+            "素材总览",
+            "重点聚焦",
+            "10种场景"
+          ],
+          "background": {
+            "component": "FlowBg",
+            "theme": "dark",
+            "blur": 150,
+            "opacity": 1.35
+          },
+          "usage": "十种使用情况：旧方法换新流程、手动处理到AI协作、问题到解法、原理到实操、资料到成稿、素材到成片、旧版到新版、直觉到证据、计划到执行、结尾预告。适合章节级换页与新旧交替，对齐口播接下来、换个方法、实际做一次等句末停顿。具体触发句和使用边界见scenes。",
+          "motion": "保留原BarnDoorSplit完整150帧：旧页冷灰金属面，中缝自中心亮起，缝隙预张，两扇门加速外移1000px并带运动模糊，保留10px板材切面和光染；新页1.08倍迎上并缓慢前推。新页使用库FlowBg深色暖光。原品牌移除，原示意数字换成对应文字项目。",
+          "editPolicy": "用户已确认并授权本版入库。每次根据实际口播、视频主题与前后环节替换标题、副题、三项内容和必要素材，不机械套用十个示例。优先用户素材和库内对应素材；不足时联网查找保存来源、授权、版本与哈希。真实事实、版本和数据须联网核实，不添加仅供参考等解释文字，不编造进度、效率或完成结果。保留原布局及开门动作。理论到实操应接真实录屏，方案展示不表示已验证有效，AI协作保留人工核验，结尾预告须对应真实计划。能量中高，不在连续小句间频繁插入。无原品牌及额外logo。",
+          "sound": "本轮验收样片无声。正式调用优先口播，按需从音效库选裂缝预告、推门滑动与落定音，不机械堆叠重击；音乐按实际内容决定，跨曲遵守同主音同调性规范。"
+        },
+        {
           "id": "UI-MosaicReframe",
           "name": "拼贴重排",
           "version": "1.0.0",

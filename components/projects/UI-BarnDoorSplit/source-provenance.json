@@ -1,0 +1,19 @@
+{
+  "source": "https://github.com/vincentwei1021/video-shotcraft/tree/main/demos/transition/page-turn-transitions",
+  "component": "BarnDoorSplit",
+  "sha256": "1daad8ddc411158a40cea430517125b9913576710080003bbc13a9121389b68c",
+  "frames": 150,
+  "retained": [
+    "Original Layout slots",
+    "Crack and door timing",
+    "Door blur and beveled edge",
+    "Flash and new-page push-in",
+    "Dust and glow breath"
+  ],
+  "changes": [
+    "Chinese text",
+    "Replace illustrative numbers with topic items",
+    "Library FlowBg",
+    "Remove vendor logo"
+  ]
+}

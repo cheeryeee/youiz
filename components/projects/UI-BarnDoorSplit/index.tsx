@@ -1,0 +1,12 @@
+import React from 'react';import {Composition,registerRoot} from 'remotion';
+import {BarnDoorSplit as workflow} from './source/workflow';
+import {BarnDoorSplit as ai} from './source/ai';
+import {BarnDoorSplit as solution} from './source/solution';
+import {BarnDoorSplit as practice} from './source/practice';
+import {BarnDoorSplit as script} from './source/script';
+import {BarnDoorSplit as editing} from './source/editing';
+import {BarnDoorSplit as version} from './source/version';
+import {BarnDoorSplit as evidence} from './source/evidence';
+import {BarnDoorSplit as execution} from './source/execution';
+import {BarnDoorSplit as outro} from './source/outro';
+const Root=()=> <><Composition id="workflow" component={workflow} durationInFrames={150} fps={30} width={1920} height={1080} /><Composition id="ai" component={ai} durationInFrames={150} fps={30} width={1920} height={1080} /><Composition id="solution" component={solution} durationInFrames={150} fps={30} width={1920} height={1080} /><Composition id="practice" component={practice} durationInFrames={150} fps={30} width={1920} height={1080} /><Composition id="script" component={script} durationInFrames={150} fps={30} width={1920} height={1080} /><Composition id="editing" component={editing} durationInFrames={150} fps={30} width={1920} height={1080} /><Composition id="version" component={version} durationInFrames={150} fps={30} width={1920} height={1080} /><Composition id="evidence" component={evidence} durationInFrames={150} fps={30} width={1920} height={1080} /><Composition id="execution" component={execution} durationInFrames={150} fps={30} width={1920} height={1080} /><Composition id="outro" component={outro} durationInFrames={150} fps={30} width={1920} height={1080} /></>;registerRoot(Root);
