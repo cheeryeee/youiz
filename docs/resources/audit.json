@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "sourceCommits": {
-    "youiz": "a9a68f3329276cdbf8c56f5c4ef3597a71e7fec6",
+    "youiz": "ee49c498def1d7c90319ed7a1a145ae5c969454d",
     "youiz-materials": "88404439263be859094d7af0e6825503ef3b4800"
   },
   "inputs": [
@@ -43,7 +43,7 @@
     {
       "repository": "youiz",
       "path": "library/catalog.json",
-      "sha256": "c6508dfed5f5f892078f9e2b0149a23ba3fc269eb9204935528d0fd670e16d8d"
+      "sha256": "a9b60c6d88169199493a62ef27f9dae1059f2d0b0c2c9c1dbbea52f78f066dae"
     },
     {
       "repository": "youiz",
