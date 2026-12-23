@@ -1,0 +1,9 @@
+﻿{
+  ""id"": ""shouzhuo-camera-v1"",
+  ""name"": ""守拙镜头接力组件"",
+  ""version"": ""1.0.0"",
+  ""type"": ""motion"",
+  ""files"": [""orbit-v1.js"", ""relay_v1.py"", ""demo.py"", ""preview.mp4""],
+  ""verified"": true,
+  ""source"": ""守拙参考片研究，组件为本地原创实现""
+}
