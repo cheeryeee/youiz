@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updated": "2026-12-18",
+  "updated": "2026-12-25",
   "sourceCommits": {
-    "youiz": "40d294ec4bd66cba82b98bea9bc48d4346a49181",
+    "youiz": "89ff30b62ebd6cd2b3bf5306b62b2343d2ad5c2d",
     "youiz-materials": "88404439263be859094d7af0e6825503ef3b4800"
   },
   "components": [
