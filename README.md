@@ -12,6 +12,16 @@
 
 把稿件、录音和素材交给 Agent，让它逐句选择画面、适配组件、生成关键帧，再完成动画、声音与视频输出。
 
+## 制作入口
+
+| 分区 | 解决的问题 | 示例 |
+|---|---|---|
+| [视觉组件](https://cheeryeee.github.io/youiz/gallery/) | 画面里放什么 | 人物圆窗、证据卡、对比图 |
+| [MotionLab 动效](https://cheeryeee.github.io/youiz/motion-lab/) | 元素和镜头怎么动 | 入场、运镜、转场；[源码](docs/motion-lab/) |
+| [整片规范](styles/xingxingren/STYLE.md) | 全片怎样组织和验收 | 星星人风格、[执行指令](styles/xingxingren/AGENTS.md)、[审片表](styles/xingxingren/REVIEW.md) |
+
+例如：选证据卡作为组件，搭配推进动效，再按整片规范核对来源和停留时间。组件与动效分别维护，不重复计数。旧仓库保留，此处为独立副本。
+
 ## 能做什么
 
 - **按内容选画面**：根据每句口播，在文字强调、流程步骤、数据对比、录屏演示和作品展示中选择合适的表达。
