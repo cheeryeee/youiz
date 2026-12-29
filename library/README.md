@@ -11,4 +11,6 @@
 
 设计规则和制作入口在 `skills/youiz-remotion-output/`（`SKILL.md`、`DESIGN.md`、`references/`）。
 
+定格拼贴视频可直接调用 [`youiz-stopmotion-collage`](../skills/youiz-stopmotion-collage/SKILL.md)：AI 焦虑同款的网点人物、撕纸分层、抖字、空间镜头和章节导航。含可复制的 Remotion 场景骨架，普通操作教程仍用录屏优先入口。
+
 给外部 AI（GPT 等）用的单文件说明见 `skills/gpt-instructions/LIBRARY-GPT.md`。
