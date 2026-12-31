@@ -1,0 +1,380 @@
+{
+  "format": "youiz-sfx-pack-v1",
+  "compression": "zlib",
+  "encoding": "base64",
+  "source_order": "index.json",
+  "file_count": 45,
+  "raw_bytes": 3361148,
+  "compressed_bytes": 2448843,
+  "base64_chars": 3265124,
+  "combined_sha256": "118319da4696473640991410c1125699b9362a8918e396f6baf111cdc3518c6b",
+  "files": [
+    {
+      "file": "键盘/key1.wav",
+      "offset": 0,
+      "length": 24044,
+      "sha256": "76362987a01b2a4178f416f358889edc1bbab63574ecd5de2d5b7fa6588fcbc5"
+    },
+    {
+      "file": "键盘/key2.wav",
+      "offset": 24044,
+      "length": 24044,
+      "sha256": "a98a9dc7671233c1939c5a6ffa0f6d6cba2b19a1ca7195ccf3c11ad576f27a07"
+    },
+    {
+      "file": "键盘/key3.wav",
+      "offset": 48088,
+      "length": 24044,
+      "sha256": "7fb6a981f2f9e88c130f6c6e448b83c6284c215801728325fe135ebb9620f08b"
+    },
+    {
+      "file": "键盘/key4.wav",
+      "offset": 72132,
+      "length": 24044,
+      "sha256": "9fb0979c87ff2718e93d2cb6a38171a5338ce1aed5c2467040192e54ed197576"
+    },
+    {
+      "file": "键盘/key5.wav",
+      "offset": 96176,
+      "length": 24044,
+      "sha256": "6606c6193227df179f0be52e29e985908069d3e0adfe3f9bacfb7d0747503c34"
+    },
+    {
+      "file": "键盘/key6.wav",
+      "offset": 120220,
+      "length": 24044,
+      "sha256": "1299dc5ab5fe4f246df10073ad398eaa54893e761e50f5bad1839340d347a18d"
+    },
+    {
+      "file": "键盘/typing.wav",
+      "offset": 144264,
+      "length": 720044,
+      "sha256": "0f7f3d960e27aa81787d675676d4b2252b629d8a8f5cb82a4b76f56287a81c2e"
+    },
+    {
+      "file": "键盘/typing_slow.wav",
+      "offset": 864308,
+      "length": 864044,
+      "sha256": "af900b7fc87673c6739a68bdf8e07d421b61a71acf7d48f8affb37cee6e06e44"
+    },
+    {
+      "file": "键盘/typing_fast.wav",
+      "offset": 1728352,
+      "length": 351046,
+      "sha256": "52cf7f564dac3fe6e157e8825c1413e8a5d7bffbabe0b9136ce75cc63f2feb93"
+    },
+    {
+      "file": "界面操作/click.wav",
+      "offset": 2079398,
+      "length": 9368,
+      "sha256": "737c69eec24fd1647803034379b49baae226e997a9a08d14c2f1d7579aed038c"
+    },
+    {
+      "file": "界面操作/select.wav",
+      "offset": 2088766,
+      "length": 5758,
+      "sha256": "80bf84a1a5dbd17cc809e4f1fd49da260d44a62b23f760d78421087baa5c0f76"
+    },
+    {
+      "file": "界面操作/menu.wav",
+      "offset": 2094524,
+      "length": 3922,
+      "sha256": "0ce66ee148b0689dacde0cc019503441bac925f6948b3d667aa351f7135482ba"
+    },
+    {
+      "file": "界面操作/back.wav",
+      "offset": 2098446,
+      "length": 8822,
+      "sha256": "0717ad7d9e4273af16631ed12c220f3e3a0a9c5df233af7f3c82b184ae2f7da7"
+    },
+    {
+      "file": "界面操作/popup.wav",
+      "offset": 2107268,
+      "length": 30168,
+      "sha256": "557d3ff6e2e84c927b230504c642a935adf6cb41f8fdc664adf04b8584d3869d"
+    },
+    {
+      "file": "界面操作/close.wav",
+      "offset": 2137436,
+      "length": 30168,
+      "sha256": "0d326534e021c9c721661e2d95b34586b6ab5371ee692fdbe22e6552c6f665c0"
+    },
+    {
+      "file": "界面操作/expand.wav",
+      "offset": 2167604,
+      "length": 36520,
+      "sha256": "beae0ebfec1bbedfb3370329aa96ce6c9cf02c9d7d39faf8d7fabd31d3ced261"
+    },
+    {
+      "file": "界面操作/collapse.wav",
+      "offset": 2204124,
+      "length": 36520,
+      "sha256": "df2f4762dd1301077936661ffe341bda54a744c207cd9c36d5ad894e0f5dfd72"
+    },
+    {
+      "file": "界面操作/scroll.wav",
+      "offset": 2240644,
+      "length": 96048,
+      "sha256": "601d2799638e4a4d8671cc771a400fabc6b8b0ada62162084e062863a8e75025"
+    },
+    {
+      "file": "界面操作/switch.wav",
+      "offset": 2336692,
+      "length": 48044,
+      "sha256": "ee023bed1088c5ef82dd484434312eb92c42bcc76c04d5651ce39ea5b5ad3c47"
+    },
+    {
+      "file": "界面操作/toggle.wav",
+      "offset": 2384736,
+      "length": 13142,
+      "sha256": "b93ce330a855f458a5392e5f571f4d0093bc849c6e4fb317c83cdeb42999c6c2"
+    },
+    {
+      "file": "界面操作/tick.wav",
+      "offset": 2397878,
+      "length": 4364,
+      "sha256": "304963a34a82de36bdb5a7a8fd04eabe0306db26feff9c830de754b1328f6525"
+    },
+    {
+      "file": "界面操作/drop.wav",
+      "offset": 2402242,
+      "length": 18110,
+      "sha256": "771fdace46237ca284d254453920c77bf50242f536d5498288a23ce95a080854"
+    },
+    {
+      "file": "状态提示/error.wav",
+      "offset": 2420352,
+      "length": 15928,
+      "sha256": "71548209fb831fd4bc14e2ad3d8e090de98097231ff8c6eaf1b64a6bba2c70ee"
+    },
+    {
+      "file": "状态提示/error_low.wav",
+      "offset": 2436280,
+      "length": 18476,
+      "sha256": "8f797cca83323bf8ee117122a739a21280ed3f0fdc74f68c7e5b5b273a1e8d7c"
+    },
+    {
+      "file": "状态提示/error_long.wav",
+      "offset": 2454756,
+      "length": 51258,
+      "sha256": "42f21ee1301fb1dc8d42d9b9db324b395bc249ab1e399296d93c298691d101ad"
+    },
+    {
+      "file": "状态提示/success.wav",
+      "offset": 2506014,
+      "length": 27870,
+      "sha256": "48fa8387af76c92375c63741c01281a6513b1dfab7b3df316cfbed51a4c2a942"
+    },
+    {
+      "file": "状态提示/confirm.wav",
+      "offset": 2533884,
+      "length": 47124,
+      "sha256": "d2a965fdc1d9725836b629fee5a9ac9da79c35cd64be6b5d7b83b5dc301af09f"
+    },
+    {
+      "file": "状态提示/question.wav",
+      "offset": 2581008,
+      "length": 31966,
+      "sha256": "59fde44994c7ede870505f88821af306897d6be97c3099aca9c629e3918bb990"
+    },
+    {
+      "file": "状态提示/glitch.wav",
+      "offset": 2612974,
+      "length": 2648,
+      "sha256": "9cd2963074a94609e32e65751fafff921c7748c23d92a911075f440d40a6b413"
+    },
+    {
+      "file": "纸张书本/paper.wav",
+      "offset": 2615622,
+      "length": 55832,
+      "sha256": "e0f80c6eb2be4a472d2675cbba2766bdf4b89dd36b4c015d8f8129a9ff13dc9c"
+    },
+    {
+      "file": "纸张书本/page_turn.wav",
+      "offset": 2671454,
+      "length": 41366,
+      "sha256": "27fc77654acb411cc986e94b79e6229516eaf11f0d762bbc46f3f8991f2e2505"
+    },
+    {
+      "file": "纸张书本/book_open.wav",
+      "offset": 2712820,
+      "length": 14546,
+      "sha256": "923204eb630156d81d65acdfc6a5a9768eceb84a72426078de9a4fd3df52cf88"
+    },
+    {
+      "file": "纸张书本/book_close.wav",
+      "offset": 2727366,
+      "length": 22182,
+      "sha256": "d398f576fd5a0c12e3b8d75dfd9a0cd944d088d5552e78ee10bab1dea548cf7c"
+    },
+    {
+      "file": "纸张书本/book_place.wav",
+      "offset": 2749548,
+      "length": 26608,
+      "sha256": "d683fef1210d88d56f95c7553f801fd04236e310a4a4085a01ef32f9073aa879"
+    },
+    {
+      "file": "转场掠过/whoosh.wav",
+      "offset": 2776156,
+      "length": 18044,
+      "sha256": "9efc98725fbb744f9b0bebf7ceab0ab4c73b406842d7ed9662b6fe87dc702c47"
+    },
+    {
+      "file": "转场掠过/whoosh_short.wav",
+      "offset": 2794200,
+      "length": 7344,
+      "sha256": "664b2694fd648e385bb2cbdab9c6421bf13eeef172e8b25dea1c70e85dd44cce"
+    },
+    {
+      "file": "转场掠过/whoosh_alt.wav",
+      "offset": 2801544,
+      "length": 14046,
+      "sha256": "5340a911aca98f42cf6c636088f800cee3c2b4989e47f401f055910a06e16eeb"
+    },
+    {
+      "file": "机械物件/lock.wav",
+      "offset": 2815590,
+      "length": 25132,
+      "sha256": "7f93e8a9cafb6941dbc4334283eb1d328f0cca3b53783ee7193a04fe83b1aa46"
+    },
+    {
+      "file": "机械物件/metal_click.wav",
+      "offset": 2840722,
+      "length": 42844,
+      "sha256": "a54064b6fd30f9b51c22609d276ec83ebca67e84daf0dcc98002698c0de7e168"
+    },
+    {
+      "file": "机械物件/creak.wav",
+      "offset": 2883566,
+      "length": 79738,
+      "sha256": "edce54cfdf8cf9d59bf28c6835410219d9b8c242e5bfa61f0e6faf7ad8744706"
+    },
+    {
+      "file": "机械物件/soft_drop.wav",
+      "offset": 2963304,
+      "length": 39892,
+      "sha256": "57f5ca9d0d3cd10d0c0852a30f34c2d5d716a79077d911b532ff33e63ef77aab"
+    },
+    {
+      "file": "金属撞击/impact.wav",
+      "offset": 3003196,
+      "length": 55772,
+      "sha256": "f20406436f79d968166d6f06a069640abc7697f125df1ae9bdf7087a8539f918"
+    },
+    {
+      "file": "金属撞击/clink.wav",
+      "offset": 3058968,
+      "length": 30138,
+      "sha256": "e05d3bed12387ba6210af92a32de31950459ec3c3fc6ecf86c75cad7ad3aba03"
+    },
+    {
+      "file": "金属撞击/bing.wav",
+      "offset": 3089106,
+      "length": 69148,
+      "sha256": "0259b326fc7e4473cef2ae2c92bce41bdcbb8d32158d9d8b0fbc3d2dc97edabd"
+    },
+    {
+      "file": "金属撞击/bong.wav",
+      "offset": 3158254,
+      "length": 202894,
+      "sha256": "5b74864f83c5004b51e5e430df2cccdab4731b5620978473998f4e8aa7a0f0fa"
+    }
+  ],
+  "parts": [
+    {
+      "name": "part-001.b64",
+      "chars": 180000,
+      "sha256": "209252d331c2f4dc01d3673b64d9a03453306d5880926d5d45a214681b982a17"
+    },
+    {
+      "name": "part-002.b64",
+      "chars": 180000,
+      "sha256": "7f8d57e911eb9838c7449cff5a3ef390344d24ee4e1d1c6566cf30dd0cad6348"
+    },
+    {
+      "name": "part-003.b64",
+      "chars": 180000,
+      "sha256": "dbb1aecc6425834206d914431c6c2a16e5957f19549e826395144a875b01d002"
+    },
+    {
+      "name": "part-004.b64",
+      "chars": 180000,
+      "sha256": "26740cd3efb490593cba0ce64cb4f5969f9a522410c744ed453858325e8abf40"
+    },
+    {
+      "name": "part-005.b64",
+      "chars": 180000,
+      "sha256": "14405fc2a1089ffd792c2652135cee1abb56c720ae2d9c65c9557ab04934eb86"
+    },
+    {
+      "name": "part-006.b64",
+      "chars": 180000,
+      "sha256": "1503b83dae20c5124f9c75cfbbd3639864cae975f1c684f45b55a5cdb443b074"
+    },
+    {
+      "name": "part-007.b64",
+      "chars": 180000,
+      "sha256": "2f98d52d3df5c3202ffec3e6ea78022e83a5fbe169160cddb27500d777175e28"
+    },
+    {
+      "name": "part-008.b64",
+      "chars": 180000,
+      "sha256": "cace060a6d7372598b459e7dc309fd1a8fa7eec233921e5907a347f5906c25dc"
+    },
+    {
+      "name": "part-009.b64",
+      "chars": 180000,
+      "sha256": "1c045c3cc7bb1a025ddb1ed79db67641e4af55bd9799b3a3b5bf6d9dd8e0a885"
+    },
+    {
+      "name": "part-010.b64",
+      "chars": 180000,
+      "sha256": "11324012209430511f566deefe6fd86c9d3d283af53839aa5ae489e6d958f5e7"
+    },
+    {
+      "name": "part-011.b64",
+      "chars": 180000,
+      "sha256": "b62422f4989bbf4c326be868eeaaa0e53ab5359e909c01bda9c0382317330600"
+    },
+    {
+      "name": "part-012.b64",
+      "chars": 180000,
+      "sha256": "3ef8217ed0896a9d7fb8f02d72cca76f6f5bfd038879b8ab8211a8989a08baea"
+    },
+    {
+      "name": "part-013.b64",
+      "chars": 180000,
+      "sha256": "5065e9b2ea6dcf82f5ef6245e417b8050f32017b463ce0f2e5a020b1998732eb"
+    },
+    {
+      "name": "part-014.b64",
+      "chars": 180000,
+      "sha256": "8ac9c23af4a3c8128dbdb0c47e4c8b0382c466ade50f66c62117dc6361397bdd"
+    },
+    {
+      "name": "part-015.b64",
+      "chars": 180000,
+      "sha256": "0cff07220b2abed21eb056623fc08ca209198e338f1fb45ee40f017718516fe8"
+    },
+    {
+      "name": "part-016.b64",
+      "chars": 180000,
+      "sha256": "dcbdfd09307ec22c4c14b8fda7c7b0ff1d7c2cf1dd7e81523fe01467b571a3b2"
+    },
+    {
+      "name": "part-017.b64",
+      "chars": 180000,
+      "sha256": "44ffe4d588c0a3dd9e2ae763f7765b7a53d7b23a1469262e67f2bc3bb365121e"
+    },
+    {
+      "name": "part-018.b64",
+      "chars": 180000,
+      "sha256": "2cde555e6f4f563d710f3b4b3e8868d52f0fbc69288e7bae7790890cc5b0da7b"
+    },
+    {
+      "name": "part-019.b64",
+      "chars": 25124,
+      "sha256": "20aaf6e26e0241ce2c6b95a927238a24f49b5955aa3f4bc7e37a85812f33db92"
+    }
+  ]
+}
